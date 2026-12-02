@@ -1,0 +1,2832 @@
+{
+ "id": 5,
+ "title": "Straight line graphs",
+ "tagline": "plot it, slope it, name the line",
+ "intro": "A straight line graph is a picture of an equation. Every point on the line is a pair of numbers (x, y) called coordinates: x says how far across, y says how far up. In this chapter we draw lines from equations, measure how steep they are (the gradient), find where they cross the axes, and write an equation from a graph. We finish with parallel and perpendicular lines, distance and midpoints.",
+ "sections": [
+  {
+   "id": "5-1",
+   "title": "Plotting lines",
+   "rule": {
+    "heading": "Table method and special lines",
+    "points": [
+     "A straight line graph shows an equation as a picture. First turn the story into an equation, for example: total cost = fixed fee + price × number.",
+     "Table method: pick x values, put each one into the equation to find y, plot each (x, y) point, then join them with a ruler.",
+     "A line y = (a number) is flat: horizontal. A line x = (a number) is straight up and down: vertical."
+    ],
+    "tex": [
+     "y = 2x + 3",
+     "y = c \\text{ (horizontal)} \\qquad x = c \\text{ (vertical)}"
+    ],
+    "visual": {
+     "kind": "plot",
+     "x": [
+      -3,
+      4
+     ],
+     "y": [
+      -3,
+      8
+     ],
+     "fns": [
+      "2*x+3"
+     ],
+     "points": [
+      [
+       -2,
+       -1,
+       "(-2,-1)"
+      ],
+      [
+       2,
+       7,
+       "(2,7)"
+      ]
+     ],
+     "segments": [],
+     "grid": true
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A sticker shop charges \\(\\$2\\) per sticker plus a \\(\\$3\\) entrance fee. Write the total cost \\(y\\) for \\(x\\) stickers, then plot it for \\(x=-2,-1,0,1,2\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       3
+      ],
+      "y": [
+       -2,
+       8
+      ],
+      "fns": [
+       "2*x+3"
+      ],
+      "points": [
+       [
+        -2,
+        -1,
+        "(-2,-1)"
+       ],
+       [
+        -1,
+        1,
+        "(-1,1)"
+       ],
+       [
+        0,
+        3,
+        "(0,3)"
+       ],
+       [
+        1,
+        5,
+        "(1,5)"
+       ],
+       [
+        2,
+        7,
+        "(2,7)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Coordinates are a pair of numbers (x, y). The first says how far to go across, the second says how far to go up or down. A graph of an equation is all the points where the equation is true.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Our plan: write an equation from the story, make a table of values by trying a few x numbers, then plot the points and join them.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "First I turn the story into an equation. The total cost y is the entrance fee, three dollars, plus the cost of the stickers. I write it in words and numbers first.",
+       "write": "y = 3 + 2x",
+       "mark": "underline"
+      },
+      {
+       "say": "Each sticker costs two dollars, so x stickers cost 2x. I tidy it as y equals 2x plus 3. In this form, x is the number of stickers and y is the total cost.",
+       "write": "y = 2x + 3",
+       "mark": "box"
+      },
+      {
+       "say": "Now the table method. I put x equals minus two into the equation: two times minus two is minus four, and minus four plus three is minus one. So y is minus one.",
+       "write": "y = 2(-2)+3 = -1",
+       "mark": "circle"
+      },
+      {
+       "say": "I do the same for each other x value. Minus one gives one, zero gives three, one gives five, and two gives seven. Each pair, like (0, 3), is a point on the graph.",
+       "write": "(-2,-1),(-1,1),(0,3),(1,5),(2,7)",
+       "mark": null
+      },
+      {
+       "say": "Now I plot each pair on the grid and join them with a ruler. They all lie on one straight line, which is how I know my table is right.",
+       "write": "\\text{straight line through all 5 points}",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = 2x+3",
+       "why": "equation from the story"
+      },
+      {
+       "tex": "x=-2\\Rightarrow y=2(-2)+3=-1",
+       "why": "substitute"
+      },
+      {
+       "tex": "(-2,-1),(-1,1),(0,3),(1,5),(2,7)",
+       "why": "complete table"
+      },
+      {
+       "tex": "\\text{Plot and join with a ruler}",
+       "why": "straight line"
+      }
+     ],
+     "answer": "\\(y=2x+3\\) with points \\((-2,-1),(-1,1),(0,3),(1,5),(2,7)\\)",
+     "label": "Question Type 1 (table method)"
+    },
+    {
+     "level": "medium",
+     "question": "Plot the graph of \\(y=-2x+4\\) for \\(x=-1,0,1,2\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       4
+      ],
+      "y": [
+       -2,
+       8
+      ],
+      "fns": [
+       "-2*x+4"
+      ],
+      "points": [
+       [
+        -1,
+        6,
+        "(-1,6)"
+       ],
+       [
+        0,
+        4,
+        "(0,4)"
+       ],
+       [
+        1,
+        2,
+        "(1,2)"
+       ],
+       [
+        2,
+        0,
+        "(2,0)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Same recipe as before. I put each x value into the equation, one at a time, to find the matching y.",
+       "write": "y=-2x+4",
+       "mark": "underline"
+      },
+      {
+       "say": "When x is minus one: minus two times minus one is plus two (two negatives multiply to a positive). Plus four makes six. So the point is (−1, 6).",
+       "write": "x=-1: y=6",
+       "mark": "circle"
+      },
+      {
+       "say": "Then x equals zero gives four, x equals one gives two, and x equals two gives zero. So the points are (0, 4), (1, 2) and (2, 0).",
+       "write": "(0,4),(1,2),(2,0)",
+       "mark": null
+      },
+      {
+       "say": "I plot them and join them. The line goes downhill, because each time x goes up by one, y drops by two.",
+       "write": "(-1,6),(0,4),(1,2),(2,0)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=-1:\\ y=-2(-1)+4=6",
+       "why": "substitute"
+      },
+      {
+       "tex": "x=0:\\ y=4,\\ x=1:\\ y=2,\\ x=2:\\ y=0",
+       "why": "continue"
+      },
+      {
+       "tex": "(-1,6),(0,4),(1,2),(2,0)",
+       "why": "plot and join"
+      }
+     ],
+     "answer": "Points \\((-1,6),(0,4),(1,2),(2,0)\\) on a downward line."
+    },
+    {
+     "level": "warm-up",
+     "question": "Write down the equations of the red horizontal line and the red vertical line.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -4,
+       6
+      ],
+      "y": [
+       -3,
+       6
+      ],
+      "fns": [
+       "3"
+      ],
+      "points": [],
+      "segments": [
+       [
+        [
+         4,
+         -3
+        ],
+        [
+         4,
+         6
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "A horizontal line is flat, so every point on it has the same y value. Its equation is y equals that number. On this graph the red flat line sits at y equals three.",
+       "write": "y = 3",
+       "mark": "circle"
+      },
+      {
+       "say": "A vertical line goes straight up, so every point on it has the same x value. Its equation is x equals that number. Here the red upright line sits at x equals four.",
+       "write": "x = 4",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Horizontal: } y=\\text{number}",
+       "why": "same y everywhere"
+      },
+      {
+       "tex": "\\text{Vertical: } x=\\text{number}",
+       "why": "same x everywhere"
+      }
+     ],
+     "answer": "Horizontal \\(y=3\\); vertical \\(x=4\\)",
+     "label": "Question Type 2 (special lines)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find \\(y\\) when \\(x=4\\) on the line \\(y=3x-1\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 11,
+     "tol": 0,
+     "unit": "",
+     "hint": "Put 4 in place of x, then work out the sum.",
+     "solution": [
+      {
+       "tex": "y=3(4)-1",
+       "why": "substitute"
+      },
+      {
+       "tex": "y=11",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "For \\(y=-x+5\\), find \\(y\\) when \\(x=-2\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "unit": "",
+     "hint": "Put −2 in place of x. Careful: minus times minus makes plus.",
+     "solution": [
+      {
+       "tex": "y=-(-2)+5",
+       "why": "substitute"
+      },
+      {
+       "tex": "y=7",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Which equation gives a vertical line?",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(y=4\\)",
+      "\\(x=4\\)",
+      "\\(y=4x\\)",
+      "\\(x+y=4\\)"
+     ],
+     "answer": 1,
+     "hint": "A vertical line goes straight up. What stays the same for every point on it, x or y?",
+     "solution": [
+      {
+       "tex": "x=4",
+       "why": "x is the same for every point"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write the equation of the horizontal line through \\((2,-5)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "y=-5"
+     ],
+     "hint": "A horizontal line is flat. Which coordinate stays the same along it, x or y?",
+     "solution": [
+      {
+       "tex": "y=-5",
+       "why": "every point has y = -5"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A taxi charges a \\$5 fixed fee plus \\$4 per kilometre. Using \\(y=4x+5\\), find the cost of a 6 km journey.",
+     "visual": null,
+     "type": "num",
+     "answer": 29,
+     "tol": 0,
+     "unit": "dollars",
+     "hint": "The 6 km journey means x = 6. Put 6 in place of x.",
+     "solution": [
+      {
+       "tex": "y=4(6)+5",
+       "why": "substitute"
+      },
+      {
+       "tex": "y=29",
+       "why": "\\$29"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Plotting only two points. Plot a third as a check: if it does not line up, there is a slip.",
+    "Sign errors with negative x, for example −2 × (−1) is +2, not −2.",
+    "Mixing up x = 3 (a vertical line) with y = 3 (a horizontal line)."
+   ],
+   "tip": "Always use at least three points. If they do not line up in a straight line, you made an arithmetic slip."
+  },
+  {
+   "id": "5-2",
+   "title": "Gradient",
+   "rule": {
+    "heading": "Gradient = rise over run",
+    "points": [
+     "The gradient tells us how steep a line is: how much y goes up (or down) when x goes across by 1.",
+     "Uphill (left to right) is a positive gradient, downhill is negative, flat is 0, and straight up is undefined (it has no gradient).",
+     "From a graph: choose two clear points on grid crossings, measure the rise (how far up) and the run (how far across), then divide rise by run."
+    ],
+    "tex": [
+     "m=\\frac{y_2-y_1}{x_2-x_1}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the gradient of the line through \\(A(1,3)\\) and \\(B(4,9)\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       11
+      ],
+      "fns": [],
+      "points": [
+       [
+        1,
+        3,
+        "A(1,3)"
+       ],
+       [
+        4,
+        9,
+        "B(4,9)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         1,
+         3
+        ],
+        [
+         4,
+         9
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Gradient is just a number that says how steep a line is. Gradient 2 means: go across 1 and the line climbs 2.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "To find it from two points, we use rise over run: the change in y (rise) divided by the change in x (run). The formula is m equals y two minus y one, over x two minus x one.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "I have two points, A and B. I will call A the first point, with coordinates x one and y one, and B the second point, x two and y two. You can pick either order, as long as you stay consistent.",
+       "write": "A(1,3)=(x_1,y_1),\\ B(4,9)=(x_2,y_2)",
+       "mark": "circle"
+      },
+      {
+       "say": "Now the formula. The top is the change in y: second y minus first y, nine minus three. The bottom is the change in x, in the same order: four minus one.",
+       "write": "m=\\frac{9-3}{4-1}",
+       "mark": null
+      },
+      {
+       "say": "That is six over three, which is two. So the gradient is two.",
+       "write": "m=2",
+       "mark": "box"
+      },
+      {
+       "say": "That means: every time x goes up by one, y goes up by two.",
+       "write": "\\text{x up 1, y up 2}",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "m=\\frac{y_2-y_1}{x_2-x_1}",
+       "why": "formula"
+      },
+      {
+       "tex": "m=\\frac{9-3}{4-1}=\\frac{6}{3}",
+       "why": "substitute"
+      },
+      {
+       "tex": "m=2",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(m=2\\)",
+     "label": "Question Type 1 (from coordinates)"
+    },
+    {
+     "level": "medium",
+     "question": "Find the gradient of the line joining \\(C(-2,4)\\) and \\(D(3,-1)\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -4,
+       5
+      ],
+      "y": [
+       -3,
+       6
+      ],
+      "fns": [],
+      "points": [
+       [
+        -2,
+        4,
+        "C"
+       ],
+       [
+        3,
+        -1,
+        "D"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -2,
+         4
+        ],
+        [
+         3,
+         -1
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "From C at the left to D at the right, the line drops, so I expect a negative answer. I will let D be point two and C be point one, so I keep my order straight.",
+       "write": "D(3,-1)=(x_2,y_2),\\ C(-2,4)=(x_1,y_1)",
+       "mark": "circle"
+      },
+      {
+       "say": "On top I do second y minus first y: minus one minus four. On the bottom I do second x minus first x: three minus minus two, which is three plus two.",
+       "write": "m=\\frac{-1-4}{3-(-2)}",
+       "mark": null
+      },
+      {
+       "say": "That gives minus five over five, which is minus one. A negative answer matches the downhill line.",
+       "write": "m=-1",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "m=\\frac{-1-4}{3-(-2)}",
+       "why": "substitute"
+      },
+      {
+       "tex": "m=\\frac{-5}{5}=-1",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(m=-1\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Find the gradient of the line shown (use two clear grid points).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -5,
+       5
+      ],
+      "y": [
+       -3,
+       7
+      ],
+      "fns": [
+       "x+3"
+      ],
+      "points": [
+       [
+        -2,
+        1,
+        "(-2,1)"
+       ],
+       [
+        2,
+        5,
+        "(2,5)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "First I pick two points that sit exactly on grid crossings, so I can read their coordinates exactly. I choose (−2, 1) and (2, 5).",
+       "write": "(-2,1),\\ (2,5)",
+       "mark": "circle"
+      },
+      {
+       "say": "The rise is the vertical change: from 1 up to 5 is 4. The run is the horizontal change: from −2 across to 2 is 4.",
+       "write": "\\text{rise}=4,\\ \\text{run}=4",
+       "mark": "underline"
+      },
+      {
+       "say": "The gradient is rise over run: four over four, which is one.",
+       "write": "m=\\frac{4}{4}=1",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{rise}=5-1=4",
+       "why": "vertical change"
+      },
+      {
+       "tex": "\\text{run}=2-(-2)=4",
+       "why": "horizontal change"
+      },
+      {
+       "tex": "m=\\frac{4}{4}=1",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(m=1\\)",
+     "label": "Question Type 2 (from a graph)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the gradient of the line through \\((-1,2)\\) and \\((3,10)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "hint": "Use rise over run: subtract the y values for the top, and the x values for the bottom, in the same order.",
+     "solution": [
+      {
+       "tex": "m=\\frac{10-2}{3-(-1)}=\\frac{8}{4}",
+       "why": "substitute"
+      },
+      {
+       "tex": "m=2",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the gradient of the line through \\((0,5)\\) and \\((4,2)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -0.75,
+     "tol": 0.01,
+     "unit": "",
+     "hint": "Use the formula. Take (0, 5) as the first point and (4, 2) as the second.",
+     "solution": [
+      {
+       "tex": "m=\\frac{2-5}{4-0}=\\frac{-3}{4}",
+       "why": "substitute"
+      },
+      {
+       "tex": "m=-0.75",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A line slopes downwards from left to right. Its gradient is:",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "positive",
+      "negative",
+      "zero",
+      "undefined"
+     ],
+     "answer": 1,
+     "hint": "Think about walking along the line from left to right. Are you going up or down?",
+     "solution": [
+      {
+       "tex": "m<0",
+       "why": "downhill line"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the gradient of the line on the graph (use the points (-4, 3) and (4, -1)).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -4,
+       5
+      ],
+      "fns": [
+       "1-0.5*x"
+      ],
+      "points": [
+       [
+        -4,
+        3,
+        "(-4,3)"
+       ],
+       [
+        4,
+        -1,
+        "(4,-1)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "type": "num",
+     "answer": -0.5,
+     "tol": 0.01,
+     "unit": "",
+     "hint": "Rise over run: the rise is the change in y, which is going from 3 down to −1.",
+     "solution": [
+      {
+       "tex": "m=\\frac{-1-3}{4-(-4)}=\\frac{-4}{8}",
+       "why": "rise over run"
+      },
+      {
+       "tex": "m=-\\frac12",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The line through \\(A(2,k)\\) and \\(B(6,11)\\) has gradient \\(\\frac32\\). Find \\(k\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "hint": "Write rise over run with k in it: (11 − k) divided by (6 − 2), and set it equal to 3/2.",
+     "solution": [
+      {
+       "tex": "\\frac{11-k}{6-2}=\\frac32",
+       "why": "form equation"
+      },
+      {
+       "tex": "11-k=6",
+       "why": "multiply by 4"
+      },
+      {
+       "tex": "k=5",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The gradient of a horizontal line is:",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "1",
+      "0",
+      "undefined",
+      "-1"
+     ],
+     "answer": 1,
+     "hint": "A flat line has no rise at all. What is 0 divided by anything?",
+     "solution": [
+      {
+       "tex": "\\text{rise}=0\\Rightarrow m=0",
+       "why": "horizontal"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Subtracting in a different order on the top and the bottom. Use the same point first in both.",
+    "Forgetting the negative sign when the line goes downhill.",
+    "A flat line has gradient 0; a vertical line has gradient undefined (not 0)."
+   ],
+   "tip": "Quick check: if the line goes uphill from left to right, the gradient is positive. If your sign disagrees with the picture, recheck."
+  },
+  {
+   "id": "5-3",
+   "title": "y = mx + c",
+   "rule": {
+    "heading": "Standard form",
+    "points": [
+     "The equation y = mx + c is the standard form of a straight line. m is the gradient (steepness) and c is the y-intercept (where the line crosses the y-axis).",
+     "The gradient is the number multiplying x, even if it is written after the other number: in y = 9 − 7x the gradient is −7.",
+     "If y is not on its own, rearrange the equation first so that y = ... appears."
+    ],
+    "tex": [
+     "y=mx+c"
+    ],
+    "visual": {
+     "kind": "plot",
+     "x": [
+      -4,
+      4
+     ],
+     "y": [
+      -4,
+      8
+     ],
+     "fns": [
+      "2*x+4",
+      "-3*x-3"
+     ],
+     "points": [
+      [
+       0,
+       4,
+       "c=4"
+      ]
+     ],
+     "segments": [],
+     "grid": true
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "State the gradient and y-intercept of (a) \\(y=5x-3\\), (b) \\(y=-\\frac12x+6\\), (c) \\(y=9-7x\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Every straight line can be written as y equals m x plus c. Here m is the gradient (how steep) and c is the y-intercept (the height where the line crosses the y-axis).",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "So if you see an equation in this form, you can read the steepness and the starting point straight off.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "I compare each equation with y equals m x plus c. The number multiplying x is the gradient m, and the lone number is c. In y equals 5x minus 3, m is 5 and c is minus 3 (the sign stays with the number).",
+       "write": "y=5x-3:\\ m=5,\\ c=-3",
+       "mark": "circle"
+      },
+      {
+       "say": "Second one: the number in front of x is minus a half, so m is minus a half. The lone number is plus six, so c is 6.",
+       "write": "m=-\\frac12,\\ c=6",
+       "mark": null
+      },
+      {
+       "say": "Don't get tricked by the last one. The nine is written first, but it is not the gradient. The gradient is the number attached to x, which is minus seven. I can rewrite it as y equals minus 7x plus 9, and now c is 9.",
+       "write": "y=9-7x:\\ m=-7,\\ c=9",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=5x-3:\\ m=5,\\ c=-3",
+       "why": "read off"
+      },
+      {
+       "tex": "y=-\\tfrac12x+6:\\ m=-\\tfrac12,\\ c=6",
+       "why": "read off"
+      },
+      {
+       "tex": "y=9-7x=-7x+9:\\ m=-7,\\ c=9",
+       "why": "rewrite"
+      }
+     ],
+     "answer": "(a) \\(5,-3\\); (b) \\(-\\frac12,6\\); (c) \\(-7,9\\)",
+     "label": "Question Type 1 (read m and c)"
+    },
+    {
+     "level": "medium",
+     "question": "Find the gradient and y-intercept of \\(3x-2y=8\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Here y is not on its own, so I must rearrange. I move 3x to the other side, and it changes sign: minus 2y equals minus 3x plus 8.",
+       "write": "-2y=-3x+8",
+       "mark": "underline"
+      },
+      {
+       "say": "To get y alone I divide every term by minus two. Minus 3x divided by minus 2 is plus three halves x, and 8 divided by minus 2 is minus 4.",
+       "write": "y=\\frac{-3x}{-2}+\\frac{8}{-2}",
+       "mark": null
+      },
+      {
+       "say": "Now it is in the form y equals m x plus c, so I can read it off: y equals three halves x minus 4.",
+       "write": "y=\\frac32x-4",
+       "mark": "box"
+      },
+      {
+       "say": "So the gradient m is three over two, and the y-intercept c is minus four.",
+       "write": "m=\\frac32,\\ c=-4",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "-2y=-3x+8",
+       "why": "subtract 3x"
+      },
+      {
+       "tex": "y=\\tfrac32x-4",
+       "why": "divide all terms by -2"
+      },
+      {
+       "tex": "m=\\tfrac32,\\ c=-4",
+       "why": "read off"
+      }
+     ],
+     "answer": "\\(m=\\frac32,\\ c=-4\\)",
+     "label": "Question Type 2 (rearrange)"
+    },
+    {
+     "level": "medium",
+     "question": "Sketch \\(y=2x-1\\) without a table.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       4
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "fns": [
+       "2*x-1"
+      ],
+      "points": [
+       [
+        0,
+        -1,
+        "(0,-1)"
+       ],
+       [
+        1,
+        1,
+        "(1,1)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "I am not going to make a table. I start with the y-intercept, c, which is minus one. So I mark the point (0, −1) on the y-axis.",
+       "write": "(0,-1)",
+       "mark": "circle"
+      },
+      {
+       "say": "The gradient is 2, which is 2 over 1. That means: go right 1 and up 2. From (0, −1) I go right 1 and up 2, reaching (1, 1).",
+       "write": "(1,1)",
+       "mark": "arrow"
+      },
+      {
+       "say": "Two points are enough for a straight line. I draw a ruler line through them and extend it in both directions.",
+       "write": "\\text{line through }(0,-1),(1,1)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "c=-1\\Rightarrow(0,-1)",
+       "why": "plot the intercept"
+      },
+      {
+       "tex": "m=2\\Rightarrow\\text{right 1, up 2}\\Rightarrow(1,1)",
+       "why": "use the gradient"
+      },
+      {
+       "tex": "\\text{Join and extend}",
+       "why": "line"
+      }
+     ],
+     "answer": "Line through \\((0,-1)\\) and \\((1,1)\\)",
+     "label": "Question Type 3 (sketching)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "State \\(m\\) and \\(c\\) for \\(y=4x-7\\) (write as m,c).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "4,-7",
+      "m=4,c=-7",
+      "4and-7"
+     ],
+     "hint": "Compare with y = mx + c. The number multiplying x is m, and the number on its own is c.",
+     "solution": [
+      {
+       "tex": "m=4,\\ c=-7",
+       "why": "read off"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the gradient of \\(y=8-3x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -3,
+     "tol": 0,
+     "unit": "",
+     "hint": "Rewrite as y = −3x + 8 and read off the number multiplying x.",
+     "solution": [
+      {
+       "tex": "y=-3x+8",
+       "why": "reorder"
+      },
+      {
+       "tex": "m=-3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the y-intercept of \\(2y=6x+10\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "hint": "y is not alone. What can you divide every term by to get y alone?",
+     "solution": [
+      {
+       "tex": "y=3x+5",
+       "why": "divide by 2"
+      },
+      {
+       "tex": "c=5",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the gradient of \\(5x+3y=9\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -1.6667,
+     "tol": 0.01,
+     "unit": "",
+     "hint": "Get y on its own first. Subtract 5x from both sides, then divide every term by 3.",
+     "solution": [
+      {
+       "tex": "3y=-5x+9",
+       "why": "subtract 5x"
+      },
+      {
+       "tex": "y=-\\tfrac53x+3",
+       "why": "divide by 3"
+      },
+      {
+       "tex": "m=-\\tfrac53",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A line has gradient \\(\\frac12\\) and passes through \\((0,-2)\\). Which equation is it?",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(y=2x-\\frac12\\)",
+      "\\(y=\\frac12x-2\\)",
+      "\\(y=\\frac12x+2\\)",
+      "\\(y=-2x+\\frac12\\)"
+     ],
+     "answer": 1,
+     "hint": "Write y = mx + c. The gradient is the number multiplying x, and c is where it crosses the y-axis: (0, −2).",
+     "solution": [
+      {
+       "tex": "y=\\tfrac12x-2",
+       "why": "m = 1/2, c = -2"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Sketch \\(y=-x+3\\) using its gradient and intercept.",
+     "visual": null,
+     "type": "self",
+     "hint": "Start by plotting the y-intercept (0, 3). A gradient of −1 means go right 1, then down 1.",
+     "solution": [
+      {
+       "tex": "c=3\\Rightarrow(0,3)",
+       "why": "y-intercept"
+      },
+      {
+       "tex": "m=-1\\Rightarrow(1,2)",
+       "why": "right 1, down 1"
+      },
+      {
+       "tex": "\\text{Join and extend through }(3,0)",
+       "why": "line"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Reading the first number you see as the gradient: in y = 9 − 7x the gradient is −7, not 9.",
+    "Dividing only one term when rearranging: divide every term.",
+    "Dropping the sign of c."
+   ],
+   "tip": "'Without a table' means: plot the y-intercept first, then use the gradient to step to a second point."
+  },
+  {
+   "id": "5-4",
+   "title": "Intercepts of a line",
+   "rule": {
+    "heading": "Where the line crosses the axes",
+    "points": [
+     "An intercept is a point where the line crosses an axis. The y-intercept is where it crosses the y-axis: set x = 0 (it is the c in y = mx + c).",
+     "The x-intercept is where it crosses the x-axis: set y = 0 and solve for x.",
+     "To sketch a line: find both intercepts, plot them, and join them with a straight line."
+    ],
+    "tex": [
+     "x=0\\Rightarrow y\\text{-intercept},\\qquad y=0\\Rightarrow x\\text{-intercept}"
+    ],
+    "visual": {
+     "kind": "plot",
+     "x": [
+      -5,
+      5
+     ],
+     "y": [
+      -4,
+      6
+     ],
+     "fns": [
+      "x+1"
+     ],
+     "points": [
+      [
+       0,
+       1,
+       "y-int"
+      ],
+      [
+       -1,
+       0,
+       "x-int"
+      ]
+     ],
+     "segments": [],
+     "grid": true
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the x- and y-intercepts of \\(y=3x+2\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The axes are the two number lines: the horizontal x-axis and the vertical y-axis. Where the line crosses the y-axis, x is 0. Where it crosses the x-axis, y is 0.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "So to find an intercept, we set the right letter to zero and solve for the other.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "For the y-intercept, the line crosses the y-axis where x is zero. So I put x equals zero in the equation: three times zero is zero, plus two, so y is two. The point is (0, 2).",
+       "write": "y=3(0)+2=2",
+       "mark": "circle"
+      },
+      {
+       "say": "For the x-intercept, the line crosses the x-axis where y is zero. So I put y equals zero: 0 equals 3x plus 2.",
+       "write": "0=3x+2",
+       "mark": "underline"
+      },
+      {
+       "say": "Now I solve it. I move the two across, where it becomes minus two. That gives 3x equals minus two.",
+       "write": "3x=-2",
+       "mark": null
+      },
+      {
+       "say": "Divide by three: x is minus two thirds. So the x-intercept is the point (−2/3, 0).",
+       "write": "x=-\\frac23",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=0:\\ y=2",
+       "why": "y-intercept (0, 2)"
+      },
+      {
+       "tex": "y=0:\\ 3x+2=0",
+       "why": "x-intercept"
+      },
+      {
+       "tex": "x=-\\tfrac23",
+       "why": "answer (-2/3, 0)"
+      }
+     ],
+     "answer": "y-int \\(2\\); x-int \\(-\\frac23\\)",
+     "label": "Question Type 1 (finding intercepts)"
+    },
+    {
+     "level": "medium",
+     "question": "Sketch \\(y=2x-6\\) using its intercepts.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -2,
+       6
+      ],
+      "y": [
+       -8,
+       4
+      ],
+      "fns": [
+       "2*x-6"
+      ],
+      "points": [
+       [
+        0,
+        -6,
+        "(0,-6)"
+       ],
+       [
+        3,
+        0,
+        "(3,0)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "I want two points to sketch with, so I find the intercepts. For the y-intercept I put x equals zero: two times zero minus six is minus six. The point is (0, −6).",
+       "write": "y=2(0)-6=-6",
+       "mark": "circle"
+      },
+      {
+       "say": "For the x-intercept I put y equals zero, so I get 0 equals 2x minus 6.",
+       "write": "0=2x-6",
+       "mark": "underline"
+      },
+      {
+       "say": "Add six to both sides, so 2x is 6. Divide by two: x is 3. The point is (3, 0).",
+       "write": "x=3",
+       "mark": "box"
+      },
+      {
+       "say": "I plot (0, −6) and (3, 0) and join them with a ruler, extending the line past both points.",
+       "write": "(0,-6),\\ (3,0)",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=0:\\ y=-6",
+       "why": "y-intercept"
+      },
+      {
+       "tex": "y=0:\\ 2x=6\\Rightarrow x=3",
+       "why": "x-intercept"
+      },
+      {
+       "tex": "\\text{Plot }(0,-6),(3,0)\\text{ and join}",
+       "why": "sketch"
+      }
+     ],
+     "answer": "Line through \\((0,-6)\\) and \\((3,0)\\)",
+     "label": "Question Type 2 (sketching)"
+    },
+    {
+     "level": "exam",
+     "question": "Sketch \\(y=-\\frac12x-2\\) without a table.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -8,
+       4
+      ],
+      "y": [
+       -5,
+       3
+      ],
+      "fns": [
+       "-0.5*x-2"
+      ],
+      "points": [
+       [
+        -4,
+        0,
+        "(-4,0)"
+       ],
+       [
+        0,
+        -2,
+        "(0,-2)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "I do the y-intercept first by putting x equals zero. That gives y equals minus two, so the point is (0, −2).",
+       "write": "(0,-2)",
+       "mark": "circle"
+      },
+      {
+       "say": "For the x-intercept I put y equals zero: 0 equals minus a half x minus two. Add two to both sides: 2 equals minus a half x. Multiply both sides by minus two to get x equals minus four.",
+       "write": "0=-\\frac12x-2\\Rightarrow x=-4",
+       "mark": "box"
+      },
+      {
+       "say": "I plot (−4, 0) and (0, −2) and join them with a ruler.",
+       "write": "(-4,0),(0,-2)",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y\\text{-int}=-2",
+       "why": "x = 0"
+      },
+      {
+       "tex": "0=-\\tfrac12x-2\\Rightarrow -\\tfrac12x=2\\Rightarrow x=-4",
+       "why": "y = 0"
+      },
+      {
+       "tex": "\\text{join }(-4,0),(0,-2)",
+       "why": "sketch"
+      }
+     ],
+     "answer": "y-int \\(-2\\), x-int \\(-4\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the y-intercept of \\(y=5x-8\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -8,
+     "tol": 0,
+     "unit": "",
+     "hint": "To find where the line crosses the y-axis, put x = 0.",
+     "solution": [
+      {
+       "tex": "y=5(0)-8=-8",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the x-intercept of \\(y=2x-8\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "unit": "",
+     "hint": "To find where the line crosses the x-axis, put y = 0, then solve for x.",
+     "solution": [
+      {
+       "tex": "0=2x-8",
+       "why": "y = 0"
+      },
+      {
+       "tex": "x=4",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the x-intercept of \\(y=-3x+9\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "hint": "Put y = 0 to get 0 = −3x + 9. Then solve for x.",
+     "solution": [
+      {
+       "tex": "0=-3x+9",
+       "why": "y = 0"
+      },
+      {
+       "tex": "3x=9\\Rightarrow x=3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the x- and y-intercepts of \\(2x+3y=12\\) (write as x,y).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "6,4",
+      "x=6,y=4",
+      "(6,0),(0,4)",
+      "(6,0)and(0,4)"
+     ],
+     "hint": "To find each intercept, set one letter to zero in turn, for example set y = 0 to get 2x = 12.",
+     "solution": [
+      {
+       "tex": "y=0:\\ 2x=12\\Rightarrow x=6",
+       "why": "x-intercept"
+      },
+      {
+       "tex": "x=0:\\ 3y=12\\Rightarrow y=4",
+       "why": "y-intercept"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The line \\(y=mx-6\\) passes through \\((3,0)\\). Find \\(m\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "hint": "The point (3, 0) is on the line. Put x = 3 and y = 0 into the equation.",
+     "solution": [
+      {
+       "tex": "0=3m-6",
+       "why": "substitute"
+      },
+      {
+       "tex": "m=2",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The line \\(2x+y=8\\) meets the axes at A and B. Find the area of the triangle OAB (O is the origin).",
+     "visual": null,
+     "type": "num",
+     "answer": 16,
+     "tol": 0,
+     "unit": "square units",
+     "hint": "Find where the line crosses each axis first: put y = 0, then put x = 0. Those two points and the origin O make the triangle.",
+     "solution": [
+      {
+       "tex": "y=0:\\ x=4;\\quad x=0:\\ y=8",
+       "why": "intercepts"
+      },
+      {
+       "tex": "\\text{Area}=\\tfrac12\\times4\\times8=16",
+       "why": "triangle"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Setting the wrong letter to zero. For the x-intercept you set y = 0.",
+    "Giving an intercept as a single number when asked for coordinates. Write (x, 0) and (0, y).",
+    "Arithmetic slips when solving 0 = 3x + 2: the answer is −2/3, not 2/3."
+   ],
+   "tip": "Intercepts are a quick, safe way to sketch a line: you need only two points."
+  },
+  {
+   "id": "5-5",
+   "title": "Forming the equation of a line",
+   "rule": {
+    "heading": "Three situations",
+    "points": [
+     "There are three situations. If you are given the gradient m and the y-intercept c, just write y = mx + c with those numbers.",
+     "If you are given a graph, read c from where the line crosses the y-axis, then find m by choosing two clear grid points (rise over run).",
+     "If you are given two points: find m, put m into y = mx + c, put one of the points in to find c, then write out the full equation."
+    ],
+    "tex": [
+     "m=\\frac{y_2-y_1}{x_2-x_1},\\quad y=mx+c"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A line has gradient \\(3\\) and y-intercept \\(-5\\). Find its equation.",
+     "visual": null,
+     "board": [
+      {
+       "say": "To write the equation of a line, we need only two numbers: its gradient m and its y-intercept c. Then the equation is y equals m x plus c.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Sometimes we are told them straight away. Other times we must work them out from a graph or from two points on the line.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "This is the easiest case, because I already know both m and c. I start from the general form of a straight line: y equals m x plus c.",
+       "write": "y=mx+c",
+       "mark": "underline"
+      },
+      {
+       "say": "The gradient m is three and the y-intercept c is minus five. I just put those numbers in: y equals 3x minus 5.",
+       "write": "y=3x-5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=mx+c",
+       "why": "standard form"
+      },
+      {
+       "tex": "y=3x-5",
+       "why": "m = 3, c = -5"
+      }
+     ],
+     "answer": "\\(y=3x-5\\)",
+     "label": "Case 1 (given m and c)"
+    },
+    {
+     "level": "medium",
+     "question": "Form the equation of the line shown (y-intercept 5, passes through \\((-2,1)\\)).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -5,
+       3
+      ],
+      "y": [
+       -4,
+       8
+      ],
+      "fns": [
+       "2*x+5"
+      ],
+      "points": [
+       [
+        -2,
+        1,
+        "(-2,1)"
+       ],
+       [
+        0,
+        5,
+        "(0,5)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "From the graph, the line crosses the y-axis at 5. That is the y-intercept, so c equals five.",
+       "write": "c=5",
+       "mark": "circle"
+      },
+      {
+       "say": "To find the gradient I need two clear points on the line. I read off (−2, 1) and (0, 5).",
+       "write": "(-2,1),(0,5)",
+       "mark": null
+      },
+      {
+       "say": "Gradient is rise over run: the y goes up from 1 to 5, a rise of 4, while x goes from −2 to 0, a run of 2. Four over two is 2, so m is 2.",
+       "write": "m=\\frac{5-1}{0-(-2)}=2",
+       "mark": "box"
+      },
+      {
+       "say": "Now I put m and c together into y equals m x plus c: y equals 2x plus 5.",
+       "write": "y=2x+5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "c=5",
+       "why": "from the graph"
+      },
+      {
+       "tex": "m=\\frac{5-1}{0-(-2)}=\\frac42=2",
+       "why": "two points"
+      },
+      {
+       "tex": "y=2x+5",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(y=2x+5\\)",
+     "label": "Case 2 (from a graph)"
+    },
+    {
+     "level": "exam",
+     "question": "Find the equation of the line through \\(A(-2,5)\\) and \\(B(4,-1)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Step one: find the gradient from the two points. On top: five minus minus one is six. On the bottom: minus two minus four is minus six. Six over minus six is minus one.",
+       "write": "m=\\frac{5-(-1)}{-2-4}=\\frac{6}{-6}=-1",
+       "mark": "circle"
+      },
+      {
+       "say": "Step two: put the gradient into y equals m x plus c. Now I have y equals minus x plus c, and c is still unknown.",
+       "write": "y=-x+c",
+       "mark": "underline"
+      },
+      {
+       "say": "Step three: to find c, I use a point that is on the line, say A(−2, 5). I put x equals −2 and y equals 5 into the equation.",
+       "write": "5=-(-2)+c",
+       "mark": "arrow"
+      },
+      {
+       "say": "Minus times minus makes plus, so five equals two plus c. Subtract two from both sides, so c is three.",
+       "write": "c=3",
+       "mark": "circle"
+      },
+      {
+       "say": "Step four: write the final equation with m and c both known: y equals minus x plus 3.",
+       "write": "y=-x+3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "m=\\frac{5-(-1)}{-2-4}=-1",
+       "why": "step 1: gradient"
+      },
+      {
+       "tex": "y=-x+c",
+       "why": "step 2: substitute m"
+      },
+      {
+       "tex": "5=-(-2)+c\\Rightarrow c=3",
+       "why": "step 3: use a point"
+      },
+      {
+       "tex": "y=-x+3",
+       "why": "step 4: final equation"
+      }
+     ],
+     "answer": "\\(y=-x+3\\)",
+     "label": "Case 3 (from two points)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Write the equation of the line with gradient \\(4\\) and y-intercept \\(-1\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "y=4x-1"
+     ],
+     "hint": "Write y = mx + c, then put in m = 4 and c = −1.",
+     "solution": [
+      {
+       "tex": "y=4x-1",
+       "why": "m = 4, c = -1"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the equation of the line on the graph.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       3
+      ],
+      "y": [
+       -6,
+       8
+      ],
+      "fns": [
+       "3*x+1"
+      ],
+      "points": [
+       [
+        0,
+        1,
+        "(0,1)"
+       ],
+       [
+        1,
+        4,
+        "(1,4)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "type": "text",
+     "accept": [
+      "y=3x+1"
+     ],
+     "hint": "Read c where the line crosses the y-axis. Then pick two clear grid points to find the gradient.",
+     "solution": [
+      {
+       "tex": "c=1",
+       "why": "y-intercept"
+      },
+      {
+       "tex": "m=\\frac{4-1}{1-0}=3",
+       "why": "gradient"
+      },
+      {
+       "tex": "y=3x+1",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the equation of the line through \\((1,3)\\) and \\((3,9)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "y=3x",
+      "y=3x+0"
+     ],
+     "hint": "Find the gradient first, using rise over run with the two points.",
+     "solution": [
+      {
+       "tex": "m=\\frac{9-3}{3-1}=3",
+       "why": "gradient"
+      },
+      {
+       "tex": "3=3(1)+c\\Rightarrow c=0",
+       "why": "use (1,3)"
+      },
+      {
+       "tex": "y=3x",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the equation of the line through \\((-1,7)\\) and \\((2,-2)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "y=-3x+4"
+     ],
+     "hint": "Find the gradient first: change in y divided by change in x. Be careful with the negatives.",
+     "solution": [
+      {
+       "tex": "m=\\frac{-2-7}{2-(-1)}=-3",
+       "why": "gradient"
+      },
+      {
+       "tex": "7=-3(-1)+c\\Rightarrow c=4",
+       "why": "use (-1,7)"
+      },
+      {
+       "tex": "y=-3x+4",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the equation of the line through \\((2,-3)\\) and \\((6,5)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "y=2x-7"
+     ],
+     "hint": "Find the gradient first. Then use one of the points to find c.",
+     "solution": [
+      {
+       "tex": "m=\\frac{5-(-3)}{6-2}=2",
+       "why": "gradient"
+      },
+      {
+       "tex": "-3=2(2)+c\\Rightarrow c=-7",
+       "why": "use (2,-3)"
+      },
+      {
+       "tex": "y=2x-7",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Putting a point's numbers in the wrong places when finding c: the x value replaces x, and the y value replaces y.",
+    "Sign slips in subtracting, for example 5 − (−1) is 6.",
+    "Forgetting to write the final equation as y = ... after finding m and c."
+   ],
+   "tip": "Check by putting the other point into your final equation. It should work too."
+  },
+  {
+   "id": "5-6",
+   "title": "Parallel and perpendicular lines",
+   "rule": {
+    "heading": "Relationship between gradients",
+    "points": [
+     "Parallel lines never meet and go in exactly the same direction, so they have the same gradient.",
+     "Perpendicular lines meet at a right angle (90 degrees). Their gradients multiply to give −1: m1 × m2 = −1.",
+     "Shortcut: to find the perpendicular gradient, flip the fraction upside down and change the sign."
+    ],
+    "tex": [
+     "m_1=m_2\\ \\text{(parallel)}",
+     "m_1\\times m_2=-1\\ \\text{(perpendicular)}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the equation of the line parallel to \\(y=-2x+3\\) that passes through \\((4,-1)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Two lines are parallel if they run side by side forever without meeting, like railway tracks. That happens when they have the same gradient.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Two lines are perpendicular if they cross at a right angle. Their gradients are linked by a special rule: they multiply to give minus one.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Parallel lines have the same gradient. The given line y equals minus 2x plus 3 has gradient minus two, so our new line also has gradient minus two.",
+       "write": "m=-2",
+       "mark": "circle"
+      },
+      {
+       "say": "So the new line is y equals minus 2x plus c, and I need to find c. I know a point on the new line, (4, −1), so I can use it.",
+       "write": "y=-2x+c",
+       "mark": null
+      },
+      {
+       "say": "I put x equals 4 and y equals minus one into the equation: minus one equals minus two times four, plus c.",
+       "write": "-1=-2(4)+c",
+       "mark": "arrow"
+      },
+      {
+       "say": "Minus two times four is minus eight. So minus one equals minus eight plus c. Add eight to both sides and c is seven.",
+       "write": "c=7",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I write the full equation with m and c: y equals minus 2x plus 7.",
+       "write": "y=-2x+7",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "m=-2",
+       "why": "parallel: same gradient"
+      },
+      {
+       "tex": "-1=-2(4)+c",
+       "why": "substitute (4,-1)"
+      },
+      {
+       "tex": "c=-1+8=7",
+       "why": "solve"
+      },
+      {
+       "tex": "y=-2x+7",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(y=-2x+7\\)",
+     "label": "Question Type 1 (parallel)"
+    },
+    {
+     "level": "warm-up",
+     "question": "Find the gradient of a line perpendicular to \\(y=5x-8\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The gradient of y equals 5x minus 8 is the number multiplying x, which is five. I call it m one.",
+       "write": "m_1=5",
+       "mark": "circle"
+      },
+      {
+       "say": "Perpendicular gradients multiply to give minus one. So five times m two equals minus one, where m two is the gradient I want.",
+       "write": "5\\times m_2=-1",
+       "mark": "underline"
+      },
+      {
+       "say": "Divide both sides by five. So m two is minus one fifth. (This matches the shortcut: flip 5 over 1 to get 1 over 5, change the sign.)",
+       "write": "m_2=-\\frac15",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "m_1\\times m_2=-1",
+       "why": "rule"
+      },
+      {
+       "tex": "5m_2=-1",
+       "why": "substitute"
+      },
+      {
+       "tex": "m_2=-\\tfrac15",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(-\\frac15\\)",
+     "label": "Question Type 2 (perpendicular gradient)"
+    },
+    {
+     "level": "exam",
+     "question": "Find the equation of the line perpendicular to \\(y=2x+1\\) that passes through \\((-3,4)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The first line has gradient two. Perpendicular means two times m two is minus one, so m two is minus a half. I flipped 2 to 1 over 2 and changed the sign.",
+       "write": "2\\times m_2=-1\\Rightarrow m_2=-\\frac12",
+       "mark": "circle"
+      },
+      {
+       "say": "My new line is y equals minus a half x plus c. It goes through (−3, 4), so I put x equals minus three and y equals four in.",
+       "write": "4=-\\frac12(-3)+c",
+       "mark": "arrow"
+      },
+      {
+       "say": "Minus a half times minus three is plus three halves. So four equals three halves plus c, and c is four minus three halves, which is five halves.",
+       "write": "c=4-\\frac32=\\frac52",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I write the final equation: y equals minus a half x plus five halves.",
+       "write": "y=-\\frac12x+\\frac52",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "m_2=-\\tfrac12",
+       "why": "perpendicular gradient"
+      },
+      {
+       "tex": "4=-\\tfrac12(-3)+c",
+       "why": "substitute (-3,4)"
+      },
+      {
+       "tex": "c=4-\\tfrac32=\\tfrac52",
+       "why": "solve"
+      },
+      {
+       "tex": "y=-\\tfrac12x+\\tfrac52",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(y=-\\frac12x+\\frac52\\)",
+     "label": "Question Type 3 (perpendicular line through a point)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the gradient of any line parallel to \\(y=7-3x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -3,
+     "tol": 0,
+     "unit": "",
+     "hint": "Parallel lines have the same gradient. Rewrite the equation as y = −3x + 7 and read the gradient.",
+     "solution": [
+      {
+       "tex": "m=-3",
+       "why": "parallel lines share gradient"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A line has gradient \\(-4\\). Find the gradient of a perpendicular line.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.25,
+     "tol": 0.001,
+     "unit": "",
+     "hint": "Perpendicular gradients multiply to give −1. What do you multiply −4 by to get −1?",
+     "solution": [
+      {
+       "tex": "-4\\times m_2=-1",
+       "why": "rule"
+      },
+      {
+       "tex": "m_2=\\tfrac14",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the gradient of a line perpendicular to \\(y=\\frac23x-5\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -1.5,
+     "tol": 0.001,
+     "unit": "",
+     "hint": "Flip the fraction upside down and change the sign. Remember the original gradient is the number multiplying x.",
+     "solution": [
+      {
+       "tex": "m_2=-\\tfrac32",
+       "why": "flip and change sign"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the equation of the line parallel to \\(y=3x+1\\) through \\((2,5)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "y=3x-1"
+     ],
+     "hint": "A parallel line has the same gradient, 3. Write y = 3x + c, then put in the point (2, 5).",
+     "solution": [
+      {
+       "tex": "5=3(2)+c\\Rightarrow c=-1",
+       "why": "use (2,5)"
+      },
+      {
+       "tex": "y=3x-1",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the equation of the line perpendicular to \\(y=\\frac23x-5\\) through \\((-6,0)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "y=-3/2x-9",
+      "y=-1.5x-9",
+      "y=-(3/2)x-9"
+     ],
+     "hint": "The gradient of the first line is 2/3. Flip it and change the sign, then put the point in to find c.",
+     "solution": [
+      {
+       "tex": "0=-\\tfrac32(-6)+c",
+       "why": "substitute"
+      },
+      {
+       "tex": "c=-9",
+       "why": "solve"
+      },
+      {
+       "tex": "y=-\\tfrac32x-9",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which pair of lines is perpendicular?",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(y=3x+1\\) and \\(y=3x-4\\)",
+      "\\(y=3x+1\\) and \\(y=-\\frac13x+4\\)",
+      "\\(y=2x\\) and \\(y=-2x\\)",
+      "\\(y=\\frac12x\\) and \\(y=2x\\)"
+     ],
+     "answer": 1,
+     "hint": "Multiply the two gradients together. Perpendicular lines give −1.",
+     "solution": [
+      {
+       "tex": "3\\times(-\\tfrac13)=-1",
+       "why": "perpendicular"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Doing only half the job: you must flip AND change the sign.",
+    "Using the gradient of the original line as the perpendicular gradient.",
+    "Forgetting to put the given point in to find c."
+   ],
+   "tip": "Parallel: same m. Perpendicular: flip it and change the sign."
+  },
+  {
+   "id": "5-7",
+   "title": "Length of a line segment",
+   "rule": {
+    "heading": "The distance formula",
+    "points": [
+     "To find the distance between two points, we use Pythagoras. Imagine a right-angled triangle: the horizontal change and the vertical change are the two shorter sides, and the distance is the longest side.",
+     "The formula is d = square root of ((x2 − x1)² + (y2 − y1)²). Square each difference, add them, then take the square root."
+    ],
+    "tex": [
+     "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}"
+    ],
+    "visual": {
+     "kind": "plot",
+     "x": [
+      0,
+      8
+     ],
+     "y": [
+      0,
+      8
+     ],
+     "fns": [],
+     "points": [
+      [
+       1,
+       2,
+       "A"
+      ],
+      [
+       5,
+       6,
+       "B"
+      ]
+     ],
+     "segments": [
+      [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        2
+       ]
+      ],
+      [
+       [
+        5,
+        2
+       ],
+       [
+        5,
+        6
+       ]
+      ]
+     ],
+     "grid": true
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the length of the line segment joining \\((1,2)\\) and \\((5,6)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The length of a line segment means the straight-line distance between its two end points. We find it with Pythagoras' theorem.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Pythagoras says in a right-angled triangle, a squared plus b squared equals c squared. Here a and b are how far apart the points are across and up, and c is the distance we want.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "First the differences. Across: five minus one is 4. Up: six minus two is 4. These are the two shorter sides of the triangle. I put them into the distance formula.",
+       "write": "d=\\sqrt{(5-1)^2+(6-2)^2}",
+       "mark": null
+      },
+      {
+       "say": "Square each: four squared is 16, and again 16. Add them: 32. The distance is the square root of 32.",
+       "write": "d=\\sqrt{16+16}=\\sqrt{32}",
+       "mark": "underline"
+      },
+      {
+       "say": "As a surd that simplifies to four root two (because 32 is 16 times 2). As a decimal, that is about 5.66.",
+       "write": "d=4\\sqrt2\\approx5.66",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "d=\\sqrt{(5-1)^2+(6-2)^2}",
+       "why": "formula"
+      },
+      {
+       "tex": "d=\\sqrt{32}",
+       "why": "square and add"
+      },
+      {
+       "tex": "d=4\\sqrt2",
+       "why": "simplify"
+      }
+     ],
+     "answer": "\\(4\\sqrt2\\approx5.66\\)",
+     "label": "Question Type 1 (find the distance)"
+    },
+    {
+     "level": "medium",
+     "question": "Find the length of the line segment joining \\(M(5,0)\\) and \\(N(-1,-8)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "I find the differences. Across: 5 minus minus one is 6. Up: 0 minus minus eight is 8. These are the two shorter sides of the triangle.",
+       "write": "d=\\sqrt{(5-(-1))^2+(0-(-8))^2}",
+       "mark": "circle"
+      },
+      {
+       "say": "Square and add: six squared is 36, eight squared is 64, and 36 plus 64 is 100. So the distance is the square root of 100.",
+       "write": "d=\\sqrt{36+64}=\\sqrt{100}",
+       "mark": "underline"
+      },
+      {
+       "say": "The square root of 100 is 10. This is a 6-8-10 triangle, which is just a 3-4-5 triangle doubled.",
+       "write": "d=10",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "d=\\sqrt{6^2+8^2}",
+       "why": "differences"
+      },
+      {
+       "tex": "d=\\sqrt{100}",
+       "why": "add"
+      },
+      {
+       "tex": "d=10",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(10\\)"
+    },
+    {
+     "level": "exam",
+     "question": "The points \\(A(-3,4)\\) and \\(B(k,0)\\) are 5 units apart. Find the possible values of \\(k\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The distance between A and B is 5, so I write the distance formula with k in it, and set it equal to 5. The x difference is k minus minus three, which is k plus 3. The y difference is zero minus four, which is minus four.",
+       "write": "\\sqrt{(k+3)^2+(0-4)^2}=5",
+       "mark": "circle"
+      },
+      {
+       "say": "To get rid of the square root, I square both sides. Five squared is 25, and minus four squared is 16.",
+       "write": "(k+3)^2+16=25",
+       "mark": "underline"
+      },
+      {
+       "say": "Subtract 16 from both sides: k plus 3, all squared, equals 9. Now take the square root of both sides, remembering that it can be plus or minus: k plus three is three or minus three.",
+       "write": "(k+3)^2=9\\Rightarrow k+3=\\pm3",
+       "mark": "arrow"
+      },
+      {
+       "say": "Two answers! If k plus three is three, k is zero. If k plus three is minus three, k is minus six.",
+       "write": "k=0\\ \\text{or}\\ k=-6",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sqrt{(k+3)^2+16}=5",
+       "why": "formula"
+      },
+      {
+       "tex": "(k+3)^2=9",
+       "why": "square both sides"
+      },
+      {
+       "tex": "k+3=\\pm3",
+       "why": "square root"
+      },
+      {
+       "tex": "k=0\\text{ or }k=-6",
+       "why": "answers"
+      }
+     ],
+     "answer": "\\(k=0\\) or \\(k=-6\\)",
+     "label": "Question Type 2 (unknown coordinate)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the distance between \\((0,0)\\) and \\((3,4)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "hint": "Find the horizontal change and the vertical change. This is a 3-4-5 triangle.",
+     "solution": [
+      {
+       "tex": "d=\\sqrt{9+16}=5",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the distance between \\((1,1)\\) and \\((7,9)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "",
+     "hint": "Find the differences in x and in y between the two points. They are 6 and 8.",
+     "solution": [
+      {
+       "tex": "d=\\sqrt{36+64}=10",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the distance between \\((-1,-2)\\) and \\((4,10)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 13,
+     "tol": 0,
+     "unit": "",
+     "hint": "Find the differences in x and y: they are 5 and 12.",
+     "solution": [
+      {
+       "tex": "d=\\sqrt{25+144}=\\sqrt{169}=13",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the distance between \\((1,3)\\) and \\((6,5)\\), to 2 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 5.39,
+     "tol": 0.01,
+     "unit": "",
+     "hint": "Find the differences: 5 across and 2 up. Then Pythagoras: square, add, square root.",
+     "solution": [
+      {
+       "tex": "d=\\sqrt{5^2+2^2}=\\sqrt{29}",
+       "why": "substitute"
+      },
+      {
+       "tex": "d\\approx5.39",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(A(1,2)\\) and \\(B(4,k)\\) are 5 units apart, with \\(k>0\\). Find \\(k\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "",
+     "hint": "The x difference is 3. Put it in the distance formula: 3² + (k − 2)² = 5², then solve for k.",
+     "solution": [
+      {
+       "tex": "3^2+(k-2)^2=25",
+       "why": "formula squared"
+      },
+      {
+       "tex": "(k-2)^2=16\\Rightarrow k-2=\\pm4",
+       "why": "square root"
+      },
+      {
+       "tex": "k=6\\text{ or }-2;\\ k>0\\Rightarrow k=6",
+       "why": "choose positive"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting the square root at the end.",
+    "Squaring a negative incorrectly: (−3)² = 9, not −9.",
+    "Forgetting there can be two values of k when you square-root: both plus and minus."
+   ],
+   "tip": "Look out for 3-4-5, 6-8-10 and 5-12-13 triangles to save time."
+  },
+  {
+   "id": "5-8",
+   "title": "Midpoint of a line segment",
+   "rule": {
+    "heading": "Average the coordinates",
+    "points": [
+     "The midpoint is the point exactly halfway between two points.",
+     "To find it, average the x-coordinates (add them and divide by 2) and average the y-coordinates in the same way.",
+     "If one end point is unknown, write an equation for each coordinate: the average equals the midpoint's coordinate. Then solve."
+    ],
+    "tex": [
+     "M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the midpoint of \\(A(2,6)\\) and \\(B(8,4)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The midpoint is the halfway point. To find the number halfway between two numbers you add them and halve (that is the average). We do exactly this for x and for y, separately.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "First the x values. I add the two x-coordinates, two plus eight, which is ten, and divide by two. That gives 5.",
+       "write": "\\frac{2+8}{2}=5",
+       "mark": "circle"
+      },
+      {
+       "say": "Same for y. I add six plus four, which is ten, and halve it to get 5.",
+       "write": "\\frac{6+4}{2}=5",
+       "mark": "circle"
+      },
+      {
+       "say": "So the midpoint is (5, 5). It lies between A and B, as a midpoint should.",
+       "write": "M=(5,5)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "M=\\left(\\tfrac{2+8}{2},\\tfrac{6+4}{2}\\right)",
+       "why": "formula"
+      },
+      {
+       "tex": "M=(5,5)",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\((5,5)\\)",
+     "label": "Question Type 1 (find the midpoint)"
+    },
+    {
+     "level": "medium",
+     "question": "The midpoint of \\(A(-2,8)\\) and \\(B(x,y)\\) is \\((3,6)\\). Find \\(B\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Now we know the midpoint and one end point, and we want the other end point B. B is (x, y), unknown. The midpoint's x is the average of minus two and x, which equals three. So minus two plus x, over two, equals three.",
+       "write": "\\frac{-2+x}{2}=3",
+       "mark": "circle"
+      },
+      {
+       "say": "I multiply both sides by 2 to clear the fraction: minus two plus x equals six. Then I add two to both sides, so x is eight.",
+       "write": "-2+x=6\\Rightarrow x=8",
+       "mark": "underline"
+      },
+      {
+       "say": "Same method for y. The average of 8 and y is the midpoint's y, which is six. So 8 plus y, over two, equals six. Multiply by 2: 8 plus y equals 12.",
+       "write": "\\frac{8+y}{2}=6\\Rightarrow8+y=12",
+       "mark": "arrow"
+      },
+      {
+       "say": "Subtract eight: y is four.",
+       "write": "y=4",
+       "mark": "circle"
+      },
+      {
+       "say": "So B has x equals 8 and y equals 4: B is (8, 4).",
+       "write": "B=(8,4)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\tfrac{-2+x}{2}=3\\Rightarrow x=8",
+       "why": "x-coordinate"
+      },
+      {
+       "tex": "\\tfrac{8+y}{2}=6\\Rightarrow y=4",
+       "why": "y-coordinate"
+      },
+      {
+       "tex": "B=(8,4)",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(B=(8,4)\\)",
+     "label": "Question Type 2 (unknown end point)"
+    },
+    {
+     "level": "exam",
+     "question": "The midpoint of \\((x,y)\\) and \\((10,2)\\) is \\((7,4)\\). Find \\(x\\) and \\(y\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Same idea again, with the unknown point (x, y) and the other end (10, 2). The average of x and ten is seven: x plus ten, over two, equals seven. Multiply by 2 to get x plus ten equals fourteen, so x is four.",
+       "write": "\\frac{x+10}{2}=7\\Rightarrow x=4",
+       "mark": "circle"
+      },
+      {
+       "say": "For y: y plus two, over two, equals four. Multiply by 2 to get y plus two equals eight, so y is six.",
+       "write": "\\frac{y+2}{2}=4\\Rightarrow y=6",
+       "mark": "circle"
+      },
+      {
+       "say": "So the missing point is (4, 6).",
+       "write": "(4,6)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x+10=14\\Rightarrow x=4",
+       "why": "x"
+      },
+      {
+       "tex": "y+2=8\\Rightarrow y=6",
+       "why": "y"
+      },
+      {
+       "tex": "(4,6)",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\((4,6)\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the midpoint of \\((2,4)\\) and \\((10,8)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(6,6)",
+      "6,6"
+     ],
+     "hint": "Add the two x values and halve. Then add the two y values and halve.",
+     "solution": [
+      {
+       "tex": "\\left(\\tfrac{12}{2},\\tfrac{12}{2}\\right)=(6,6)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the midpoint of \\((-3,5)\\) and \\((7,-1)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(2,2)",
+      "2,2"
+     ],
+     "hint": "Average the x values first. Be careful with the negatives: −3 + 7.",
+     "solution": [
+      {
+       "tex": "\\left(\\tfrac{4}{2},\\tfrac{4}{2}\\right)=(2,2)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the midpoint of \\((-4,-6)\\) and \\((3,2)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(-0.5,-2)",
+      "-0.5,-2",
+      "(-1/2,-2)",
+      "-1/2,-2"
+     ],
+     "hint": "Add the two x values and halve: −4 + 3, then divide by 2. Do the same for y.",
+     "solution": [
+      {
+       "tex": "\\left(\\tfrac{-1}{2},\\tfrac{-4}{2}\\right)=(-0.5,-2)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The midpoint of \\(AB\\) is \\((3,1)\\) and \\(A=(5,-2)\\). Find \\(B\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(1,4)",
+      "1,4"
+     ],
+     "hint": "Write an equation for each coordinate: the average of 5 and x equals 3. Do the same for y.",
+     "solution": [
+      {
+       "tex": "\\tfrac{5+x}{2}=3\\Rightarrow x=1",
+       "why": "x"
+      },
+      {
+       "tex": "\\tfrac{-2+y}{2}=1\\Rightarrow y=4",
+       "why": "y"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(P(-1,3)\\) and \\(Q(7,-5)\\). The midpoint of PQ lies on the line \\(y=x+k\\). Find \\(k\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -4,
+     "tol": 0,
+     "unit": "",
+     "hint": "Find the midpoint of P and Q first. Then put its x and y into y = x + k.",
+     "solution": [
+      {
+       "tex": "M=(3,-1)",
+       "why": "midpoint"
+      },
+      {
+       "tex": "-1=3+k",
+       "why": "substitute"
+      },
+      {
+       "tex": "k=-4",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Adding the coordinates but forgetting to divide by 2.",
+    "Mixing up the x and y coordinates between the two points.",
+    "In the unknown end point question, forgetting to multiply by 2 before solving."
+   ],
+   "tip": "The midpoint is the average, so it must lie between the two points. Use that as a check."
+  }
+ ],
+ "recap": [
+  "To plot a line: choose some x values, put each into the equation to get y, plot the (x, y) points and join them with a ruler. y = c is a flat (horizontal) line; x = c is an up-and-down (vertical) line.",
+  "Gradient (steepness) = rise over run = (y2 − y1) ÷ (x2 − x1). Uphill is positive, downhill is negative.",
+  "y = mx + c: m is the gradient (the number multiplying x) and c is the y-intercept (where the line crosses the y-axis). Rearrange first if y is not on its own.",
+  "The x-intercept is where the line crosses the x-axis: put y = 0. The y-intercept is where it crosses the y-axis: put x = 0.",
+  "Parallel lines have the same gradient. Perpendicular lines (at a right angle) have gradients that multiply to −1: flip the fraction and change the sign.",
+  "Distance between two points uses Pythagoras. The midpoint (halfway point) is the average of the x values and the average of the y values."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Find \\(y\\) when \\(x=-3\\) on \\(y=2x+7\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 1,
+   "tol": 0,
+   "unit": "",
+   "hint": "Put −3 in place of x and work out the sum. Remember that 2 × (−3) is −6.",
+   "solution": [
+    {
+     "tex": "y=2(-3)+7=1",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Find the gradient of the line through \\((2,3)\\) and \\((6,11)\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 2,
+   "tol": 0,
+   "unit": "",
+   "hint": "Gradient is rise over run: the change in y divided by the change in x.",
+   "solution": [
+    {
+     "tex": "m=\\tfrac{8}{4}=2",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "State the gradient and y-intercept of \\(4x+2y=10\\) (write m,c).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "-2,5",
+    "m=-2,c=5"
+   ],
+   "hint": "Get y on its own first: subtract 4x from both sides, then divide every term by 2.",
+   "solution": [
+    {
+     "tex": "2y=-4x+10",
+     "why": "rearrange"
+    },
+    {
+     "tex": "y=-2x+5",
+     "why": "divide by 2"
+    },
+    {
+     "tex": "m=-2,\\ c=5",
+     "why": "read off"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the x- and y-intercepts of \\(3x-y=6\\) (write x,y).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "2,-6",
+    "x=2,y=-6",
+    "(2,0),(0,-6)"
+   ],
+   "hint": "For the x-intercept put y = 0. For the y-intercept put x = 0.",
+   "solution": [
+    {
+     "tex": "y=0:\\ x=2",
+     "why": "x-intercept"
+    },
+    {
+     "tex": "x=0:\\ y=-6",
+     "why": "y-intercept"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Find the equation of the line through \\((0,5)\\) and \\((4,-3)\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "y=-2x+5"
+   ],
+   "hint": "The point (0, 5) tells you c. Then find the gradient from the two points.",
+   "solution": [
+    {
+     "tex": "m=\\tfrac{-3-5}{4}=-2",
+     "why": "gradient"
+    },
+    {
+     "tex": "c=5",
+     "why": "y-intercept"
+    },
+    {
+     "tex": "y=-2x+5",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Find the equation of the line perpendicular to \\(y=4x-1\\) that passes through \\((8,3)\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "y=-1/4x+5",
+    "y=-0.25x+5",
+    "y=-(1/4)x+5"
+   ],
+   "hint": "Flip the gradient 4 and change the sign. Then put (8, 3) into y = mx + c to find c.",
+   "solution": [
+    {
+     "tex": "m_2=-\\tfrac14",
+     "why": "perpendicular"
+    },
+    {
+     "tex": "3=-\\tfrac14(8)+c\\Rightarrow c=5",
+     "why": "use (8,3)"
+    },
+    {
+     "tex": "y=-\\tfrac14x+5",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Find the distance between \\((2,-1)\\) and \\((-4,7)\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 10,
+   "tol": 0,
+   "unit": "",
+   "hint": "Find the horizontal and vertical differences. They are 6 and 8. Then use Pythagoras.",
+   "solution": [
+    {
+     "tex": "d=\\sqrt{36+64}=10",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "The midpoint of \\(A(1,-3)\\) and \\(B\\) is \\((4,2)\\). Find \\(B\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "(7,7)",
+    "7,7"
+   ],
+   "hint": "Write an equation for each coordinate: the average of 1 and x equals 4, and the average of −3 and y equals 2.",
+   "solution": [
+    {
+     "tex": "\\tfrac{1+x}{2}=4\\Rightarrow x=7",
+     "why": "x"
+    },
+    {
+     "tex": "\\tfrac{-3+y}{2}=2\\Rightarrow y=7",
+     "why": "y"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2092 @@
+{
+ "id": 12,
+ "title": "Mensuration of Shapes",
+ "tagline": "perimeter, area, surface area and volume, shape by shape",
+ "intro": "Mensuration just means measuring shapes. In this chapter we find perimeters and areas of flat shapes, including circles, arcs and sectors, and then surface areas and volumes of 3D solids. You'll see that every question comes down to picking the right formula, using the right length, and keeping your units straight.",
+ "sections": [
+  {
+   "id": "12-1",
+   "title": "Perimeter and area of quadrilaterals and triangles",
+   "rule": {
+    "heading": "Perimeter, area and the perpendicular height",
+    "points": [
+     "Perimeter is the total distance around a shape: add up all the sides (cm, m, km).",
+     "Area is the size of the surface inside a shape, measured in square units (cm², m²).",
+     "Rectangle, parallelogram, rhombus: area = base × perpendicular height. Use the height at right angles to the base, never the slanting side.",
+     "Trapezium: area = ½(a + b)h, where a and b are the parallel sides.",
+     "Triangle: area = ½ × base × perpendicular height (two triangles make a parallelogram)."
+    ],
+    "tex": [
+     "A=bh",
+     "A=\\frac12(a+b)h",
+     "A=\\frac12bh"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the area of the parallelogram.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'>{'kind': 'svg', 'svg': \"<svg viewBox='0 0 300 200'><polygon points='60,40 230,40 190,140 20,140' fill='none' stroke='currentColor' stroke-width='2' /><line x1='60' y1='40' x2='60' y2='140' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><polyline points='69,140 69,131 60,131' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='145' y='32.2' fill='currentColor' font-size='12' text-anchor='middle'>2.5 cm</text><text x='232' y='100.2' fill='currentColor' font-size='12' text-anchor='start'>1.8 cm</text><text x='68' y='96.2' fill='currentColor' font-size='12' text-anchor='start'>1.5 cm</text></svg>\"}</svg>"
+     },
+     "board": [
+      {
+       "say": "The area of a parallelogram is base times perpendicular height. The perpendicular height is the height measured at a right angle to the base.",
+       "write": "A=b\\times h",
+       "mark": "underline"
+      },
+      {
+       "say": "Several numbers are given, but only two matter. The base is 2.5, and the perpendicular height is 1.5, the one with the right-angle mark. The 1.8 is the slanting side, so I ignore it.",
+       "write": "b=2.5,\\ h=1.5",
+       "mark": "circle"
+      },
+      {
+       "say": "Multiply. The lengths are in centimetres, so the area is in square centimetres.",
+       "write": "2.5\\times1.5=3.75\\ \\text{cm}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A=b\\times h",
+       "why": "parallelogram formula"
+      },
+      {
+       "tex": "A=2.5\\times1.5",
+       "why": "use the perpendicular height 1.5, not the slant 1.8"
+      },
+      {
+       "tex": "A=3.75\\ \\text{cm}^2",
+       "why": "cm × cm gives cm²"
+      }
+     ],
+     "answer": "\\(3.75\\ \\text{cm}^2\\)",
+     "label": "Question Type 1 (parallelogram)",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Find the area of the trapezium. (A trapezium is a four-sided shape with one pair of parallel sides.)",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='90,30 176,30 169,150 40,150' fill='none' stroke='currentColor' stroke-width='2' /><line x1='90' y1='30' x2='90' y2='150' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><polyline points='99,150 99,141 90,141' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='133' y='22.2' fill='currentColor' font-size='12' text-anchor='middle'>6 m</text><text x='105' y='170.2' fill='currentColor' font-size='12' text-anchor='middle'>9 m</text><text x='97' y='96.2' fill='currentColor' font-size='12' text-anchor='start'>7 m</text><text x='50' y='84.2' fill='currentColor' font-size='12' text-anchor='end'>7.5 m</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The formula is a half, times the two parallel sides added together, times the perpendicular height.",
+       "write": "A=\\tfrac12(a+b)h",
+       "mark": "underline"
+      },
+      {
+       "say": "The parallel sides are the top 6 and the bottom 9. The perpendicular height is 7. Do not use 7.5, because that slanting side is not at a right angle.",
+       "write": "a=6,\\ b=9,\\ h=7",
+       "mark": "circle"
+      },
+      {
+       "say": "Add 6 and 9 to get 15, then half of 15 times 7.",
+       "write": "\\tfrac12(6+9)\\times7",
+       "mark": "arrow"
+      },
+      {
+       "say": "On the calculator that's 52.5, in square metres.",
+       "write": "52.5\\ \\text{m}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A=\\tfrac12(a+b)h",
+       "why": "trapezium formula"
+      },
+      {
+       "tex": "A=\\tfrac12(6+9)\\times7",
+       "why": "substitute; h = 7, not the slant 7.5"
+      },
+      {
+       "tex": "A=52.5\\ \\text{m}^2",
+       "why": "square metres"
+      }
+     ],
+     "answer": "\\(52.5\\ \\text{m}^2\\)",
+     "label": "Question Type 2 (trapezium)",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "Find the area of the triangle. (Four lengths are given but you only need two.)",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='40,160 100,160 200,25' fill='none' stroke='currentColor' stroke-width='2' /><line x1='200' y1='25' x2='200' y2='160' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><line x1='100' y1='160' x2='200' y2='160' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><polyline points='200,151 191,151 191,160' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='70' y='180.2' fill='currentColor' font-size='12' text-anchor='middle'>3 cm</text><text x='205' y='99.2' fill='currentColor' font-size='12' text-anchor='start'>5 cm</text><text x='105' y='92.2' fill='currentColor' font-size='12' text-anchor='end'>7 cm</text><text x='165' y='84.2' fill='currentColor' font-size='12' text-anchor='end'>6 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A triangle's area is half of the base times the perpendicular height. That's a half because two triangles make a parallelogram.",
+       "write": "A=\\tfrac12bh",
+       "mark": "underline"
+      },
+      {
+       "say": "This one is tricky: four lengths are shown. The base is 3, and the perpendicular height is the 5, the dashed line at a right angle to the base line. The 7 and 6 are slanting sides, so I ignore them.",
+       "write": "b=3,\\ h=5",
+       "mark": "circle"
+      },
+      {
+       "say": "Half times 3 times 5 gives 7.5 square centimetres.",
+       "write": "\\tfrac12\\times3\\times5=7.5\\ \\text{cm}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A=\\tfrac12bh",
+       "why": "triangle formula"
+      },
+      {
+       "tex": "A=\\tfrac12\\times3\\times5",
+       "why": "base 3, perpendicular height 5"
+      },
+      {
+       "tex": "A=7.5\\ \\text{cm}^2",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(7.5\\ \\text{cm}^2\\)",
+     "label": "Question Type 3 (triangle)",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A rectangle is 8 cm by 5 cm. Find its perimeter (the total distance around).",
+     "visual": null,
+     "type": "num",
+     "answer": 26,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Two lengths and two widths.",
+     "solution": [
+      {
+       "tex": "2(8+5)=26",
+       "why": "add all four sides"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A triangle has base 10 cm and perpendicular height 6 cm. Find its area.",
+     "visual": null,
+     "type": "num",
+     "answer": 30,
+     "tol": 0,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Half base times height.",
+     "solution": [
+      {
+       "tex": "\\tfrac12\\times10\\times6=30",
+       "why": "triangle formula"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A parallelogram has base 12 cm, slant side 8 cm and perpendicular height 7 cm. Find its area.",
+     "visual": null,
+     "type": "num",
+     "answer": 84,
+     "tol": 0,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Which height is at a right angle?",
+     "solution": [
+      {
+       "tex": "12\\times7=84",
+       "why": "use the perpendicular height, not the slant side"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A trapezium has parallel sides 5 cm and 9 cm, and perpendicular height 4 cm. Find its area.",
+     "visual": null,
+     "type": "num",
+     "answer": 28,
+     "tol": 0,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Half times (a + b) times h.",
+     "solution": [
+      {
+       "tex": "\\tfrac12(5+9)\\times4=28",
+       "why": "trapezium formula"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A rhombus has area \\(48\\ \\text{cm}^2\\) and base 8 cm. Find its perpendicular height.",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Rearrange A = bh.",
+     "solution": [
+      {
+       "tex": "8h=48",
+       "why": "area = base × height"
+      },
+      {
+       "tex": "h=6",
+       "why": "divide by 8"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using the slanting side instead of the perpendicular height.",
+    "Forgetting the half in the triangle and trapezium formulas.",
+    "Writing cm instead of cm² for area.",
+    "Confusing perimeter (distance round the edge) and area (surface inside)."
+   ],
+   "tip": "Circle the two numbers you need before you substitute. Extra numbers on the diagram are there to distract you."
+  },
+  {
+   "id": "12-2",
+   "title": "Areas of irregular and compound shapes",
+   "rule": {
+    "heading": "Split it up, then add",
+    "points": [
+     "An irregular polygon has no single formula.",
+     "Split it into rectangles, triangles and trapeziums, find each area separately, then add them (or subtract a piece that is cut out).",
+     "If the total area is given and a length is missing, form an equation and solve it."
+    ],
+    "tex": [
+     "A=A_1+A_2+\\dots"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the area of the irregular polygon (a trapezium on top of a rectangle).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='110,20 180,20 180,140 40,140 40,70' fill='none' stroke='currentColor' stroke-width='2' /><line x1='40' y1='70' x2='180' y2='70' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='145' y='16.2' fill='currentColor' font-size='12' text-anchor='middle'>5 cm</text><text x='110' y='160.2' fill='currentColor' font-size='12' text-anchor='middle'>10 cm</text><text x='34' y='109.2' fill='currentColor' font-size='12' text-anchor='end'>6.5 cm</text><text x='72' y='42.2' fill='currentColor' font-size='12' text-anchor='end'>6 cm</text><text x='190' y='84.2' fill='currentColor' font-size='12' text-anchor='start'>12.5 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "There's no formula for this whole shape, so I cut it in two with the dashed line: a trapezium on top, and a rectangle underneath.",
+       "write": "T+R",
+       "mark": "underline"
+      },
+      {
+       "say": "Trapezium T: the parallel sides are 5 and 10, and the height is 6.",
+       "write": "T=\\tfrac12(5+10)\\times6",
+       "mark": "circle"
+      },
+      {
+       "say": "That gives 45 square centimetres, but I'm not finished.",
+       "write": "T=45\\ \\text{cm}^2",
+       "mark": "box"
+      },
+      {
+       "say": "Rectangle R: it's 10 wide. Its height is not given, but the total height is 12.5 and the trapezium takes 6, so it's 6.5.",
+       "write": "12.5-6=6.5",
+       "mark": "arrow"
+      },
+      {
+       "say": "10 times 6.5 is 65. Now add the two parts.",
+       "write": "R=10\\times6.5=65",
+       "mark": "box"
+      },
+      {
+       "say": "45 plus 65 gives 110 square centimetres.",
+       "write": "45+65=110\\ \\text{cm}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "T=\\tfrac12(5+10)\\times6=45",
+       "why": "trapezium"
+      },
+      {
+       "tex": "R=10\\times(12.5-6)=65",
+       "why": "rectangle"
+      },
+      {
+       "tex": "45+65=110\\ \\text{cm}^2",
+       "why": "total area"
+      }
+     ],
+     "answer": "\\(110\\ \\text{cm}^2\\)",
+     "label": "Splitting a polygon",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "The shape is a triangle on top of a rectangle. The total area is \\(220\\ \\text{cm}^2\\). Find the unknown height \\(h\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='60,160 220,160 220,90 140,35 60,90' fill='none' stroke='currentColor' stroke-width='2' /><line x1='60' y1='90' x2='220' y2='90' stroke='currentColor' stroke-width='2' /><line x1='96.6' y1='57.6' x2='103.4' y2='67.4' stroke='currentColor' stroke-width='2' /><line x1='183.4' y1='57.6' x2='176.6' y2='67.4' stroke='currentColor' stroke-width='2' /><line x1='140' y1='35' x2='140' y2='90' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='147' y='66.2' fill='currentColor' font-size='12' text-anchor='start'>6 cm</text><text x='140' y='180.2' fill='currentColor' font-size='12' text-anchor='middle'>20 cm</text><text x='52' y='129.2' fill='currentColor' font-size='12' text-anchor='end'>h</text><text x='140' y='134.2' fill='currentColor' font-size='12' text-anchor='middle'>total area 220 cm²</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Split into a triangle on top and a rectangle at the bottom. The triangle's base is 20 and its perpendicular height is 6.",
+       "write": "T=\\tfrac12\\times20\\times6=60",
+       "mark": "circle"
+      },
+      {
+       "say": "The rectangle is 20 wide and h tall, so its area is 20 h.",
+       "write": "R=20h",
+       "mark": "circle"
+      },
+      {
+       "say": "The two areas add up to 220, so I can write an equation.",
+       "write": "60+20h=220",
+       "mark": "underline"
+      },
+      {
+       "say": "Subtract 60 from both sides, which gives 160 equals 20h.",
+       "write": "20h=160",
+       "mark": "arrow"
+      },
+      {
+       "say": "Divide by 20: h is 8 centimetres.",
+       "write": "h=8\\ \\text{cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "T=\\tfrac12\\times20\\times6=60",
+       "why": "triangle"
+      },
+      {
+       "tex": "60+20h=220",
+       "why": "areas add to the total"
+      },
+      {
+       "tex": "20h=160",
+       "why": "subtract 60"
+      },
+      {
+       "tex": "h=8\\ \\text{cm}",
+       "why": "divide by 20"
+      }
+     ],
+     "answer": "\\(h=8\\ \\text{cm}\\)",
+     "label": "Finding an unknown length",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "An L-shape is a 10 cm by 8 cm rectangle with a 4 cm by 3 cm corner removed. Find its area.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='40,20 250,20 250,80 190,80 190,150 40,150' fill='none' stroke='currentColor' stroke-width='2' /><text x='145' y='14.2' fill='currentColor' font-size='12' text-anchor='middle'>10 cm</text><text x='30' y='89.2' fill='currentColor' font-size='12' text-anchor='end'>8 cm</text><text x='220' y='70.3' fill='currentColor' font-size='1' text-anchor='middle'></text><text x='220' y='75.8' fill='currentColor' font-size='11' text-anchor='middle'>4 cm</text><text x='182' y='122.2' fill='currentColor' font-size='12' text-anchor='end'>3 cm</text><text x='145' y='88.8' fill='currentColor' font-size='11' text-anchor='middle'>(corner cut away)</text></svg>"
+     },
+     "type": "num",
+     "answer": 68,
+     "tol": 0,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Subtract the missing corner.",
+     "solution": [
+      {
+       "tex": "10\\times8=80",
+       "why": "whole rectangle"
+      },
+      {
+       "tex": "4\\times3=12",
+       "why": "removed corner"
+      },
+      {
+       "tex": "80-12=68",
+       "why": "subtract"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A rectangle 12 cm by 7 cm has a triangle on top whose base is the 12 cm side and whose perpendicular height is 5 cm. Find the total area.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='50,90 250,90 250,170 50,170' fill='none' stroke='currentColor' stroke-width='2' /><polygon points='50,90 250,90 150,30' fill='none' stroke='currentColor' stroke-width='2' /><line x1='150' y1='30' x2='150' y2='90' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='157' y='66.2' fill='currentColor' font-size='12' text-anchor='start'>5 cm</text><text x='150' y='190.2' fill='currentColor' font-size='12' text-anchor='middle'>12 cm</text><text x='258' y='134.2' fill='currentColor' font-size='12' text-anchor='start'>7 cm</text></svg>"
+     },
+     "type": "num",
+     "answer": 114,
+     "tol": 0,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Find each part then add.",
+     "solution": [
+      {
+       "tex": "12\\times7=84",
+       "why": "rectangle"
+      },
+      {
+       "tex": "\\tfrac12\\times12\\times5=30",
+       "why": "triangle"
+      },
+      {
+       "tex": "84+30=114",
+       "why": "add"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A house shape is a triangle (base 16 cm, height 5 cm) on a rectangle 16 cm wide and \\(h\\) cm tall. The total area is \\(200\\ \\text{cm}^2\\). Find \\(h\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='60,160 220,160 220,95 140,40 60,95' fill='none' stroke='currentColor' stroke-width='2' /><line x1='60' y1='95' x2='220' y2='95' stroke='currentColor' stroke-width='2' /><line x1='140' y1='40' x2='140' y2='95' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='147' y='74.2' fill='currentColor' font-size='12' text-anchor='start'>5 cm</text><text x='140' y='180.2' fill='currentColor' font-size='12' text-anchor='middle'>16 cm</text><text x='52' y='132.2' fill='currentColor' font-size='12' text-anchor='end'>h</text><text x='140' y='134.2' fill='currentColor' font-size='12' text-anchor='middle'>total area 200 cm²</text></svg>"
+     },
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Triangle + rectangle = 200.",
+     "solution": [
+      {
+       "tex": "\\tfrac12\\times16\\times5=40",
+       "why": "triangle"
+      },
+      {
+       "tex": "16h=200-40=160",
+       "why": "rectangle"
+      },
+      {
+       "tex": "h=10",
+       "why": "divide by 16"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A trapezium has parallel sides \\(x\\) cm and \\(10\\) cm and height 6 cm. Its area is \\(54\\ \\text{cm}^2\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Half of 6 is 3.",
+     "solution": [
+      {
+       "tex": "\\tfrac12(x+10)\\times6=54",
+       "why": "formula"
+      },
+      {
+       "tex": "3(x+10)=54\\Rightarrow x+10=18",
+       "why": "simplify"
+      },
+      {
+       "tex": "x=8",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting to add the second shape after finding the first.",
+    "Using the whole height of the shape for one part: subtract to find the height of each piece.",
+    "Dropping the units or the squared sign at the end."
+   ],
+   "tip": "Draw the splitting line yourself and label each piece (T and R). It makes the working easy to follow."
+  },
+  {
+   "id": "12-3",
+   "title": "Circumference and area of a circle",
+   "rule": {
+    "heading": "Radius first",
+    "points": [
+     "Area of a circle = πr² (square units). Circumference, the distance around the circle, = 2πr (length).",
+     "Both formulas use the radius, the distance from the centre to the edge. If you are given the diameter (all the way across), halve it first.",
+     "'Give your answer in terms of π' means leave π in the answer, e.g. 8π, and don't use a calculator value.",
+     "For a shaded region, work out the area of the big shape minus the area of the cut-out shape."
+    ],
+    "tex": [
+     "A=\\pi r^2",
+     "C=2\\pi r"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A circle has diameter \\(7\\) cm. Find its circumference and area (to 2 decimal places).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><circle cx='150' cy='100' r='75' fill='none' stroke='currentColor' stroke-width='2'/><line x1='75' y1='100' x2='225' y2='100' stroke='currentColor' stroke-width='2' /><text x='150' y='94.2' fill='currentColor' font-size='12' text-anchor='middle'>7 cm</text><circle cx='150' cy='100' r='2.5' fill='currentColor'/></svg>"
+     },
+     "board": [
+      {
+       "say": "Both formulas need the radius, but I'm given the diameter, which is the full width. So the radius is half: 7 divided by 2 is 3.5.",
+       "write": "r=7\\div2=3.5",
+       "mark": "underline"
+      },
+      {
+       "say": "Circumference, the distance around, is 2 pi r. On the calculator, 2 times pi times 3.5.",
+       "write": "C=2\\pi(3.5)",
+       "mark": "circle",
+       "calc": "2 × SHIFT π × 3.5 ="
+      },
+      {
+       "say": "That's 21.99 centimetres.",
+       "write": "C=21.99\\ \\text{cm}",
+       "mark": "box"
+      },
+      {
+       "say": "Area is pi r squared.",
+       "write": "A=\\pi(3.5)^2",
+       "mark": "circle",
+       "calc": "SHIFT π × 3.5 x² ="
+      },
+      {
+       "say": "That gives 38.48. The unit is square centimetres because it's an area.",
+       "write": "A=38.48\\ \\text{cm}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "r=7\\div2=3.5\\ \\text{cm}",
+       "why": "radius is half the diameter"
+      },
+      {
+       "tex": "C=2\\pi r=2\\pi(3.5)=21.99\\ \\text{cm}",
+       "why": "circumference"
+      },
+      {
+       "tex": "A=\\pi r^2=\\pi(3.5)^2=38.48\\ \\text{cm}^2",
+       "why": "area"
+      }
+     ],
+     "answer": "\\(C=21.99\\ \\text{cm}\\), \\(A=38.48\\ \\text{cm}^2\\)",
+     "label": "Question Type 1 (calculator)",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "A circle has radius \\(4\\) cm. Find the circumference and area. Give your answers in terms of \\(\\pi\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><circle cx='150' cy='100' r='75' fill='none' stroke='currentColor' stroke-width='2'/><line x1='150' y1='100' x2='225' y2='100' stroke='currentColor' stroke-width='2' /><text x='188' y='94.2' fill='currentColor' font-size='12' text-anchor='middle'>4 cm</text><circle cx='150' cy='100' r='2.5' fill='currentColor'/></svg>"
+     },
+     "board": [
+      {
+       "say": "'In terms of pi' means I keep the symbol pi in the answer, instead of turning it into a decimal.",
+       "write": "\\text{leave }\\pi",
+       "mark": "underline"
+      },
+      {
+       "say": "Circumference: 2 times pi times 4. 2 times 4 is 8, so it's 8 pi.",
+       "write": "C=2\\pi(4)=8\\pi\\ \\text{cm}",
+       "mark": "box"
+      },
+      {
+       "say": "Area: pi times 4 squared. 4 squared is 16, so 16 pi.",
+       "write": "A=\\pi(4)^2=16\\pi\\ \\text{cm}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "C=2\\pi\\times4=8\\pi\\ \\text{cm}",
+       "why": "circumference"
+      },
+      {
+       "tex": "A=\\pi\\times4^2=16\\pi\\ \\text{cm}^2",
+       "why": "area"
+      }
+     ],
+     "answer": "\\(C=8\\pi\\ \\text{cm}\\), \\(A=16\\pi\\ \\text{cm}^2\\)",
+     "label": "Question Type 2 (in terms of π)",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "A parallelogram has base 5 cm and perpendicular height 1.5 cm. A circle of radius 1 cm is cut out of it. Find the area of the shaded region.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><path fill-rule='evenodd' fill='currentColor' fill-opacity='0.25' stroke='currentColor' stroke-width='2' d='M 70 40 L 270 40 L 230 140 L 30 140 Z M 150 90 m -22 0 a 22 22 0 1 0 44 0 a 22 22 0 1 0 -44 0'/><text x='170' y='32.2' fill='currentColor' font-size='12' text-anchor='middle'>5 cm</text><text x='258' y='100.2' fill='currentColor' font-size='12' text-anchor='start'>2 cm</text><line x1='70' y1='40' x2='70' y2='140' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='76' y='114.2' fill='currentColor' font-size='12' text-anchor='start'>1.5 cm</text><text x='150' y='129.8' fill='currentColor' font-size='11' text-anchor='middle'>r = 1 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The shaded region is what's left, so I work out the whole parallelogram and then take away the circle.",
+       "write": "\\text{shaded}=\\text{big}-\\text{hole}",
+       "mark": "underline"
+      },
+      {
+       "say": "Parallelogram: base times perpendicular height, 5 times 1.5.",
+       "write": "5\\times1.5=7.5",
+       "mark": "circle"
+      },
+      {
+       "say": "Circle: pi times 1 squared, which is just pi, about 3.142.",
+       "write": "\\pi(1)^2=3.142",
+       "mark": "circle"
+      },
+      {
+       "say": "Subtract: 7.5 minus 3.142.",
+       "write": "7.5-3.142=4.358",
+       "mark": "arrow"
+      },
+      {
+       "say": "So the shaded area is about 4.36 square centimetres.",
+       "write": "4.36\\ \\text{cm}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{parallelogram}=5\\times1.5=7.5\\ \\text{cm}^2",
+       "why": "base × perpendicular height"
+      },
+      {
+       "tex": "\\text{circle}=\\pi\\times1^2=3.142\\ \\text{cm}^2",
+       "why": "area of the hole"
+      },
+      {
+       "tex": "7.5-3.142=4.36\\ \\text{cm}^2",
+       "why": "shaded area"
+      }
+     ],
+     "answer": "\\(4.36\\ \\text{cm}^2\\) (to 2 d.p.)",
+     "label": "Shaded region",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the circumference of a circle with radius 5 cm (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 31.42,
+     "tol": 0.01,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "C = 2πr.",
+     "solution": [
+      {
+       "tex": "2\\pi\\times5=31.42",
+       "why": "circumference"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the area of a circle with diameter 10 cm (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 78.54,
+     "tol": 0.01,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Radius first.",
+     "solution": [
+      {
+       "tex": "r=5",
+       "why": "halve the diameter"
+      },
+      {
+       "tex": "\\pi\\times25=78.54",
+       "why": "area"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the area of a circle with radius 6 cm in terms of \\(\\pi\\). Type like 9pi.",
+     "visual": null,
+     "type": "text",
+     "answer": "36pi",
+     "accept": [
+      "36pi",
+      "36π"
+     ],
+     "options": [],
+     "hint": "6 squared is 36.",
+     "solution": [
+      {
+       "tex": "\\pi\\times6^2=36\\pi",
+       "why": "area"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A circle has circumference \\(20\\pi\\) cm. Find its radius.",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Divide both sides by 2π.",
+     "solution": [
+      {
+       "tex": "2\\pi r=20\\pi",
+       "why": "set up"
+      },
+      {
+       "tex": "r=10",
+       "why": "divide by 2π"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A square of side 10 cm has a circle of radius 5 cm cut out of the middle. Find the shaded area (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 21.46,
+     "tol": 0.01,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Big shape minus the hole.",
+     "solution": [
+      {
+       "tex": "100-25\\pi=21.46",
+       "why": "square minus circle"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using the diameter in the formulas instead of the radius.",
+    "Using the circumference formula for area (or the other way round).",
+    "Rounding π too early: use the calculator's π key.",
+    "When asked for the answer in terms of π, writing a decimal."
+   ],
+   "tip": "Circumference has a 'length' unit (cm), area has 'square' units (cm²). If the units look wrong, the formula is wrong."
+  },
+  {
+   "id": "12-4",
+   "title": "Arc length and area of a sector",
+   "rule": {
+    "heading": "A fraction of the whole circle",
+    "points": [
+     "An arc is part of the circumference. A sector is a 'slice of pizza' part of the area.",
+     "The angle at the centre tells you what fraction of the circle you have: angle ÷ 360.",
+     "Arc length = (θ ÷ 360) × 2πr. Sector area = (θ ÷ 360) × πr².",
+     "For a complicated shape, break it into rectangles and sectors, adding or subtracting areas."
+    ],
+    "tex": [
+     "\\text{arc}=\\frac{\\theta}{360}\\times2\\pi r",
+     "\\text{sector}=\\frac{\\theta}{360}\\times\\pi r^2"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the arc length \\(x\\) of a sector with radius 5 cm and angle \\(38^\\circ\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><path d='M 60 150 L 250 150 A 190 190 0 0 0 209.7 33 Z' fill='currentColor' fill-opacity='0.2' stroke='currentColor' stroke-width='2'/><text x='140' y='164.2' fill='currentColor' font-size='12' text-anchor='middle'>5 cm</text><text x='110' y='145.8' fill='currentColor' font-size='11' text-anchor='middle'>38°</text><text x='220' y='84.5' fill='currentColor' font-size='13' text-anchor='middle'>x (arc)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The arc is just part of the circumference, the distance round the circle. The angle 38 out of a full turn of 360 tells me what fraction.",
+       "write": "\\frac{38}{360}",
+       "mark": "underline"
+      },
+      {
+       "say": "So I take that fraction of the full circumference, 2 pi r, with r equal to 5.",
+       "write": "x=\\frac{38}{360}\\times2\\pi(5)",
+       "mark": "circle",
+       "calc": "38 ÷ 360 × 2 × SHIFT π × 5 ="
+      },
+      {
+       "say": "The calculator gives 3.32 centimetres.",
+       "write": "x=3.32\\ \\text{cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=\\frac{38}{360}\\times2\\pi r",
+       "why": "fraction of the circumference"
+      },
+      {
+       "tex": "x=\\frac{38}{360}\\times2\\pi(5)",
+       "why": "substitute"
+      },
+      {
+       "tex": "x=3.32\\ \\text{cm}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(3.32\\ \\text{cm}\\)",
+     "label": "Arc length",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "Find the area of a sector of a circle with radius 10 cm and angle \\(70^\\circ\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><path d='M 70 150 L 89.1 41.7 A 110 110 0 0 0 178.3 130.9 Z' fill='currentColor' fill-opacity='0.2' stroke='currentColor' stroke-width='2'/><text x='92' y='132.2' fill='currentColor' font-size='12' text-anchor='middle'>70°</text><text x='110' y='74.2' fill='currentColor' font-size='12' text-anchor='start'>10 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Same idea but for area. The area of the whole circle is pi r squared, and I take 70 out of 360 of it.",
+       "write": "\\frac{70}{360}\\times\\pi r^2",
+       "mark": "underline"
+      },
+      {
+       "say": "The radius is 10, so r squared is 100.",
+       "write": "A=\\frac{70}{360}\\times\\pi(10)^2",
+       "mark": "circle",
+       "calc": "70 ÷ 360 × SHIFT π × 10 x² ="
+      },
+      {
+       "say": "That's 61.09 square centimetres.",
+       "write": "61.09\\ \\text{cm}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A=\\frac{70}{360}\\times\\pi r^2",
+       "why": "fraction of the circle's area"
+      },
+      {
+       "tex": "A=\\frac{70}{360}\\times\\pi(10)^2",
+       "why": "substitute"
+      },
+      {
+       "tex": "A=61.09\\ \\text{cm}^2",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(61.09\\ \\text{cm}^2\\)",
+     "label": "Sector area",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "Find the area of the shape: a rectangle 13 cm by 10 cm with a quarter-ring on top (outer radius 9 cm, inner radius 4 cm, centre on the top edge).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 260'><rect x='50' y='130' width='80' height='104' fill='none' stroke='currentColor' stroke-width='2'/><path d='M 50 130 A 72 72 0 0 1 122 58 L 122 98 A 32 32 0 0 0 90 130 Z' fill='currentColor' fill-opacity='0.25' stroke='currentColor' stroke-width='2'/><line x1='122' y1='130' x2='122' y2='98' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='140' y='118.2' fill='currentColor' font-size='12' text-anchor='start'>4 cm</text><text x='76' y='94.2' fill='currentColor' font-size='12' text-anchor='middle'>5 cm</text><text x='92' y='254.2' fill='currentColor' font-size='12' text-anchor='middle'>10 cm</text><text x='138' y='194.2' fill='currentColor' font-size='12' text-anchor='start'>13 cm</text><text x='172' y='83.8' fill='currentColor' font-size='11' text-anchor='start'>outer radius 9 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "I like to start with the easy part, the rectangle. 13 times 10.",
+       "write": "13\\times10=130",
+       "mark": "circle"
+      },
+      {
+       "say": "The curved part is a big quarter circle with a smaller quarter circle taken out. The square marker shows a right angle, so each is a quarter, 90 out of 360.",
+       "write": "\\frac{90}{360}=\\frac14",
+       "mark": "underline"
+      },
+      {
+       "say": "The big quarter has radius 5 plus 4, which is 9. The small one has radius 4.",
+       "write": "R=9,\\ r=4",
+       "mark": "circle"
+      },
+      {
+       "say": "Big quarter minus small quarter.",
+       "write": "\\frac{90}{360}\\pi(9)^2-\\frac{90}{360}\\pi(4)^2",
+       "mark": "arrow",
+       "calc": "90 ÷ 360 × SHIFT π × 9 x² − 90 ÷ 360 × SHIFT π × 4 x² ="
+      },
+      {
+       "say": "That's 51.05. Now add the rectangle: 130 plus 51.05.",
+       "write": "130+51.05=181.05\\ \\text{cm}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{rectangle}=13\\times10=130",
+       "why": "easy part first"
+      },
+      {
+       "tex": "\\text{ring}=\\tfrac14\\pi(9)^2-\\tfrac14\\pi(4)^2=51.05",
+       "why": "big sector minus small sector"
+      },
+      {
+       "tex": "130+51.05=181.05\\ \\text{cm}^2",
+       "why": "add"
+      }
+     ],
+     "answer": "\\(181.05\\ \\text{cm}^2\\)",
+     "label": "Compound shape",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the arc length of a sector with radius 6 cm and angle \\(60^\\circ\\) (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 6.28,
+     "tol": 0.01,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "60/360 is one sixth.",
+     "solution": [
+      {
+       "tex": "\\frac{60}{360}\\times2\\pi(6)=6.28",
+       "why": "one sixth of the circumference"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the area of a sector with radius 8 cm and angle \\(45^\\circ\\) (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 25.13,
+     "tol": 0.01,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "45/360 is one eighth.",
+     "solution": [
+      {
+       "tex": "\\frac{45}{360}\\times\\pi(8)^2=25.13",
+       "why": "one eighth of the circle"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A sector of radius 6 cm has area \\(12\\pi\\ \\text{cm}^2\\). Find its angle.",
+     "visual": null,
+     "type": "num",
+     "answer": 120,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "The full circle has area 36π.",
+     "solution": [
+      {
+       "tex": "\\frac{\\theta}{360}\\times36\\pi=12\\pi",
+       "why": "equation"
+      },
+      {
+       "tex": "\\theta=120",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the perimeter of a quarter circle (sector with angle \\(90^\\circ\\)) of radius 10 cm. (2 d.p.) Remember the two straight edges.",
+     "visual": null,
+     "type": "num",
+     "answer": 35.71,
+     "tol": 0.01,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Perimeter = arc + 2 radii.",
+     "solution": [
+      {
+       "tex": "\\text{arc}=\\tfrac14\\times2\\pi(10)=15.71",
+       "why": "arc"
+      },
+      {
+       "tex": "15.71+10+10=35.71",
+       "why": "add the two radii"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A quarter-ring has outer radius 12 cm and inner radius 7 cm (both quarter circles with the same centre). Find its area (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 74.61,
+     "tol": 0.01,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Big sector minus small sector.",
+     "solution": [
+      {
+       "tex": "\\tfrac14\\pi(12)^2-\\tfrac14\\pi(7)^2",
+       "why": "big minus small"
+      },
+      {
+       "tex": "=\\tfrac14\\pi(95)=74.61",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting the fraction θ/360.",
+    "Using the sector area formula when asked for arc length.",
+    "Forgetting that the perimeter of a sector includes the two straight radii.",
+    "Subtracting radii in a compound shape instead of subtracting areas."
+   ],
+   "tip": "Start from the easy shape (like the rectangle) and break the awkward one into sectors you already know."
+  },
+  {
+   "id": "12-5",
+   "title": "3D shapes, nets, cuboids and prisms",
+   "rule": {
+    "heading": "Faces, surface area and volume",
+    "points": [
+     "A 3D shape has vertices (corners), edges (where faces meet) and faces (flat surfaces). Unlike 2D shapes, it takes up space.",
+     "A net is the shape unfolded flat. Surface area = the total area of all the faces (square units).",
+     "Volume is the space inside, in cubic units (cm³). Cuboid: V = l × w × h.",
+     "Prism (same cross-section all the way along): V = area of cross-section × length. Surface area = add up every face."
+    ],
+    "tex": [
+     "V_{cuboid}=lwh",
+     "V_{prism}=A_{\\text{cross-section}}\\times\\text{length}",
+     "SA_{cuboid}=2(lw+lh+wh)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the surface area of the triangular prism whose net is shown. The triangles are right-angled with sides 3, 4 and 5 cm, and the prism is 7 cm long.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 220'><polygon points='40,60 70,60 70,130 40,130' fill='none' stroke='currentColor' stroke-width='2' /><polygon points='70,60 110,60 110,130 70,130' fill='none' stroke='currentColor' stroke-width='2' /><polygon points='110,60 160,60 160,130 110,130' fill='none' stroke='currentColor' stroke-width='2' /><polygon points='70,60 110,60 70,30' fill='none' stroke='currentColor' stroke-width='2' /><polygon points='70,130 110,130 70,160' fill='none' stroke='currentColor' stroke-width='2' /><text x='55' y='99.5' fill='currentColor' font-size='10' text-anchor='middle'>3 cm</text><text x='90' y='99.5' fill='currentColor' font-size='10' text-anchor='middle'>4 cm</text><text x='135' y='99.5' fill='currentColor' font-size='10' text-anchor='middle'>5 cm</text><text x='185' y='99.8' fill='currentColor' font-size='11' text-anchor='middle'>7 cm</text><text x='48' y='41.9' fill='currentColor' font-size='11' text-anchor='middle'>3</text><text x='55' y='175.8' fill='currentColor' font-size='11' text-anchor='start'>(two 3-4-5 triangles)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The net is the shape unfolded. The surface area is the area of all the faces, so I find each face and add.",
+       "write": "SA=\\text{all faces}",
+       "mark": "underline"
+      },
+      {
+       "say": "There are two triangle faces. Each is a right-angled triangle with legs 3 and 4, so each has area a half times 3 times 4, which is 6. Two of them: 12.",
+       "write": "2\\times\\tfrac12\\times3\\times4=12",
+       "mark": "circle"
+      },
+      {
+       "say": "There are three rectangles, all 7 long, with widths 3, 4 and 5. Together that's 7 times 3, plus 7 times 4, plus 7 times 5.",
+       "write": "7(3+4+5)=84",
+       "mark": "circle"
+      },
+      {
+       "say": "Add them: 12 plus 84.",
+       "write": "12+84=96\\ \\text{cm}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{triangles}=2\\times\\tfrac12\\times3\\times4=12",
+       "why": "two ends"
+      },
+      {
+       "tex": "\\text{rectangles}=7\\times3+7\\times4+7\\times5=84",
+       "why": "three sides"
+      },
+      {
+       "tex": "12+84=96\\ \\text{cm}^2",
+       "why": "total surface area"
+      }
+     ],
+     "answer": "\\(96\\ \\text{cm}^2\\)",
+     "label": "Surface area from a net",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Find the surface area and volume of the cuboid (4 cm by 5 cm by 7 cm).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 220'><polygon points='50,75 150,75 150,170 50,170' fill='none' stroke='currentColor' stroke-width='2' /><line x1='50' y1='75' x2='105' y2='35' stroke='currentColor' stroke-width='2' /><line x1='150' y1='75' x2='205' y2='35' stroke='currentColor' stroke-width='2' /><line x1='150' y1='170' x2='205' y2='130' stroke='currentColor' stroke-width='2' /><line x1='105' y1='35' x2='205' y2='35' stroke='currentColor' stroke-width='2' /><line x1='205' y1='35' x2='205' y2='130' stroke='currentColor' stroke-width='2' /><line x1='105' y1='130' x2='50' y2='170' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><line x1='105' y1='130' x2='205' y2='130' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><line x1='105' y1='130' x2='105' y2='35' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='100' y='190.2' fill='currentColor' font-size='12' text-anchor='middle'>4 cm</text><text x='42' y='126.7' fill='currentColor' font-size='12' text-anchor='end'>7 cm</text><text x='187.5' y='164.2' fill='currentColor' font-size='12' text-anchor='start'>5 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A cuboid has six faces in three identical pairs, so I find three areas and double each.",
+       "write": "2(4\\times5)+2(5\\times7)+2(4\\times7)",
+       "mark": "underline"
+      },
+      {
+       "say": "The 4 by 5 faces: 20 each, two of them is 40. The 5 by 7 faces: 35 each, two is 70. The 4 by 7 faces: 28 each, two is 56.",
+       "write": "40+70+56",
+       "mark": "circle"
+      },
+      {
+       "say": "Add up: 166 square centimetres.",
+       "write": "SA=166\\ \\text{cm}^2",
+       "mark": "box"
+      },
+      {
+       "say": "Volume, the space inside, is length times width times height.",
+       "write": "V=4\\times5\\times7",
+       "mark": "arrow"
+      },
+      {
+       "say": "That's 140 cubic centimetres.",
+       "write": "V=140\\ \\text{cm}^3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "SA=2(4\\times5)+2(5\\times7)+2(4\\times7)",
+       "why": "three pairs of faces"
+      },
+      {
+       "tex": "SA=40+70+56=166\\ \\text{cm}^2",
+       "why": "add"
+      },
+      {
+       "tex": "V=4\\times5\\times7=140\\ \\text{cm}^3",
+       "why": "l × w × h"
+      }
+     ],
+     "answer": "\\(SA=166\\ \\text{cm}^2\\), \\(V=140\\ \\text{cm}^3\\)",
+     "label": "Cuboid",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "A triangular prism has a triangle end with base 5 cm and perpendicular height 5.5 cm. The two sloping sides of the triangle are 6 cm, and the prism is 10 cm long. Find the surface area and volume.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 220'><polygon points='40,170 120,170 80,105' fill='none' stroke='currentColor' stroke-width='2' /><line x1='80' y1='105' x2='165' y2='70' stroke='currentColor' stroke-width='2' /><line x1='120' y1='170' x2='205' y2='135' stroke='currentColor' stroke-width='2' /><line x1='165' y1='70' x2='205' y2='135' stroke='currentColor' stroke-width='2' /><line x1='40' y1='170' x2='125' y2='135' stroke='currentColor' stroke-width='2' /><line x1='125' y1='135' x2='165' y2='70' stroke='currentColor' stroke-width='2' /><line x1='125' y1='135' x2='205' y2='135' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='80' y='192.2' fill='currentColor' font-size='12' text-anchor='middle'>5 cm</text><text x='86' y='146.2' fill='currentColor' font-size='12' text-anchor='start'>5.5 cm</text><text x='190' y='164.2' fill='currentColor' font-size='12' text-anchor='start'>10 cm</text><line x1='80' y1='105' x2='80' y2='170' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/></svg>"
+     },
+     "board": [
+      {
+       "say": "A prism has the same triangle end all the way along. Surface area first: the two triangle ends. Each is half times 5 times 5.5.",
+       "write": "2\\times\\tfrac12\\times5\\times5.5=27.5",
+       "mark": "circle"
+      },
+      {
+       "say": "Two rectangular sides, each 10 long and 6 wide, since the sloping edges are 6.",
+       "write": "2\\times10\\times6=120",
+       "mark": "circle"
+      },
+      {
+       "say": "Careful: the bottom rectangle is 10 by 5, not 10 by 6, because it's under the 5 cm base.",
+       "write": "10\\times5=50",
+       "mark": "underline"
+      },
+      {
+       "say": "Add them: 27.5 plus 120 plus 50 gives 197.5.",
+       "write": "SA=197.5\\ \\text{cm}^2",
+       "mark": "box"
+      },
+      {
+       "say": "Volume of a prism is the area of the cross-section, the triangle, times the length.",
+       "write": "V=\\tfrac12\\times5\\times5.5\\times10",
+       "mark": "arrow"
+      },
+      {
+       "say": "That's 137.5 cubic centimetres.",
+       "write": "V=137.5\\ \\text{cm}^3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{ends}=2\\times\\tfrac12\\times5\\times5.5=27.5",
+       "why": "two triangles"
+      },
+      {
+       "tex": "\\text{sides}=2\\times(10\\times6)=120",
+       "why": "two sloping rectangles"
+      },
+      {
+       "tex": "\\text{base}=10\\times5=50",
+       "why": "bottom rectangle"
+      },
+      {
+       "tex": "SA=197.5\\ \\text{cm}^2",
+       "why": "total"
+      },
+      {
+       "tex": "V=\\tfrac12\\times5\\times5.5\\times10=137.5\\ \\text{cm}^3",
+       "why": "cross-section × length"
+      }
+     ],
+     "answer": "\\(SA=197.5\\ \\text{cm}^2\\), \\(V=137.5\\ \\text{cm}^3\\)",
+     "label": "Triangular prism",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the volume of a cuboid 3 cm by 4 cm by 5 cm.",
+     "visual": null,
+     "type": "num",
+     "answer": 60,
+     "tol": 0,
+     "unit": "cm³",
+     "accept": [],
+     "options": [],
+     "hint": "Multiply the three lengths.",
+     "solution": [
+      {
+       "tex": "3\\times4\\times5=60",
+       "why": "l × w × h"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the surface area of a cube with side 6 cm.",
+     "visual": null,
+     "type": "num",
+     "answer": 216,
+     "tol": 0,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Six faces of 6 × 6.",
+     "solution": [
+      {
+       "tex": "6\\times6^2=216",
+       "why": "six identical square faces"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A prism has a triangular cross-section with base 6 cm and height 4 cm, and is 10 cm long. Find its volume.",
+     "visual": null,
+     "type": "num",
+     "answer": 120,
+     "tol": 0,
+     "unit": "cm³",
+     "accept": [],
+     "options": [],
+     "hint": "Cross-section area times length.",
+     "solution": [
+      {
+       "tex": "\\tfrac12\\times6\\times4=12",
+       "why": "cross-section area"
+      },
+      {
+       "tex": "12\\times10=120",
+       "why": "times the length"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the surface area of a cuboid 2 cm by 3 cm by 10 cm.",
+     "visual": null,
+     "type": "num",
+     "answer": 112,
+     "tol": 0,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Three pairs of faces.",
+     "solution": [
+      {
+       "tex": "2(2\\times3+2\\times10+3\\times10)=2(56)=112",
+       "why": "three pairs of faces"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A triangular prism has right-angled triangle ends with sides 6, 8 and 10 cm and is 5 cm long. Find its surface area.",
+     "visual": null,
+     "type": "num",
+     "answer": 168,
+     "tol": 0,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Two triangles plus three rectangles.",
+     "solution": [
+      {
+       "tex": "2\\times\\tfrac12\\times6\\times8=48",
+       "why": "two triangles"
+      },
+      {
+       "tex": "5\\times(6+8+10)=120",
+       "why": "three rectangles"
+      },
+      {
+       "tex": "48+120=168",
+       "why": "total"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Measuring volume in square units, or area in cubic units.",
+    "Assuming all the rectangular faces of a prism are the same size.",
+    "Using the slanting edge as the height of the triangle cross-section.",
+    "Missing a face when finding surface area: draw the net to check."
+   ],
+   "tip": "You don't need to memorise the cuboid surface-area formula. Just list the faces and find each area."
+  },
+  {
+   "id": "12-6",
+   "title": "Cylinders, pyramids, cones and spheres",
+   "rule": {
+    "heading": "Formulas for curved and pointed solids",
+    "points": [
+     "Cylinder: V = πr²h, curved surface = 2πrh, total surface area = 2πr² + 2πrh (two circles plus the curved part).",
+     "Pyramid: V = ⅓ × base area × height. Surface area = base + all the triangle faces (they may all be different).",
+     "Cone: V = ⅓πr²h, surface area = πr² + πrl, where l is the slant height (along the sloping side).",
+     "Sphere: V = ⁴⁄₃πr³, surface area = 4πr².",
+     "Slant height and perpendicular height are different: Pythagoras connects them (next chapter)."
+    ],
+    "tex": [
+     "V_{cyl}=\\pi r^2h",
+     "V_{pyr}=\\tfrac13\\times\\text{base}\\times h",
+     "V_{cone}=\\tfrac13\\pi r^2h",
+     "V_{sph}=\\tfrac43\\pi r^3",
+     "SA_{sph}=4\\pi r^2"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the surface area and volume of a cylinder with radius 4 cm and height 11 cm.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 220'><ellipse cx='100' cy='45' rx='50' ry='15' fill='none' stroke='currentColor' stroke-width='2'/><line x1='50' y1='45' x2='50' y2='165' stroke='currentColor' stroke-width='2' /><line x1='150' y1='45' x2='150' y2='165' stroke='currentColor' stroke-width='2' /><path d='M 50 165 A 50 15 0 0 0 150 165' fill='none' stroke='currentColor' stroke-width='2'/><path d='M 50 165 A 50 15 0 0 1 150 165' fill='none' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='100' y1='45' x2='150' y2='45' stroke='currentColor' stroke-width='2' /><text x='125' y='42.2' fill='currentColor' font-size='12' text-anchor='middle'>4 cm</text><text x='42' y='109.2' fill='currentColor' font-size='12' text-anchor='end'>11 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A cylinder has two circles, the top and bottom, plus the curved side which unrolls into a rectangle. The circles give 2 pi r squared, and the curved part gives 2 pi r h, the circumference times the height.",
+       "write": "SA=2\\pi r^2+2\\pi rh",
+       "mark": "underline"
+      },
+      {
+       "say": "Substitute r equal to 4 and h equal to 11.",
+       "write": "2\\pi(4)^2+2\\pi(4)(11)",
+       "mark": "circle",
+       "calc": "2 × SHIFT π × 4 x² + 2 × SHIFT π × 4 × 11 ="
+      },
+      {
+       "say": "That's 376.99 square centimetres.",
+       "write": "SA=376.99\\ \\text{cm}^2",
+       "mark": "box"
+      },
+      {
+       "say": "Volume is the circle area times the height: pi r squared h.",
+       "write": "V=\\pi(4)^2(11)",
+       "mark": "circle",
+       "calc": "SHIFT π × 4 x² × 11 ="
+      },
+      {
+       "say": "That's 552.92 cubic centimetres.",
+       "write": "V=552.92\\ \\text{cm}^3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "SA=2\\pi(4)^2+2\\pi(4)(11)=376.99\\ \\text{cm}^2",
+       "why": "two circles + curved surface"
+      },
+      {
+       "tex": "V=\\pi(4)^2(11)=552.92\\ \\text{cm}^3",
+       "why": "circle area × height"
+      }
+     ],
+     "answer": "\\(SA=376.99\\ \\text{cm}^2\\), \\(V=552.92\\ \\text{cm}^3\\)",
+     "label": "Cylinder",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "A rectangular-based pyramid has base 8 cm by 12 cm and vertical height 10 cm. Find its surface area and volume (slant heights are given in the working).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 220'><line x1='30' y1='170' x2='110' y2='25' stroke='currentColor' stroke-width='2' /><line x1='140' y1='170' x2='110' y2='25' stroke='currentColor' stroke-width='2' /><line x1='190' y1='140' x2='110' y2='25' stroke='currentColor' stroke-width='2' /><line x1='30' y1='170' x2='140' y2='170' stroke='currentColor' stroke-width='2' /><line x1='140' y1='170' x2='190' y2='140' stroke='currentColor' stroke-width='2' /><line x1='110' y1='25' x2='80' y2='140' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><line x1='30' y1='170' x2='80' y2='140' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><line x1='80' y1='140' x2='190' y2='140' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><line x1='110' y1='25' x2='118' y2='155' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='85' y='192.2' fill='currentColor' font-size='12' text-anchor='middle'>12 cm</text><text x='178' y='172.2' fill='currentColor' font-size='12' text-anchor='start'>8 cm</text><text x='118' y='104.2' fill='currentColor' font-size='12' text-anchor='start'>10 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The pyramid has a rectangular base and four triangle faces. The triangles come in two different pairs, so I can't just multiply one by four.",
+       "write": "\\text{two pairs of triangles}",
+       "mark": "underline"
+      },
+      {
+       "say": "The triangles on the 12 cm edges have slant height 10.77, which is the height measured up the sloping face (from Pythagoras: the square root of 10 squared plus 4 squared). Each is half times 12 times 10.77.",
+       "write": "2\\times\\tfrac12\\times12\\times10.77=129.24",
+       "mark": "circle"
+      },
+      {
+       "say": "The triangles on the 8 cm edges have slant height 11.66, from the square root of 10 squared plus 6 squared. Two of them are half times 8 times 11.66, doubled.",
+       "write": "2\\times\\tfrac12\\times8\\times11.66=93.28",
+       "mark": "circle"
+      },
+      {
+       "say": "Plus the base, 8 times 12 is 96. Total of everything.",
+       "write": "96+129.24+93.28=318.52",
+       "mark": "arrow"
+      },
+      {
+       "say": "Volume is a third of the base area times the vertical height.",
+       "write": "V=\\tfrac13\\times(8\\times12)\\times10=320\\ \\text{cm}^3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{base}=8\\times12=96",
+       "why": "rectangle"
+      },
+      {
+       "tex": "2\\times\\tfrac12\\times12\\times10.77=129.24",
+       "why": "two triangles on the 12 cm edges"
+      },
+      {
+       "tex": "2\\times\\tfrac12\\times8\\times11.66=93.28",
+       "why": "two triangles on the 8 cm edges"
+      },
+      {
+       "tex": "V=\\tfrac13\\times96\\times10=320\\ \\text{cm}^3",
+       "why": "third of base × height"
+      }
+     ],
+     "answer": "\\(SA\\approx318.52\\ \\text{cm}^2\\), \\(V=320\\ \\text{cm}^3\\)",
+     "label": "Pyramid",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "A cone has radius 3 cm, slant height 8 cm and vertical height 9 cm. Find its surface area. Then find the surface area and volume of a sphere of radius 5 cm.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 220'><line x1='45' y1='175' x2='100' y2='25' stroke='currentColor' stroke-width='2' /><line x1='155' y1='175' x2='100' y2='25' stroke='currentColor' stroke-width='2' /><path d='M 45 175 A 55 14 0 0 0 155 175' fill='none' stroke='currentColor' stroke-width='2'/><path d='M 45 175 A 55 14 0 0 1 155 175' fill='none' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='100' y1='25' x2='100' y2='175' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><line x1='100' y1='175' x2='155' y2='175' stroke='currentColor' stroke-width='2' /><text x='128' y='193.2' fill='currentColor' font-size='12' text-anchor='middle'>3 cm</text><text x='160' y='99.2' fill='currentColor' font-size='12' text-anchor='start'>8 cm</text><text x='94' y='104.2' fill='currentColor' font-size='12' text-anchor='end'>9 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A cone's surface area is the circle at the bottom, pi r squared, plus the curved part, pi r l, where l is the slant height along the side, 8.",
+       "write": "SA=\\pi r^2+\\pi rl",
+       "mark": "underline"
+      },
+      {
+       "say": "Substitute r equal to 3 and l equal to 8.",
+       "write": "\\pi(3)^2+\\pi(3)(8)",
+       "mark": "circle",
+       "calc": "SHIFT π × 3 x² + SHIFT π × 3 × 8 ="
+      },
+      {
+       "say": "That's 103.67 square centimetres. The 9 is the vertical height, not needed here.",
+       "write": "103.67\\ \\text{cm}^2",
+       "mark": "box"
+      },
+      {
+       "say": "Now a sphere, a ball, of radius 5. Surface area is 4 pi r squared.",
+       "write": "4\\pi(5)^2=314.16",
+       "mark": "circle"
+      },
+      {
+       "say": "Volume of a sphere is four thirds pi r cubed.",
+       "write": "\\tfrac43\\pi(5)^3=523.6",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "SA_{cone}=\\pi(3)^2+\\pi(3)(8)=103.67\\ \\text{cm}^2",
+       "why": "use the slant height 8"
+      },
+      {
+       "tex": "SA_{sphere}=4\\pi(5)^2=314.16\\ \\text{cm}^2",
+       "why": "sphere surface"
+      },
+      {
+       "tex": "V_{sphere}=\\tfrac43\\pi(5)^3=523.6\\ \\text{cm}^3",
+       "why": "sphere volume"
+      }
+     ],
+     "answer": "Cone \\(103.67\\ \\text{cm}^2\\); sphere \\(SA=314.16\\ \\text{cm}^2\\), \\(V=523.6\\ \\text{cm}^3\\)",
+     "label": "Cone and sphere",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the volume of a cylinder with radius 3 cm and height 10 cm (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 282.74,
+     "tol": 0.01,
+     "unit": "cm³",
+     "accept": [],
+     "options": [],
+     "hint": "Circle area times height.",
+     "solution": [
+      {
+       "tex": "\\pi(3)^2(10)=90\\pi=282.74",
+       "why": "πr²h"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the total surface area of a cylinder with radius 2 cm and height 5 cm (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 87.96,
+     "tol": 0.01,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "2πr² + 2πrh.",
+     "solution": [
+      {
+       "tex": "2\\pi(2)^2+2\\pi(2)(5)=8\\pi+20\\pi=28\\pi",
+       "why": "two circles + curved part"
+      },
+      {
+       "tex": "87.96",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A square-based pyramid has base 6 cm by 6 cm and vertical height 4 cm. Find its volume.",
+     "visual": null,
+     "type": "num",
+     "answer": 48,
+     "tol": 0,
+     "unit": "cm³",
+     "accept": [],
+     "options": [],
+     "hint": "A third of base area times height.",
+     "solution": [
+      {
+       "tex": "\\tfrac13\\times36\\times4=48",
+       "why": "third of base × height"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A cone has radius 5 cm and vertical height 12 cm. Find its volume (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 314.16,
+     "tol": 0.01,
+     "unit": "cm³",
+     "accept": [],
+     "options": [],
+     "hint": "⅓πr²h with the vertical height.",
+     "solution": [
+      {
+       "tex": "\\tfrac13\\pi(5)^2(12)=100\\pi=314.16",
+       "why": "cone volume"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A cone has radius 5 cm, vertical height 12 cm and slant height 13 cm. Find its total surface area (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 282.74,
+     "tol": 0.01,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "πr² + πrl.",
+     "solution": [
+      {
+       "tex": "\\pi(5)^2+\\pi(5)(13)=25\\pi+65\\pi=90\\pi=282.74",
+       "why": "use the slant height"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the volume of a sphere with radius 3 cm (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 113.1,
+     "tol": 0.01,
+     "unit": "cm³",
+     "accept": [],
+     "options": [],
+     "hint": "Four thirds pi r cubed.",
+     "solution": [
+      {
+       "tex": "\\tfrac43\\pi(3)^3=36\\pi=113.10",
+       "why": "sphere volume"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using the slant height instead of the vertical height in a volume formula (or the other way round in a cone's surface area).",
+    "Forgetting the third in pyramid and cone volumes.",
+    "Assuming all four triangular faces of a pyramid are equal when the base is a rectangle.",
+    "Cubing the radius wrongly in the sphere: r³ is r × r × r, not 3r."
+   ],
+   "tip": "Write the formula first, then substitute. Most lost marks are from the wrong formula, not the calculator."
+  },
+  {
+   "id": "12-7",
+   "title": "Surface area and volume of compound solids",
+   "rule": {
+    "heading": "Hidden faces don't count",
+    "points": [
+     "A compound solid is two or more solids joined together.",
+     "Volume is easy: find each volume and add.",
+     "Surface area: do NOT use the full formula for each part. Where two parts touch, that face is hidden inside, so leave it out.",
+     "Use the slant height for curved surfaces of cones and the vertical height for volumes."
+    ],
+    "tex": [
+     "V=V_1+V_2",
+     "SA=\\text{visible faces only}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "A cone sits on top of a cylinder, both with radius 5 cm. The cone has slant height 6 cm and vertical height 4 cm, and the cylinder is 7 cm tall. Find the total surface area and volume.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 220'><path d='M 50 80 L 150 80 L 100 25 Z' fill='none' stroke='currentColor' stroke-width='2'/><ellipse cx='100' cy='80' rx='50' ry='13' fill='none' stroke='currentColor' stroke-width='2'/><line x1='50' y1='80' x2='50' y2='180' stroke='currentColor' stroke-width='2' /><line x1='150' y1='80' x2='150' y2='180' stroke='currentColor' stroke-width='2' /><path d='M 50 180 A 50 13 0 0 0 150 180' fill='none' stroke='currentColor' stroke-width='2'/><line x1='100' y1='25' x2='100' y2='80' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='108' y='56.2' fill='currentColor' font-size='12' text-anchor='start'>4 cm</text><text x='42' y='134.2' fill='currentColor' font-size='12' text-anchor='end'>7 cm</text><text x='100' y='208.8' fill='currentColor' font-size='11' text-anchor='middle'>r = 5 cm</text><text x='60' y='52.2' fill='currentColor' font-size='12' text-anchor='end'>6 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The circle where the cone sits on the cylinder is hidden inside, so I must not count it. For the cone I only need the curved part, pi r l.",
+       "write": "\\pi rl=\\pi(5)(6)=30\\pi",
+       "mark": "circle"
+      },
+      {
+       "say": "The cylinder has a hidden top, so I only count one circle (the base) plus the curved side. That is pi r squared plus 2 pi r h.",
+       "write": "\\pi(5)^2+2\\pi(5)(7)=25\\pi+70\\pi",
+       "mark": "circle"
+      },
+      {
+       "say": "Add it all: 30 pi plus 25 pi plus 70 pi equals 125 pi.",
+       "write": "125\\pi=392.70\\ \\text{cm}^2",
+       "mark": "box"
+      },
+      {
+       "say": "Volume is simpler: add the two volumes. The cone uses the vertical height 4, not the slant 6.",
+       "write": "\\tfrac13\\pi(5)^2(4)=\\tfrac{100}{3}\\pi",
+       "mark": "arrow"
+      },
+      {
+       "say": "The cylinder is pi times 25 times 7, which is 175 pi. Together they give 654.50 cubic centimetres.",
+       "write": "V=654.50\\ \\text{cm}^3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{cone curved}=\\pi(5)(6)=30\\pi",
+       "why": "no base circle: it's hidden"
+      },
+      {
+       "tex": "\\text{cylinder}=\\pi(5)^2+2\\pi(5)(7)=95\\pi",
+       "why": "one circle + curved side"
+      },
+      {
+       "tex": "SA=125\\pi=392.70\\ \\text{cm}^2",
+       "why": "total"
+      },
+      {
+       "tex": "V=\\tfrac13\\pi(5)^2(4)+\\pi(5)^2(7)=654.50\\ \\text{cm}^3",
+       "why": "add volumes; cone uses the vertical height 4"
+      }
+     ],
+     "answer": "\\(SA=392.70\\ \\text{cm}^2\\), \\(V=654.50\\ \\text{cm}^3\\)",
+     "label": "Cone on a cylinder",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "A prism-shaped roof (triangle ends: base 16 cm, vertical height 6 cm; length 10 cm) sits on top of a cuboid 16 cm by 10 cm by 8 cm. Find the total surface area of the whole shape (not including the underneath of the roof, but including the base of the cuboid) and its volume.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 220'><polygon points='40,90 140,90 140,170 40,170' fill='none' stroke='currentColor' stroke-width='2' /><line x1='140' y1='90' x2='210' y2='60' stroke='currentColor' stroke-width='2' /><line x1='210' y1='60' x2='210' y2='140' stroke='currentColor' stroke-width='2' /><line x1='140' y1='170' x2='210' y2='140' stroke='currentColor' stroke-width='2' /><line x1='40' y1='90' x2='90' y2='40' stroke='currentColor' stroke-width='2' /><line x1='140' y1='90' x2='90' y2='40' stroke='currentColor' stroke-width='2' /><line x1='90' y1='40' x2='160' y2='10' stroke='currentColor' stroke-width='2' /><line x1='210' y1='60' x2='160' y2='10' stroke='currentColor' stroke-width='2' /><line x1='90' y1='40' x2='90' y2='90' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='90' y='192.2' fill='currentColor' font-size='12' text-anchor='middle'>16 cm</text><text x='32' y='134.2' fill='currentColor' font-size='12' text-anchor='end'>8 cm</text><text x='98' y='72.2' fill='currentColor' font-size='12' text-anchor='start'>6 cm</text><text x='190' y='174.2' fill='currentColor' font-size='12' text-anchor='start'>10 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Surface area: I only count faces I can see from outside. First the cuboid: the front and back, the two sides, and the base. There's no top, because the roof covers it.",
+       "write": "2(16\\times8)+2(10\\times8)+16\\times10",
+       "mark": "underline"
+      },
+      {
+       "say": "That's 256 plus 160 plus 160, which gives 576.",
+       "write": "256+160+160=576",
+       "mark": "circle"
+      },
+      {
+       "say": "Now the roof. Two triangle ends: half times 16 times 6, doubled, is 96.",
+       "write": "2\\times\\tfrac12\\times16\\times6=96",
+       "mark": "circle"
+      },
+      {
+       "say": "The two sloping rectangles are 10 long but I don't know their width. Using Pythagoras (a rule for right-angled triangles, coming up next chapter): half the base is 8, the height is 6, so the slope is the square root of 36 plus 64, which is 10.",
+       "write": "\\sqrt{6^2+8^2}=10",
+       "mark": "arrow"
+      },
+      {
+       "say": "So each sloping rectangle is 10 by 10, and two of them give 200.",
+       "write": "2\\times10\\times10=200",
+       "mark": "circle"
+      },
+      {
+       "say": "Total: 576 plus 96 plus 200 is 872 square centimetres.",
+       "write": "SA=872\\ \\text{cm}^2",
+       "mark": "box"
+      },
+      {
+       "say": "Volume: the cuboid, 16 times 10 times 8, plus the prism, whose cross-section is the triangle, half times 16 times 6, times the length 10.",
+       "write": "1280+480=1760\\ \\text{cm}^3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{cuboid}=2(16\\times8)+2(10\\times8)+16\\times10=576",
+       "why": "no top face"
+      },
+      {
+       "tex": "\\text{roof ends}=2\\times\\tfrac12\\times16\\times6=96",
+       "why": "triangles"
+      },
+      {
+       "tex": "\\text{slope}=\\sqrt{6^2+8^2}=10;\\ 2\\times10\\times10=200",
+       "why": "sloping rectangles (Pythagoras)"
+      },
+      {
+       "tex": "SA=576+96+200=872\\ \\text{cm}^2",
+       "why": "total"
+      },
+      {
+       "tex": "V=16\\times10\\times8+\\tfrac12\\times16\\times6\\times10=1760\\ \\text{cm}^3",
+       "why": "cuboid + prism"
+      }
+     ],
+     "answer": "\\(SA=872\\ \\text{cm}^2\\), \\(V=1760\\ \\text{cm}^3\\)",
+     "label": "Hard question: prism on a cuboid",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A cylinder (radius 3 cm, height 8 cm) has a hemisphere of radius 3 cm on top. The hemisphere volume is \\(\\tfrac23\\pi r^3\\). Find the total volume (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 282.74,
+     "tol": 0.01,
+     "unit": "cm³",
+     "accept": [],
+     "options": [],
+     "hint": "Add the two volumes.",
+     "solution": [
+      {
+       "tex": "\\pi(3)^2(8)=72\\pi",
+       "why": "cylinder"
+      },
+      {
+       "tex": "\\tfrac23\\pi(3)^3=18\\pi",
+       "why": "hemisphere"
+      },
+      {
+       "tex": "90\\pi=282.74",
+       "why": "add"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A cone (radius 3 cm, slant height 5 cm, vertical height 4 cm) sits on a cylinder of radius 3 cm and height 6 cm. Find the total surface area (2 d.p.).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 220'><path d='M 50 80 L 150 80 L 100 25 Z' fill='none' stroke='currentColor' stroke-width='2'/><ellipse cx='100' cy='80' rx='50' ry='13' fill='none' stroke='currentColor' stroke-width='2'/><line x1='50' y1='80' x2='50' y2='180' stroke='currentColor' stroke-width='2' /><line x1='150' y1='80' x2='150' y2='180' stroke='currentColor' stroke-width='2' /><path d='M 50 180 A 50 13 0 0 0 150 180' fill='none' stroke='currentColor' stroke-width='2'/><line x1='100' y1='25' x2='100' y2='80' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='108' y='56.2' fill='currentColor' font-size='12' text-anchor='start'>4 cm</text><text x='42' y='134.2' fill='currentColor' font-size='12' text-anchor='end'>6 cm</text><text x='100' y='208.8' fill='currentColor' font-size='11' text-anchor='middle'>r = 3 cm</text><text x='60' y='52.2' fill='currentColor' font-size='12' text-anchor='end'>5 cm</text></svg>"
+     },
+     "type": "num",
+     "answer": 188.5,
+     "tol": 0.01,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "No circle where the cone meets the cylinder.",
+     "solution": [
+      {
+       "tex": "\\pi(3)(5)=15\\pi",
+       "why": "cone curved surface"
+      },
+      {
+       "tex": "\\pi(3)^2+2\\pi(3)(6)=9\\pi+36\\pi=45\\pi",
+       "why": "cylinder: one circle + curved"
+      },
+      {
+       "tex": "60\\pi=188.50",
+       "why": "total"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "For the same solid, find the total volume (2 d.p.).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 220'><path d='M 50 80 L 150 80 L 100 25 Z' fill='none' stroke='currentColor' stroke-width='2'/><ellipse cx='100' cy='80' rx='50' ry='13' fill='none' stroke='currentColor' stroke-width='2'/><line x1='50' y1='80' x2='50' y2='180' stroke='currentColor' stroke-width='2' /><line x1='150' y1='80' x2='150' y2='180' stroke='currentColor' stroke-width='2' /><path d='M 50 180 A 50 13 0 0 0 150 180' fill='none' stroke='currentColor' stroke-width='2'/><line x1='100' y1='25' x2='100' y2='80' stroke='currentColor' stroke-width='2' stroke-dasharray='4 3'/><text x='108' y='56.2' fill='currentColor' font-size='12' text-anchor='start'>4 cm</text><text x='42' y='134.2' fill='currentColor' font-size='12' text-anchor='end'>6 cm</text><text x='100' y='208.8' fill='currentColor' font-size='11' text-anchor='middle'>r = 3 cm</text><text x='60' y='52.2' fill='currentColor' font-size='12' text-anchor='end'>5 cm</text></svg>"
+     },
+     "type": "num",
+     "answer": 207.35,
+     "tol": 0.01,
+     "unit": "cm³",
+     "accept": [],
+     "options": [],
+     "hint": "Cone uses the vertical height 4.",
+     "solution": [
+      {
+       "tex": "\\tfrac13\\pi(3)^2(4)=12\\pi",
+       "why": "cone: vertical height 4"
+      },
+      {
+       "tex": "\\pi(3)^2(6)=54\\pi",
+       "why": "cylinder"
+      },
+      {
+       "tex": "66\\pi=207.35",
+       "why": "add"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A cylinder with no lid has radius 5 cm and height 12 cm. Find its outer surface area (2 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 455.53,
+     "tol": 0.01,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Only one circular end.",
+     "solution": [
+      {
+       "tex": "\\pi(5)^2+2\\pi(5)(12)=25\\pi+120\\pi",
+       "why": "one circle + curved surface"
+      },
+      {
+       "tex": "145\\pi=455.53",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Including the hidden faces where two solids join.",
+    "Using the slant height in a cone's volume.",
+    "Forgetting a face of the cuboid (no top if a roof sits on it, but the base counts)."
+   ],
+   "tip": "Before calculating a compound surface area, point at each part and say which faces you can actually touch from outside."
+  }
+ ],
+ "recap": [
+  "Area: rectangle/parallelogram bh, triangle ½bh, trapezium ½(a+b)h. Always use the perpendicular height.",
+  "Irregular shapes: split into simple pieces and add (or subtract the hole).",
+  "Circle: C = 2πr, A = πr². Arc and sector use the fraction θ/360.",
+  "Surface area = total area of all faces; volume of a prism = cross-section × length.",
+  "Cylinder πr²h, pyramid ⅓Bh, cone ⅓πr²h, sphere ⁴⁄₃πr³. Cone surface uses slant height.",
+  "In compound solids, leave out faces that are joined together."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Find the area of a trapezium with parallel sides 7 cm and 13 cm and perpendicular height 5 cm.",
+   "visual": null,
+   "type": "num",
+   "answer": 50,
+   "tol": 0,
+   "unit": "cm²",
+   "accept": [],
+   "options": [],
+   "hint": "½(a + b)h.",
+   "solution": [
+    {
+     "tex": "\\tfrac12(7+13)\\times5=50",
+     "why": "trapezium"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "A circle has radius 9 cm. Find its circumference (2 d.p.).",
+   "visual": null,
+   "type": "num",
+   "answer": 56.55,
+   "tol": 0.01,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "2πr.",
+   "solution": [
+    {
+     "tex": "2\\pi(9)=18\\pi=56.55",
+     "why": "circumference"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the area of a sector with radius 12 cm and angle \\(150^\\circ\\) (2 d.p.).",
+   "visual": null,
+   "type": "num",
+   "answer": 188.5,
+   "tol": 0.01,
+   "unit": "cm²",
+   "accept": [],
+   "options": [],
+   "hint": "Fraction × πr².",
+   "solution": [
+    {
+     "tex": "\\frac{150}{360}\\times\\pi(12)^2=188.50",
+     "why": "sector"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "A rectangle 20 cm by 12 cm has a circle of radius 4 cm cut out. Find the shaded area (2 d.p.).",
+   "visual": null,
+   "type": "num",
+   "answer": 189.73,
+   "tol": 0.01,
+   "unit": "cm²",
+   "accept": [],
+   "options": [],
+   "hint": "Big minus hole.",
+   "solution": [
+    {
+     "tex": "20\\times12=240",
+     "why": "rectangle"
+    },
+    {
+     "tex": "\\pi(4)^2=50.27",
+     "why": "circle"
+    },
+    {
+     "tex": "240-50.27=189.73",
+     "why": "shaded"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "A cuboid is 5 cm by 6 cm by 8 cm. Find its volume and then its total surface area. Type the surface area.",
+   "visual": null,
+   "type": "num",
+   "answer": 236,
+   "tol": 0,
+   "unit": "cm²",
+   "accept": [],
+   "options": [],
+   "hint": "Three pairs of faces.",
+   "solution": [
+    {
+     "tex": "V=240",
+     "why": "5 × 6 × 8"
+    },
+    {
+     "tex": "SA=2(30+40+48)=236",
+     "why": "three pairs of faces"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A cylinder has volume \\(200\\pi\\ \\text{cm}^3\\) and radius 5 cm. Find its height.",
+   "visual": null,
+   "type": "num",
+   "answer": 8,
+   "tol": 0,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "Set πr²h = 200π.",
+   "solution": [
+    {
+     "tex": "\\pi(5)^2h=200\\pi",
+     "why": "volume formula"
+    },
+    {
+     "tex": "25h=200\\Rightarrow h=8",
+     "why": "solve"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A cone has radius 6 cm and vertical height 8 cm. Find its volume (2 d.p.).",
+   "visual": null,
+   "type": "num",
+   "answer": 301.59,
+   "tol": 0.01,
+   "unit": "cm³",
+   "accept": [],
+   "options": [],
+   "hint": "⅓πr²h.",
+   "solution": [
+    {
+     "tex": "\\tfrac13\\pi(6)^2(8)=96\\pi=301.59",
+     "why": "cone volume"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A solid sphere of radius 6 cm is melted and its metal is poured into the shape of a cylinder of radius 6 cm. Find the height of the cylinder. (Volume of sphere = \\(\\tfrac43\\pi r^3\\).)",
+   "visual": null,
+   "type": "num",
+   "answer": 8,
+   "tol": 0,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "Equal volumes: set sphere volume equal to cylinder volume.",
+   "solution": [
+    {
+     "tex": "\\tfrac43\\pi(6)^3=288\\pi",
+     "why": "sphere volume"
+    },
+    {
+     "tex": "\\pi(6)^2h=288\\pi\\Rightarrow h=8",
+     "why": "equal volumes"
+    }
+   ]
+  }
+ ]
+}

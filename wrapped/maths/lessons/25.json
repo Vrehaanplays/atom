@@ -1,0 +1,1321 @@
+{
+ "id": 25,
+ "title": "Symmetry and Circle Theorems",
+ "tagline": "fold it, turn it, then find the angle",
+ "intro": "In this chapter we first look at the symmetry of shapes, then use the symmetry of a circle to solve chord and tangent problems, and finally learn the circle theorems. There are lots of rules, but each question is just a matter of spotting which one applies and writing the reason.",
+ "sections": [
+  {
+   "id": "25-1",
+   "title": "Line and rotational symmetry",
+   "rule": {
+    "heading": "Symmetry: fold it, or turn it",
+    "points": [
+     "Line symmetry: the shape can be folded along a line so both halves match exactly. Count the fold lines.",
+     "Rectangle: 2 lines. Square: 4. Equilateral triangle: 3. Regular pentagon: 5. A regular n-sided shape has n lines.",
+     "Rotational symmetry: the shape looks unchanged after a turn of less than 360°. The ORDER is the number of times it fits onto itself in one full turn.",
+     "Square: order 4. Equilateral triangle: order 3. Rectangle: order 2.",
+     "In 3D we talk about PLANE symmetry (a cut that gives two matching solids), and a cylinder can rotate by any angle about its axis."
+    ],
+    "tex": [
+     "\\text{regular } n\\text{-gon: } n \\text{ lines of symmetry, rotational order } n"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "State the number of lines of symmetry of (a) a square, (b) an equilateral triangle, (c) a regular pentagon.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><rect x='90.0' y='40.0' width='120.0' height='120.0' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='150.0' y1='30.0' x2='150.0' y2='170.0' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='80.0' y1='100.0' x2='220.0' y2='100.0' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='90.0' y1='40.0' x2='210.0' y2='160.0' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='210.0' y1='40.0' x2='90.0' y2='160.0' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/></svg>"
+     },
+     "board": [
+      {
+       "say": "A line of symmetry is a fold line where both halves match. For the square I fold it down the middle, across the middle, and along both diagonals.",
+       "write": "Square: 2 + 2",
+       "mark": "underline"
+      },
+      {
+       "say": "That's four lines of symmetry.",
+       "write": "4",
+       "mark": "box"
+      },
+      {
+       "say": "Equilateral triangle: one line from each corner to the middle of the opposite side. Three corners, three lines.",
+       "write": "3",
+       "mark": "box"
+      },
+      {
+       "say": "Regular pentagon: again one line through each vertex. Five vertices, five lines.",
+       "write": "5",
+       "mark": "box"
+      },
+      {
+       "say": "Pattern: a regular shape with n sides has n lines of symmetry.",
+       "write": "n \\text{ sides} \\to n \\text{ lines}",
+       "mark": "highlight"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Square} = 4",
+       "why": "2 through midpoints + 2 diagonals"
+      },
+      {
+       "tex": "\\text{Equilateral triangle} = 3",
+       "why": "one per vertex"
+      },
+      {
+       "tex": "\\text{Regular pentagon} = 5",
+       "why": "one per vertex"
+      }
+     ],
+     "answer": "(a) \\(4\\) (b) \\(3\\) (c) \\(5\\)",
+     "label": "Question Type 1: lines of symmetry"
+    },
+    {
+     "level": "medium",
+     "question": "State the order of rotational symmetry of (a) a square, (b) an equilateral triangle, (c) a rectangle that is not a square.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Imagine putting a dot on one corner of the square and turning it. After 90° it looks the same, after 180°, 270° and 360° it does too. That's 4 times in one full turn.",
+       "write": "90°, 180°, 270°, 360°",
+       "mark": "underline"
+      },
+      {
+       "say": "So the order of rotational symmetry for the square is 4.",
+       "write": "4",
+       "mark": "box"
+      },
+      {
+       "say": "Equilateral triangle fits 3 times (every 120°). Order 3.",
+       "write": "360 \\div 3 = 120",
+       "mark": "box"
+      },
+      {
+       "say": "A rectangle looks the same after 180° and 360° only. Order 2.",
+       "write": "2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Square: } 360 \\div 90 = 4",
+       "why": ""
+      },
+      {
+       "tex": "\\text{Equilateral triangle: } 360 \\div 120 = 3",
+       "why": ""
+      },
+      {
+       "tex": "\\text{Rectangle: order } 2",
+       "why": "fits at 180° and 360°"
+      }
+     ],
+     "answer": "(a) \\(4\\) (b) \\(3\\) (c) \\(2\\)",
+     "label": "Question Type 2: order of rotational symmetry"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "How many lines of symmetry does a regular hexagon have?",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "A regular n-sided shape has n lines.",
+     "solution": [
+      {
+       "tex": "6 \\text{ sides} \\to 6 \\text{ lines}",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "What is the order of rotational symmetry of a regular octagon?",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "A regular n-gon has order n.",
+     "solution": [
+      {
+       "tex": "8",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "How many lines of symmetry does a rhombus (that is not a square) have?",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "The two diagonals.",
+     "solution": [
+      {
+       "tex": "\\text{The two diagonals are the only fold lines: } 2",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A parallelogram (with no right angles and unequal adjacent sides) has how many lines of symmetry?",
+     "visual": null,
+     "type": "num",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Try folding it - the halves never match.",
+     "solution": [
+      {
+       "tex": "0",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "What is the order of rotational symmetry of that same parallelogram?",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "It fits back on itself after a half turn.",
+     "solution": [
+      {
+       "tex": "\\text{Half turn (180°): order } 2",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "How many planes of symmetry does a cuboid with three different edge lengths have?",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "One plane parallel to each pair of opposite faces.",
+     "solution": [
+      {
+       "tex": "3 \\text{ pairs of opposite faces} \\to 3 \\text{ planes}",
+       "why": ""
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Counting the shape's sides wrongly: a rectangle has 2 lines, not 4 (the diagonals are NOT lines of symmetry).",
+    "Confusing lines of symmetry with order of rotational symmetry (they're equal for regular shapes but not for all shapes).",
+    "Saying rotational symmetry order 1 means symmetry - order 1 means it only fits after a full turn, i.e. none."
+   ],
+   "tip": "A rectangle and a parallelogram are classic traps: the diagonals are not fold lines."
+  },
+  {
+   "id": "25-2",
+   "title": "Symmetry properties of circles",
+   "rule": {
+    "heading": "Three symmetry properties of a circle",
+    "points": [
+     "1. The perpendicular bisector of a chord passes through the centre. (So a line from the centre to the middle of a chord meets it at 90°.)",
+     "2. Equal chords are the same distance from the centre.",
+     "3. Tangents drawn from the same external point are equal in length: PA = PB.",
+     "Usual method: label everything, spot a right-angled triangle with a radius as hypotenuse, then use Pythagoras."
+    ],
+    "tex": [
+     "(\\tfrac12 \\text{chord})^2 + (\\text{distance from centre})^2 = r^2"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A circle has radius 10 cm. A chord is 6 cm from the centre. Find the length of the chord.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 220'><circle cx='150.0' cy='110.0' r='80' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='86.0' y1='62.0' x2='214.0' y2='62.0' stroke='currentColor' stroke-width='1.5'/><line x1='150.0' y1='110.0' x2='150.0' y2='62.0' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='150.0' y1='110.0' x2='214.0' y2='62.0' stroke='currentColor' stroke-width='1.5'/><polyline points='159.0,62.0 159.0,71.0 150.0,71.0' stroke='currentColor' stroke-width='1.2' fill='none'/><circle cx='150.0' cy='110.0' r='2.5' fill='currentColor'/><text x='136.0' y='126.0' text-anchor='start' font-size='13' fill='currentColor'>O</text><text x='72.0' y='58.0' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='218.0' y='58.0' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='146.0' y='56.0' text-anchor='start' font-size='13' fill='currentColor'>M</text><text x='155.0' y='90.0' text-anchor='start' font-size='13' fill='currentColor'>6 cm</text><text x='186.0' y='98.0' text-anchor='start' font-size='13' fill='currentColor'>10 cm</text><text x='182.0' y='56.0' text-anchor='middle' font-size='13' fill='currentColor'>x</text></svg>"
+     },
+     "board": [
+      {
+       "say": "I label what I know. Radius 10 cm, and the chord is 6 cm from the centre - and that distance is the perpendicular one.",
+       "write": "r = 10,\\ d = 6",
+       "mark": "underline"
+      },
+      {
+       "say": "A chord is a straight line joining two points on the circle. Because the perpendicular from the centre bisects (cuts in half) the chord, I get a right-angled triangle with the radius as the hypotenuse. Without this property I wouldn't know that.",
+       "write": "right-angled triangle",
+       "mark": "circle"
+      },
+      {
+       "say": "Pythagoras for half the chord, x: x is the square root of 10 squared minus 6 squared.",
+       "write": "x = \\sqrt{10^2 - 6^2}",
+       "mark": "underline"
+      },
+      {
+       "say": "That's the square root of 64, which is 8.",
+       "write": "= 8",
+       "mark": null
+      },
+      {
+       "say": "x is only HALF of the chord, so the whole chord is 8 times 2: 16 cm.",
+       "write": "2 \\times 8 = 16 \\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x^2 + 6^2 = 10^2",
+       "why": "Pythagoras, radius is the hypotenuse"
+      },
+      {
+       "tex": "x = \\sqrt{100 - 36} = 8",
+       "why": "half the chord"
+      },
+      {
+       "tex": "AB = 2 \\times 8 = 16 \\text{ cm}",
+       "why": "double it"
+      }
+     ],
+     "answer": "\\(16\\text{ cm}\\)",
+     "label": "Question Type 1: chord from the centre"
+    },
+    {
+     "level": "medium",
+     "question": "The radius of the circle is 10 cm and \\(OP = 8\\) cm. \\(AB = CD\\). Find the chord length \\(CD\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 230'><circle cx='150.0' cy='110.0' r='80' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='102.0' y1='46.0' x2='198.0' y2='46.0' stroke='currentColor' stroke-width='1.5'/><line x1='102.0' y1='174.0' x2='198.0' y2='174.0' stroke='currentColor' stroke-width='1.5'/><line x1='150.0' y1='46.0' x2='150.0' y2='174.0' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='150.0' y1='110.0' x2='198.0' y2='46.0' stroke='currentColor' stroke-width='1.5'/><polyline points='159.0,46.0 159.0,55.0 150.0,55.0' stroke='currentColor' stroke-width='1.2' fill='none'/><polyline points='159.0,174.0 159.0,165.0 150.0,165.0' stroke='currentColor' stroke-width='1.2' fill='none'/><circle cx='150.0' cy='110.0' r='2.5' fill='currentColor'/><text x='88.0' y='44.0' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='202.0' y='44.0' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='88.0' y='186.0' text-anchor='start' font-size='13' fill='currentColor'>C</text><text x='202.0' y='186.0' text-anchor='start' font-size='13' fill='currentColor'>D</text><text x='154.0' y='41.0' text-anchor='start' font-size='13' fill='currentColor'>P</text><text x='154.0' y='188.0' text-anchor='start' font-size='13' fill='currentColor'>Q</text><text x='155.0' y='124.0' text-anchor='start' font-size='13' fill='currentColor'>O</text><text x='144.0' y='80.0' text-anchor='end' font-size='13' fill='currentColor'>8 cm</text><text x='190.0' y='82.0' text-anchor='start' font-size='13' fill='currentColor'>10 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "I label OP as 8 cm and the radius OB as 10 cm.",
+       "write": "OP = 8,\\ OB = 10",
+       "mark": "underline"
+      },
+      {
+       "say": "AB equals CD, so it's enough to find AB. In triangle OPB, PB is the square root of 10 squared minus 8 squared: root 36, which is 6.",
+       "write": "PB = \\sqrt{10^2 - 8^2} = 6",
+       "mark": "circle"
+      },
+      {
+       "say": "P is the midpoint of AB, so AB is 6 times 2: 12 cm.",
+       "write": "AB = 12",
+       "mark": "box"
+      },
+      {
+       "say": "And because the chords are equal, CD is also 12 cm.",
+       "write": "CD = 12 \\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "PB = \\sqrt{10^2 - 8^2} = 6",
+       "why": "Pythagoras"
+      },
+      {
+       "tex": "AB = 2 \\times 6 = 12",
+       "why": "P is the midpoint"
+      },
+      {
+       "tex": "CD = AB = 12 \\text{ cm}",
+       "why": "equal chords"
+      }
+     ],
+     "answer": "\\(12\\text{ cm}\\)",
+     "label": "Question Type 2: equal chords"
+    },
+    {
+     "level": "medium",
+     "question": "PA and PB are tangents to a circle with centre O. Angle \\(POA = 60^\\circ\\). Find angle \\(APO\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 240'><circle cx='70.0' cy='120.0' r='60' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='70.0' y1='120.0' x2='100.0' y2='68.0' stroke='currentColor' stroke-width='1.5'/><line x1='70.0' y1='120.0' x2='100.0' y2='172.0' stroke='currentColor' stroke-width='1.5'/><line x1='70.0' y1='120.0' x2='190.0' y2='120.0' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='100.0' y1='68.0' x2='190.0' y2='120.0' stroke='currentColor' stroke-width='1.5'/><line x1='100.0' y1='172.0' x2='190.0' y2='120.0' stroke='currentColor' stroke-width='1.5'/><polyline points='96.0,75.0 102.9,79.0 106.9,72.0' stroke='currentColor' stroke-width='1.2' fill='none'/><polyline points='96.0,165.0 102.9,161.0 106.9,168.0' stroke='currentColor' stroke-width='1.2' fill='none'/><circle cx='70.0' cy='120.0' r='2.5' fill='currentColor'/><text x='54.0' y='124.0' text-anchor='start' font-size='13' fill='currentColor'>O</text><text x='96.0' y='60.0' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='96.0' y='188.0' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='196.0' y='124.0' text-anchor='start' font-size='13' fill='currentColor'>P</text><text x='82.0' y='124.0' text-anchor='start' font-size='11' fill='currentColor'>60°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A tangent is a line that just touches the circle at one point. Two tangents from the same point P, so PA is the same length as PB - and the two triangles are congruent. That means angle POB is also 60°.",
+       "write": "\\angle POB = \\angle POA = 60^\\circ",
+       "mark": "underline"
+      },
+      {
+       "say": "A radius meets a tangent at 90°, so the angle at A is 90°.",
+       "write": "\\angle OAP = 90^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "Triangle OAP: 180 minus 90 minus 60 is 30.",
+       "write": "180 - 90 - 60 = 30",
+       "mark": "box"
+      },
+      {
+       "say": "Angle APO is 30°.",
+       "write": "\\angle APO = 30^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\angle OAP = 90^\\circ",
+       "why": "radius is perpendicular to the tangent"
+      },
+      {
+       "tex": "\\angle APO = 180 - 90 - 60",
+       "why": "angles in a triangle"
+      },
+      {
+       "tex": "= 30^\\circ",
+       "why": ""
+      }
+     ],
+     "answer": "\\(30^\\circ\\)",
+     "label": "Question Type 3: tangents from a point"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A chord is 5 cm from the centre of a circle of radius 13 cm. Find the length of the chord.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 220'><circle cx='150.0' cy='110.0' r='80' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='74.0' y1='80.0' x2='226.0' y2='80.0' stroke='currentColor' stroke-width='1.5'/><line x1='150.0' y1='110.0' x2='150.0' y2='80.0' stroke='currentColor' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='150.0' y1='110.0' x2='226.0' y2='80.0' stroke='currentColor' stroke-width='1.5'/><polyline points='159.0,80.0 159.0,89.0 150.0,89.0' stroke='currentColor' stroke-width='1.2' fill='none'/><circle cx='150.0' cy='110.0' r='2.5' fill='currentColor'/><text x='136.0' y='126.0' text-anchor='start' font-size='13' fill='currentColor'>O</text><text x='60.0' y='76.0' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='230.0' y='76.0' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='146.0' y='74.0' text-anchor='start' font-size='13' fill='currentColor'>M</text><text x='155.0' y='99.0' text-anchor='start' font-size='13' fill='currentColor'>5 cm</text><text x='192.0' y='107.0' text-anchor='start' font-size='13' fill='currentColor'>13 cm</text><text x='188.0' y='74.0' text-anchor='middle' font-size='13' fill='currentColor'>x</text></svg>"
+     },
+     "type": "num",
+     "answer": 24,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Half the chord is the square root of 13² - 5².",
+     "solution": [
+      {
+       "tex": "x = \\sqrt{13^2 - 5^2} = \\sqrt{144} = 12",
+       "why": "half chord"
+      },
+      {
+       "tex": "2 \\times 12 = 24",
+       "why": "whole chord"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A chord of length 8 cm is in a circle of radius 5 cm. How far is the chord from the centre?",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Half the chord is 4. Use 5² - 4².",
+     "solution": [
+      {
+       "tex": "d = \\sqrt{5^2 - 4^2} = \\sqrt{9} = 3",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Two equal chords AB and CD are in the same circle. AB is 7 cm from the centre. How far is CD from the centre?",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Equal chords are equidistant from the centre.",
+     "solution": [
+      {
+       "tex": "\\text{equal chords} \\Rightarrow \\text{equal distances}: 7",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The tangents PA and PB touch a circle with centre O. \\(OA = 8\\) cm and \\(OP = 17\\) cm. Find the length of the tangent PA.",
+     "visual": null,
+     "type": "num",
+     "answer": 15,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Triangle OAP has a right angle at A.",
+     "solution": [
+      {
+       "tex": "PA = \\sqrt{17^2 - 8^2} = \\sqrt{225} = 15",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "PA and PB are tangents to a circle. Angle \\(APB = 50^\\circ\\). Find angle \\(PAB\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 65,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "PA = PB, so triangle PAB is isosceles.",
+     "solution": [
+      {
+       "tex": "\\angle PAB = \\angle PBA",
+       "why": "tangents from P are equal"
+      },
+      {
+       "tex": "\\tfrac{180 - 50}{2} = 65",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "AB and CD are chords of a circle, both 18 cm long. Explain why they are the same distance from the centre.",
+     "visual": null,
+     "type": "self",
+     "answer": "",
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Which symmetry property talks about equal chords?",
+     "solution": [
+      {
+       "tex": "\\text{Equal chords are the same distance from the centre of the circle.}",
+       "why": "state the property"
+      },
+      {
+       "tex": "\\text{AB = CD = 18 cm, so they are equidistant from } O.",
+       "why": "apply it"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting to DOUBLE the half-chord at the end.",
+    "Using the distance 'to the chord' that isn't perpendicular - the property only works with the perpendicular distance.",
+    "In the exam, 'give a reason' needs the property in words, e.g. 'tangents from an external point are equal'."
+   ],
+   "tip": "As soon as you see a chord and the centre, draw the perpendicular and shout 'Pythagoras'."
+  },
+  {
+   "id": "25-3",
+   "title": "Circle theorems: the diameter and the tangent",
+   "rule": {
+    "heading": "Angle in a semicircle and the tangent-radius theorem",
+    "points": [
+     "Angle in a semicircle: the angle subtended by a diameter at the circumference is always 90°.",
+     "Why: the two radii make two isosceles triangles; their base angles x + y add up to 90° (2x + 2y = 180).",
+     "Tangent and radius: the radius to the point of contact is perpendicular to the tangent (90°).",
+     "Always write a reason with each angle - e.g. 'angle in a semicircle = 90°'."
+    ],
+    "tex": [
+     "\\angle ACB = 90^\\circ \\text{ when } AB \\text{ is a diameter}",
+     "\\text{radius} \\perp \\text{tangent}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "AB is a diameter and C is a point on the circumference. Angle \\(BAC = 38^\\circ\\). Find angle \\(ABC\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 220'><circle cx='160.0' cy='110.0' r='80' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='80.0' y1='110.0' x2='240.0' y2='110.0' stroke='currentColor' stroke-width='1.5'/><line x1='80.0' y1='110.0' x2='179.4' y2='32.4' stroke='currentColor' stroke-width='1.5'/><line x1='240.0' y1='110.0' x2='179.4' y2='32.4' stroke='currentColor' stroke-width='1.5'/><circle cx='160.0' cy='110.0' r='2.5' fill='currentColor'/><polyline points='171.5,38.5 177.6,46.4 185.5,40.3' stroke='currentColor' stroke-width='1.2' fill='none'/><text x='62.0' y='115.0' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='246.0' y='115.0' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='176.4' y='24.4' text-anchor='start' font-size='13' fill='currentColor'>C</text><text x='100.0' y='108.0' text-anchor='start' font-size='11' fill='currentColor'>38°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A diameter is a chord through the centre. AB is a diameter, so C looks at it with an angle in a semicircle. That means angle ACB is 90°.",
+       "write": "\\angle ACB = 90^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "Now it's an ordinary triangle: 180 minus 90 minus 38.",
+       "write": "180 - 90 - 38",
+       "mark": "underline"
+      },
+      {
+       "say": "52 degrees.",
+       "write": "\\angle ABC = 52^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\angle ACB = 90^\\circ",
+       "why": "angle in a semicircle"
+      },
+      {
+       "tex": "\\angle ABC = 180 - 90 - 38",
+       "why": "angles in a triangle"
+      },
+      {
+       "tex": "= 52^\\circ",
+       "why": ""
+      }
+     ],
+     "answer": "\\(52^\\circ\\)",
+     "label": "Theorem 1: angle in a semicircle"
+    },
+    {
+     "level": "medium",
+     "question": "A tangent touches a circle, centre O, at A. B is a point on the tangent and \\(\\angle AOB = 65^\\circ\\). Find \\(\\angle ABO\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 360 230'><circle cx='100.0' cy='150.0' r='70' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='20.0' y1='80.0' x2='340.0' y2='80.0' stroke='currentColor' stroke-width='1.3'/><line x1='100.0' y1='150.0' x2='100.0' y2='80.0' stroke='currentColor' stroke-width='1.5'/><line x1='100.0' y1='150.0' x2='250.1' y2='80.0' stroke='currentColor' stroke-width='1.5'/><polyline points='100.0,89.0 109.0,89.0 109.0,80.0' stroke='currentColor' stroke-width='1.2' fill='none'/><circle cx='100.0' cy='150.0' r='2.5' fill='currentColor'/><text x='84.0' y='164.0' text-anchor='start' font-size='13' fill='currentColor'>O</text><text x='96.0' y='72.0' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='256.1' y='74.0' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='106.0' y='138.0' text-anchor='start' font-size='11' fill='currentColor'>65°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The tangent touches the circle at A, and the radius is the line from the centre O to the circle. Radius OA meets the tangent at A, so that angle is 90°. I'll mark it on the diagram.",
+       "write": "\\angle OAB = 90^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "Triangle OAB: 180 minus 90 minus 65.",
+       "write": "180 - 90 - 65",
+       "mark": "underline"
+      },
+      {
+       "say": "25 degrees.",
+       "write": "\\angle ABO = 25^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\angle OAB = 90^\\circ",
+       "why": "radius ⟂ tangent"
+      },
+      {
+       "tex": "\\angle ABO = 180 - 90 - 65",
+       "why": "angles in a triangle"
+      },
+      {
+       "tex": "= 25^\\circ",
+       "why": ""
+      }
+     ],
+     "answer": "\\(25^\\circ\\)",
+     "label": "Theorem 2: tangent and radius"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "AB is a diameter and C is on the circumference. \\(\\angle BAC = 47^\\circ\\). Find \\(\\angle ABC\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 220'><circle cx='160.0' cy='110.0' r='80' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='80.0' y1='110.0' x2='240.0' y2='110.0' stroke='currentColor' stroke-width='1.5'/><line x1='80.0' y1='110.0' x2='154.4' y2='30.2' stroke='currentColor' stroke-width='1.5'/><line x1='240.0' y1='110.0' x2='154.4' y2='30.2' stroke='currentColor' stroke-width='1.5'/><circle cx='160.0' cy='110.0' r='2.5' fill='currentColor'/><polyline points='147.6,37.5 154.9,44.3 161.7,37.0' stroke='currentColor' stroke-width='1.2' fill='none'/><text x='62.0' y='115.0' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='246.0' y='115.0' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='151.4' y='22.2' text-anchor='start' font-size='13' fill='currentColor'>C</text><text x='100.0' y='108.0' text-anchor='start' font-size='11' fill='currentColor'>47°</text></svg>"
+     },
+     "type": "num",
+     "answer": 43,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Angle in a semicircle = 90°.",
+     "solution": [
+      {
+       "tex": "\\angle ACB = 90^\\circ",
+       "why": "semicircle"
+      },
+      {
+       "tex": "180 - 90 - 47 = 43",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A tangent touches a circle (centre O) at A. B is on the tangent and \\(\\angle AOB = 52^\\circ\\). Find \\(\\angle ABO\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 360 230'><circle cx='100.0' cy='150.0' r='70' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='20.0' y1='80.0' x2='340.0' y2='80.0' stroke='currentColor' stroke-width='1.3'/><line x1='100.0' y1='150.0' x2='100.0' y2='80.0' stroke='currentColor' stroke-width='1.5'/><line x1='100.0' y1='150.0' x2='189.6' y2='80.0' stroke='currentColor' stroke-width='1.5'/><polyline points='100.0,89.0 109.0,89.0 109.0,80.0' stroke='currentColor' stroke-width='1.2' fill='none'/><circle cx='100.0' cy='150.0' r='2.5' fill='currentColor'/><text x='84.0' y='164.0' text-anchor='start' font-size='13' fill='currentColor'>O</text><text x='96.0' y='72.0' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='195.6' y='74.0' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='106.0' y='138.0' text-anchor='start' font-size='11' fill='currentColor'>52°</text></svg>"
+     },
+     "type": "num",
+     "answer": 38,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Right angle at A.",
+     "solution": [
+      {
+       "tex": "180 - 90 - 52 = 38",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "AB is a diameter. C is on the circumference with \\(\\angle BAC = 3x\\) and \\(\\angle ABC = 2x\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 18,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "The three angles of the triangle add to 180, and one is 90.",
+     "solution": [
+      {
+       "tex": "3x + 2x + 90 = 180",
+       "why": "angle ACB = 90°"
+      },
+      {
+       "tex": "5x = 90 \\Rightarrow x = 18",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "PT is a tangent to a circle with centre O, touching at T. \\(\\angle TPO = 28^\\circ\\). Find \\(\\angle TOP\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 62,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Right angle at T.",
+     "solution": [
+      {
+       "tex": "180 - 90 - 28 = 62",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "PT is a tangent at T to a circle with centre O. \\(OT = 6\\) cm and \\(PT = 8\\) cm. Find the length OP.",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "OT is perpendicular to PT, so use Pythagoras.",
+     "solution": [
+      {
+       "tex": "\\angle OTP = 90^\\circ",
+       "why": "radius ⟂ tangent"
+      },
+      {
+       "tex": "OP = \\sqrt{6^2 + 8^2} = 10",
+       "why": ""
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting that the 90° only works if the line really is a diameter (it must pass through the centre).",
+    "Writing the angle without a reason - exam questions award marks for the reason.",
+    "Mixing up which angle is the right angle: it's at the circumference for the semicircle, at the point of contact for the tangent."
+   ],
+   "tip": "Right angle appears in two places in a circle: at the end of a diameter, and where a radius hits a tangent."
+  },
+  {
+   "id": "25-4",
+   "title": "Circle theorems: centre and same segment",
+   "rule": {
+    "heading": "Angle at the centre is double; angles in the same segment are equal",
+    "points": [
+     "Angle at the centre = 2 × angle at the circumference (both standing on the same arc).",
+     "Angles in the same segment are equal: two angles on the circumference standing on the same chord, on the same side, are equal.",
+     "Spot the 'chord' (or arc) first, then see which angles stand on it."
+    ],
+    "tex": [
+     "\\angle \\text{centre} = 2 \\times \\angle \\text{circumference}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The angle at the centre is \\(124^\\circ\\). Find the angle \\(x\\) at the circumference standing on the same arc.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 230'><circle cx='160.0' cy='110.0' r='80' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='160.0' y1='110.0' x2='89.4' y2='147.6' stroke='currentColor' stroke-width='1.5'/><line x1='160.0' y1='110.0' x2='230.6' y2='147.6' stroke='currentColor' stroke-width='1.5'/><line x1='160.0' y1='30.0' x2='89.4' y2='147.6' stroke='currentColor' stroke-width='1.5'/><line x1='160.0' y1='30.0' x2='230.6' y2='147.6' stroke='currentColor' stroke-width='1.5'/><circle cx='160.0' cy='110.0' r='2.5' fill='currentColor'/><text x='73.4' y='159.6' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='236.6' y='159.6' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='156.0' y='22.0' text-anchor='start' font-size='13' fill='currentColor'>C</text><text x='158.0' y='100.0' text-anchor='middle' font-size='12' fill='currentColor'>O</text><text x='160.0' y='140.0' text-anchor='middle' font-size='11' fill='currentColor'>124°</text><text x='160.0' y='58.0' text-anchor='middle' font-size='12' fill='currentColor' font-weight='bold'>x</text></svg>"
+     },
+     "board": [
+      {
+       "say": "An arc is a part of the circle's edge. Both angles stand on the same arc AB, one at the centre and one at the edge. The angle at the centre is twice the angle at the circumference.",
+       "write": "\\text{centre} = 2 \\times \\text{circumference}",
+       "mark": "underline"
+      },
+      {
+       "say": "So I halve: 124 divided by 2 is 62.",
+       "write": "x = 124 \\div 2",
+       "mark": "circle"
+      },
+      {
+       "say": "x is 62 degrees.",
+       "write": "x = 62^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x = \\tfrac12 \\times 124",
+       "why": "angle at centre is double"
+      },
+      {
+       "tex": "= 62^\\circ",
+       "why": ""
+      }
+     ],
+     "answer": "\\(62^\\circ\\)",
+     "label": "Theorem 3: centre and circumference"
+    },
+    {
+     "level": "medium",
+     "question": "Find \\(x\\), given that \\(\\angle ACB = 30^\\circ\\) and both C and D are on the circumference.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 230'><circle cx='160.0' cy='110.0' r='80' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='120.0' y1='179.3' x2='193.8' y2='37.5' stroke='currentColor' stroke-width='1.5'/><line x1='200.0' y1='179.3' x2='193.8' y2='37.5' stroke='currentColor' stroke-width='1.5'/><line x1='120.0' y1='179.3' x2='114.1' y2='44.5' stroke='currentColor' stroke-width='1.5'/><line x1='200.0' y1='179.3' x2='114.1' y2='44.5' stroke='currentColor' stroke-width='1.5'/><text x='104.0' y='191.3' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='206.0' y='191.3' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='199.8' y='33.5' text-anchor='start' font-size='13' fill='currentColor'>C</text><text x='98.1' y='40.5' text-anchor='start' font-size='13' fill='currentColor'>D</text><text x='191.8' y='57.5' text-anchor='middle' font-size='11' fill='currentColor'>30°</text><text x='118.1' y='64.5' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>x</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A segment is the region cut off by a chord. Check where the angles come from: both of them stand on the chord AB and both points are on the same side of it - same segment.",
+       "write": "same chord AB, same side",
+       "mark": "underline"
+      },
+      {
+       "say": "Angles in the same segment are equal, so x is also 30.",
+       "write": "x = 30^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\angle ACB \\text{ and } \\angle ADB \\text{ stand on the same chord } AB",
+       "why": "same segment"
+      },
+      {
+       "tex": "x = 30^\\circ",
+       "why": "angles in the same segment are equal"
+      }
+     ],
+     "answer": "\\(30^\\circ\\)",
+     "label": "Theorem 4: angles in the same segment"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "The angle at the centre of a circle is \\(100^\\circ\\). Find the angle at the circumference on the same arc.",
+     "visual": null,
+     "type": "num",
+     "answer": 50,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Halve it.",
+     "solution": [
+      {
+       "tex": "100 \\div 2 = 50",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "An angle at the circumference is \\(35^\\circ\\). Find the angle at the centre on the same arc.",
+     "visual": null,
+     "type": "num",
+     "answer": 70,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Double it.",
+     "solution": [
+      {
+       "tex": "35 \\times 2 = 70",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The angle at the centre is \\(112^\\circ\\). Find the angle x at the circumference on the same arc.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 230'><circle cx='160.0' cy='110.0' r='80' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='160.0' y1='110.0' x2='93.7' y2='154.7' stroke='currentColor' stroke-width='1.5'/><line x1='160.0' y1='110.0' x2='226.3' y2='154.7' stroke='currentColor' stroke-width='1.5'/><line x1='160.0' y1='30.0' x2='93.7' y2='154.7' stroke='currentColor' stroke-width='1.5'/><line x1='160.0' y1='30.0' x2='226.3' y2='154.7' stroke='currentColor' stroke-width='1.5'/><circle cx='160.0' cy='110.0' r='2.5' fill='currentColor'/><text x='77.7' y='166.7' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='232.3' y='166.7' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='156.0' y='22.0' text-anchor='start' font-size='13' fill='currentColor'>C</text><text x='158.0' y='100.0' text-anchor='middle' font-size='12' fill='currentColor'>O</text><text x='160.0' y='140.0' text-anchor='middle' font-size='11' fill='currentColor'>112°</text><text x='160.0' y='58.0' text-anchor='middle' font-size='12' fill='currentColor' font-weight='bold'>x</text></svg>"
+     },
+     "type": "num",
+     "answer": 56,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Halve it.",
+     "solution": [
+      {
+       "tex": "112 \\div 2 = 56",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Two angles in the same segment are \\(39^\\circ\\) and \\(x\\). Find \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 230'><circle cx='160.0' cy='110.0' r='80' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='109.7' y1='172.2' x2='193.8' y2='37.5' stroke='currentColor' stroke-width='1.5'/><line x1='210.3' y1='172.2' x2='193.8' y2='37.5' stroke='currentColor' stroke-width='1.5'/><line x1='109.7' y1='172.2' x2='114.1' y2='44.5' stroke='currentColor' stroke-width='1.5'/><line x1='210.3' y1='172.2' x2='114.1' y2='44.5' stroke='currentColor' stroke-width='1.5'/><text x='93.7' y='184.2' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='216.3' y='184.2' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='199.8' y='33.5' text-anchor='start' font-size='13' fill='currentColor'>C</text><text x='98.1' y='40.5' text-anchor='start' font-size='13' fill='currentColor'>D</text><text x='191.8' y='57.5' text-anchor='middle' font-size='11' fill='currentColor'>39°</text><text x='118.1' y='64.5' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>x</text></svg>"
+     },
+     "type": "num",
+     "answer": 39,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Angles in the same segment are equal.",
+     "solution": [
+      {
+       "tex": "x = 39^\\circ",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The angle at the centre is \\((4x + 20)^\\circ\\) and the angle at the circumference on the same arc is \\((x + 30)^\\circ\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 20,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Centre = 2 × circumference.",
+     "solution": [
+      {
+       "tex": "4x + 20 = 2(x + 30)",
+       "why": "set up"
+      },
+      {
+       "tex": "2x = 40 \\Rightarrow x = 20",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A, B, C are on a circle with centre O. \\(\\angle OAB = 20^\\circ\\). Find \\(\\angle ACB\\), where C is on the major arc.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 230'><circle cx='160.0' cy='110.0' r='80' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='160.0' y1='110.0' x2='84.8' y2='137.4' stroke='currentColor' stroke-width='1.5'/><line x1='160.0' y1='110.0' x2='235.2' y2='137.4' stroke='currentColor' stroke-width='1.5'/><line x1='160.0' y1='30.0' x2='84.8' y2='137.4' stroke='currentColor' stroke-width='1.5'/><line x1='160.0' y1='30.0' x2='235.2' y2='137.4' stroke='currentColor' stroke-width='1.5'/><circle cx='160.0' cy='110.0' r='2.5' fill='currentColor'/><text x='68.8' y='149.4' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='241.2' y='149.4' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='156.0' y='22.0' text-anchor='start' font-size='13' fill='currentColor'>C</text><text x='158.0' y='100.0' text-anchor='middle' font-size='12' fill='currentColor'>O</text><text x='160.0' y='140.0' text-anchor='middle' font-size='11' fill='currentColor'></text><text x='160.0' y='58.0' text-anchor='middle' font-size='12' fill='currentColor' font-weight='bold'></text><text x='64.0' y='152.0' text-anchor='start' font-size='11' fill='currentColor'>20°</text></svg>"
+     },
+     "type": "num",
+     "answer": 70,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Triangle OAB is isosceles (OA = OB).",
+     "solution": [
+      {
+       "tex": "\\angle OBA = 20^\\circ",
+       "why": "radii are equal"
+      },
+      {
+       "tex": "\\angle AOB = 180 - 20 - 20 = 140^\\circ",
+       "why": "angles in a triangle"
+      },
+      {
+       "tex": "\\angle ACB = 140 \\div 2 = 70",
+       "why": "centre = 2 × circumference"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using the theorem when the angle is NOT standing on the same arc as the centre angle.",
+    "Halving when you should double (centre is the BIG angle).",
+    "Calling two angles 'in the same segment' when they're on opposite sides of the chord."
+   ],
+   "tip": "Draw the two lines from the ends of the arc: if one goes to the centre and the other to the edge, divide by 2."
+  },
+  {
+   "id": "25-5",
+   "title": "Circle theorems: cyclic quadrilaterals and alternate segment",
+   "rule": {
+    "heading": "Cyclic quadrilateral and the alternate segment theorem",
+    "points": [
+     "Opposite angles of a cyclic quadrilateral (all four vertices on the circle) add up to 180°.",
+     "Alternate segment theorem: the angle between a tangent and a chord equals the angle in the alternate (opposite) segment.",
+     "So the angle between the tangent and the chord is matched with the angle at the circumference on the other side of that chord."
+    ],
+    "tex": [
+     "a + c = 180^\\circ,\\quad b + d = 180^\\circ"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "ABCD is a cyclic quadrilateral. Angle \\(ABC = 118^\\circ\\). Find the opposite angle \\(d = \\angle ADC\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 240'><circle cx='160.0' cy='110.0' r='80' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='139.3' y1='32.7' x2='82.7' y2='130.7' stroke='currentColor' stroke-width='1.5'/><line x1='82.7' y1='130.7' x2='180.7' y2='187.3' stroke='currentColor' stroke-width='1.5'/><line x1='180.7' y1='187.3' x2='237.3' y2='89.3' stroke='currentColor' stroke-width='1.5'/><line x1='237.3' y1='89.3' x2='139.3' y2='32.7' stroke='currentColor' stroke-width='1.5'/><text x='135.3' y='24.7' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='62.7' y='134.7' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='176.7' y='205.3' text-anchor='start' font-size='13' fill='currentColor'>C</text><text x='245.3' y='93.3' text-anchor='start' font-size='13' fill='currentColor'>D</text><text x='92.7' y='128.7' text-anchor='start' font-size='11' fill='currentColor'>118°</text><text x='229.3' y='93.3' text-anchor='end' font-size='12' fill='currentColor' font-weight='bold'>d</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A quadrilateral with all four corners on the circle is called cyclic. ABCD has all four corners on the circle, so opposite angles add to 180. d is opposite 118.",
+       "write": "d + 118 = 180",
+       "mark": "underline"
+      },
+      {
+       "say": "180 minus 118: 62 degrees.",
+       "write": "d = 180 - 118 = 62^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "d + 118 = 180",
+       "why": "opposite angles in a cyclic quadrilateral"
+      },
+      {
+       "tex": "d = 62^\\circ",
+       "why": ""
+      }
+     ],
+     "answer": "\\(62^\\circ\\)",
+     "label": "Theorem 5: cyclic quadrilateral"
+    },
+    {
+     "level": "medium",
+     "question": "A tangent touches the circle at T. The angle between the tangent and the chord TQ is \\(55^\\circ\\). Find the angle \\(x\\) at R in the alternate segment.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 230'><circle cx='160.0' cy='105.0' r='75' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='30.0' y1='180.0' x2='290.0' y2='180.0' stroke='currentColor' stroke-width='1.3'/><line x1='160.0' y1='180.0' x2='230.5' y2='79.3' stroke='currentColor' stroke-width='1.5'/><line x1='160.0' y1='180.0' x2='95.0' y2='67.5' stroke='currentColor' stroke-width='1.5'/><line x1='95.0' y1='67.5' x2='230.5' y2='79.3' stroke='currentColor' stroke-width='1.5'/><text x='154.0' y='198.0' text-anchor='start' font-size='13' fill='currentColor'>T</text><text x='236.5' y='83.3' text-anchor='start' font-size='13' fill='currentColor'>Q</text><text x='79.0' y='63.5' text-anchor='start' font-size='13' fill='currentColor'>R</text><text x='186.0' y='174.0' text-anchor='start' font-size='11' fill='currentColor'>55°</text><text x='109.0' y='83.5' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>x</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The tangent touches the circle at T. The tangent and chord make an angle of 55 at T. The alternate segment theorem says it equals the angle in the segment on the other side of the chord.",
+       "write": "tangent-chord = alternate segment",
+       "mark": "underline"
+      },
+      {
+       "say": "That's the angle at R, so x equals 55.",
+       "write": "x = 55^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Angle between tangent and chord} = \\text{angle in the alternate segment}",
+       "why": "alternate segment theorem"
+      },
+      {
+       "tex": "x = 55^\\circ",
+       "why": ""
+      }
+     ],
+     "answer": "\\(55^\\circ\\)",
+     "label": "Theorem 6: alternate segment"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "ABCD is a cyclic quadrilateral. \\(\\angle ABC = 95^\\circ\\). Find \\(\\angle ADC\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 85,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Opposite angles add to 180.",
+     "solution": [
+      {
+       "tex": "180 - 95 = 85",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "In a cyclic quadrilateral, \\(\\angle A = 104^\\circ\\). Find the opposite angle \\(\\angle C\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 76,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Opposite angles add to 180.",
+     "solution": [
+      {
+       "tex": "180 - 104 = 76",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "In a cyclic quadrilateral ABCD, \\(\\angle B = 3x\\) and \\(\\angle D = 2x + 30\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 30,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "B and D are opposite.",
+     "solution": [
+      {
+       "tex": "3x + 2x + 30 = 180",
+       "why": ""
+      },
+      {
+       "tex": "5x = 150 \\Rightarrow x = 30",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The angle between a tangent and a chord is \\(62^\\circ\\). Find the angle in the alternate segment.",
+     "visual": null,
+     "type": "num",
+     "answer": 62,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "They are equal.",
+     "solution": [
+      {
+       "tex": "\\text{alternate segment theorem: } 62^\\circ",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "ABCD is a cyclic quadrilateral with centre O inside it. \\(\\angle ABC = 112^\\circ\\). Find the reflex angle \\(AOC\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 240'><circle cx='160.0' cy='110.0' r='80' stroke='currentColor' stroke-width='1.5' fill='none'/><line x1='139.3' y1='32.7' x2='82.7' y2='130.7' stroke='currentColor' stroke-width='1.5'/><line x1='82.7' y1='130.7' x2='180.7' y2='187.3' stroke='currentColor' stroke-width='1.5'/><line x1='180.7' y1='187.3' x2='237.3' y2='89.3' stroke='currentColor' stroke-width='1.5'/><line x1='237.3' y1='89.3' x2='139.3' y2='32.7' stroke='currentColor' stroke-width='1.5'/><line x1='160.0' y1='110.0' x2='139.3' y2='32.7' stroke='currentColor' stroke-width='1.5'/><line x1='160.0' y1='110.0' x2='180.7' y2='187.3' stroke='currentColor' stroke-width='1.5'/><circle cx='160.0' cy='110.0' r='2.5' fill='currentColor'/><text x='164.0' y='104.0' text-anchor='start' font-size='12' fill='currentColor'>O</text><text x='135.3' y='24.7' text-anchor='start' font-size='13' fill='currentColor'>A</text><text x='62.7' y='134.7' text-anchor='start' font-size='13' fill='currentColor'>B</text><text x='176.7' y='205.3' text-anchor='start' font-size='13' fill='currentColor'>C</text><text x='245.3' y='93.3' text-anchor='start' font-size='13' fill='currentColor'>D</text><text x='92.7' y='128.7' text-anchor='start' font-size='11' fill='currentColor'>112°</text><text x='229.3' y='93.3' text-anchor='end' font-size='12' fill='currentColor' font-weight='bold'></text></svg>"
+     },
+     "type": "num",
+     "answer": 224,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Centre = 2 × circumference, standing on the arc ADC.",
+     "solution": [
+      {
+       "tex": "\\angle ABC \\text{ stands on arc } ADC",
+       "why": "the arc not containing B"
+      },
+      {
+       "tex": "\\text{reflex } \\angle AOC = 2 \\times 112 = 224",
+       "why": "angle at centre is double"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using 'opposite angles = 180' when the quadrilateral does not have all 4 corners on the circle.",
+    "Picking the wrong segment for the alternate segment theorem - it's the segment on the OTHER side of the chord.",
+    "Not noticing which pair of angles is opposite."
+   ],
+   "tip": "A quadrilateral inside a circle -> 'opposite angles add to 180'. A tangent plus chord -> look across the chord."
+  }
+ ],
+ "recap": [
+  "Regular n-gon: n lines of symmetry and rotational order n; rectangle has 2 and order 2.",
+  "Chord: perpendicular from the centre bisects it. Equal chords are equidistant. Tangents from a point are equal.",
+  "Angle in a semicircle = 90°; radius ⟂ tangent.",
+  "Centre = 2 × circumference; angles in the same segment are equal.",
+  "Cyclic quadrilateral: opposite angles add to 180°; alternate segment: tangent-chord angle = angle in the opposite segment."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "How many lines of symmetry does a regular heptagon (7 sides) have?",
+   "visual": null,
+   "type": "num",
+   "answer": 7,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "n-sided regular shape: n lines.",
+   "solution": [
+    {
+     "tex": "7",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "A circle has radius 17 cm. A chord is 8 cm from the centre. Find the length of the chord.",
+   "visual": null,
+   "type": "num",
+   "answer": 30,
+   "tol": 0,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "Half-chord = √(17² - 8²).",
+   "solution": [
+    {
+     "tex": "\\sqrt{289 - 64} = \\sqrt{225} = 15",
+     "why": "half chord"
+    },
+    {
+     "tex": "2 \\times 15 = 30",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "AB is a diameter and C is on the circumference. \\(\\angle ABC = 33^\\circ\\). Find \\(\\angle BAC\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 57,
+   "tol": 0,
+   "unit": "°",
+   "accept": [],
+   "options": [],
+   "hint": "Angle in a semicircle is 90°.",
+   "solution": [
+    {
+     "tex": "180 - 90 - 33 = 57",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "The angle at the circumference is \\(64^\\circ\\). Find the angle at the centre on the same arc.",
+   "visual": null,
+   "type": "num",
+   "answer": 128,
+   "tol": 0,
+   "unit": "°",
+   "accept": [],
+   "options": [],
+   "hint": "Double it.",
+   "solution": [
+    {
+     "tex": "2 \\times 64 = 128",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "In a cyclic quadrilateral, one angle is \\(87^\\circ\\). Find the opposite angle.",
+   "visual": null,
+   "type": "num",
+   "answer": 93,
+   "tol": 0,
+   "unit": "°",
+   "accept": [],
+   "options": [],
+   "hint": "Opposite angles add to 180.",
+   "solution": [
+    {
+     "tex": "180 - 87 = 93",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Tangents PA and PB touch a circle at A and B. \\(\\angle APB = 40^\\circ\\). Find \\(\\angle PAB\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 70,
+   "tol": 0,
+   "unit": "°",
+   "accept": [],
+   "options": [],
+   "hint": "Isosceles triangle PAB.",
+   "solution": [
+    {
+     "tex": "\\tfrac{180 - 40}{2} = 70",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A, B, C, D lie on a circle. \\(\\angle ABD = 41^\\circ\\) and \\(\\angle ACD\\) is on the same side of AD as \\(\\angle ABD\\). Find \\(\\angle ACD\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 41,
+   "tol": 0,
+   "unit": "°",
+   "accept": [],
+   "options": [],
+   "hint": "Same chord AD, same segment.",
+   "solution": [
+    {
+     "tex": "\\text{angles in the same segment: } 41^\\circ",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "PT is a tangent at T to a circle with centre O. \\(OT = 5\\) cm and \\(OP = 13\\) cm. Find the length PT.",
+   "visual": null,
+   "type": "num",
+   "answer": 12,
+   "tol": 0,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "Right angle at T.",
+   "solution": [
+    {
+     "tex": "PT = \\sqrt{13^2 - 5^2} = \\sqrt{144} = 12",
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

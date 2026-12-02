@@ -1,0 +1,4532 @@
+{
+ "id": 17,
+ "title": "Transformations and Vectors",
+ "tagline": "move it, flip it, turn it, stretch it, then describe the journey",
+ "intro": "Today we look at the four transformations: translation, reflection, rotation and enlargement, and then we meet vectors, which describe movement with column vectors. Every one of these is about being precise: which point goes where, and how do we describe it fully?",
+ "sections": [
+  {
+   "id": "17-1",
+   "title": "Notation and translation",
+   "rule": {
+    "heading": "Translation",
+    "points": [
+     "If a point P moves to a new place we call the image P' and write P to P'. This notation is used for all transformations.",
+     "A translation slides every point the same distance in the same direction.",
+     "The shape stays the same size and facing the same way; it is described by a column vector.",
+     "Top number: right (+) or left (-). Bottom number: up (+) or down (-)."
+    ],
+    "tex": [
+     "\\begin{pmatrix}x\\\\y\\end{pmatrix}\\ \\text{means } x \\text{ right, } y \\text{ up}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Triangle ABC is translated by \\(\\begin{pmatrix}7\\\\-3\\end{pmatrix}\\). Draw the image \\(A'B'C'\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       10
+      ],
+      "y": [
+       -2,
+       7
+      ],
+      "points": [
+       [
+        0,
+        5,
+        "A"
+       ],
+       [
+        0,
+        2,
+        "B"
+       ],
+       [
+        2,
+        2,
+        "C"
+       ],
+       [
+        7,
+        2,
+        "A"
+       ],
+       [
+        7,
+        -1,
+        "'"
+       ],
+       [
+        9,
+        -1,
+        "B"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         0,
+         5
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         2
+        ],
+        [
+         2,
+         2
+        ]
+       ],
+       [
+        [
+         2,
+         2
+        ],
+        [
+         0,
+         5
+        ]
+       ],
+       [
+        [
+         7,
+         2
+        ],
+        [
+         7,
+         -1
+        ]
+       ],
+       [
+        [
+         7,
+         -1
+        ],
+        [
+         9,
+         -1
+        ]
+       ],
+       [
+        [
+         9,
+         -1
+        ],
+        [
+         7,
+         2
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "When a shape moves, we call the new shape the image, and we put a dash after each letter. So A moves to A-prime.",
+       "write": "A \\to A'",
+       "mark": null
+      },
+      {
+       "say": "A translation is a slide. The column vector says seven right, three down. So from A I count seven squares to the right...",
+       "write": "7 \\text{ right}",
+       "mark": "underline"
+      },
+      {
+       "say": "...and then three squares down. That is where A-prime lands.",
+       "write": "A'=(7,2)",
+       "mark": "circle"
+      },
+      {
+       "say": "Same journey for B. Every single point moves by exactly the same vector.",
+       "write": "B'=(7,-1)",
+       "mark": null
+      },
+      {
+       "say": "And C, seven right, three down. Now join the three new points up.",
+       "write": "C'=(9,-1)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A(0,5)\\to A'(7,2)",
+       "why": "add 7 to x, subtract 3 from y"
+      },
+      {
+       "tex": "B(0,2)\\to B'(7,-1)",
+       "why": "same move"
+      },
+      {
+       "tex": "C(2,2)\\to C'(9,-1)",
+       "why": "same move; join up"
+      }
+     ],
+     "answer": "\\(A'(7,2),\\ B'(7,-1),\\ C'(9,-1)\\)",
+     "label": "Question Type 1 (draw the image)"
+    },
+    {
+     "level": "medium",
+     "question": "Trapezium ABCD is transformed to trapezium A'B'C'D'. Find the translation vector.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -5,
+       9
+      ],
+      "y": [
+       -2,
+       7
+      ],
+      "points": [
+       [
+        5,
+        5,
+        "A"
+       ],
+       [
+        4,
+        3,
+        "B"
+       ],
+       [
+        7,
+        3,
+        "C"
+       ],
+       [
+        6,
+        5,
+        "D"
+       ],
+       [
+        -2,
+        2,
+        "A"
+       ],
+       [
+        -3,
+        0,
+        "'"
+       ],
+       [
+        0,
+        0,
+        "B"
+       ],
+       [
+        -1,
+        2,
+        "'"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         5,
+         5
+        ],
+        [
+         4,
+         3
+        ]
+       ],
+       [
+        [
+         4,
+         3
+        ],
+        [
+         7,
+         3
+        ]
+       ],
+       [
+        [
+         7,
+         3
+        ],
+        [
+         6,
+         5
+        ]
+       ],
+       [
+        [
+         6,
+         5
+        ],
+        [
+         5,
+         5
+        ]
+       ],
+       [
+        [
+         -2,
+         2
+        ],
+        [
+         -3,
+         0
+        ]
+       ],
+       [
+        [
+         -3,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         -1,
+         2
+        ]
+       ],
+       [
+        [
+         -1,
+         2
+        ],
+        [
+         -2,
+         2
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "A translation moves every point the same way, so I only need to track one point. I'll pick B.",
+       "write": "B(4,3)\\to B'(-3,0)",
+       "mark": "circle"
+      },
+      {
+       "say": "Horizontally B went from four to minus three. That is seven units to the left, and left is negative, so the top number is minus seven.",
+       "write": "x: 4\\to -3 \\Rightarrow -7",
+       "mark": "underline"
+      },
+      {
+       "say": "Vertically it dropped from three to zero, so the bottom number is minus three.",
+       "write": "y: 3\\to 0 \\Rightarrow -3",
+       "mark": "underline"
+      },
+      {
+       "say": "Quick check with another corner, A: five to minus two is minus seven again. Good.",
+       "write": "A(5,5)\\to A'(-2,2)",
+       "mark": null
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "B(4,3)\\to B'(-3,0)",
+       "why": "pick one point"
+      },
+      {
+       "tex": "x: -3-4=-7",
+       "why": "image minus object"
+      },
+      {
+       "tex": "y: 0-3=-3",
+       "why": "image minus object"
+      },
+      {
+       "tex": "\\begin{pmatrix}-7\\\\-3\\end{pmatrix}",
+       "why": "translation vector"
+      }
+     ],
+     "answer": "\\(\\begin{pmatrix}-7\\\\-3\\end{pmatrix}\\)",
+     "label": "Question Type 2 (find the vector)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "The point \\(P(2,5)\\) is translated by \\(\\begin{pmatrix}3\\\\-4\\end{pmatrix}\\). Write down the coordinates of \\(P'\\) as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(5,1)",
+      "5,1"
+     ],
+     "options": [],
+     "hint": "Add the top number to x and the bottom number to y.",
+     "solution": [
+      {
+       "tex": "x: 2+3=5",
+       "why": "right 3"
+      },
+      {
+       "tex": "y: 5-4=1",
+       "why": "down 4"
+      },
+      {
+       "tex": "P'=(5,1)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Which column vector means 4 units left and 6 units up?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\begin{pmatrix}4\\\\6\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}-4\\\\6\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}6\\\\-4\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}-4\\\\-6\\end{pmatrix}\\)"
+     ],
+     "hint": "Left is negative. Up is positive.",
+     "solution": [
+      {
+       "tex": "\\begin{pmatrix}-4\\\\6\\end{pmatrix}",
+       "why": "left is negative on top, up is positive on the bottom"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Triangle ABC is mapped to triangle A'B'C'. Find the translation vector as (x,y).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -6,
+       8
+      ],
+      "y": [
+       -4,
+       7
+      ],
+      "points": [
+       [
+        -4,
+        -1,
+        "A"
+       ],
+       [
+        -1,
+        -1,
+        "B"
+       ],
+       [
+        -5,
+        -3,
+        "C"
+       ],
+       [
+        3,
+        5,
+        "A"
+       ],
+       [
+        6,
+        5,
+        "'"
+       ],
+       [
+        2,
+        3,
+        "B"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -4,
+         -1
+        ],
+        [
+         -1,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         -1
+        ],
+        [
+         -5,
+         -3
+        ]
+       ],
+       [
+        [
+         -5,
+         -3
+        ],
+        [
+         -4,
+         -1
+        ]
+       ],
+       [
+        [
+         3,
+         5
+        ],
+        [
+         6,
+         5
+        ]
+       ],
+       [
+        [
+         6,
+         5
+        ],
+        [
+         2,
+         3
+        ]
+       ],
+       [
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         5
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(7,6)",
+      "7,6"
+     ],
+     "options": [],
+     "hint": "Track vertex A.",
+     "solution": [
+      {
+       "tex": "A(-4,-1)\\to A'(3,5)",
+       "why": "track one point"
+      },
+      {
+       "tex": "x: 3-(-4)=7,\\ y: 5-(-1)=6",
+       "why": "image minus object"
+      },
+      {
+       "tex": "\\begin{pmatrix}7\\\\6\\end{pmatrix}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A translation maps \\(P(4,-1)\\) to \\(P'(-2,5)\\). Find the image of \\(Q(0,3)\\) under the same translation, as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(-6,9)",
+      "-6,9"
+     ],
+     "options": [],
+     "hint": "First find the vector from P to P'.",
+     "solution": [
+      {
+       "tex": "vector = (-2-4,\\ 5-(-1)) = (-6,6)",
+       "why": "image minus object"
+      },
+      {
+       "tex": "Q' = (0-6,\\ 3+6) = (-6,9)",
+       "why": "apply to Q"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The translation \\(\\begin{pmatrix}k\\\\-2\\end{pmatrix}\\) maps \\((3,5)\\) to \\((8,m)\\). Find \\(k+m\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Do x and y separately.",
+     "solution": [
+      {
+       "tex": "3+k=8 \\Rightarrow k=5",
+       "why": "x-coordinates"
+      },
+      {
+       "tex": "5-2=m \\Rightarrow m=3",
+       "why": "y-coordinates"
+      },
+      {
+       "tex": "k+m=8",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Mixing up the order: the TOP number is horizontal, the BOTTOM number is vertical.",
+    "Reading left or down as positive. Left and down are negative.",
+    "Counting the squares between different points instead of the movement of the same point."
+   ],
+   "tip": "Pick ONE corner, count its move carefully, then check with a second corner."
+  },
+  {
+   "id": "17-2",
+   "title": "Reflection",
+   "rule": {
+    "heading": "Reflection",
+    "points": [
+     "A reflection flips a shape in a mirror line.",
+     "Each point and its image are the same distance from the mirror line, on opposite sides.",
+     "The shape stays the same size but its orientation is reversed.",
+     "To find a mirror line, find the line exactly halfway between a point and its image."
+    ],
+    "tex": [
+     "x\\text{-axis: }(x,y)\\to(x,-y)",
+     "y\\text{-axis: }(x,y)\\to(-x,y)",
+     "y=x:\\ (x,y)\\to(y,x)\\qquad y=-x:\\ (x,y)\\to(-y,-x)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Triangle ABC is reflected in the x-axis. Draw the image A'B'C'.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       7
+      ],
+      "y": [
+       -5,
+       5
+      ],
+      "points": [
+       [
+        1,
+        4,
+        "A"
+       ],
+       [
+        5,
+        4,
+        "B"
+       ],
+       [
+        3,
+        2,
+        "C"
+       ],
+       [
+        1,
+        -4,
+        "A"
+       ],
+       [
+        5,
+        -4,
+        "'"
+       ],
+       [
+        3,
+        -2,
+        "B"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         1,
+         4
+        ],
+        [
+         5,
+         4
+        ]
+       ],
+       [
+        [
+         5,
+         4
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       [
+        [
+         3,
+         2
+        ],
+        [
+         1,
+         4
+        ]
+       ],
+       [
+        [
+         1,
+         -4
+        ],
+        [
+         5,
+         -4
+        ]
+       ],
+       [
+        [
+         5,
+         -4
+        ],
+        [
+         3,
+         -2
+        ]
+       ],
+       [
+        [
+         3,
+         -2
+        ],
+        [
+         1,
+         -4
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "A reflection flips a shape across a mirror line. Here the mirror line is the x-axis, so every point must land the same distance away, on the other side.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A is four units above the line, so A-prime is four units below it.",
+       "write": "A(1,4)\\to A'(1,-4)",
+       "mark": "circle"
+      },
+      {
+       "say": "B is also four above, so B-prime is four below.",
+       "write": "B(5,4)\\to B'(5,-4)",
+       "mark": null
+      },
+      {
+       "say": "C is only two above, so C-prime is two below. Join them up. Notice the shape is flipped: its orientation, meaning which way round it faces, is reversed.",
+       "write": "C(3,2)\\to C'(3,-2)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A(1,4)\\to A'(1,-4)",
+       "why": "same distance below the mirror"
+      },
+      {
+       "tex": "B(5,4)\\to B'(5,-4)",
+       "why": "same distance below"
+      },
+      {
+       "tex": "C(3,2)\\to C'(3,-2)",
+       "why": "same distance below"
+      }
+     ],
+     "answer": "\\(A'(1,-4),\\ B'(5,-4),\\ C'(3,-2)\\)",
+     "label": "Question Type 1 (draw the reflection)"
+    },
+    {
+     "level": "medium",
+     "question": "Shape ABCD is reflected to A'B'C'D'. C is at \\((4,1)\\) and C' is at \\((6,1)\\). Find the equation of the mirror line.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       -1,
+       6
+      ],
+      "points": [
+       [
+        1,
+        1,
+        "A"
+       ],
+       [
+        2,
+        4,
+        "B"
+       ],
+       [
+        3,
+        4,
+        "C"
+       ],
+       [
+        4,
+        1,
+        "D"
+       ],
+       [
+        9,
+        1,
+        "A"
+       ],
+       [
+        8,
+        4,
+        "'"
+       ],
+       [
+        7,
+        4,
+        "B"
+       ],
+       [
+        6,
+        1,
+        "'"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         1,
+         1
+        ],
+        [
+         2,
+         4
+        ]
+       ],
+       [
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         4
+        ]
+       ],
+       [
+        [
+         3,
+         4
+        ],
+        [
+         4,
+         1
+        ]
+       ],
+       [
+        [
+         4,
+         1
+        ],
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         9,
+         1
+        ],
+        [
+         8,
+         4
+        ]
+       ],
+       [
+        [
+         8,
+         4
+        ],
+        [
+         7,
+         4
+        ]
+       ],
+       [
+        [
+         7,
+         4
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       [
+        [
+         6,
+         1
+        ],
+        [
+         9,
+         1
+        ]
+       ],
+       [
+        [
+         5,
+         -1
+        ],
+        [
+         5,
+         6
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "I'll use C as my reference point. C and C-prime are at the same height, y equals one, so the mirror line must be vertical.",
+       "write": null,
+       "mark": "underline"
+      },
+      {
+       "say": "The gap between them is two units, so the mirror line sits exactly in the middle, one unit from each.",
+       "write": "\\text{midpoint of } 4 \\text{ and } 6",
+       "mark": "circle"
+      },
+      {
+       "say": "Four plus six is ten, halved is five. A vertical line through five has the equation x equals five.",
+       "write": "x = 5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "C(4,1),\\ C'(6,1)",
+       "why": "same y, so vertical line"
+      },
+      {
+       "tex": "x=\\frac{4+6}{2}=5",
+       "why": "midpoint of the x-values"
+      },
+      {
+       "tex": "x=5",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x = 5\\)",
+     "label": "Question Type 2 (find the mirror line)"
+    },
+    {
+     "level": "exam",
+     "question": "Triangle ABC has \\(A(1,2),B(4,2),C(1,5)\\). Reflect it in the line \\(y=x\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       7
+      ],
+      "y": [
+       -1,
+       7
+      ],
+      "points": [
+       [
+        1,
+        2,
+        "A"
+       ],
+       [
+        4,
+        2,
+        "B"
+       ],
+       [
+        1,
+        5,
+        "C"
+       ],
+       [
+        2,
+        1,
+        "A"
+       ],
+       [
+        2,
+        4,
+        "'"
+       ],
+       [
+        5,
+        1,
+        "B"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         1,
+         2
+        ],
+        [
+         4,
+         2
+        ]
+       ],
+       [
+        [
+         4,
+         2
+        ],
+        [
+         1,
+         5
+        ]
+       ],
+       [
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       [
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         4
+        ]
+       ],
+       [
+        [
+         2,
+         4
+        ],
+        [
+         5,
+         1
+        ]
+       ],
+       [
+        [
+         5,
+         1
+        ],
+        [
+         2,
+         1
+        ]
+       ]
+      ],
+      "grid": true,
+      "fns": [
+       "x"
+      ]
+     },
+     "board": [
+      {
+       "say": "The line y equals x is the diagonal that passes through (0,0), (1,1), (2,2) and so on. For this mirror line there is a lovely shortcut: the x and y coordinates just swap.",
+       "write": "(x,y)\\to(y,x)",
+       "mark": "highlight"
+      },
+      {
+       "say": "A is one, two so A-prime is two, one.",
+       "write": "A'(2,1)",
+       "mark": null
+      },
+      {
+       "say": "B is four, two so B-prime is two, four.",
+       "write": "B'(2,4)",
+       "mark": null
+      },
+      {
+       "say": "C is one, five, so C-prime is five, one. Check: each point is the same distance from the diagonal, on the other side.",
+       "write": "C'(5,1)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(x,y)\\to(y,x)",
+       "why": "reflection in y=x swaps coordinates"
+      },
+      {
+       "tex": "A'(2,1),\\ B'(2,4),\\ C'(5,1)",
+       "why": "swap each"
+      }
+     ],
+     "answer": "\\(A'(2,1),\\ B'(2,4),\\ C'(5,1)\\)",
+     "label": "Question Type 3 (the line y = x)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Reflect \\((3,2)\\) in the x-axis. Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(3,-2)",
+      "3,-2"
+     ],
+     "options": [],
+     "hint": "Same distance below the x-axis.",
+     "solution": [
+      {
+       "tex": "(x,y)\\to(x,-y)",
+       "why": "x-axis flips the y sign"
+      },
+      {
+       "tex": "(3,-2)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Reflect \\((-4,1)\\) in the y-axis. Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(4,1)",
+      "4,1"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "(x,y)\\to(-x,y)",
+       "why": "y-axis flips the x sign"
+      },
+      {
+       "tex": "(4,1)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A point \\(A(1,3)\\) is reflected to \\(A'(7,3)\\). Write the equation of the mirror line.",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "x=4"
+     ],
+     "options": [],
+     "hint": "Find the midpoint of the x-values.",
+     "solution": [
+      {
+       "tex": "same y, so a vertical line",
+       "why": "x = something"
+      },
+      {
+       "tex": "x=\\frac{1+7}{2}=4",
+       "why": "midpoint"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Reflect \\((2,5)\\) in the line \\(x=4\\). Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(6,5)",
+      "6,5"
+     ],
+     "options": [],
+     "hint": "Distance from the line first.",
+     "solution": [
+      {
+       "tex": "2 is 2 units left of x=4",
+       "why": "distance"
+      },
+      {
+       "tex": "image is 2 units right: x=6",
+       "why": "other side"
+      },
+      {
+       "tex": "(6,5)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Reflect \\((1,2)\\) in the line \\(y=-1\\). Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(1,-4)",
+      "1,-4"
+     ],
+     "options": [],
+     "hint": "The mirror line is horizontal.",
+     "solution": [
+      {
+       "tex": "(1,2) is 3 above y=-1",
+       "why": "distance"
+      },
+      {
+       "tex": "image is 3 below: y=-1-3=-4",
+       "why": "other side"
+      },
+      {
+       "tex": "(1,-4)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Reflect \\((3,-1)\\) in the line \\(y=x\\). Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(-1,3)",
+      "-1,3"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "swap coordinates",
+       "why": "y=x rule"
+      },
+      {
+       "tex": "(-1,3)",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Writing the mirror line as y = ... when the points are side by side (it must be x = ...), or the other way round.",
+    "Counting the whole gap between object and image instead of halving it to find the mirror line.",
+    "Forgetting that a reflected shape is flipped, not just moved."
+   ],
+   "tip": "Mirror line vertical means x = number. Mirror line horizontal means y = number."
+  },
+  {
+   "id": "17-3",
+   "title": "Rotation",
+   "rule": {
+    "heading": "Rotation",
+    "points": [
+     "A rotation turns a shape about a fixed point, the centre of rotation.",
+     "Describe it with: the angle (90° or 180°), the direction (clockwise or anticlockwise), and the centre.",
+     "Use tracing paper: trace, pin the centre, turn.",
+     "To find the centre: draw perpendicular bisectors of AA' and BB'. They cross at the centre."
+    ],
+    "tex": [
+     "\\text{About }O:\\ 90^\\circ\\text{ ACW }(x,y)\\to(-y,x),\\ 90^\\circ\\text{ CW }(x,y)\\to(y,-x),\\ 180^\\circ\\ (x,y)\\to(-x,-y)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "Rectangle ABCD has \\(A(5,-1),B(5,-3),C(8,-3),D(8,-1)\\). It is rotated \\(90^\\circ\\) anticlockwise about \\((4,1)\\). Draw the image A'B'C'D'.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       10
+      ],
+      "y": [
+       -4,
+       7
+      ],
+      "points": [
+       [
+        5,
+        -1,
+        "A"
+       ],
+       [
+        5,
+        -3,
+        "B"
+       ],
+       [
+        8,
+        -3,
+        "C"
+       ],
+       [
+        8,
+        -1,
+        "D"
+       ],
+       [
+        6,
+        2,
+        "A"
+       ],
+       [
+        8,
+        2,
+        "'"
+       ],
+       [
+        8,
+        5,
+        "B"
+       ],
+       [
+        6,
+        5,
+        "'"
+       ],
+       [
+        4,
+        1,
+        "centre (4,1)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         5,
+         -1
+        ],
+        [
+         5,
+         -3
+        ]
+       ],
+       [
+        [
+         5,
+         -3
+        ],
+        [
+         8,
+         -3
+        ]
+       ],
+       [
+        [
+         8,
+         -3
+        ],
+        [
+         8,
+         -1
+        ]
+       ],
+       [
+        [
+         8,
+         -1
+        ],
+        [
+         5,
+         -1
+        ]
+       ],
+       [
+        [
+         6,
+         2
+        ],
+        [
+         8,
+         2
+        ]
+       ],
+       [
+        [
+         8,
+         2
+        ],
+        [
+         8,
+         5
+        ]
+       ],
+       [
+        [
+         8,
+         5
+        ],
+        [
+         6,
+         5
+        ]
+       ],
+       [
+        [
+         6,
+         5
+        ],
+        [
+         6,
+         2
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "A rotation turns a shape around a fixed point called the centre of rotation. To describe one we need three things: the angle, the direction, and the centre. Here: ninety degrees, anticlockwise, about (4,1).",
+       "write": "90^\\circ,\\ \\text{anticlockwise},\\ (4,1)",
+       "mark": "underline"
+      },
+      {
+       "say": "In the exam you can use tracing paper: trace the shape, pin the centre with your pencil, and turn the paper a quarter turn anticlockwise.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Without paper I can use offsets, meaning how far a point is from the centre. A is one right and two down from the centre.",
+       "write": "A: (1,-2)",
+       "mark": null
+      },
+      {
+       "say": "A quarter turn anticlockwise turns (x, y) into (minus y, x). So (1, minus 2) becomes (2, 1). Add the centre back and A-prime is (6, 2).",
+       "write": "A'(6,2)",
+       "mark": "circle"
+      },
+      {
+       "say": "Do the same for B, C and D, then join them up.",
+       "write": "B'(8,2),\\ C'(8,5),\\ D'(6,5)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{offsets from }(4,1)",
+       "why": "subtract the centre"
+      },
+      {
+       "tex": "(x,y)\\to(-y,x)",
+       "why": "90° anticlockwise"
+      },
+      {
+       "tex": "A'(6,2),\\ B'(8,2),\\ C'(8,5),\\ D'(6,5)",
+       "why": "add the centre back"
+      }
+     ],
+     "answer": "\\(A'(6,2),\\ B'(8,2),\\ C'(8,5),\\ D'(6,5)\\)",
+     "label": "Question Type 1 (draw the rotation)"
+    },
+    {
+     "level": "exam",
+     "question": "Triangle ABC is rotated to A'B'C' (with \\(A(3,4),B(3,2),C(4,2)\\) and \\(A'(5,0),B'(3,0),C'(3,-1)\\)). Find the centre of rotation and describe the rotation.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       8
+      ],
+      "y": [
+       -2,
+       6
+      ],
+      "points": [
+       [
+        3,
+        4,
+        "A"
+       ],
+       [
+        3,
+        2,
+        "B"
+       ],
+       [
+        4,
+        2,
+        "C"
+       ],
+       [
+        5,
+        0,
+        "A"
+       ],
+       [
+        3,
+        0,
+        "'"
+       ],
+       [
+        3,
+        -1,
+        "B"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       [
+        [
+         3,
+         2
+        ],
+        [
+         4,
+         2
+        ]
+       ],
+       [
+        [
+         4,
+         2
+        ],
+        [
+         3,
+         4
+        ]
+       ],
+       [
+        [
+         5,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       [
+        [
+         3,
+         0
+        ],
+        [
+         3,
+         -1
+        ]
+       ],
+       [
+        [
+         3,
+         -1
+        ],
+        [
+         5,
+         0
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "To find the centre without guessing, join each point to its image and draw the perpendicular bisector of that line. That is a line that cuts it exactly in half at a right angle.",
+       "write": "\\text{Perpendicular bisector of } AA'",
+       "mark": "underline"
+      },
+      {
+       "say": "A is (3,4) and A-prime is (5,0). The midpoint is (4,2). The line AA-prime has gradient minus two, so the bisector has gradient one half.",
+       "write": "y-2=\\tfrac12(x-4)",
+       "mark": null
+      },
+      {
+       "say": "Now B (3,2) and B-prime (3,0). They are directly above one another, so the bisector is simply the horizontal line y equals one.",
+       "write": "y=1",
+       "mark": "box"
+      },
+      {
+       "say": "Where do the two bisectors cross? Putting y equals one into the first gives x equals two. The centre is (2, 1). A is up and right of the centre, A-prime is down and right, so it turned 90 degrees clockwise.",
+       "write": "(2,1)",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "AA':\\ \\text{mid}(4,2),\\ y-2=\\tfrac12(x-4)",
+       "why": "perpendicular bisector 1"
+      },
+      {
+       "tex": "BB':\\ y=1",
+       "why": "perpendicular bisector 2"
+      },
+      {
+       "tex": "\\text{intersection }(2,1)",
+       "why": "centre of rotation"
+      },
+      {
+       "tex": "90^\\circ\\ \\text{clockwise about }(2,1)",
+       "why": "full description"
+      }
+     ],
+     "answer": "\\(90^\\circ\\) clockwise about \\((2,1)\\)",
+     "label": "Question Type 2 (find the centre)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Rotate \\((3,1)\\) by \\(180^\\circ\\) about the origin. Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(-3,-1)",
+      "-3,-1"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "(x,y)\\to(-x,-y)",
+       "why": "180° about O"
+      },
+      {
+       "tex": "(-3,-1)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Rotate \\((2,4)\\) by \\(90^\\circ\\) anticlockwise about the origin. Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(-4,2)",
+      "-4,2"
+     ],
+     "options": [],
+     "hint": "Anticlockwise: (x,y) goes to (-y,x).",
+     "solution": [
+      {
+       "tex": "(x,y)\\to(-y,x)",
+       "why": "90° ACW"
+      },
+      {
+       "tex": "(-4,2)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Rotate \\((3,1)\\) by \\(90^\\circ\\) clockwise about the origin. Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(1,-3)",
+      "1,-3"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "(x,y)\\to(y,-x)",
+       "why": "90° CW"
+      },
+      {
+       "tex": "(1,-3)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Rotate \\((5,3)\\) by \\(90^\\circ\\) anticlockwise about \\((2,1)\\). Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(0,4)",
+      "0,4"
+     ],
+     "options": [],
+     "hint": "Work with the offset from the centre.",
+     "solution": [
+      {
+       "tex": "\\text{offset }(3,2)",
+       "why": "subtract centre"
+      },
+      {
+       "tex": "(3,2)\\to(-2,3)",
+       "why": "90° ACW"
+      },
+      {
+       "tex": "(-2+2,\\ 3+1)=(0,4)",
+       "why": "add centre back"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Rotate \\((6,2)\\) by \\(180^\\circ\\) about \\((3,1)\\). Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(0,0)",
+      "0,0"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{offset }(3,1)",
+       "why": "subtract centre"
+      },
+      {
+       "tex": "(-3,-1)",
+       "why": "180°"
+      },
+      {
+       "tex": "(0,0)",
+       "why": "add centre back"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Rotate \\((4,2)\\) by \\(90^\\circ\\) clockwise about \\((1,2)\\). Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(1,-1)",
+      "1,-1"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{offset }(3,0)",
+       "why": "subtract centre"
+      },
+      {
+       "tex": "(3,0)\\to(0,-3)",
+       "why": "90° CW"
+      },
+      {
+       "tex": "(1,-1)",
+       "why": "add centre back"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting to state all three: angle, direction AND centre.",
+    "Mixing up clockwise and anticlockwise. Use tracing paper if unsure.",
+    "Rotating about the origin when the centre is somewhere else."
+   ],
+   "tip": "On a describe-fully question for rotation, always give the centre as coordinates."
+  },
+  {
+   "id": "17-4",
+   "title": "Enlargement",
+   "rule": {
+    "heading": "Enlargement",
+    "points": [
+     "An enlargement changes the size but keeps the shape: the image is similar to the object.",
+     "Describe it with a scale factor \\(k\\) and a centre of enlargement.",
+     "Every vertex moves along a straight line from the centre; its distance from the centre is multiplied by \\(k\\).",
+     "Scale factor \\(=\\) image length \\(\\div\\) object length. Area is multiplied by \\(k^2\\)."
+    ],
+    "tex": [
+     "\\text{image}=\\text{centre}+k\\,(\\text{object}-\\text{centre})",
+     "\\text{area scale factor}=k^2"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Triangle ABC has \\(A(2,4),B(2,2),C(3,2)\\). It is enlarged with scale factor 2 and centre of enlargement \\((1,1)\\). Draw the image A'B'C'.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       8
+      ],
+      "y": [
+       -1,
+       8
+      ],
+      "points": [
+       [
+        2,
+        4,
+        "A"
+       ],
+       [
+        2,
+        2,
+        "B"
+       ],
+       [
+        3,
+        2,
+        "C"
+       ],
+       [
+        3,
+        7,
+        "A"
+       ],
+       [
+        3,
+        3,
+        "'"
+       ],
+       [
+        5,
+        3,
+        "B"
+       ],
+       [
+        1,
+        1,
+        "centre"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         2
+        ]
+       ],
+       [
+        [
+         2,
+         2
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       [
+        [
+         3,
+         2
+        ],
+        [
+         2,
+         4
+        ]
+       ],
+       [
+        [
+         3,
+         7
+        ],
+        [
+         3,
+         3
+        ]
+       ],
+       [
+        [
+         3,
+         3
+        ],
+        [
+         5,
+         3
+        ]
+       ],
+       [
+        [
+         5,
+         3
+        ],
+        [
+         3,
+         7
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "An enlargement changes the size of a shape but keeps its shape. The scale factor tells us how many times longer every length becomes, and the centre of enlargement is the point everything stretches away from.",
+       "write": "k=2,\\ \\text{centre }(1,1)",
+       "mark": "underline"
+      },
+      {
+       "say": "I join the centre to A. That line goes one across and three up. Scale factor two means I make it twice as long.",
+       "write": "\\text{centre}\\to A: (1,3)",
+       "mark": null
+      },
+      {
+       "say": "Doubled, that is two across and six up from the centre. So A-prime is (1+2, 1+6), which is (3, 7).",
+       "write": "A'(3,7)",
+       "mark": "circle"
+      },
+      {
+       "say": "B is one across, one up, so B-prime is two across, two up: (3, 3).",
+       "write": "B'(3,3)",
+       "mark": null
+      },
+      {
+       "say": "C is two across, one up, so doubled it is four across, two up: (5, 3). Join them up and the new triangle is twice as big.",
+       "write": "C'(5,3)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\overrightarrow{OA}=(1,3)\\to(2,6)",
+       "why": "double the vector from the centre"
+      },
+      {
+       "tex": "A'(3,7)",
+       "why": "add centre (1,1)"
+      },
+      {
+       "tex": "B'(3,3),\\ C'(5,3)",
+       "why": "same method"
+      }
+     ],
+     "answer": "\\(A'(3,7),\\ B'(3,3),\\ C'(5,3)\\)",
+     "label": "Question Type 1 (draw the enlargement)"
+    },
+    {
+     "level": "medium",
+     "question": "Triangle ABC is enlarged to triangle A'B'C'. Find the scale factor and the centre of enlargement.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -4,
+       8
+      ],
+      "y": [
+       -4,
+       7
+      ],
+      "points": [
+       [
+        -1,
+        0,
+        "A"
+       ],
+       [
+        -1,
+        -2,
+        "B"
+       ],
+       [
+        1,
+        -2,
+        "C"
+       ],
+       [
+        1,
+        6,
+        "A"
+       ],
+       [
+        1,
+        0,
+        "'"
+       ],
+       [
+        7,
+        0,
+        "B"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -1,
+         0
+        ],
+        [
+         -1,
+         -2
+        ]
+       ],
+       [
+        [
+         -1,
+         -2
+        ],
+        [
+         1,
+         -2
+        ]
+       ],
+       [
+        [
+         1,
+         -2
+        ],
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         1,
+         6
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       [
+        [
+         1,
+         0
+        ],
+        [
+         7,
+         0
+        ]
+       ],
+       [
+        [
+         7,
+         0
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       [
+        [
+         -2,
+         -3
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       [
+        [
+         -2,
+         -3
+        ],
+        [
+         7,
+         0
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "For the scale factor I compare one pair of matching sides. BC is two units long.",
+       "write": "BC=2",
+       "mark": null
+      },
+      {
+       "say": "And B-prime C-prime is six units long. Six divided by two: the scale factor is three.",
+       "write": "\\tfrac{B'C'}{BC}=\\tfrac62=3",
+       "mark": "circle"
+      },
+      {
+       "say": "For the centre, I join each point to its image with a straight line and extend the lines backwards.",
+       "write": "A \\to A',\\ B\\to B',\\ C\\to C'",
+       "mark": "underline"
+      },
+      {
+       "say": "All the lines meet at one point. That is the centre of enlargement, (-2, -3).",
+       "write": "(-2,-3)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "k=\\frac{B'C'}{BC}=\\frac62=3",
+       "why": "compare matching lengths"
+      },
+      {
+       "tex": "\\text{lines } AA',BB',CC' \\text{ meet at }(-2,-3)",
+       "why": "centre"
+      },
+      {
+       "tex": "\\text{Enlargement, scale factor 3, centre }(-2,-3)",
+       "why": "full description"
+      }
+     ],
+     "answer": "Scale factor \\(3\\), centre \\((-2,-3)\\)",
+     "label": "Question Type 2 (find scale factor and centre)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A side of length 2 cm becomes 6 cm after an enlargement. What is the scale factor?",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "6\\div 2=3",
+       "why": "image over object"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Enlarge \\((3,2)\\) with scale factor 3 about the origin. Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(9,6)",
+      "9,6"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "(3k,2k)=(9,6)",
+       "why": "centre is the origin"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Enlarge \\((4,3)\\) with scale factor 2 about the centre \\((1,1)\\). Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(7,5)",
+      "7,5"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{offset }(3,2)",
+       "why": "subtract centre"
+      },
+      {
+       "tex": "\\times2=(6,4)",
+       "why": "scale"
+      },
+      {
+       "tex": "(7,5)",
+       "why": "add centre back"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Enlarge \\((6,-4)\\) with scale factor \\(\\tfrac12\\) about the origin. Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(3,-2)",
+      "3,-2"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "(6\\times\\tfrac12,-4\\times\\tfrac12)=(3,-2)",
+       "why": "fractional scale factor shrinks it"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Enlarge \\((5,4)\\) with scale factor \\(\\tfrac13\\) about \\((2,1)\\). Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(3,2)",
+      "3,2"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{offset }(3,3)",
+       "why": "subtract centre"
+      },
+      {
+       "tex": "\\times\\tfrac13=(1,1)",
+       "why": "scale"
+      },
+      {
+       "tex": "(3,2)",
+       "why": "add centre back"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A shape of area \\(5\\text{ cm}^2\\) is enlarged with scale factor 3. Find the area of the image.",
+     "visual": null,
+     "type": "num",
+     "answer": 45,
+     "tol": 0,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Area is multiplied by k squared.",
+     "solution": [
+      {
+       "tex": "k^2=9",
+       "why": "area scale factor"
+      },
+      {
+       "tex": "5\\times9=45\\text{ cm}^2",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Measuring distances from the shape instead of from the CENTRE.",
+    "Fractional scale factors (0 < k < 1) make the shape smaller; it is still called an enlargement.",
+    "Forgetting that areas scale by \\(k^2\\), not \\(k\\)."
+   ],
+   "tip": "Describe fully = 'Enlargement', scale factor, centre. Three things."
+  },
+  {
+   "id": "17-5",
+   "title": "Negative enlargement",
+   "rule": {
+    "heading": "Negative scale factor",
+    "points": [
+     "The image changes size by \\(|k|\\) but lands on the opposite side of the centre.",
+     "It is effectively flipped through the centre, like a \\(180^\\circ\\) turn plus the enlargement.",
+     "Steps: join each point to the centre, multiply the vector by \\(k\\) (keeping the sign), place the image."
+    ],
+    "tex": [
+     "A'=\\text{centre}+k(A-\\text{centre}),\\ k<0"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "Triangle ABC has \\(A(2,4),B(4,4),C(3,2)\\). It is enlarged with scale factor \\(k=-2\\), centre \\((1,1)\\). Draw the image A'B'C'.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -7,
+       6
+      ],
+      "y": [
+       -7,
+       6
+      ],
+      "points": [
+       [
+        2,
+        4,
+        "A"
+       ],
+       [
+        4,
+        4,
+        "B"
+       ],
+       [
+        3,
+        2,
+        "C"
+       ],
+       [
+        -1,
+        -5,
+        "A"
+       ],
+       [
+        -5,
+        -5,
+        "'"
+       ],
+       [
+        -3,
+        -1,
+        "B"
+       ],
+       [
+        1,
+        1,
+        "centre"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         2,
+         4
+        ],
+        [
+         4,
+         4
+        ]
+       ],
+       [
+        [
+         4,
+         4
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       [
+        [
+         3,
+         2
+        ],
+        [
+         2,
+         4
+        ]
+       ],
+       [
+        [
+         -1,
+         -5
+        ],
+        [
+         -5,
+         -5
+        ]
+       ],
+       [
+        [
+         -5,
+         -5
+        ],
+        [
+         -3,
+         -1
+        ]
+       ],
+       [
+        [
+         -3,
+         -1
+        ],
+        [
+         -1,
+         -5
+        ]
+       ],
+       [
+        [
+         2,
+         4
+        ],
+        [
+         -1,
+         -5
+        ]
+       ],
+       [
+        [
+         4,
+         4
+        ],
+        [
+         -5,
+         -5
+        ]
+       ],
+       [
+        [
+         3,
+         2
+        ],
+        [
+         -3,
+         -1
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "A negative scale factor still changes the size, but the image appears on the OPPOSITE side of the centre. It is as if the shape is flipped through the centre, like a 180 degree turn.",
+       "write": "k=-2",
+       "mark": "highlight"
+      },
+      {
+       "say": "For A: from the centre I go one across and three up. Ignoring the minus sign, the length doubles: two across and six up...",
+       "write": "A-\\text{centre}=(1,3)",
+       "mark": null
+      },
+      {
+       "say": "...but because k is negative I go the other way: two left and six down from the centre. That gives A-prime (-1, -5).",
+       "write": "A'(-1,-5)",
+       "mark": "circle"
+      },
+      {
+       "say": "B is (3,3) from the centre. Times minus two: (-6,-6). B-prime is (-5,-5).",
+       "write": "B'(-5,-5)",
+       "mark": null
+      },
+      {
+       "say": "C is (2,1) from the centre. Times minus two: (-4,-2). C-prime is (-3,-1). The image is upside down and on the other side.",
+       "write": "C'(-3,-1)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A: (1,3)\\times(-2)=(-2,-6)",
+       "why": "vector from the centre times k"
+      },
+      {
+       "tex": "A'(-1,-5)",
+       "why": "add centre"
+      },
+      {
+       "tex": "B: (3,3)\\to(-6,-6),\\ B'(-5,-5)",
+       "why": "same method"
+      },
+      {
+       "tex": "C: (2,1)\\to(-4,-2),\\ C'(-3,-1)",
+       "why": "same method"
+      }
+     ],
+     "answer": "\\(A'(-1,-5),\\ B'(-5,-5),\\ C'(-3,-1)\\)",
+     "label": "Negative scale factor"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Enlarge \\((3,2)\\) with scale factor \\(-2\\) about the origin. Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(-6,-4)",
+      "-6,-4"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "(3,2)\\times(-2)=(-6,-4)",
+       "why": "centre is the origin"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Enlarge \\((4,3)\\) with scale factor \\(-1\\) about \\((1,1)\\). Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(-2,-1)",
+      "-2,-1"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{offset }(3,2)\\to(-3,-2)",
+       "why": "times -1"
+      },
+      {
+       "tex": "(-2,-1)",
+       "why": "add centre"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "An enlargement has scale factor \\(-3\\). Which statement is true?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "The image is 3 times larger and on the same side of the centre",
+      "The image is 3 times larger and on the opposite side of the centre",
+      "The image is 3 times smaller and on the opposite side",
+      "The image is the same size, turned 180°"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "|k|=3",
+       "why": "size triples"
+      },
+      {
+       "tex": "k<0",
+       "why": "opposite side of the centre"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Enlarge \\((6,0)\\) with scale factor \\(-\\tfrac12\\) about \\((2,2)\\). Give the image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(0,3)",
+      "0,3"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{offset }(4,-2)",
+       "why": "subtract centre"
+      },
+      {
+       "tex": "\\times(-\\tfrac12)=(-2,1)",
+       "why": "scale"
+      },
+      {
+       "tex": "(0,3)",
+       "why": "add centre back"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "An enlargement with scale factor \\(-2\\) maps \\(A(3,2)\\) to \\(A'(0,5)\\). Find the centre of enlargement as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(2,3)",
+      "2,3"
+     ],
+     "options": [],
+     "hint": "Write A' = c + (-2)(A - c) and solve for c.",
+     "solution": [
+      {
+       "tex": "A'=3c-2A",
+       "why": "from A'=c+k(A-c) with k=-2"
+      },
+      {
+       "tex": "c=\\frac{A'+2A}{3}=\\frac{(0,5)+(6,4)}{3}=(2,3)",
+       "why": "solve for c"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Putting the image on the same side of the centre as the object.",
+    "Dropping the minus sign when multiplying the offset by k.",
+    "Thinking the image shrinks because k is negative: size depends on |k|."
+   ],
+   "tip": "Negative k: same size change as |k|, but opposite side of the centre."
+  },
+  {
+   "id": "17-6",
+   "title": "Combined transformations",
+   "rule": {
+    "heading": "Combined transformations",
+    "points": [
+     "A shape can undergo more than one transformation, e.g. reflect then translate, or rotate then enlarge.",
+     "Do them in the order given, each one on the result of the previous one.",
+     "The order matters: translate-then-reflect is usually different from reflect-then-translate.",
+     "Show only the final image in your answer unless asked for the stages."
+    ],
+    "tex": [],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "Triangle ABC has \\(A(3,1),B(6,1),C(3,3)\\). It is (1) reflected in the line \\(x=2\\), then (2) translated by \\(\\begin{pmatrix}2\\\\-1\\end{pmatrix}\\). Draw the final image.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -4,
+       8
+      ],
+      "y": [
+       -2,
+       5
+      ],
+      "points": [
+       [
+        3,
+        1,
+        "A"
+       ],
+       [
+        6,
+        1,
+        "B"
+       ],
+       [
+        3,
+        3,
+        "C"
+       ],
+       [
+        1,
+        1,
+        "A"
+       ],
+       [
+        -2,
+        1,
+        "1"
+       ],
+       [
+        1,
+        3,
+        "B"
+       ],
+       [
+        3,
+        0,
+        "A"
+       ],
+       [
+        0,
+        0,
+        "'"
+       ],
+       [
+        3,
+        2,
+        "B"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         3,
+         1
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       [
+        [
+         6,
+         1
+        ],
+        [
+         3,
+         3
+        ]
+       ],
+       [
+        [
+         3,
+         3
+        ],
+        [
+         3,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ],
+        [
+         -2,
+         1
+        ]
+       ],
+       [
+        [
+         -2,
+         1
+        ],
+        [
+         1,
+         3
+        ]
+       ],
+       [
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         3,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       [
+        [
+         3,
+         2
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       [
+        [
+         2,
+         -2
+        ],
+        [
+         2,
+         5
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Sometimes a shape goes through two transformations one after the other. The order matters, so I do them one at a time, exactly in the order given.",
+       "write": null,
+       "mark": "underline"
+      },
+      {
+       "say": "First, reflect in x equals two. A is one unit right of the line so its image is one unit left: (1,1). B is four units right so it goes four left: (-2,1). C goes to (1,3).",
+       "write": "A_1(1,1),B_1(-2,1),C_1(1,3)",
+       "mark": "circle"
+      },
+      {
+       "say": "Now translate by two right, one down, starting from these new points, not from the original ones.",
+       "write": "(2,-1)",
+       "mark": null
+      },
+      {
+       "say": "(1,1) becomes (3,0). (-2,1) becomes (0,0). (1,3) becomes (3,2). In the final answer I only need to show this last triangle.",
+       "write": "A'(3,0),B'(0,0),C'(3,2)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Reflect in }x=2:\\ x\\to4-x",
+       "why": "reflection first"
+      },
+      {
+       "tex": "A_1(1,1),\\ B_1(-2,1),\\ C_1(1,3)",
+       "why": "after step 1"
+      },
+      {
+       "tex": "\\text{Translate }(2,-1)",
+       "why": "then translation"
+      },
+      {
+       "tex": "A'(3,0),\\ B'(0,0),\\ C'(3,2)",
+       "why": "final image"
+      }
+     ],
+     "answer": "\\(A'(3,0),\\ B'(0,0),\\ C'(3,2)\\)",
+     "label": "Reflect then translate"
+    },
+    {
+     "level": "exam",
+     "question": "Triangle \\(A(5,5),B(6,5),C(5,7)\\) is (1) translated by \\(\\begin{pmatrix}-3\\\\-2\\end{pmatrix}\\), then (2) enlarged with scale factor \\(-2\\) about \\((1,1)\\). Find the final image.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -5,
+       8
+      ],
+      "y": [
+       -8,
+       8
+      ],
+      "points": [
+       [
+        5,
+        5,
+        "A"
+       ],
+       [
+        6,
+        5,
+        "B"
+       ],
+       [
+        5,
+        7,
+        "C"
+       ],
+       [
+        2,
+        3,
+        "A"
+       ],
+       [
+        3,
+        3,
+        "1"
+       ],
+       [
+        2,
+        5,
+        "B"
+       ],
+       [
+        -1,
+        -3,
+        "A"
+       ],
+       [
+        -3,
+        -3,
+        "'"
+       ],
+       [
+        -1,
+        -7,
+        "B"
+       ],
+       [
+        1,
+        1,
+        "centre"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         5,
+         5
+        ],
+        [
+         6,
+         5
+        ]
+       ],
+       [
+        [
+         6,
+         5
+        ],
+        [
+         5,
+         7
+        ]
+       ],
+       [
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         5
+        ]
+       ],
+       [
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         3
+        ]
+       ],
+       [
+        [
+         3,
+         3
+        ],
+        [
+         2,
+         5
+        ]
+       ],
+       [
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         3
+        ]
+       ],
+       [
+        [
+         -1,
+         -3
+        ],
+        [
+         -3,
+         -3
+        ]
+       ],
+       [
+        [
+         -3,
+         -3
+        ],
+        [
+         -1,
+         -7
+        ]
+       ],
+       [
+        [
+         -1,
+         -7
+        ],
+        [
+         -1,
+         -3
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Same rule: one step at a time. First the translation, three left and two down.",
+       "write": "(5,5)\\to(2,3)",
+       "mark": null
+      },
+      {
+       "say": "That gives (2,3), (3,3) and (2,5).",
+       "write": "A_1(2,3),B_1(3,3),C_1(2,5)",
+       "mark": "circle"
+      },
+      {
+       "say": "Now enlarge those with scale factor minus two about (1,1). The first point is (1,2) from the centre, times minus two is (-2,-4), so it lands at (-1,-3).",
+       "write": "A'(-1,-3)",
+       "mark": null
+      },
+      {
+       "say": "The second is (2,2) from the centre: (-4,-4), so it lands at (-3,-3). The third is (1,4): (-2,-8), so it lands at (-1,-7).",
+       "write": "B'(-3,-3),\\ C'(-1,-7)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A_1(2,3),B_1(3,3),C_1(2,5)",
+       "why": "translate first"
+      },
+      {
+       "tex": "A_1-\\text{centre}=(1,2)\\to(-2,-4)",
+       "why": "times -2"
+      },
+      {
+       "tex": "A'(-1,-3),\\ B'(-3,-3),\\ C'(-1,-7)",
+       "why": "add centre"
+      }
+     ],
+     "answer": "\\(A'(-1,-3),\\ B'(-3,-3),\\ C'(-1,-7)\\)",
+     "label": "Translate then enlarge"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Reflect \\((2,3)\\) in the y-axis, then translate by \\(\\begin{pmatrix}1\\\\-2\\end{pmatrix}\\). Give the final image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(-1,1)",
+      "-1,1"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "(2,3)\\to(-2,3)",
+       "why": "reflect in y-axis"
+      },
+      {
+       "tex": "(-2+1,\\ 3-2)=(-1,1)",
+       "why": "translate"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Translate \\((3,1)\\) by \\(\\begin{pmatrix}-2\\\\4\\end{pmatrix}\\), then reflect in the x-axis. Give the final image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(1,-5)",
+      "1,-5"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "(3,1)\\to(1,5)",
+       "why": "translate"
+      },
+      {
+       "tex": "(1,5)\\to(1,-5)",
+       "why": "reflect in x-axis"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Rotate \\((3,1)\\) by \\(90^\\circ\\) anticlockwise about the origin, then enlarge with scale factor 2 about the origin. Give the final image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(-2,6)",
+      "-2,6"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "(3,1)\\to(-1,3)",
+       "why": "rotate"
+      },
+      {
+       "tex": "\\times2=(-2,6)",
+       "why": "enlarge"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The point \\((2,1)\\) is translated by \\(\\begin{pmatrix}0\\\\3\\end{pmatrix}\\) and THEN reflected in the x-axis. Give the final image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(2,-4)",
+      "2,-4"
+     ],
+     "options": [],
+     "hint": "Do the translation first.",
+     "solution": [
+      {
+       "tex": "(2,1)\\to(2,4)",
+       "why": "translate"
+      },
+      {
+       "tex": "(2,4)\\to(2,-4)",
+       "why": "reflect"
+      },
+      {
+       "tex": "\\text{Reflecting first then translating gives }(2,2)\\text{, a different answer}",
+       "why": "order matters"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Enlarge \\((1,3)\\) with scale factor \\(-2\\) about the origin, then reflect in the y-axis. Give the final image as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(2,-6)",
+      "2,-6"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "(1,3)\\to(-2,-6)",
+       "why": "enlarge"
+      },
+      {
+       "tex": "(-2,-6)\\to(2,-6)",
+       "why": "reflect in y-axis"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Applying the second transformation to the ORIGINAL shape instead of to the first image.",
+    "Swapping the order of the two steps.",
+    "Drawing only the first image in the final answer."
+   ],
+   "tip": "Label the first image A1, B1, C1 lightly in pencil, then carry on from them."
+  },
+  {
+   "id": "17-7",
+   "title": "Vectors and column vectors",
+   "rule": {
+    "heading": "Vector notation",
+    "points": [
+     "A scalar has size only (7 kg, 5 cm). A vector has magnitude (size) and direction.",
+     "\\(\\overrightarrow{AB}\\) means the movement from A to B. \\(\\overrightarrow{AB}\\neq\\overrightarrow{BA}\\); in fact \\(\\overrightarrow{BA}=-\\overrightarrow{AB}\\).",
+     "Column vector: top = horizontal movement, bottom = vertical movement.",
+     "Two vectors are equal if they have the same direction and the same magnitude, wherever they start."
+    ],
+    "tex": [
+     "\\overrightarrow{AB}=\\begin{pmatrix}x\\\\y\\end{pmatrix}",
+     "\\overrightarrow{BA}=-\\overrightarrow{AB}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Write down the column vector \\(\\overrightarrow{CD}\\), where \\(C(1,4)\\) and \\(D(6,1)\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "points": [
+       [
+        1,
+        4,
+        "C"
+       ],
+       [
+        6,
+        1,
+        "D"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         1,
+         4
+        ],
+        [
+         6,
+         1
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "A vector is a journey with a size and a direction. \\(\\overrightarrow{CD}\\) means the journey from C to D, and the order of the letters matters.",
+       "write": "\\overrightarrow{CD}",
+       "mark": "underline"
+      },
+      {
+       "say": "From C to D I move five units to the right. That is positive five.",
+       "write": "x=5",
+       "mark": "circle"
+      },
+      {
+       "say": "And I move three units down, which is negative three.",
+       "write": "y=-3",
+       "mark": "circle"
+      },
+      {
+       "say": "So the column vector is five over minus three: the top number is the horizontal move, the bottom number is the vertical move.",
+       "write": "\\begin{pmatrix}5\\\\-3\\end{pmatrix}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=6-1=5",
+       "why": "end x minus start x"
+      },
+      {
+       "tex": "y=1-4=-3",
+       "why": "end y minus start y"
+      },
+      {
+       "tex": "\\overrightarrow{CD}=\\begin{pmatrix}5\\\\-3\\end{pmatrix}",
+       "why": "column vector"
+      }
+     ],
+     "answer": "\\(\\begin{pmatrix}5\\\\-3\\end{pmatrix}\\)",
+     "label": "Reading a column vector"
+    },
+    {
+     "level": "warm-up",
+     "question": "Draw the vector \\(\\begin{pmatrix}-3\\\\2\\end{pmatrix}\\) starting at \\((4,3)\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "points": [
+       [
+        4,
+        3,
+        "start"
+       ],
+       [
+        1,
+        5,
+        "end"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         4,
+         3
+        ],
+        [
+         1,
+         5
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "I start at (4,3). The top number is minus three, so I go three units LEFT.",
+       "write": "x: 4-3=1",
+       "mark": null
+      },
+      {
+       "say": "The bottom number is two, so I go two units UP.",
+       "write": "y: 3+2=5",
+       "mark": "circle"
+      },
+      {
+       "say": "I finish at (1,5) and draw the arrow from (4,3) to (1,5).",
+       "write": "(1,5)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(4-3,\\ 3+2)=(1,5)",
+       "why": "start plus vector"
+      },
+      {
+       "tex": "\\text{arrow from }(4,3)\\text{ to }(1,5)",
+       "why": "draw"
+      }
+     ],
+     "answer": "Arrow from \\((4,3)\\) to \\((1,5)\\)",
+     "label": "Drawing a vector"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\(A\\) is \\((1,2)\\) and \\(B\\) is \\((5,5)\\). Write \\(\\overrightarrow{AB}\\) as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(4,3)",
+      "4,3"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "5-1=4,\\ 5-2=3",
+       "why": "end minus start"
+      },
+      {
+       "tex": "\\begin{pmatrix}4\\\\3\\end{pmatrix}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "\\(A\\) is \\((1,2)\\) and \\(B\\) is \\((5,5)\\). Write \\(\\overrightarrow{BA}\\) as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(-4,-3)",
+      "-4,-3"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\overrightarrow{BA}=-\\overrightarrow{AB}",
+       "why": "reverse direction"
+      },
+      {
+       "tex": "\\begin{pmatrix}-4\\\\-3\\end{pmatrix}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(C(-1,2)\\) and \\(D(3,-1)\\). Write \\(\\overrightarrow{CD}\\) as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(4,-3)",
+      "4,-3"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "3-(-1)=4",
+       "why": "x"
+      },
+      {
+       "tex": "-1-2=-3",
+       "why": "y"
+      },
+      {
+       "tex": "\\begin{pmatrix}4\\\\-3\\end{pmatrix}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(A\\) is \\((2,3)\\) and \\(\\overrightarrow{AB}=\\begin{pmatrix}-4\\\\5\\end{pmatrix}\\). Find the coordinates of B as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(-2,8)",
+      "-2,8"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "(2-4,\\ 3+5)=(-2,8)",
+       "why": "start plus vector"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which vector is equal to \\(\\begin{pmatrix}2\\\\-3\\end{pmatrix}\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\begin{pmatrix}-2\\\\3\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}3\\\\-2\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}2\\\\-3\\end{pmatrix}\\) starting at a different point",
+      "\\(\\begin{pmatrix}4\\\\-3\\end{pmatrix}\\)"
+     ],
+     "hint": "Position does not matter for a vector.",
+     "solution": [
+      {
+       "tex": "\\text{equal vectors: same direction and size, any position}",
+       "why": "definition"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "\\(\\overrightarrow{AB}\\) is END minus START: B minus A, not A minus B.",
+    "Swapping the top and bottom numbers.",
+    "Thinking a vector must start at a particular place."
+   ],
+   "tip": "Write 'end minus start' above your working until it is automatic."
+  },
+  {
+   "id": "17-8",
+   "title": "Vector arithmetic",
+   "rule": {
+    "heading": "Adding, subtracting and scaling vectors",
+    "points": [
+     "Scalar multiplication: multiply every entry by the number.",
+     "Addition and subtraction: do the top entries together, the bottom entries together.",
+     "Triangle rule: \\(\\overrightarrow{XZ}=\\overrightarrow{XY}+\\overrightarrow{YZ}\\).",
+     "Reversing a vector negates it: \\(\\overrightarrow{YX}=-\\overrightarrow{XY}\\)."
+    ],
+    "tex": [
+     "k\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}kx\\\\ky\\end{pmatrix}",
+     "\\begin{pmatrix}a\\\\b\\end{pmatrix}+\\begin{pmatrix}c\\\\d\\end{pmatrix}=\\begin{pmatrix}a+c\\\\b+d\\end{pmatrix}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Given \\(\\mathbf{x}=\\begin{pmatrix}3\\\\-1\\end{pmatrix}\\), find \\(2\\mathbf{x}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Scalar multiplication means multiplying a vector by an ordinary number, which changes its size. We multiply every entry in the column by that number.",
+       "write": "k\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}kx\\\\ky\\end{pmatrix}",
+       "mark": "underline"
+      },
+      {
+       "say": "Two times three is six, two times minus one is minus two. The vector points the same way but is twice as long.",
+       "write": "2x=\\begin{pmatrix}6\\\\-2\\end{pmatrix}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2\\begin{pmatrix}3\\\\-1\\end{pmatrix}=\\begin{pmatrix}2\\times3\\\\2\\times(-1)\\end{pmatrix}",
+       "why": "multiply each entry"
+      },
+      {
+       "tex": "\\begin{pmatrix}6\\\\-2\\end{pmatrix}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(\\begin{pmatrix}6\\\\-2\\end{pmatrix}\\)",
+     "label": "Scalar multiplication"
+    },
+    {
+     "level": "medium",
+     "question": "\\(\\overrightarrow{XY}=\\begin{pmatrix}3\\\\1\\end{pmatrix}\\) and \\(\\overrightarrow{YZ}=\\begin{pmatrix}1\\\\4\\end{pmatrix}\\). Find \\(\\overrightarrow{XZ}\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "points": [
+       [
+        2,
+        1,
+        "X"
+       ],
+       [
+        5,
+        2,
+        "Y"
+       ],
+       [
+        6,
+        6,
+        "Z"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         2,
+         1
+        ],
+        [
+         5,
+         2
+        ]
+       ],
+       [
+        [
+         5,
+         2
+        ],
+        [
+         6,
+         6
+        ]
+       ],
+       [
+        [
+         2,
+         1
+        ],
+        [
+         6,
+         6
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Think of vectors as paths. Going from X to Y and then from Y to Z is the same as going straight from X to Z. This is called the triangle rule.",
+       "write": "\\overrightarrow{XZ}=\\overrightarrow{XY}+\\overrightarrow{YZ}",
+       "mark": "highlight"
+      },
+      {
+       "say": "So I add the top numbers together and the bottom numbers together.",
+       "write": "3+1=4,\\ 1+4=5",
+       "mark": "circle"
+      },
+      {
+       "say": "XZ is four over five: four right, five up.",
+       "write": "\\begin{pmatrix}4\\\\5\\end{pmatrix}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\overrightarrow{XZ}=\\overrightarrow{XY}+\\overrightarrow{YZ}",
+       "why": "triangle rule"
+      },
+      {
+       "tex": "\\begin{pmatrix}3\\\\1\\end{pmatrix}+\\begin{pmatrix}1\\\\4\\end{pmatrix}",
+       "why": "substitute"
+      },
+      {
+       "tex": "\\begin{pmatrix}4\\\\5\\end{pmatrix}",
+       "why": "add the entries"
+      }
+     ],
+     "answer": "\\(\\begin{pmatrix}4\\\\5\\end{pmatrix}\\)",
+     "label": "Vector addition (triangle rule)"
+    },
+    {
+     "level": "medium",
+     "question": "\\(\\overrightarrow{XY}=\\begin{pmatrix}5\\\\3\\end{pmatrix}\\) and \\(\\overrightarrow{XZ}=\\begin{pmatrix}2\\\\4\\end{pmatrix}\\). Find \\(\\overrightarrow{YZ}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "I want to get from Y to Z, and I can go via X: first Y back to X, then X to Z.",
+       "write": "\\overrightarrow{YZ}=\\overrightarrow{YX}+\\overrightarrow{XZ}",
+       "mark": "highlight"
+      },
+      {
+       "say": "I am given XY, not YX. But reversing a vector just flips its sign, so YX is minus XY.",
+       "write": "\\overrightarrow{YX}=-\\overrightarrow{XY}",
+       "mark": "underline"
+      },
+      {
+       "say": "That means YZ is XZ minus XY. Subtracting a vector is the same as adding it in the opposite direction.",
+       "write": "\\overrightarrow{YZ}=\\overrightarrow{XZ}-\\overrightarrow{XY}",
+       "mark": null
+      },
+      {
+       "say": "Two minus five is minus three, four minus three is one.",
+       "write": "\\begin{pmatrix}-3\\\\1\\end{pmatrix}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\overrightarrow{YZ}=\\overrightarrow{YX}+\\overrightarrow{XZ}",
+       "why": "go via X"
+      },
+      {
+       "tex": "=\\overrightarrow{XZ}-\\overrightarrow{XY}",
+       "why": "YX = -XY"
+      },
+      {
+       "tex": "\\begin{pmatrix}2\\\\4\\end{pmatrix}-\\begin{pmatrix}5\\\\3\\end{pmatrix}=\\begin{pmatrix}-3\\\\1\\end{pmatrix}",
+       "why": "subtract entries"
+      }
+     ],
+     "answer": "\\(\\begin{pmatrix}-3\\\\1\\end{pmatrix}\\)",
+     "label": "Vector subtraction"
+    },
+    {
+     "level": "medium",
+     "question": "\\(\\mathbf{x}=\\begin{pmatrix}1\\\\2\\end{pmatrix},\\ \\mathbf{y}=\\begin{pmatrix}3\\\\1\\end{pmatrix},\\ \\mathbf{z}=\\begin{pmatrix}2\\\\4\\end{pmatrix}\\). Find \\(\\mathbf{y}+2\\mathbf{x}-\\mathbf{z}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "There is no diagram this time, so it is pure calculation. I do the scalar multiplication first.",
+       "write": "2x=\\begin{pmatrix}2\\\\4\\end{pmatrix}",
+       "mark": null
+      },
+      {
+       "say": "Then add and subtract row by row. Top row: three plus two minus two is three.",
+       "write": "3+2-2=3",
+       "mark": "circle"
+      },
+      {
+       "say": "Bottom row: one plus four minus four is one.",
+       "write": "1+4-4=1",
+       "mark": "circle"
+      },
+      {
+       "say": "So the answer is three over one.",
+       "write": "\\begin{pmatrix}3\\\\1\\end{pmatrix}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\begin{pmatrix}3\\\\1\\end{pmatrix}+2\\begin{pmatrix}1\\\\2\\end{pmatrix}-\\begin{pmatrix}2\\\\4\\end{pmatrix}",
+       "why": "substitute"
+      },
+      {
+       "tex": "\\begin{pmatrix}3\\\\1\\end{pmatrix}+\\begin{pmatrix}2\\\\4\\end{pmatrix}-\\begin{pmatrix}2\\\\4\\end{pmatrix}",
+       "why": "multiply first"
+      },
+      {
+       "tex": "\\begin{pmatrix}3\\\\1\\end{pmatrix}",
+       "why": "combine each row"
+      }
+     ],
+     "answer": "\\(\\begin{pmatrix}3\\\\1\\end{pmatrix}\\)",
+     "label": "Mixed vector calculation"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Calculate \\(3\\begin{pmatrix}2\\\\-1\\end{pmatrix}\\) as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(6,-3)",
+      "6,-3"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\begin{pmatrix}6\\\\-3\\end{pmatrix}",
+       "why": "multiply each entry"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Calculate \\(\\begin{pmatrix}3\\\\2\\end{pmatrix}\\)\\(+\\)\\(\\begin{pmatrix}-1\\\\4\\end{pmatrix}\\) as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(2,6)",
+      "2,6"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\begin{pmatrix}2\\\\6\\end{pmatrix}",
+       "why": "add each row"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Calculate \\(\\begin{pmatrix}5\\\\1\\end{pmatrix}\\)\\(-\\)\\(\\begin{pmatrix}2\\\\4\\end{pmatrix}\\) as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(3,-3)",
+      "3,-3"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\begin{pmatrix}3\\\\-3\\end{pmatrix}",
+       "why": "subtract each row"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(\\mathbf{a}=\\begin{pmatrix}2\\\\3\\end{pmatrix}\\) and \\(\\mathbf{b}=\\begin{pmatrix}-1\\\\5\\end{pmatrix}\\). Find \\(2\\mathbf{a}-\\mathbf{b}\\) as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(5,1)",
+      "5,1"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "2\\mathbf{a}=\\begin{pmatrix}4\\\\6\\end{pmatrix}",
+       "why": "scalar first"
+      },
+      {
+       "tex": "\\begin{pmatrix}4\\\\6\\end{pmatrix}-\\begin{pmatrix}-1\\\\5\\end{pmatrix}=\\begin{pmatrix}5\\\\1\\end{pmatrix}",
+       "why": "subtract"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(\\overrightarrow{XY}=\\begin{pmatrix}3\\\\-2\\end{pmatrix}\\) and \\(\\overrightarrow{XZ}=\\begin{pmatrix}7\\\\1\\end{pmatrix}\\). Find \\(\\overrightarrow{YZ}\\) as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(4,3)",
+      "4,3"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\overrightarrow{YZ}=\\overrightarrow{XZ}-\\overrightarrow{XY}",
+       "why": "via X"
+      },
+      {
+       "tex": "\\begin{pmatrix}7\\\\1\\end{pmatrix}-\\begin{pmatrix}3\\\\-2\\end{pmatrix}=\\begin{pmatrix}4\\\\3\\end{pmatrix}",
+       "why": "subtract"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(p\\begin{pmatrix}2\\\\1\\end{pmatrix}+q\\begin{pmatrix}1\\\\3\\end{pmatrix}=\\begin{pmatrix}8\\\\9\\end{pmatrix}\\). Find \\(p+q\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Write one equation for each row.",
+     "solution": [
+      {
+       "tex": "2p+q=8,\\ p+3q=9",
+       "why": "rows"
+      },
+      {
+       "tex": "p=3,\\ q=2",
+       "why": "solve simultaneously"
+      },
+      {
+       "tex": "p+q=5",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Subtracting the wrong way round: \\(\\overrightarrow{YZ}=\\overrightarrow{XZ}-\\overrightarrow{XY}\\), not \\(\\overrightarrow{XY}-\\overrightarrow{XZ}\\).",
+    "Forgetting to multiply BOTH entries by the scalar.",
+    "Sign errors when subtracting a negative entry."
+   ],
+   "tip": "To get from Y to Z, go 'back to X, then forward to Z'."
+  },
+  {
+   "id": "17-9",
+   "title": "Geometry with vectors",
+   "rule": {
+    "heading": "Vectors in shapes",
+    "points": [
+     "Find a route from the start to the end using vectors you know, along the edges.",
+     "Going against an arrow makes the vector negative.",
+     "\\(\\overrightarrow{AB}=\\overrightarrow{AO}+\\overrightarrow{OB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\).",
+     "A midpoint is half way: \\(\\overrightarrow{AM}=\\tfrac12\\overrightarrow{AB}\\)."
+    ],
+    "tex": [
+     "\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "\\(\\overrightarrow{OA}=2\\mathbf{p}\\) and \\(\\overrightarrow{OB}=3\\mathbf{q}\\). Find \\(\\overrightarrow{AB}\\) in terms of \\(\\mathbf{p}\\) and \\(\\mathbf{q}\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 260 160'><path d='M30 130 L80 30 L220 130 Z' stroke='currentColor' fill='none' stroke-width='2'/><text x='12' y='140' font-size='14' fill='currentColor'>O</text><text x='76' y='22' font-size='14' fill='currentColor'>A</text><text x='224' y='140' font-size='14' fill='currentColor'>B</text><text x='38' y='74' font-size='14' fill='currentColor'>2p</text><text x='120' y='148' font-size='14' fill='currentColor'>3q</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Vectors can describe the sides of a shape, with letters like p and q standing for vectors. I want AB, so I travel from A back to O, then from O to B.",
+       "write": "\\overrightarrow{AB}=\\overrightarrow{AO}+\\overrightarrow{OB}",
+       "mark": "highlight"
+      },
+      {
+       "say": "I am told OA, not AO. Reversing flips the sign, so AO is minus OA.",
+       "write": "\\overrightarrow{AO}=-\\overrightarrow{OA}=-2\\mathbf{p}",
+       "mark": "underline"
+      },
+      {
+       "say": "So AB is OB minus OA: three q minus two p.",
+       "write": "\\overrightarrow{AB}=3\\mathbf{q}-2\\mathbf{p}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\overrightarrow{AB}=\\overrightarrow{AO}+\\overrightarrow{OB}",
+       "why": "go via O"
+      },
+      {
+       "tex": "=-2\\mathbf{p}+3\\mathbf{q}",
+       "why": "AO = -OA"
+      },
+      {
+       "tex": "=3\\mathbf{q}-2\\mathbf{p}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(3\\mathbf{q}-2\\mathbf{p}\\)",
+     "label": "Geometry with vectors"
+    },
+    {
+     "level": "exam",
+     "question": "Using the same diagram, \\(M\\) is the midpoint of \\(AB\\) (the point exactly halfway along it). Find \\(\\overrightarrow{OM}\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 260 160'><path d='M30 130 L80 30 L220 130 Z' stroke='currentColor' fill='none' stroke-width='2'/><text x='12' y='140' font-size='14' fill='currentColor'>O</text><text x='76' y='22' font-size='14' fill='currentColor'>A</text><text x='224' y='140' font-size='14' fill='currentColor'>B</text><text x='38' y='74' font-size='14' fill='currentColor'>2p</text><text x='120' y='148' font-size='14' fill='currentColor'>3q</text></svg>"
+     },
+     "board": [
+      {
+       "say": "OM is OA, plus half of AB, because M is halfway along AB.",
+       "write": "\\overrightarrow{OM}=\\overrightarrow{OA}+\\tfrac12\\overrightarrow{AB}",
+       "mark": "highlight"
+      },
+      {
+       "say": "I already found AB, so I substitute: two p plus a half of (three q minus two p).",
+       "write": "2\\mathbf{p}+\\tfrac12(3\\mathbf{q}-2\\mathbf{p})",
+       "mark": null
+      },
+      {
+       "say": "Expand the bracket: two p minus p is p, and I am left with one and a half q.",
+       "write": "\\overrightarrow{OM}=\\mathbf{p}+\\tfrac32\\mathbf{q}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\overrightarrow{OM}=\\overrightarrow{OA}+\\tfrac12\\overrightarrow{AB}",
+       "why": "M is the midpoint"
+      },
+      {
+       "tex": "=2\\mathbf{p}+\\tfrac12(3\\mathbf{q}-2\\mathbf{p})",
+       "why": "substitute AB"
+      },
+      {
+       "tex": "=\\mathbf{p}+\\tfrac32\\mathbf{q}",
+       "why": "simplify"
+      }
+     ],
+     "answer": "\\(\\mathbf{p}+\\tfrac32\\mathbf{q}\\)",
+     "label": "Midpoints"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\(\\overrightarrow{OA}=\\mathbf{a}\\) and \\(\\overrightarrow{OB}=\\mathbf{b}\\). Write \\(\\overrightarrow{AB}\\) in terms of a and b.",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "b-a",
+      "-a+b"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}=\\mathbf{b}-\\mathbf{a}",
+       "why": "via O"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "With the same A and B, write \\(\\overrightarrow{BA}\\) in terms of a and b.",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "a-b",
+      "-b+a"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\overrightarrow{BA}=-\\overrightarrow{AB}=\\mathbf{a}-\\mathbf{b}",
+       "why": "reverse"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(\\overrightarrow{OA}=2\\mathbf{a}\\) and \\(\\overrightarrow{OB}=5\\mathbf{b}\\). Write \\(\\overrightarrow{AB}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "5b-2a",
+      "-2a+5b"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "5\\mathbf{b}-2\\mathbf{a}",
+       "why": "OB minus OA"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(\\overrightarrow{OA}=\\mathbf{p}\\), \\(\\overrightarrow{OB}=\\mathbf{q}\\), and \\(M\\) is the midpoint of \\(AB\\). What is \\(\\overrightarrow{OM}\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\tfrac12(\\mathbf{p}+\\mathbf{q})\\)",
+      "\\(\\tfrac12(\\mathbf{q}-\\mathbf{p})\\)",
+      "\\(\\mathbf{p}+\\mathbf{q}\\)",
+      "\\(\\tfrac12\\mathbf{p}-\\mathbf{q}\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\overrightarrow{OM}=\\mathbf{p}+\\tfrac12(\\mathbf{q}-\\mathbf{p})=\\tfrac12(\\mathbf{p}+\\mathbf{q})",
+       "why": "OA + half AB"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(OABC\\) is a parallelogram with \\(\\overrightarrow{OA}=\\mathbf{a}\\) and \\(\\overrightarrow{OC}=\\mathbf{c}\\). What is \\(\\overrightarrow{AC}\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\mathbf{c}-\\mathbf{a}\\)",
+      "\\(\\mathbf{a}-\\mathbf{c}\\)",
+      "\\(\\mathbf{a}+\\mathbf{c}\\)",
+      "\\(\\mathbf{c}\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\overrightarrow{AC}=\\overrightarrow{AO}+\\overrightarrow{OC}=-\\mathbf{a}+\\mathbf{c}",
+       "why": "go via O"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(\\overrightarrow{OA}=\\mathbf{a}\\), \\(\\overrightarrow{OB}=\\mathbf{b}\\), and \\(P\\) is on \\(AB\\) with \\(AP:PB=1:2\\). What is \\(\\overrightarrow{OP}\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\tfrac13(2\\mathbf{a}+\\mathbf{b})\\)",
+      "\\(\\tfrac13(\\mathbf{a}+2\\mathbf{b})\\)",
+      "\\(\\tfrac12(\\mathbf{a}+\\mathbf{b})\\)",
+      "\\(\\mathbf{a}+\\tfrac13\\mathbf{b}\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\overrightarrow{AP}=\\tfrac13\\overrightarrow{AB}=\\tfrac13(\\mathbf{b}-\\mathbf{a})",
+       "why": "1 of 3 equal parts"
+      },
+      {
+       "tex": "\\overrightarrow{OP}=\\mathbf{a}+\\tfrac13(\\mathbf{b}-\\mathbf{a})=\\tfrac13(2\\mathbf{a}+\\mathbf{b})",
+       "why": "OA + AP"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "\\(\\overrightarrow{AB}\\) is NOT \\(\\overrightarrow{OA}-\\overrightarrow{OB}\\); it is OB minus OA.",
+    "Forgetting the minus when travelling against an arrow.",
+    "Not simplifying: collect the a terms and the b terms."
+   ],
+   "tip": "Always start from the diagram: pick a route made of known vectors."
+  },
+  {
+   "id": "17-10",
+   "title": "Magnitude and position vectors",
+   "rule": {
+    "heading": "Magnitude and position vectors",
+    "points": [
+     "The magnitude (length) of a vector comes from Pythagoras, written with modulus bars.",
+     "A position vector shows the location of a point from the origin: \\(\\overrightarrow{OP}\\) has the same numbers as the coordinates of P.",
+     "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\)."
+    ],
+    "tex": [
+     "\\left|\\begin{pmatrix}x\\\\y\\end{pmatrix}\\right|=\\sqrt{x^2+y^2}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "Find the magnitude of \\(\\overrightarrow{XY}=\\begin{pmatrix}6\\\\8\\end{pmatrix}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Magnitude just means length. The vector goes six right and eight up, so those are the two short sides of a right-angled triangle.",
+       "write": "6,\\ 8",
+       "mark": null
+      },
+      {
+       "say": "The length of the vector is the hypotenuse, the longest side, so I use Pythagoras. Six squared plus eight squared.",
+       "write": "\\sqrt{6^2+8^2}",
+       "mark": "underline"
+      },
+      {
+       "say": "Thirty-six plus sixty-four is one hundred, and the square root is ten.",
+       "write": "\\sqrt{100}=10",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "|\\overrightarrow{XY}|=\\sqrt{x^2+y^2}",
+       "why": "Pythagoras"
+      },
+      {
+       "tex": "=\\sqrt{6^2+8^2}=\\sqrt{100}",
+       "why": "substitute"
+      },
+      {
+       "tex": "=10",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(10\\)",
+     "label": "Magnitude"
+    },
+    {
+     "level": "medium",
+     "question": "Write the position vector \\(\\overrightarrow{OP}\\) for \\(P(3,-4)\\), then find its magnitude.",
+     "visual": null,
+     "board": [
+      {
+       "say": "A position vector shows where a point is, measured from the origin O. So it is just the coordinates written as a column.",
+       "write": "\\overrightarrow{OP}=\\begin{pmatrix}3\\\\-4\\end{pmatrix}",
+       "mark": "box"
+      },
+      {
+       "say": "Three to the right and four down. For the magnitude I square both numbers; the minus disappears when I square it.",
+       "write": "3^2+(-4)^2=25",
+       "mark": "underline"
+      },
+      {
+       "say": "Square root of twenty-five is five.",
+       "write": "|\\overrightarrow{OP}|=5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\overrightarrow{OP}=\\begin{pmatrix}3\\\\-4\\end{pmatrix}",
+       "why": "position vector = coordinates"
+      },
+      {
+       "tex": "|\\overrightarrow{OP}|=\\sqrt{9+16}=\\sqrt{25}",
+       "why": "Pythagoras"
+      },
+      {
+       "tex": "=5",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(\\overrightarrow{OP}=\\begin{pmatrix}3\\\\-4\\end{pmatrix}\\), magnitude \\(5\\)",
+     "label": "Position vectors"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the magnitude of \\(\\begin{pmatrix}3\\\\4\\end{pmatrix}\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\sqrt{9+16}=5",
+       "why": "Pythagoras"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the magnitude of \\(\\begin{pmatrix}5\\\\12\\end{pmatrix}\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 13,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\sqrt{25+144}=\\sqrt{169}=13",
+       "why": "Pythagoras"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the magnitude of \\(\\begin{pmatrix}-2\\\\5\\end{pmatrix}\\) to 2 decimal places.",
+     "visual": null,
+     "type": "num",
+     "answer": 5.39,
+     "tol": 0.01,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\sqrt{4+25}=\\sqrt{29}",
+       "why": "Pythagoras"
+      },
+      {
+       "tex": "=5.385\\ldots\\approx5.39",
+       "why": "round"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The point \\(P\\) is \\((-2,5)\\). Write \\(\\overrightarrow{OP}\\) as (x,y).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(-2,5)",
+      "-2,5"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\begin{pmatrix}-2\\\\5\\end{pmatrix}",
+       "why": "same as coordinates"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(A(1,2)\\) and \\(B(7,10)\\). Find \\(|\\overrightarrow{AB}|\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\overrightarrow{AB}=\\begin{pmatrix}6\\\\8\\end{pmatrix}",
+       "why": "end minus start"
+      },
+      {
+       "tex": "\\sqrt{36+64}=10",
+       "why": "magnitude"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The vector \\(\\begin{pmatrix}k\\\\12\\end{pmatrix}\\) has magnitude 13 and \\(k>0\\). Find \\(k\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "k^2+144=169",
+       "why": "square both sides"
+      },
+      {
+       "tex": "k^2=25 \\Rightarrow k=5",
+       "why": "k positive"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Adding the entries instead of squaring them: \\(\\sqrt{x^2+y^2}\\), not \\(x+y\\).",
+    "Treating the magnitude as a vector: it is a single positive number.",
+    "Using \\(\\sqrt{x^2-y^2}\\) when one entry is negative: squares of negatives are positive."
+   ],
+   "tip": "Sketch the right-angled triangle if you're unsure; the vector is the hypotenuse."
+  }
+ ],
+ "recap": [
+  "Translation uses a column vector: top = right/left, bottom = up/down.",
+  "Reflection: same distance from the mirror line, opposite side.",
+  "Rotation needs angle, direction and centre; enlargement needs scale factor and centre (negative k flips it through the centre).",
+  "Combined transformations: do them in order, each on the previous image.",
+  "\\(\\overrightarrow{AB}\\) = end minus start; magnitude = \\(\\sqrt{x^2+y^2}\\)."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Translate \\((1,-2)\\) by \\(\\begin{pmatrix}4\\\\3\\end{pmatrix}\\). Give the image as (x,y).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "(5,1)",
+    "5,1"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "(1+4,\\ -2+3)=(5,1)",
+     "why": "add"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Reflect \\((5,-3)\\) in the x-axis. Give the image as (x,y).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "(5,3)",
+    "5,3"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "(x,y)\\to(x,-y)",
+     "why": "x-axis"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Rotate \\((4,1)\\) by \\(90^\\circ\\) anticlockwise about the origin. Give the image as (x,y).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "(-1,4)",
+    "-1,4"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "(x,y)\\to(-y,x)",
+     "why": "90° ACW"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Enlarge \\((5,3)\\) with scale factor 3 about \\((2,1)\\). Give the image as (x,y).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "(11,7)",
+    "11,7"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\text{offset }(3,2)\\times3=(9,6)",
+     "why": "scale"
+    },
+    {
+     "tex": "(11,7)",
+     "why": "add centre"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Enlarge \\((4,3)\\) with scale factor \\(-2\\) about \\((1,1)\\). Give the image as (x,y).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "(-5,-3)",
+    "-5,-3"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\text{offset }(3,2)\\times(-2)=(-6,-4)",
+     "why": "scale"
+    },
+    {
+     "tex": "(-5,-3)",
+     "why": "add centre"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Reflect \\((3,2)\\) in the line \\(x=1\\), then translate by \\(\\begin{pmatrix}0\\\\-4\\end{pmatrix}\\). Give the final image as (x,y).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "(-1,-2)",
+    "-1,-2"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "(3,2)\\to(-1,2)",
+     "why": "reflect in x=1: 1-(3-1)=-1"
+    },
+    {
+     "tex": "(-1,-2)",
+     "why": "translate"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "\\(\\mathbf{a}=\\begin{pmatrix}2\\\\-1\\end{pmatrix}\\), \\(\\mathbf{b}=\\begin{pmatrix}1\\\\3\\end{pmatrix}\\). Find \\(3\\mathbf{a}-2\\mathbf{b}\\) as (x,y).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "(4,-9)",
+    "4,-9"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\begin{pmatrix}6\\\\-3\\end{pmatrix}-\\begin{pmatrix}2\\\\6\\end{pmatrix}=\\begin{pmatrix}4\\\\-9\\end{pmatrix}",
+     "why": "scalar first"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "\\(\\overrightarrow{PQ}=\\begin{pmatrix}8\\\\-6\\end{pmatrix}\\). Find \\(|\\overrightarrow{PQ}|\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 10,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\sqrt{64+36}=10",
+     "why": "Pythagoras"
+    }
+   ]
+  }
+ ]
+}

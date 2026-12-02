@@ -1,0 +1,1538 @@
+{
+ "id": 8,
+ "title": "Equation setup and formulae manipulation",
+ "tagline": "translate it, solve it, rearrange it",
+ "intro": "Exam questions love word problems and rearranging formulae. In this chapter we turn sentences into equations, both simple ones and quadratics, and solve them. Then we learn to make any letter the subject of a formula, which means getting it on its own, by undoing operations step by step.",
+ "sections": [
+  {
+   "id": "8-1",
+   "title": "Forming and solving linear equations",
+   "rule": {
+    "heading": "General method",
+    "points": [
+     "Step 1: Decide what the unknown is, and give it a letter. Write 'let x = ...' to say what it means.",
+     "Step 2: Translate each part of the sentence into algebra.",
+     "Step 3: Write the equation. Step 4: Solve it. Step 5: Check your answer against the story, and say it in words."
+    ],
+    "tex": [
+     "\\text{fixed charge}+\\text{rate}\\times x=\\text{total}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A number multiplied by 7 gives 63. Find the number.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Word problems tell a story in words, and we turn it into an equation. We choose a letter for the number we don't know, translate each part of the sentence, and solve.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "In a word problem, we turn a sentence into an equation. The thing we don't know is called the unknown, and we give it a letter. So the first step is to write: let x be the number.",
+       "write": "\\text{Let } x=\\text{the number}",
+       "mark": "underline"
+      },
+      {
+       "say": "'A number multiplied by 7' means 7 times x, which we write as 7x. The sentence says that gives 63. So the equation is 7x = 63.",
+       "write": "7x=63",
+       "mark": "box"
+      },
+      {
+       "say": "I want x on its own, so I divide both sides by 7. That undoes the multiplying. x is 63 divided by 7.",
+       "write": "x=\\frac{63}{7}",
+       "mark": "arrow"
+      },
+      {
+       "say": "63 divided by 7 is 9. So the number is 9.",
+       "write": "x=9",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Let }x=\\text{the number}",
+       "why": "define the unknown"
+      },
+      {
+       "tex": "7x=63",
+       "why": "form the equation"
+      },
+      {
+       "tex": "x=\\tfrac{63}{7}=9",
+       "why": "solve"
+      }
+     ],
+     "answer": "The number is \\(9\\).",
+     "label": "Question Type 1 (number problems)"
+    },
+    {
+     "level": "warm-up",
+     "question": "Five is added to three times a number to give 26. Find the number.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Same plan. First I let x be the number, because that is what we don't know.",
+       "write": "\\text{Let } x=\\text{the number}",
+       "mark": "underline"
+      },
+      {
+       "say": "'Three times a number' is 3x. 'Five is added to it' means we put + 5 on. So 5 + 3x = 26. I turn each phrase into maths in the order it appears.",
+       "write": "5+3x=26",
+       "mark": "box"
+      },
+      {
+       "say": "I want the 3x on its own, so I take 5 away from both sides. 26 - 5 is 21, so 3x = 21.",
+       "write": "3x=26-5=21",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now I divide both sides by 3, because 3x means 3 times x. 21 divided by 3 is 7, so the number is 7.",
+       "write": "x=7",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "5+3x=26",
+       "why": "form the equation"
+      },
+      {
+       "tex": "3x=21",
+       "why": "subtract 5"
+      },
+      {
+       "tex": "x=7",
+       "why": "divide by 3"
+      }
+     ],
+     "answer": "The number is \\(7\\)."
+    },
+    {
+     "level": "medium",
+     "question": "A phone plan costs \\$15 per month plus \\$0.50 per message. The total bill is \\$23. How many messages were sent?",
+     "visual": null,
+     "board": [
+      {
+       "say": "The thing we want is how many messages were sent, so I let x be the number of messages. I write down what x means, so I don't forget.",
+       "write": "\\text{Let } x=\\text{number of messages}",
+       "mark": "underline"
+      },
+      {
+       "say": "The $15 is fixed, so it doesn't depend on x. Each message costs 50 cents, which is 0.5, so x messages cost 0.5 times x. The total is 23, so 15 + 0.5x = 23.",
+       "write": "15+0.5x=23",
+       "mark": "box"
+      },
+      {
+       "say": "I take 15 away from both sides, to leave 0.5x on its own. 23 - 15 is 8, so 0.5x = 8.",
+       "write": "0.5x=8",
+       "mark": "arrow"
+      },
+      {
+       "say": "I divide both sides by 0.5. 8 divided by a half is the same as 8 times 2, which is 16.",
+       "write": "x=\\frac{8}{0.5}=16",
+       "mark": "box"
+      },
+      {
+       "say": "So 16 messages were sent. Let me check it in the story: 15 plus 0.5 times 16 is 15 + 8, which is 23. That matches.",
+       "write": "15+0.5(16)=23\\ \\checkmark",
+       "mark": "highlight"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Let }x=\\text{messages}",
+       "why": "define"
+      },
+      {
+       "tex": "15+0.5x=23",
+       "why": "form equation"
+      },
+      {
+       "tex": "0.5x=8",
+       "why": "subtract 15"
+      },
+      {
+       "tex": "x=16",
+       "why": "divide by 0.5"
+      }
+     ],
+     "answer": "\\(16\\) messages",
+     "label": "Question Type 2 (fixed charge + rate)",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A number divided by 4, then increased by 3, gives 8. Find the number.",
+     "visual": null,
+     "type": "num",
+     "answer": 20,
+     "tol": 0,
+     "unit": "",
+     "hint": "Form \\(\\frac{x}{4}+3=8\\).",
+     "solution": [
+      {
+       "tex": "\\tfrac{x}{4}+3=8",
+       "why": "form equation"
+      },
+      {
+       "tex": "\\tfrac{x}{4}=5",
+       "why": "subtract 3"
+      },
+      {
+       "tex": "x=20",
+       "why": "multiply by 4"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Twice a number, minus 7, is 15. Find the number.",
+     "visual": null,
+     "type": "num",
+     "answer": 11,
+     "tol": 0,
+     "unit": "",
+     "hint": "Form 2x - 7 = 15.",
+     "solution": [
+      {
+       "tex": "2x-7=15",
+       "why": "form equation"
+      },
+      {
+       "tex": "2x=22",
+       "why": "add 7"
+      },
+      {
+       "tex": "x=11",
+       "why": "divide by 2"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A gym charges a joining fee of \\$18 plus \\$6 per month. After several months the total paid is \\$90. How many months was the membership used?",
+     "visual": null,
+     "type": "num",
+     "answer": 12,
+     "tol": 0,
+     "unit": "months",
+     "hint": "Let x be the number of months.",
+     "solution": [
+      {
+       "tex": "18+6x=90",
+       "why": "form equation"
+      },
+      {
+       "tex": "6x=72",
+       "why": "subtract 18"
+      },
+      {
+       "tex": "x=12",
+       "why": "divide by 6"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A taxi charges \\$4 plus \\$1.50 per km. A journey costs \\$19. How many kilometres was it?",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "km",
+     "hint": "4 + 1.5x = 19.",
+     "solution": [
+      {
+       "tex": "4+1.5x=19",
+       "why": "form equation"
+      },
+      {
+       "tex": "1.5x=15",
+       "why": "subtract 4"
+      },
+      {
+       "tex": "x=10",
+       "why": "divide by 1.5"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Three consecutive integers add up to 66. Find the smallest.",
+     "visual": null,
+     "type": "num",
+     "answer": 21,
+     "tol": 0,
+     "unit": "",
+     "hint": "Let them be \\(x,\\ x+1,\\ x+2\\).",
+     "solution": [
+      {
+       "tex": "x+(x+1)+(x+2)=66",
+       "why": "form equation"
+      },
+      {
+       "tex": "3x+3=66",
+       "why": "simplify"
+      },
+      {
+       "tex": "x=21",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Ali is 3 times as old as his sister. In 4 years the sum of their ages will be 48. How old is his sister now?",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "years",
+     "hint": "Sister \\(x\\), Ali \\(3x\\). In 4 years: \\(x+4\\) and \\(3x+4\\).",
+     "solution": [
+      {
+       "tex": "(x+4)+(3x+4)=48",
+       "why": "form equation"
+      },
+      {
+       "tex": "4x+8=48",
+       "why": "simplify"
+      },
+      {
+       "tex": "x=10",
+       "why": "solve"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Letting x stand for the wrong thing: write down what x means in words.",
+    "Mixing up the fixed charge (a constant) and the rate (multiplied by x).",
+    "Not checking: put your answer back into the story."
+   ],
+   "tip": "Always write 'Let x = ...' as your first line: it earns a method mark."
+  },
+  {
+   "id": "8-2",
+   "title": "Forming and solving quadratic equations",
+   "rule": {
+    "heading": "When a quadratic appears",
+    "points": [
+     "Quadratics come up when an area is involved, or when a number is multiplied by itself.",
+     "Write the equation, make one side 0, factorise, and solve to find both answers.",
+     "Reject any answer that makes no sense in real life, such as a negative length."
+    ],
+    "tex": [
+     "\\text{length}\\times\\text{width}=\\text{area}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The area of a square is \\(36\\ \\text{cm}^2\\). Find the length of one side.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 260 180'><rect x='50' y='30' width='120' height='120' stroke='currentColor' fill='none' stroke-width='2'/><text x='110' y='95' fill='currentColor' font-size='14' text-anchor='middle'>36 cm²</text><text x='110' y='170' fill='currentColor' font-size='14' text-anchor='middle'>x</text><text x='195' y='95' fill='currentColor' font-size='14' text-anchor='middle'>x</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Some word problems turn into a quadratic equation, which has an x² term in it. We solve these by factorising, and we then check that the answers make sense in real life.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A quadratic equation has an x² term (x times x). They often come from areas. The square has an unknown side length, so I let x be the side. I write down what x means.",
+       "write": "\\text{Let } x=\\text{side}",
+       "mark": "underline"
+      },
+      {
+       "say": "The area of a square is side times side, so x times x, which is x². The area is 36, so x² = 36.",
+       "write": "x\\cdot x=36\\Rightarrow x^2=36",
+       "mark": "box"
+      },
+      {
+       "say": "To undo the squaring, I take the square root of both sides. 6 times 6 is 36, and so is -6 times -6, so x can be 6 or -6.",
+       "write": "x=\\pm6",
+       "mark": "arrow"
+      },
+      {
+       "say": "A length cannot be negative, so I cross out -6. That leaves x = 6, so the side is 6 cm.",
+       "write": "x=6",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x^2=36",
+       "why": "form equation"
+      },
+      {
+       "tex": "x=\\pm6",
+       "why": "square root"
+      },
+      {
+       "tex": "x=6",
+       "why": "reject the negative length"
+      }
+     ],
+     "answer": "\\(6\\) cm",
+     "label": "Question Type 1 (square)"
+    },
+    {
+     "level": "medium",
+     "question": "The length of a rectangle is 3 cm more than its width. The area is \\(70\\ \\text{cm}^2\\). Find the dimensions.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 260 180'><rect x='50' y='30' width='120' height='150' stroke='currentColor' fill='none' stroke-width='2'/><text x='110' y='110' fill='currentColor' font-size='14' text-anchor='middle'>70 cm²</text><text x='110' y='200' fill='currentColor' font-size='14' text-anchor='middle'>x</text><text x='195' y='110' fill='currentColor' font-size='14' text-anchor='middle'>x + 3</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The width is what I don't know, so I let x be the width. A rectangle has a length and a width, and the area is length times width.",
+       "write": "\\text{Let } x=\\text{width}",
+       "mark": "underline"
+      },
+      {
+       "say": "The length is 3 more than the width, so I write it as x + 3. Now both sides of the rectangle are written using x.",
+       "write": "\\text{length}=x+3",
+       "mark": "circle"
+      },
+      {
+       "say": "The area is length times width, so (x + 3) times x equals 70. I multiply out the bracket to get x² + 3x = 70.",
+       "write": "x(x+3)=70\\Rightarrow x^2+3x=70",
+       "mark": "box"
+      },
+      {
+       "say": "I take 70 away from both sides, so one side equals 0. Then I factorise, which means splitting into two brackets. I need two numbers that multiply to -70 and add to 3. Those are 10 and -7.",
+       "write": "x^2+3x-70=0\\Rightarrow(x+10)(x-7)=0",
+       "mark": "arrow"
+      },
+      {
+       "say": "For two brackets to multiply to 0, one of them must be 0. So x = -10 or x = 7. A width cannot be negative, so x = 7.",
+       "write": "x=7",
+       "mark": "circle"
+      },
+      {
+       "say": "The width is 7. The length is x + 3, which is 10. Let me check: 7 times 10 is 70, which is the area.",
+       "write": "7\\times10=70\\ \\checkmark",
+       "mark": "highlight"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x(x+3)=70",
+       "why": "form equation"
+      },
+      {
+       "tex": "x^2+3x-70=0",
+       "why": "rearrange"
+      },
+      {
+       "tex": "(x+10)(x-7)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=7\\ \\ (x=-10\\text{ rejected})",
+       "why": "solve"
+      },
+      {
+       "tex": "7\\text{ cm by }10\\text{ cm}",
+       "why": "dimensions"
+      }
+     ],
+     "answer": "\\(7\\) cm by \\(10\\) cm",
+     "label": "Question Type 2 (rectangle)"
+    },
+    {
+     "level": "medium",
+     "question": "Two consecutive positive integers have a product of 132. Find the integers.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Consecutive integers are whole numbers that come right after each other, like 5 and 6. So I let x be the first number, and the next one is x + 1.",
+       "write": "x,\\ x+1",
+       "mark": "underline"
+      },
+      {
+       "say": "Their product means I multiply them. So x times (x + 1) equals 132. I multiply out the bracket to get x² + x = 132.",
+       "write": "x(x+1)=132\\Rightarrow x^2+x=132",
+       "mark": "box"
+      },
+      {
+       "say": "I take 132 away from both sides, so one side is 0. I need two numbers that multiply to -132 and add to 1. Those are 12 and -11. So I factorise as (x + 12)(x - 11) = 0.",
+       "write": "x^2+x-132=0\\Rightarrow(x+12)(x-11)=0",
+       "mark": "arrow"
+      },
+      {
+       "say": "One of the brackets must be 0, so x = -12 or x = 11. The question says positive, so I reject -12. That leaves x = 11.",
+       "write": "x=11",
+       "mark": "circle"
+      },
+      {
+       "say": "The first number is 11, and the next one is 12. 11 times 12 is 132, so it matches.",
+       "write": "11,\\ 12",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x(x+1)=132",
+       "why": "form equation"
+      },
+      {
+       "tex": "x^2+x-132=0",
+       "why": "rearrange"
+      },
+      {
+       "tex": "(x+12)(x-11)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=11",
+       "why": "positive only"
+      },
+      {
+       "tex": "11\\text{ and }12",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(11\\) and \\(12\\)",
+     "label": "Question Type 3 (consecutive numbers)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "The area of a square is \\(81\\ \\text{cm}^2\\). Find its side length.",
+     "visual": null,
+     "type": "num",
+     "answer": 9,
+     "tol": 0,
+     "unit": "cm",
+     "hint": "x^2 = 81.",
+     "solution": [
+      {
+       "tex": "x^2=81",
+       "why": "form equation"
+      },
+      {
+       "tex": "x=9",
+       "why": "positive root"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The width of a rectangle is 4 cm more than its length. The area is \\(96\\ \\text{cm}^2\\). Find the length.",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "cm",
+     "hint": "Length x, width x + 4.",
+     "solution": [
+      {
+       "tex": "x(x+4)=96",
+       "why": "form equation"
+      },
+      {
+       "tex": "x^2+4x-96=0",
+       "why": "rearrange"
+      },
+      {
+       "tex": "(x+12)(x-8)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=8",
+       "why": "reject -12 (the width is 12)"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The product of two consecutive positive integers is 90. Find the smaller one.",
+     "visual": null,
+     "type": "num",
+     "answer": 9,
+     "tol": 0,
+     "unit": "",
+     "hint": "x(x+1) = 90.",
+     "solution": [
+      {
+       "tex": "x^2+x-90=0",
+       "why": "form and rearrange"
+      },
+      {
+       "tex": "(x+10)(x-9)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=9",
+       "why": "positive"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A right-angled triangle has base \\(x\\) cm and height \\((x+2)\\) cm. Its area is \\(24\\ \\text{cm}^2\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "cm",
+     "hint": "Area = \\(\\frac12\\times\\text{base}\\times\\text{height}\\).",
+     "solution": [
+      {
+       "tex": "\\tfrac12x(x+2)=24",
+       "why": "form equation"
+      },
+      {
+       "tex": "x^2+2x-48=0",
+       "why": "rearrange"
+      },
+      {
+       "tex": "(x+8)(x-6)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=6",
+       "why": "positive"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A rectangle has length \\((2x+1)\\) cm and width \\(x\\) cm. Its area is \\(55\\ \\text{cm}^2\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "cm",
+     "hint": "Form 2x^2 + x - 55 = 0 and factorise.",
+     "solution": [
+      {
+       "tex": "x(2x+1)=55\\Rightarrow2x^2+x-55=0",
+       "why": "form equation"
+      },
+      {
+       "tex": "(2x+11)(x-5)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=5\\ \\ (x=-5.5\\text{ rejected})",
+       "why": "positive"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A positive number squared, minus 3 times the number, equals 40. Find the number.",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "",
+     "hint": "x^2 - 3x = 40.",
+     "solution": [
+      {
+       "tex": "x^2-3x-40=0",
+       "why": "form equation"
+      },
+      {
+       "tex": "(x-8)(x+5)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=8",
+       "why": "positive"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting to reject the negative solution when x is a length.",
+    "Giving x when the question asks for the dimensions (find both sides).",
+    "Forgetting to rearrange to 0 before factorising."
+   ],
+   "tip": "Sketch the shape and label the sides before you write any algebra."
+  },
+  {
+   "id": "8-3",
+   "title": "Making a variable the subject",
+   "rule": {
+    "heading": "Undo operations in reverse order",
+    "points": [
+     "Remove brackets if there are any, move the other terms away from the subject, and undo the operations in reverse order, until the subject is alone.",
+     "Moving a term across the equals sign swaps its operation: + becomes -, multiplying becomes dividing, and the other way round.",
+     "'Solve for x', 'make x the subject' and 'find x' all mean the same thing: get x on its own."
+    ],
+    "tex": [
+     "x+4=11\\Rightarrow x=11-4",
+     "5m=20\\Rightarrow m=\\frac{20}{5}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Make \\(x\\) the subject of \\(m=x+7\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A formula is a rule linking letters, like m = x + 7. Making x the subject means rearranging the formula so that x is on its own on one side. We do it by undoing operations, just like solving an equation.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Making x the subject means getting x on its own on one side. The answer will be a formula, not a number, because there is another letter. Here x has + 7 added to it. To undo that, I subtract 7 from both sides.",
+       "write": "m-7=x",
+       "mark": "circle"
+      },
+      {
+       "say": "I like the subject on the left-hand side, so I swap the two sides around. That is allowed, because equals works both ways. So x = m - 7.",
+       "write": "x=m-7",
+       "mark": "box"
+      },
+      {
+       "say": "We can't find a single number for x here, because m could be anything. The answer is a formula that tells us x once we know m.",
+       "write": "x=m-7",
+       "mark": "underline"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "m=x+7",
+       "why": "start"
+      },
+      {
+       "tex": "m-7=x",
+       "why": "subtract 7 from both sides"
+      },
+      {
+       "tex": "x=m-7",
+       "why": "subject on the left"
+      }
+     ],
+     "answer": "\\(x=m-7\\)",
+     "label": "Question Type 1 (one step)"
+    },
+    {
+     "level": "medium",
+     "question": "Make \\(z\\) the subject of \\(k=2(z-w)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "We want z on its own. The 2 outside the bracket multiplies everything inside it. To undo a multiplication, I divide, so I divide both sides by 2.",
+       "write": "\\frac{k}{2}=z-w",
+       "mark": "circle"
+      },
+      {
+       "say": "Now z has w taken away from it. To undo that, I add w to both sides. So k over 2 plus w equals z.",
+       "write": "\\frac{k}{2}+w=z",
+       "mark": "arrow"
+      },
+      {
+       "say": "I put the subject on the left-hand side. So z = k over 2 + w.",
+       "write": "z=\\frac{k}{2}+w",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "k=2(z-w)",
+       "why": "start"
+      },
+      {
+       "tex": "\\tfrac{k}{2}=z-w",
+       "why": "divide both sides by 2"
+      },
+      {
+       "tex": "z=\\tfrac{k}{2}+w",
+       "why": "add w"
+      }
+     ],
+     "answer": "\\(z=\\frac{k}{2}+w\\)",
+     "label": "Question Type 2 (with brackets)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Make \\(x\\) the subject of \\(y=x-9\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x=y+9",
+      "x=9+y"
+     ],
+     "hint": "Move -9 across.",
+     "solution": [
+      {
+       "tex": "x=y+9",
+       "why": "add 9 to both sides"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Make \\(x\\) the subject of \\(p=3(x+4)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x=p/3-4",
+      "x=(p-12)/3",
+      "x=p/3-4"
+     ],
+     "hint": "Divide by 3 first, then subtract 4.",
+     "solution": [
+      {
+       "tex": "\\tfrac{p}{3}=x+4",
+       "why": "divide by 3"
+      },
+      {
+       "tex": "x=\\tfrac{p}{3}-4",
+       "why": "subtract 4"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Make \\(t\\) the subject of \\(v=u+at\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "t=(v-u)/a",
+      "t=(v-u)÷a"
+     ],
+     "hint": "Subtract u first.",
+     "solution": [
+      {
+       "tex": "v-u=at",
+       "why": "subtract u"
+      },
+      {
+       "tex": "t=\\tfrac{v-u}{a}",
+       "why": "divide by a"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Make \\(F\\) the subject of \\(C=\\frac{5(F-32)}{9}\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "f=9c/5+32",
+      "f=(9c+160)/5",
+      "f=1.8c+32",
+      "f=(9/5)c+32",
+      "f=9c/5+32"
+     ],
+     "hint": "Multiply by 9, divide by 5, add 32.",
+     "solution": [
+      {
+       "tex": "9C=5(F-32)",
+       "why": "multiply by 9"
+      },
+      {
+       "tex": "\\tfrac{9C}{5}=F-32",
+       "why": "divide by 5"
+      },
+      {
+       "tex": "F=\\tfrac{9C}{5}+32",
+       "why": "add 32"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Make \\(x\\) the subject of \\(M=\\frac{x}{4}-1\\).",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(x=4M-1\\)",
+      "\\(x=4(M+1)\\)",
+      "\\(x=\\frac{M+1}{4}\\)",
+      "\\(x=\\frac{M}{4}+1\\)"
+     ],
+     "answer": 1,
+     "hint": "Add 1, then multiply by 4.",
+     "solution": [
+      {
+       "tex": "M+1=\\tfrac{x}{4}",
+       "why": "add 1"
+      },
+      {
+       "tex": "x=4(M+1)",
+       "why": "multiply by 4"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Moving a term across without changing its sign.",
+    "Dividing only one term when you should divide the whole side: k = 2(z - w) gives k/2 = z - w, not k/2 = z - 2w.",
+    "Writing x on the right but forgetting to flip the whole equation consistently."
+   ],
+   "tip": "Do the same thing to BOTH sides, and undo operations in the reverse order of BIDMAS."
+  },
+  {
+   "id": "8-4",
+   "title": "Squares and roots in formulae",
+   "rule": {
+    "heading": "Inverse of squaring",
+    "points": [
+     "Get the squared term on its own first, then take the square root of both sides.",
+     "Remember the plus-or-minus sign when you take a square root.",
+     "Use the opposite of every operation, in reverse order."
+    ],
+    "tex": [
+     "y^2=A-b\\Rightarrow y=\\pm\\sqrt{A-b}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "Make \\(y\\) the subject of \\(A=y^2+b\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Sometimes the letter we want is squared. To undo a square we use a square root. We first get the squared letter on its own.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Here y is squared, which means y times y. I first get the y² on its own. y² has b added to it, so I subtract b from both sides.",
+       "write": "A-b=y^2",
+       "mark": "circle"
+      },
+      {
+       "say": "To undo a square, I take the square root of both sides. Both a positive and a negative number give the same answer when squared, so I write plus or minus in front of the root.",
+       "write": "y=\\pm\\sqrt{A-b}",
+       "mark": "box"
+      },
+      {
+       "say": "Now y is on its own, on the left. The answer is y = plus or minus the square root of (A - b).",
+       "write": "y=\\pm\\sqrt{A-b}",
+       "mark": "underline"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A-b=y^2",
+       "why": "subtract b"
+      },
+      {
+       "tex": "y=\\pm\\sqrt{A-b}",
+       "why": "square root both sides"
+      }
+     ],
+     "answer": "\\(y=\\pm\\sqrt{A-b}\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Make \\(z\\) the subject of \\(p=az^2\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The z² has a multiplying it, as in a times z². I need z² on its own, so I divide both sides by a.",
+       "write": "z^2=\\frac{p}{a}",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I take the square root of both sides, to undo the squaring. The answer is z equals plus or minus the square root of p over a.",
+       "write": "z=\\pm\\sqrt{\\frac{p}{a}}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "z^2=\\tfrac{p}{a}",
+       "why": "divide by a"
+      },
+      {
+       "tex": "z=\\pm\\sqrt{\\tfrac{p}{a}}",
+       "why": "square root"
+      }
+     ],
+     "answer": "\\(z=\\pm\\sqrt{\\frac pa}\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Make \\(x\\) the subject of \\(A=bx^2-c\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "I need x² on its own. First I deal with the - c. To undo minus c, I add c to both sides.",
+       "write": "A+c=bx^2",
+       "mark": "circle"
+      },
+      {
+       "say": "Now b is multiplying x², so I divide both sides by b. I get x² = (A + c) over b.",
+       "write": "x^2=\\frac{A+c}{b}",
+       "mark": "arrow"
+      },
+      {
+       "say": "Last, I take the square root of both sides, and I include the plus or minus. The answer is x equals plus or minus the square root of (A + c) over b.",
+       "write": "x=\\pm\\sqrt{\\frac{A+c}{b}}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A+c=bx^2",
+       "why": "add c"
+      },
+      {
+       "tex": "x^2=\\tfrac{A+c}{b}",
+       "why": "divide by b"
+      },
+      {
+       "tex": "x=\\pm\\sqrt{\\tfrac{A+c}{b}}",
+       "why": "square root"
+      }
+     ],
+     "answer": "\\(x=\\pm\\sqrt{\\frac{A+c}{b}}\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Make \\(r\\) the subject of \\(A=\\pi r^2\\) (r positive).",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(r=\\frac{A}{\\pi}\\)",
+      "\\(r=\\sqrt{\\frac{A}{\\pi}}\\)",
+      "\\(r=\\sqrt{A}-\\pi\\)",
+      "\\(r=\\frac{\\sqrt A}{\\pi}\\)"
+     ],
+     "answer": 1,
+     "hint": "Divide by pi, then square root.",
+     "solution": [
+      {
+       "tex": "r^2=\\tfrac{A}{\\pi}",
+       "why": "divide by pi"
+      },
+      {
+       "tex": "r=\\sqrt{\\tfrac{A}{\\pi}}",
+       "why": "square root"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Make \\(v\\) the subject of \\(E=\\frac12mv^2\\) (v positive).",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(v=\\sqrt{\\frac{E}{2m}}\\)",
+      "\\(v=\\sqrt{\\frac{2E}{m}}\\)",
+      "\\(v=\\frac{2E}{m}\\)",
+      "\\(v=\\sqrt{2Em}\\)"
+     ],
+     "answer": 1,
+     "hint": "Multiply by 2 and divide by m, then root.",
+     "solution": [
+      {
+       "tex": "2E=mv^2",
+       "why": "multiply by 2"
+      },
+      {
+       "tex": "v^2=\\tfrac{2E}{m}",
+       "why": "divide by m"
+      },
+      {
+       "tex": "v=\\sqrt{\\tfrac{2E}{m}}",
+       "why": "square root"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Make \\(x\\) the subject of \\(A=3x^2-b\\) (x positive).",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(x=\\sqrt{\\frac{A+b}{3}}\\)",
+      "\\(x=\\sqrt{\\frac{A-b}{3}}\\)",
+      "\\(x=\\frac{\\sqrt{A+b}}{3}\\)",
+      "\\(x=\\sqrt{3(A+b)}\\)"
+     ],
+     "answer": 0,
+     "hint": "Add b first.",
+     "solution": [
+      {
+       "tex": "A+b=3x^2",
+       "why": "add b"
+      },
+      {
+       "tex": "x^2=\\tfrac{A+b}{3}",
+       "why": "divide by 3"
+      },
+      {
+       "tex": "x=\\sqrt{\\tfrac{A+b}{3}}",
+       "why": "square root"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The time period of a pendulum is \\(T=2\\pi\\sqrt{\\frac{l}{g}}\\). Make \\(l\\) the subject.",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(l=\\frac{gT^2}{4\\pi^2}\\)",
+      "\\(l=\\frac{gT}{2\\pi}\\)",
+      "\\(l=\\frac{T^2}{4\\pi^2g}\\)",
+      "\\(l=\\frac{2\\pi gT^2}{1}\\)"
+     ],
+     "answer": 0,
+     "hint": "Divide by 2 pi, square, multiply by g.",
+     "solution": [
+      {
+       "tex": "\\tfrac{T}{2\\pi}=\\sqrt{\\tfrac lg}",
+       "why": "divide by 2 pi"
+      },
+      {
+       "tex": "\\tfrac{T^2}{4\\pi^2}=\\tfrac lg",
+       "why": "square both sides"
+      },
+      {
+       "tex": "l=\\tfrac{gT^2}{4\\pi^2}",
+       "why": "multiply by g"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting the plus-or-minus after taking a square root (unless told the value is positive).",
+    "Taking the square root before isolating the squared term.",
+    "Square-rooting only part of an expression."
+   ],
+   "tip": "If the question says 'positive' or the quantity is a length, drop the minus option."
+  },
+  {
+   "id": "8-5",
+   "title": "Subject appears more than once",
+   "rule": {
+    "heading": "Collect, factorise, divide",
+    "points": [
+     "If x appears in two terms, get all the x terms on one side and everything else on the other.",
+     "Take x out as a common factor (factorise), then divide by the bracket.",
+     "If x is in a fraction, multiply both sides by the bottom first to remove the fraction."
+    ],
+    "tex": [
+     "ax+b=cx+d\\Rightarrow x(a-c)=d-b"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "Make \\(x\\) the subject of \\(-2x-m=3x\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Sometimes the letter we want to be the subject appears more than once. We gather those terms together, factorise, and divide.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Here x is on both sides. The plan is to collect every x term onto one side and the other terms on the other side. I subtract 3x from both sides, and I add m to both sides.",
+       "write": "-2x-3x=m",
+       "mark": "circle"
+      },
+      {
+       "say": "-2x - 3x is -5x. So the equation is -5x = m.",
+       "write": "-5x=m",
+       "mark": "underline"
+      },
+      {
+       "say": "Now I divide both sides by -5, to get x on its own. That gives x = m over -5, which is the same as minus m over 5.",
+       "write": "x=\\frac{m}{-5}=-\\frac{m}{5}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "-2x-3x=m",
+       "why": "collect x terms"
+      },
+      {
+       "tex": "-5x=m",
+       "why": "simplify"
+      },
+      {
+       "tex": "x=-\\tfrac m5",
+       "why": "divide by -5"
+      }
+     ],
+     "answer": "\\(x=-\\frac m5\\)",
+     "label": "Question Type 1 (x on both sides)"
+    },
+    {
+     "level": "exam",
+     "question": "Make \\(x\\) the subject of \\(ax+b=cx+d\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The letter x is in two terms, ax and cx. I collect them together. I subtract cx from both sides, and I subtract b from both sides. That gives ax - cx = d - b.",
+       "write": "ax-cx=d-b",
+       "mark": "circle"
+      },
+      {
+       "say": "Both terms on the left have an x, so I can factorise, which means taking x out as a common factor and putting what is left into a bracket. So ax - cx becomes x times (a - c).",
+       "write": "x(a-c)=d-b",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now x is multiplied by the whole bracket, so I divide both sides by (a - c). The answer is x = (d - b) over (a - c).",
+       "write": "x=\\frac{d-b}{a-c}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "ax-cx=d-b",
+       "why": "collect"
+      },
+      {
+       "tex": "x(a-c)=d-b",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=\\tfrac{d-b}{a-c}",
+       "why": "divide"
+      }
+     ],
+     "answer": "\\(x=\\frac{d-b}{a-c}\\)",
+     "label": "Question Type 2 (factorise)"
+    },
+    {
+     "level": "exam",
+     "question": "Make \\(x\\) the subject of \\(y=\\frac{x+1}{x-2}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Here x is in the top and bottom of a fraction. First I get rid of the fraction by multiplying both sides by the bottom, which is (x - 2). The left side becomes y times (x - 2).",
+       "write": "y(x-2)=x+1",
+       "mark": "circle"
+      },
+      {
+       "say": "I multiply out the bracket on the left. y times x is yx, and y times -2 is -2y. So I have yx - 2y = x + 1.",
+       "write": "yx-2y=x+1",
+       "mark": "underline"
+      },
+      {
+       "say": "I want all the x terms on one side. So I subtract x from both sides, and I add 2y to both sides. That gives yx - x = 1 + 2y.",
+       "write": "yx-x=1+2y",
+       "mark": "arrow"
+      },
+      {
+       "say": "Both terms on the left have an x, so I take x out as a common factor. That gives x times (y - 1) equals 2y + 1.",
+       "write": "x(y-1)=2y+1",
+       "mark": "arrow"
+      },
+      {
+       "say": "I divide both sides by (y - 1), to get x on its own. The answer is x equals (2y + 1) over (y - 1).",
+       "write": "x=\\frac{2y+1}{y-1}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y(x-2)=x+1",
+       "why": "multiply by denominator"
+      },
+      {
+       "tex": "yx-2y=x+1",
+       "why": "expand"
+      },
+      {
+       "tex": "yx-x=2y+1",
+       "why": "collect x terms"
+      },
+      {
+       "tex": "x(y-1)=2y+1",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=\\tfrac{2y+1}{y-1}",
+       "why": "divide"
+      }
+     ],
+     "answer": "\\(x=\\frac{2y+1}{y-1}\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "medium",
+     "q": "Make \\(x\\) the subject of \\(5x-a=2x+b\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x=(a+b)/3"
+     ],
+     "hint": "Collect x terms on the left.",
+     "solution": [
+      {
+       "tex": "5x-2x=a+b",
+       "why": "collect"
+      },
+      {
+       "tex": "x=\\tfrac{a+b}{3}",
+       "why": "divide by 3"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Make \\(y\\) the subject of \\(4y+p=q-2y\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "y=(q-p)/6"
+     ],
+     "hint": "Add 2y to both sides.",
+     "solution": [
+      {
+       "tex": "6y=q-p",
+       "why": "collect"
+      },
+      {
+       "tex": "y=\\tfrac{q-p}{6}",
+       "why": "divide"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Make \\(x\\) the subject of \\(y=\\frac{x+1}{x-2}\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x=(2y+1)/(y-1)"
+     ],
+     "hint": "Multiply by the denominator first.",
+     "solution": [
+      {
+       "tex": "x=\\tfrac{2y+1}{y-1}",
+       "why": "see worked example"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Make \\(x\\) the subject of \\(m=\\frac{2x+3}{x-1}\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x=(m+3)/(m-2)"
+     ],
+     "hint": "m(x-1) = 2x + 3.",
+     "solution": [
+      {
+       "tex": "mx-m=2x+3",
+       "why": "multiply out"
+      },
+      {
+       "tex": "mx-2x=m+3",
+       "why": "collect x terms"
+      },
+      {
+       "tex": "x(m-2)=m+3",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=\\tfrac{m+3}{m-2}",
+       "why": "divide"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting that moving a term across swaps its sign.",
+    "Not factorising: you cannot divide just one x term.",
+    "Losing a bracket when multiplying by the denominator."
+   ],
+   "tip": "Common in 0580 Extended: practise the collect, factorise, divide routine."
+  }
+ ],
+ "recap": [
+  "Start with 'Let x = ...', turn the sentence into an equation, solve it, then check your answer against the story.",
+  "Quadratic word problems: write the equation, make one side 0, factorise, and reject impossible answers (such as a negative length).",
+  "To make a letter the subject: remove brackets, move the other terms away, and undo operations in reverse order.",
+  "If the subject is squared, take a square root of both sides and use plus or minus (unless told the value is positive).",
+  "If the subject appears more than once: collect those terms together, factorise, then divide."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Three times a number, plus 8, equals 41. Find the number.",
+   "visual": null,
+   "type": "num",
+   "answer": 11,
+   "tol": 0,
+   "unit": "",
+   "hint": "3x + 8 = 41.",
+   "solution": [
+    {
+     "tex": "3x+8=41",
+     "why": "form"
+    },
+    {
+     "tex": "x=11",
+     "why": "solve"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "A plumber charges \\$30 call-out plus \\$25 per hour. The bill is \\$117.50. How many hours did the job take?",
+   "visual": null,
+   "type": "num",
+   "answer": 3.5,
+   "tol": 0,
+   "unit": "hours",
+   "hint": "30 + 25x = 117.5.",
+   "solution": [
+    {
+     "tex": "30+25x=117.5",
+     "why": "form equation"
+    },
+    {
+     "tex": "25x=87.5",
+     "why": "subtract 30"
+    },
+    {
+     "tex": "x=3.5",
+     "why": "divide by 25"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "The area of a square is \\(144\\ \\text{cm}^2\\). Find the perimeter.",
+   "visual": null,
+   "type": "num",
+   "answer": 48,
+   "tol": 0,
+   "unit": "cm",
+   "hint": "Side = 12.",
+   "solution": [
+    {
+     "tex": "x^2=144\\Rightarrow x=12",
+     "why": "side length"
+    },
+    {
+     "tex": "4\\times12=48",
+     "why": "perimeter"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "The width of a rectangle is \\(x\\) cm. Its length is 5 cm more. The area is \\(84\\ \\text{cm}^2\\). Find the length.",
+   "visual": null,
+   "type": "num",
+   "answer": 12,
+   "tol": 0,
+   "unit": "cm",
+   "hint": "x(x+5) = 84.",
+   "solution": [
+    {
+     "tex": "x(x+5)=84\\Rightarrow x^2+5x-84=0",
+     "why": "form and rearrange"
+    },
+    {
+     "tex": "(x+12)(x-7)=0",
+     "why": "factorise"
+    },
+    {
+     "tex": "x=7,\\ \\text{length}=12",
+     "why": "reject -12"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Make \\(t\\) the subject of \\(v=u+at\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "t=(v-u)/a"
+   ],
+   "hint": "Subtract u, then divide by a.",
+   "solution": [
+    {
+     "tex": "t=\\tfrac{v-u}{a}",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Make \\(x\\) the subject of \\(A=bx^2-c\\) (x positive).",
+   "visual": null,
+   "type": "mcq",
+   "options": [
+    "\\(x=\\sqrt{\\frac{A+c}{b}}\\)",
+    "\\(x=\\sqrt{\\frac{A-c}{b}}\\)",
+    "\\(x=\\frac{\\sqrt{A+c}}{b}\\)",
+    "\\(x=\\sqrt{A+c}-b\\)"
+   ],
+   "answer": 0,
+   "hint": "Add c, divide by b, root.",
+   "solution": [
+    {
+     "tex": "x=\\sqrt{\\tfrac{A+c}{b}}",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Make \\(x\\) the subject of \\(5x-a=2x+b\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "x=(a+b)/3"
+   ],
+   "hint": "Collect x terms first.",
+   "solution": [
+    {
+     "tex": "3x=a+b",
+     "why": "collect"
+    },
+    {
+     "tex": "x=\\tfrac{a+b}{3}",
+     "why": "divide"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Make \\(x\\) the subject of \\(m=\\frac{2x+3}{x-1}\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "x=(m+3)/(m-2)"
+   ],
+   "hint": "Multiply out, collect, factorise.",
+   "solution": [
+    {
+     "tex": "x=\\tfrac{m+3}{m-2}",
+     "why": "answer"
+    }
+   ]
+  }
+ ]
+}

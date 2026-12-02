@@ -1,0 +1,3646 @@
+{
+ "id": 7,
+ "title": "Equations II",
+ "tagline": "two equations, one answer; a range, a region; squares and fractions",
+ "intro": "In this chapter we start with two equations at once, then move to inequalities, which give a whole range of answers. After that we meet two powerful tools for quadratics, and finally fractions with letters in them. Each part follows the same plan: learn the idea, watch it solved step by step, then try it yourself.",
+ "sections": [
+  {
+   "id": "7-1",
+   "title": "What is a simultaneous solution? (graphical method)",
+   "rule": {
+    "heading": "Simultaneous equations",
+    "points": [
+     "Simultaneous equations are two equations with the same letters, and both must be true at the same time.",
+     "A solution is a pair of values, x and y, that works in BOTH equations.",
+     "Graphical method: draw both lines (find where each crosses the axes), then read off the point where they cross.",
+     "Reading a crossing point by eye can be inexact, which is why we also learn methods with algebra."
+    ],
+    "tex": [
+     "y = x + 2 \\quad\\text{and}\\quad y = 6 - x \\;\\Rightarrow\\; x = 2,\\ y = 4"
+    ],
+    "visual": {
+     "kind": "plot",
+     "x": [
+      -4,
+      8
+     ],
+     "y": [
+      -3,
+      8
+     ],
+     "fns": [
+      "x + 2",
+      "6 - x"
+     ],
+     "points": [
+      [
+       2,
+       4,
+       "(2, 4)"
+      ]
+     ],
+     "segments": [],
+     "grid": true
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Solve graphically: \\(y = x + 2\\) and \\(y = 6 - x\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -4,
+       8
+      ],
+      "y": [
+       -3,
+       8
+      ],
+      "fns": [
+       "x + 2",
+       "6 - x"
+      ],
+      "points": [
+       [
+        0,
+        2,
+        "(0, 2)"
+       ],
+       [
+        -2,
+        0,
+        "(-2, 0)"
+       ],
+       [
+        0,
+        6,
+        "(0, 6)"
+       ],
+       [
+        6,
+        0,
+        "(6, 0)"
+       ],
+       [
+        2,
+        4,
+        "(2, 4)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Simultaneous equations are two equations that share the same letters, and we need the values of x and y that make both of them true at once. Each equation draws a straight line, so the answer is where the lines meet.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "An equation is a statement with an equals sign, like y = x + 2. Here we have two of them, and we want the one pair of numbers x and y that works in both. Let's start with the first line. When x is 0, y is 0 + 2, which is 2.",
+       "write": "y = x + 2:\\; x=0 \\Rightarrow y=2,\\; y=0 \\Rightarrow x=-2",
+       "mark": "underline"
+      },
+      {
+       "say": "Second line, y = 6 minus x. When x is 0, y is 6, so that line passes through the point (0, 6). When y is 0, x has to be 6, so it also passes through (6, 0).",
+       "write": "y = 6 - x:\\; (0,6),\\ (6,0)",
+       "mark": "underline"
+      },
+      {
+       "say": "Now I plot those points on a grid and join each pair with a straight line. The two lines cross at one point, and that crossing point is the answer to both equations at once.",
+       "write": "\\text{intersection} = (2,4)",
+       "mark": "circle"
+      },
+      {
+       "say": "Reading the grid, the crossing point is x = 2 and y = 4. Let me check it. In the first line 2 + 2 is 4, and in the second line 6 - 2 is also 4. It works in both.",
+       "write": "x = 2,\\; y = 4",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = x + 2:\\ (0,2),\\ (-2,0)",
+       "why": "intercepts of line 1"
+      },
+      {
+       "tex": "y = 6 - x:\\ (0,6),\\ (6,0)",
+       "why": "intercepts of line 2"
+      },
+      {
+       "tex": "\\text{lines meet at } (2,4)",
+       "why": "read the intersection point"
+      },
+      {
+       "tex": "x = 2,\\ y = 4",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x = 2,\\ y = 4\\)",
+     "label": "Graphical method",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "The lines \\(y = x + 1\\) and \\(y = 5 - x\\) cross at one point. Find its x-coordinate.",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Set the two right-hand sides equal, or plot both lines.",
+     "solution": [
+      {
+       "tex": "x + 1 = 5 - x",
+       "why": "where the two y-values are equal"
+      },
+      {
+       "tex": "2x = 4 \\Rightarrow x = 2",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "The lines \\(y = 2x\\) and \\(y = 6 - x\\) cross at one point. Find its y-coordinate.",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Find x first.",
+     "solution": [
+      {
+       "tex": "2x = 6 - x \\Rightarrow x = 2",
+       "why": "equal y-values"
+      },
+      {
+       "tex": "y = 2(2) = 4",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Use the graph to solve \\(y = x - 2\\) and \\(y = 4 - x\\). Give your answer as \\(x = \\dots, y = \\dots\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       7
+      ],
+      "y": [
+       -3,
+       6
+      ],
+      "fns": [
+       "x - 2",
+       "4 - x"
+      ],
+      "points": [
+       [
+        3,
+        1,
+        ""
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "x=3,y=1",
+      "3,1",
+      "(3,1)",
+      "x=3y=1",
+      "x=3andy=1"
+     ],
+     "options": [],
+     "hint": "Look at where the two lines meet.",
+     "solution": [
+      {
+       "tex": "\\text{lines cross at } (3, 1)",
+       "why": "read off the graph"
+      },
+      {
+       "tex": "x = 3,\\ y = 1",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Why can the graphical method give an inaccurate answer?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Because the lines are not straight",
+      "Because you read the intersection by eye, so it may be approximate",
+      "Because simultaneous equations have no solution",
+      "Because you must use a calculator"
+     ],
+     "hint": "Think about where the lines cross at awkward values.",
+     "solution": [
+      {
+       "tex": "\\text{reading a crossing point by eye is approximate}",
+       "why": "scale and drawing accuracy"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Lines \\(y = 3x - 3\\) and \\(y = 9 - x\\) are drawn on the same axes. They cross at the point \\((x, y)\\). Find \\(x + y\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 9,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Equate the right-hand sides.",
+     "solution": [
+      {
+       "tex": "3x - 3 = 9 - x \\Rightarrow x = 3",
+       "why": "equal y-values"
+      },
+      {
+       "tex": "y = 9 - 3 = 6",
+       "why": "substitute"
+      },
+      {
+       "tex": "x + y = 9",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "The solution is a PAIR of numbers (x and y), not just one value.",
+    "Plot the intercepts carefully: a slightly wrong point shifts the crossing."
+   ],
+   "tip": "In algebra questions you can always check by substituting your pair back into BOTH equations."
+  },
+  {
+   "id": "7-2",
+   "title": "Substitution method",
+   "rule": {
+    "heading": "Substitution",
+    "points": [
+     "Use it when one equation has a letter on its own, for example y = x + 1.",
+     "Swap that letter for what it equals in the other equation. Now only one letter is left.",
+     "Solve it, then put your answer back in to find the other letter.",
+     "Check your answer in both equations."
+    ],
+    "tex": [
+     "\\begin{cases} x + y = 7 \\\\ y = x + 1 \\end{cases}"
+    ]
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Solve \\(x + y = 7\\) and \\(y = x + 1\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Substitution is one way to solve two equations together. The idea is to use one equation to replace a letter in the other equation, so only one letter is left to solve.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Substitution means swapping one letter for what it equals. Look at equation 2: it says y equals x + 1, so y is already on its own. That makes it easy to swap.",
+       "write": "\\textcircled{1}\\ x + y = 7 \\qquad \\textcircled{2}\\ y = x + 1",
+       "mark": "underline"
+      },
+      {
+       "say": "So in equation 1, wherever I see y, I write x + 1 instead. I put it in brackets so nothing gets muddled. Now equation 1 has only x in it.",
+       "write": "x + (x+1) = 7",
+       "mark": "circle"
+      },
+      {
+       "say": "Now there is only one letter. x + (x + 1) is two x's plus 1, so 2x + 1 = 7. I take 1 away from both sides, which leaves 2x = 6.",
+       "write": "2x + 1 = 7 \\Rightarrow 2x = 6",
+       "mark": null
+      },
+      {
+       "say": "I divide both sides by 2, because I want x on its own. So x = 3. But the question wants y as well, so I'm only halfway.",
+       "write": "x = 3",
+       "mark": "box"
+      },
+      {
+       "say": "I take x = 3 and put it into equation 2, y = x + 1. That gives y = 3 + 1 = 4. So the pair is x = 3, y = 4.",
+       "write": "y = 3 + 1 = 4",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x + (x+1) = 7",
+       "why": "substitute \\textcircled{2} into \\textcircled{1}"
+      },
+      {
+       "tex": "2x = 6 \\Rightarrow x = 3",
+       "why": "solve"
+      },
+      {
+       "tex": "y = 3 + 1 = 4",
+       "why": "substitute x into \\textcircled{2}"
+      },
+      {
+       "tex": "x = 3,\\ y = 4",
+       "why": "check: 3+4=7"
+      }
+     ],
+     "answer": "\\(x = 3,\\ y = 4\\)",
+     "label": "Substitution",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Solve \\(y = 5 - x\\) and \\(2x + y = 7\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Look at the first equation: it says y equals 5 minus x, so y is on its own. That is the signal to use substitution, swapping y for 5 - x.",
+       "write": "y = 5 - x,\\quad 2x + y = 7",
+       "mark": "underline"
+      },
+      {
+       "say": "In the second equation, 2x + y = 7, I replace y with the bracket (5 - x). Now the equation only has x in it, so I can solve it.",
+       "write": "2x + (5 - x) = 7",
+       "mark": "circle"
+      },
+      {
+       "say": "2x - x is just x, so I have x + 5 = 7. I take 5 from both sides, which gives x = 2.",
+       "write": "x = 2",
+       "mark": "box"
+      },
+      {
+       "say": "Now I find y by putting x = 2 into y = 5 - x. That gives y = 5 - 2, which is 3.",
+       "write": "y = 5 - 2 = 3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2x + 5 - x = 7",
+       "why": "substitute"
+      },
+      {
+       "tex": "x = 2",
+       "why": "solve"
+      },
+      {
+       "tex": "y = 5 - 2 = 3",
+       "why": "substitute back"
+      }
+     ],
+     "answer": "\\(x = 2,\\ y = 3\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Solve \\(x = 2y - 1\\) and \\(3x + 2y = 13\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "This time x is the one on its own: x equals 2y - 1. So I swap x for the bracket (2y - 1) in the other equation. The 3 in front of the x means 3 times that whole bracket.",
+       "write": "3(2y - 1) + 2y = 13",
+       "mark": "circle"
+      },
+      {
+       "say": "I multiply out the bracket by doing 3 times each part inside: 3 times 2y is 6y, and 3 times -1 is -3. So the equation becomes 6y - 3 + 2y = 13.",
+       "write": "6y - 3 + 2y = 13",
+       "mark": null
+      },
+      {
+       "say": "I collect the y's: 6y + 2y is 8y. I add 3 to both sides to get 8y = 16, then divide both sides by 8, so y = 2.",
+       "write": "y = 2",
+       "mark": "box"
+      },
+      {
+       "say": "Now I find x by putting y = 2 into x = 2y - 1. That is 2 times 2, minus 1, which is 3. So x = 3.",
+       "write": "x = 3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3(2y-1) + 2y = 13",
+       "why": "substitute x"
+      },
+      {
+       "tex": "8y - 3 = 13 \\Rightarrow y = 2",
+       "why": "expand and solve"
+      },
+      {
+       "tex": "x = 2(2) - 1 = 3",
+       "why": "substitute back"
+      }
+     ],
+     "answer": "\\(x = 3,\\ y = 2\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Solve \\(y = x + 3\\) and \\(x + y = 9\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Replace y with x + 3.",
+     "solution": [
+      {
+       "tex": "x + x + 3 = 9",
+       "why": "substitute"
+      },
+      {
+       "tex": "2x = 6 \\Rightarrow x = 3",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Solve \\(y = 2x\\) and \\(x + y = 12\\). Find \\(y\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Find x first.",
+     "solution": [
+      {
+       "tex": "x + 2x = 12 \\Rightarrow x = 4",
+       "why": "substitute"
+      },
+      {
+       "tex": "y = 8",
+       "why": "back-substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(y = 3x - 2\\) and \\(x + y = 10\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "x=3,y=7",
+      "3,7",
+      "(3,7)",
+      "x=3y=7",
+      "y=7,x=3"
+     ],
+     "options": [],
+     "hint": "Write answers as x = ..., y = ...",
+     "solution": [
+      {
+       "tex": "x + 3x - 2 = 10",
+       "why": "substitute"
+      },
+      {
+       "tex": "4x = 12 \\Rightarrow x = 3",
+       "why": "solve"
+      },
+      {
+       "tex": "y = 3(3) - 2 = 7",
+       "why": "back-substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(x = 2y + 1\\) and \\(3x - y = 8\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "x=3,y=1",
+      "3,1",
+      "(3,1)",
+      "y=1,x=3"
+     ],
+     "options": [],
+     "hint": "Bracket the whole expression when substituting.",
+     "solution": [
+      {
+       "tex": "3(2y+1) - y = 8",
+       "why": "substitute"
+      },
+      {
+       "tex": "5y + 3 = 8 \\Rightarrow y = 1",
+       "why": "solve"
+      },
+      {
+       "tex": "x = 2(1) + 1 = 3",
+       "why": "back-substitute"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve \\(y = 2x - 1\\) and \\(4x + 3y = 17\\). Find \\(x + y\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Expand 3(2x - 1) carefully.",
+     "solution": [
+      {
+       "tex": "4x + 3(2x-1) = 17",
+       "why": "substitute"
+      },
+      {
+       "tex": "10x = 20 \\Rightarrow x = 2",
+       "why": "solve"
+      },
+      {
+       "tex": "y = 3,\\ x+y = 5",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "When you substitute an expression, put it in brackets: \\(3(2y-1)\\), not \\(3 \\times 2y - 1\\).",
+    "Finding x is only half the job: always find y too."
+   ],
+   "tip": "Substitution is best when a variable is already on its own. Otherwise look at elimination."
+  },
+  {
+   "id": "7-3",
+   "title": "Elimination method (add or subtract)",
+   "rule": {
+    "heading": "Elimination",
+    "points": [
+     "Works best when a letter has the same number in front of it (the coefficient) in both equations, or the same number with the opposite sign.",
+     "Same signs: SUBTRACT the equations. Opposite signs: ADD them.",
+     "One letter disappears. Solve for the other, then put it back to find the first."
+    ],
+    "tex": [
+     "\\begin{cases} 2x + y = 11 \\\\ 3x - y = 4 \\end{cases} \\xrightarrow{\\ \\text{add}\\ } 5x = 15"
+    ]
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Solve \\(2x + y = 11\\) and \\(3x - y = 4\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Elimination is another way to solve two equations together. We add or subtract the two equations to get rid of one letter, so that we can solve for the other.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Elimination means adding or subtracting the two equations so that one letter disappears. The y terms are +y in the first equation and -y in the second. If I add them, they cancel to zero.",
+       "write": "\\textcircled{1}\\ 2x + y = 11 \\qquad \\textcircled{2}\\ 3x - y = 4",
+       "mark": "circle"
+      },
+      {
+       "say": "I add the left sides together and the right sides together. 2x + 3x is 5x, y - y is 0, and 11 + 4 is 15. So 5x = 15.",
+       "write": "5x + 0 = 15",
+       "mark": null
+      },
+      {
+       "say": "I divide both sides by 5, because I want x on its own. So x = 3.",
+       "write": "x = 3",
+       "mark": "box"
+      },
+      {
+       "say": "Now I need y. I put x = 3 into equation 1: 2 times 3 plus y equals 11. That is 6 + y = 11, so y = 11 - 6 = 5.",
+       "write": "y = 11 - 6 = 5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(2x+y)+(3x-y) = 11+4",
+       "why": "add \\textcircled{1} + \\textcircled{2}"
+      },
+      {
+       "tex": "5x = 15 \\Rightarrow x = 3",
+       "why": "solve"
+      },
+      {
+       "tex": "2(3)+y = 11 \\Rightarrow y = 5",
+       "why": "back-substitute"
+      }
+     ],
+     "answer": "\\(x = 3,\\ y = 5\\)",
+     "label": "Elimination",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Solve \\(3x + y = 14\\) and \\(3x - y = 4\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Now the x terms match: both equations have 3x, with the same sign. When the signs are the same, I subtract one equation from the other to make that letter vanish.",
+       "write": "3x + y = 14,\\; 3x - y = 4",
+       "mark": "underline"
+      },
+      {
+       "say": "I subtract the left sides and the right sides. 3x - 3x is zero. For the y's, y minus negative y is y + y, which is 2y. And 14 - 4 is 10.",
+       "write": "0 + 2y = 10",
+       "mark": "circle"
+      },
+      {
+       "say": "I divide both sides by 2, so y = 5. To find x, I put y = 5 into the first equation: 3x + 5 = 14. That gives 3x = 9.",
+       "write": "y = 5,\\; 3x = 9",
+       "mark": "box"
+      },
+      {
+       "say": "I divide 9 by 3, so x = 3. The answer is x = 3 and y = 5.",
+       "write": "x = 3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(3x+y)-(3x-y) = 14-4",
+       "why": "subtract"
+      },
+      {
+       "tex": "2y = 10 \\Rightarrow y = 5",
+       "why": "solve"
+      },
+      {
+       "tex": "3x - 5 = 4 \\Rightarrow x = 3",
+       "why": "back-substitute"
+      }
+     ],
+     "answer": "\\(x = 3,\\ y = 5\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Solve \\(x + y = 10\\) and \\(x - y = 2\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Add the two equations.",
+     "solution": [
+      {
+       "tex": "2x = 12",
+       "why": "add the equations"
+      },
+      {
+       "tex": "x = 6",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Solve \\(3x + 2y = 16\\) and \\(x - 2y = 0\\). Find \\(y\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "The y terms are +2y and -2y.",
+     "solution": [
+      {
+       "tex": "4x = 16 \\Rightarrow x = 4",
+       "why": "add"
+      },
+      {
+       "tex": "4 - 2y = 0 \\Rightarrow y = 2",
+       "why": "back-substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(5x + 2y = 19\\) and \\(3x + 2y = 13\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "x=3,y=2",
+      "3,2",
+      "(3,2)",
+      "y=2,x=3"
+     ],
+     "options": [],
+     "hint": "Same sign on 2y: subtract.",
+     "solution": [
+      {
+       "tex": "2x = 6 \\Rightarrow x = 3",
+       "why": "subtract"
+      },
+      {
+       "tex": "15 + 2y = 19 \\Rightarrow y = 2",
+       "why": "back-substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "To eliminate \\(y\\) from \\(2x + 3y = 7\\) and \\(5x + 3y = 10\\) you should:",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Add the equations",
+      "Subtract the equations",
+      "Multiply both by 3",
+      "Substitute y = 3"
+     ],
+     "hint": "Same sign on the y terms.",
+     "solution": [
+      {
+       "tex": "3y - 3y = 0",
+       "why": "same signs, so subtract"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve \\(4x + 3y = 18\\) and \\(2x - 3y = 0\\). Find \\(x + y\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Opposite signs on y.",
+     "solution": [
+      {
+       "tex": "6x = 18 \\Rightarrow x = 3",
+       "why": "add"
+      },
+      {
+       "tex": "6 - 3y = 0 \\Rightarrow y = 2",
+       "why": "back-substitute"
+      },
+      {
+       "tex": "x + y = 5",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "When subtracting, subtract EVERY term, including the right-hand sides. Minus a negative becomes plus.",
+    "Same signs: subtract. Opposite signs: add."
+   ],
+   "tip": "Label equations (1) and (2) so your working is easy to follow and mark."
+  },
+  {
+   "id": "7-4",
+   "title": "Elimination with multiplication",
+   "rule": {
+    "heading": "Make the coefficients match",
+    "points": [
+     "If no letter matches, multiply one (or both) equations by a number first, to make a pair match.",
+     "Multiply EVERY term, and the equation still means the same thing.",
+     "Then add or subtract to remove a letter, solve, and put your answer back in."
+    ],
+    "tex": [
+     "2x + y = 5 \\;\\xrightarrow{\\times 2}\\; 4x + 2y = 10"
+    ]
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "Solve \\(2x + y = 5\\) and \\(3x + 2y = 11\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Sometimes no letter matches in the two equations. The trick is to multiply a whole equation by a number to make one pair of terms match. Then we add or subtract as before.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Sometimes the letters do not match. Here we have 1y and 2y, and 2x and 3x. I can fix that by multiplying a whole equation by a number, which does not change what it means.",
+       "write": "\\textcircled{1}\\ 2x + y = 5 \\qquad \\textcircled{2}\\ 3x + 2y = 11",
+       "mark": "underline"
+      },
+      {
+       "say": "I multiply every term in equation 1 by 2, including the 5 on the right. That gives 4x + 2y = 10. Now both equations have 2y, and I call this new one equation 3.",
+       "write": "\\textcircled{3}\\ 4x + 2y = 10",
+       "mark": "circle"
+      },
+      {
+       "say": "The 2y terms have the same sign, so I subtract. Equation 3 minus equation 2: 4x - 3x is x, the y's cancel, and 10 - 11 is -1.",
+       "write": "x + 0y = -1",
+       "mark": null
+      },
+      {
+       "say": "So x = -1. To find y, I put x = -1 into equation 2: 3 times -1 is -3, so -3 + 2y = 11.",
+       "write": "x = -1",
+       "mark": "box"
+      },
+      {
+       "say": "I add 3 to both sides to get 2y = 14. Then I divide by 2, so y = 7.",
+       "write": "y = 7",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4x + 2y = 10",
+       "why": "\\textcircled{1}\\times 2 = \\textcircled{3}"
+      },
+      {
+       "tex": "(4x+2y)-(3x+2y) = 10-11",
+       "why": "\\textcircled{3} - \\textcircled{2}"
+      },
+      {
+       "tex": "x = -1",
+       "why": "solve"
+      },
+      {
+       "tex": "3(-1)+2y = 11 \\Rightarrow y = 7",
+       "why": "back-substitute"
+      }
+     ],
+     "answer": "\\(x = -1,\\ y = 7\\)",
+     "label": "Elimination with multiplication",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Solve \\(4x - y = 9\\) and \\(2x + 3y = 1\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Look at the x terms this time: 4x and 2x. If I multiply every term in equation 2 by 2, I get 4x there too. So 2x becomes 4x, 3y becomes 6y, and 1 becomes 2.",
+       "write": "\\textcircled{2}\\times 2:\\; 4x + 6y = 2",
+       "mark": "circle"
+      },
+      {
+       "say": "Now both equations have 4x with the same sign, so I subtract. I take (4x - y) minus (4x + 6y), and on the right 9 minus 2.",
+       "write": "(4x - y) - (4x + 6y) = 9 - 2",
+       "mark": null
+      },
+      {
+       "say": "The x's cancel. -y minus 6y is -7y, and 9 - 2 is 7. So -7y = 7, and dividing by -7 gives y = -1.",
+       "write": "-7y = 7 \\Rightarrow y = -1",
+       "mark": "box"
+      },
+      {
+       "say": "I put y = -1 into equation 2: 2x + 3 times -1 = 1, which is 2x - 3 = 1. So 2x = 4, and x = 2.",
+       "write": "x = 2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4x + 6y = 2",
+       "why": "\\textcircled{2}\\times 2"
+      },
+      {
+       "tex": "-7y = 7 \\Rightarrow y = -1",
+       "why": "subtract"
+      },
+      {
+       "tex": "2x - 3 = 1 \\Rightarrow x = 2",
+       "why": "back-substitute"
+      }
+     ],
+     "answer": "\\(x = 2,\\ y = -1\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Solve \\(3x + 2y = 12\\) and \\(2x + 3y = 13\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Here neither equation is a multiple of the other, so I change both. I'll aim to make the x terms match. The smallest number both 3 and 2 go into is 6. I multiply equation 1 by 2 to get 6x.",
+       "write": "\\textcircled{1}\\times 2:\\; 6x + 4y = 24",
+       "mark": "circle"
+      },
+      {
+       "say": "I multiply equation 2 by 3, so its 2x becomes 6x, 3y becomes 9y, and 13 becomes 39. Now both equations have 6x.",
+       "write": "\\textcircled{2}\\times 3:\\; 6x + 9y = 39",
+       "mark": "circle"
+      },
+      {
+       "say": "The 6x terms have the same sign, so I subtract. 9y - 4y is 5y, and 39 - 24 is 15. So 5y = 15 and y = 3.",
+       "write": "5y = 15 \\Rightarrow y = 3",
+       "mark": "box"
+      },
+      {
+       "say": "I put y = 3 into equation 1: 3x + 2 times 3 = 12, so 3x + 6 = 12. That gives 3x = 6, so x = 2.",
+       "write": "x = 2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "6x+4y=24,\\ 6x+9y=39",
+       "why": "multiply both equations"
+      },
+      {
+       "tex": "5y = 15 \\Rightarrow y = 3",
+       "why": "subtract"
+      },
+      {
+       "tex": "3x + 6 = 12 \\Rightarrow x = 2",
+       "why": "back-substitute"
+      }
+     ],
+     "answer": "\\(x = 2,\\ y = 3\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Solve \\(2x + y = 8\\) and \\(3x + 2y = 13\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Multiply the first equation by 2.",
+     "solution": [
+      {
+       "tex": "4x + 2y = 16",
+       "why": "\\textcircled{1}\\times 2"
+      },
+      {
+       "tex": "x = 3",
+       "why": "subtract \\textcircled{2}"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Solve \\(x + 3y = 11\\) and \\(2x - y = 1\\). Find \\(y\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Multiply the first equation by 2 and subtract.",
+     "solution": [
+      {
+       "tex": "2x + 6y = 22",
+       "why": "\\textcircled{1}\\times 2"
+      },
+      {
+       "tex": "7y = 21 \\Rightarrow y = 3",
+       "why": "subtract \\textcircled{2}"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(3x + 2y = 13\\) and \\(x - y = 1\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "x=3,y=2",
+      "3,2",
+      "(3,2)",
+      "y=2,x=3"
+     ],
+     "options": [],
+     "hint": "Multiply the second by 2 and add.",
+     "solution": [
+      {
+       "tex": "2x - 2y = 2",
+       "why": "\\textcircled{2}\\times 2"
+      },
+      {
+       "tex": "5x = 15 \\Rightarrow x = 3",
+       "why": "add"
+      },
+      {
+       "tex": "y = 2",
+       "why": "back-substitute"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve \\(2x + 3y = 8\\) and \\(3x - 2y = -1\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "x=1,y=2",
+      "1,2",
+      "(1,2)",
+      "y=2,x=1"
+     ],
+     "options": [],
+     "hint": "Make the y terms +6y and -6y.",
+     "solution": [
+      {
+       "tex": "4x+6y=16,\\ 9x-6y=-3",
+       "why": "\\times 2 and \\times 3"
+      },
+      {
+       "tex": "13x = 13 \\Rightarrow x = 1",
+       "why": "add"
+      },
+      {
+       "tex": "y = 2",
+       "why": "back-substitute"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "2 notebooks and 3 pens cost $12. 3 notebooks and 2 pens cost $13. Find the cost of one notebook in dollars.",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Let n = notebook, p = pen.",
+     "solution": [
+      {
+       "tex": "2n + 3p = 12,\\ 3n + 2p = 13",
+       "why": "form equations"
+      },
+      {
+       "tex": "6n+9p=36,\\ 6n+4p=26",
+       "why": "\\times 3 and \\times 2"
+      },
+      {
+       "tex": "5p = 10 \\Rightarrow p = 2",
+       "why": "subtract"
+      },
+      {
+       "tex": "2n + 6 = 12 \\Rightarrow n = 3",
+       "why": "back-substitute"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Multiply EVERY term of the equation, including the right-hand side.",
+    "After multiplying, re-check whether to add or subtract (same signs: subtract)."
+   ],
+   "tip": "Pick the variable that needs the least work to match; sometimes you must multiply both equations."
+  },
+  {
+   "id": "7-5",
+   "title": "Linear inequalities: symbols, number lines and integers",
+   "rule": {
+    "heading": "Inequality symbols and number lines",
+    "points": [
+     "> means greater than, < means less than, ≥ means greater than or equal to, and ≤ means less than or equal to.",
+     "An inequality gives a RANGE of values, not one answer. x > 7 means 8, 100, 7.001 and so on.",
+     "On a number line, use an open circle for < or > (the value is not included) and a closed circle for ≤ or ≥ (it is included).",
+     "The symbol opens towards the bigger number: 5 > 3."
+    ],
+    "tex": [
+     "x > 3 \\ (\\circ)\\qquad x \\le -2\\ (\\bullet)"
+    ],
+    "visual": {
+     "kind": "svg",
+     "svg": "<svg viewBox='0 0 400 70'><line x1='20' y1='40' x2='380' y2='40' stroke='currentColor'/><line x1='20.0' y1='36' x2='20.0' y2='44' stroke='currentColor'/><text x='20.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-5</text><line x1='47.7' y1='36' x2='47.7' y2='44' stroke='currentColor'/><text x='47.7' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-4</text><line x1='75.4' y1='36' x2='75.4' y2='44' stroke='currentColor'/><text x='75.4' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-3</text><line x1='103.1' y1='36' x2='103.1' y2='44' stroke='currentColor'/><text x='103.1' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-2</text><line x1='130.8' y1='36' x2='130.8' y2='44' stroke='currentColor'/><text x='130.8' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-1</text><line x1='158.5' y1='36' x2='158.5' y2='44' stroke='currentColor'/><text x='158.5' y='60' font-size='12' text-anchor='middle' fill='currentColor'>0</text><line x1='186.2' y1='36' x2='186.2' y2='44' stroke='currentColor'/><text x='186.2' y='60' font-size='12' text-anchor='middle' fill='currentColor'>1</text><line x1='213.8' y1='36' x2='213.8' y2='44' stroke='currentColor'/><text x='213.8' y='60' font-size='12' text-anchor='middle' fill='currentColor'>2</text><line x1='241.5' y1='36' x2='241.5' y2='44' stroke='currentColor'/><text x='241.5' y='60' font-size='12' text-anchor='middle' fill='currentColor'>3</text><line x1='269.2' y1='36' x2='269.2' y2='44' stroke='currentColor'/><text x='269.2' y='60' font-size='12' text-anchor='middle' fill='currentColor'>4</text><line x1='296.9' y1='36' x2='296.9' y2='44' stroke='currentColor'/><text x='296.9' y='60' font-size='12' text-anchor='middle' fill='currentColor'>5</text><line x1='324.6' y1='36' x2='324.6' y2='44' stroke='currentColor'/><text x='324.6' y='60' font-size='12' text-anchor='middle' fill='currentColor'>6</text><line x1='352.3' y1='36' x2='352.3' y2='44' stroke='currentColor'/><text x='352.3' y='60' font-size='12' text-anchor='middle' fill='currentColor'>7</text><line x1='380.0' y1='36' x2='380.0' y2='44' stroke='currentColor'/><text x='380.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>8</text><line x1='241.5' y1='22' x2='380' y2='22' stroke='currentColor' stroke-width='3'/><circle cx='241.5' cy='22' r='5' stroke='currentColor' fill='none'/></svg>"
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Show \\(x \\le -2\\) on a number line.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 400 70'><line x1='20' y1='40' x2='380' y2='40' stroke='currentColor'/><line x1='20.0' y1='36' x2='20.0' y2='44' stroke='currentColor'/><text x='20.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-8</text><line x1='47.7' y1='36' x2='47.7' y2='44' stroke='currentColor'/><text x='47.7' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-7</text><line x1='75.4' y1='36' x2='75.4' y2='44' stroke='currentColor'/><text x='75.4' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-6</text><line x1='103.1' y1='36' x2='103.1' y2='44' stroke='currentColor'/><text x='103.1' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-5</text><line x1='130.8' y1='36' x2='130.8' y2='44' stroke='currentColor'/><text x='130.8' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-4</text><line x1='158.5' y1='36' x2='158.5' y2='44' stroke='currentColor'/><text x='158.5' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-3</text><line x1='186.2' y1='36' x2='186.2' y2='44' stroke='currentColor'/><text x='186.2' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-2</text><line x1='213.8' y1='36' x2='213.8' y2='44' stroke='currentColor'/><text x='213.8' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-1</text><line x1='241.5' y1='36' x2='241.5' y2='44' stroke='currentColor'/><text x='241.5' y='60' font-size='12' text-anchor='middle' fill='currentColor'>0</text><line x1='269.2' y1='36' x2='269.2' y2='44' stroke='currentColor'/><text x='269.2' y='60' font-size='12' text-anchor='middle' fill='currentColor'>1</text><line x1='296.9' y1='36' x2='296.9' y2='44' stroke='currentColor'/><text x='296.9' y='60' font-size='12' text-anchor='middle' fill='currentColor'>2</text><line x1='324.6' y1='36' x2='324.6' y2='44' stroke='currentColor'/><text x='324.6' y='60' font-size='12' text-anchor='middle' fill='currentColor'>3</text><line x1='352.3' y1='36' x2='352.3' y2='44' stroke='currentColor'/><text x='352.3' y='60' font-size='12' text-anchor='middle' fill='currentColor'>4</text><line x1='380.0' y1='36' x2='380.0' y2='44' stroke='currentColor'/><text x='380.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>5</text><line x1='186.2' y1='22' x2='20' y2='22' stroke='currentColor' stroke-width='3'/><circle cx='186.2' cy='22' r='5' stroke='currentColor' fill='currentColor'/></svg>"
+     },
+     "board": [
+      {
+       "say": "The signs > and < compare numbers. An inequality has one of them instead of an equals sign, and it gives a whole range of answers, not one. We can show the range on a number line.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "An inequality compares two things and shows a range of answers. The sign here is less than or equal to, so x can be -2 or anything smaller. I begin at -2, which is the starting point.",
+       "write": "x \\le -2",
+       "mark": "underline"
+      },
+      {
+       "say": "The sign includes the equals part, so -2 itself is allowed. We show that with a closed circle, which means filled in, on -2.",
+       "write": "\\bullet \\text{ at } -2",
+       "mark": "circle"
+      },
+      {
+       "say": "Less than means smaller numbers. Smaller numbers are on the left of a number line, so I draw an arrow going left from the circle.",
+       "write": "\\leftarrow",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x \\le -2",
+       "why": "closed circle at -2"
+      },
+      {
+       "tex": "\\text{line goes left}",
+       "why": "values smaller than -2"
+      }
+     ],
+     "answer": "Closed circle at \\(-2\\), line to the left.",
+     "label": "Number line",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Write down all the integers that satisfy \\(-2.5 < z \\le 6.2\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 400 70'><line x1='20' y1='40' x2='380' y2='40' stroke='currentColor'/><line x1='20.0' y1='36' x2='20.0' y2='44' stroke='currentColor'/><text x='20.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-5</text><line x1='47.7' y1='36' x2='47.7' y2='44' stroke='currentColor'/><text x='47.7' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-4</text><line x1='75.4' y1='36' x2='75.4' y2='44' stroke='currentColor'/><text x='75.4' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-3</text><line x1='103.1' y1='36' x2='103.1' y2='44' stroke='currentColor'/><text x='103.1' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-2</text><line x1='130.8' y1='36' x2='130.8' y2='44' stroke='currentColor'/><text x='130.8' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-1</text><line x1='158.5' y1='36' x2='158.5' y2='44' stroke='currentColor'/><text x='158.5' y='60' font-size='12' text-anchor='middle' fill='currentColor'>0</text><line x1='186.2' y1='36' x2='186.2' y2='44' stroke='currentColor'/><text x='186.2' y='60' font-size='12' text-anchor='middle' fill='currentColor'>1</text><line x1='213.8' y1='36' x2='213.8' y2='44' stroke='currentColor'/><text x='213.8' y='60' font-size='12' text-anchor='middle' fill='currentColor'>2</text><line x1='241.5' y1='36' x2='241.5' y2='44' stroke='currentColor'/><text x='241.5' y='60' font-size='12' text-anchor='middle' fill='currentColor'>3</text><line x1='269.2' y1='36' x2='269.2' y2='44' stroke='currentColor'/><text x='269.2' y='60' font-size='12' text-anchor='middle' fill='currentColor'>4</text><line x1='296.9' y1='36' x2='296.9' y2='44' stroke='currentColor'/><text x='296.9' y='60' font-size='12' text-anchor='middle' fill='currentColor'>5</text><line x1='324.6' y1='36' x2='324.6' y2='44' stroke='currentColor'/><text x='324.6' y='60' font-size='12' text-anchor='middle' fill='currentColor'>6</text><line x1='352.3' y1='36' x2='352.3' y2='44' stroke='currentColor'/><text x='352.3' y='60' font-size='12' text-anchor='middle' fill='currentColor'>7</text><line x1='380.0' y1='36' x2='380.0' y2='44' stroke='currentColor'/><text x='380.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>8</text><line x1='89.2' y1='22' x2='330.2' y2='22' stroke='currentColor' stroke-width='3'/><circle cx='89.2' cy='22' r='5' stroke='currentColor' fill='none'/><circle cx='330.2' cy='22' r='5' stroke='currentColor' fill='currentColor'/></svg>"
+     },
+     "board": [
+      {
+       "say": "Integers are whole numbers, like -2, 0 or 5, with no decimals. Here z can be any value above -2.5, up to and including 6.2. I only want the whole numbers in that range.",
+       "write": "-2.5 < z \\le 6.2",
+       "mark": "underline"
+      },
+      {
+       "say": "The first whole number above -2.5 is -2. The top end is 6.2, and the biggest whole number that is not above it is 6. So I list every whole number from -2 up to 6.",
+       "write": "-2,\\,-1,\\,0,\\,1,\\,2,\\,3,\\,4,\\,5,\\,6",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "-2.5 < z \\le 6.2",
+       "why": "the range"
+      },
+      {
+       "tex": "-2, -1, 0, 1, 2, 3, 4, 5, 6",
+       "why": "all integers inside it"
+      }
+     ],
+     "answer": "\\(-2, -1, 0, 1, 2, 3, 4, 5, 6\\)",
+     "label": "Listing integers",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Which circle do you use to show \\(x < 4\\) on a number line?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Open circle",
+      "Closed circle",
+      "No circle",
+      "Arrow only"
+     ],
+     "hint": "Is 4 itself allowed?",
+     "solution": [
+      {
+       "tex": "<\\ \\text{does not include } 4",
+       "why": "so open circle"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "How many integers satisfy \\(-3 \\le x < 4\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "List them.",
+     "solution": [
+      {
+       "tex": "-3,-2,-1,0,1,2,3",
+       "why": "4 is not included"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "List the integers that satisfy \\(-1.5 < x \\le 3\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "-1,0,1,2,3",
+      "-1,0,1,2,3.",
+      "x=-1,0,1,2,3"
+     ],
+     "options": [],
+     "hint": "Is -1.5 itself an integer?",
+     "solution": [
+      {
+       "tex": "-1,0,1,2,3",
+       "why": "inside the range"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The number line shows which inequality?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 400 70'><line x1='20' y1='40' x2='380' y2='40' stroke='currentColor'/><line x1='20.0' y1='36' x2='20.0' y2='44' stroke='currentColor'/><text x='20.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-4</text><line x1='56.0' y1='36' x2='56.0' y2='44' stroke='currentColor'/><text x='56.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-3</text><line x1='92.0' y1='36' x2='92.0' y2='44' stroke='currentColor'/><text x='92.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-2</text><line x1='128.0' y1='36' x2='128.0' y2='44' stroke='currentColor'/><text x='128.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>-1</text><line x1='164.0' y1='36' x2='164.0' y2='44' stroke='currentColor'/><text x='164.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>0</text><line x1='200.0' y1='36' x2='200.0' y2='44' stroke='currentColor'/><text x='200.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>1</text><line x1='236.0' y1='36' x2='236.0' y2='44' stroke='currentColor'/><text x='236.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>2</text><line x1='272.0' y1='36' x2='272.0' y2='44' stroke='currentColor'/><text x='272.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>3</text><line x1='308.0' y1='36' x2='308.0' y2='44' stroke='currentColor'/><text x='308.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>4</text><line x1='344.0' y1='36' x2='344.0' y2='44' stroke='currentColor'/><text x='344.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>5</text><line x1='380.0' y1='36' x2='380.0' y2='44' stroke='currentColor'/><text x='380.0' y='60' font-size='12' text-anchor='middle' fill='currentColor'>6</text><line x1='200.0' y1='22' x2='380' y2='22' stroke='currentColor' stroke-width='3'/><circle cx='200.0' cy='22' r='5' stroke='currentColor' fill='currentColor'/></svg>"
+     },
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(x > 1\\)",
+      "\\(x \\le 1\\)",
+      "\\(x \\ge 1\\)",
+      "\\(x < 1\\)"
+     ],
+     "hint": "Closed circle means the value is included.",
+     "solution": [
+      {
+       "tex": "\\text{closed circle at } 1,\\ \\text{arrow right}",
+       "why": "x \\ge 1"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the sum of all integers \\(x\\) that satisfy \\(-2 < x \\le 3\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "-2 is not included.",
+     "solution": [
+      {
+       "tex": "-1,0,1,2,3",
+       "why": "integers in the range"
+      },
+      {
+       "tex": "-1+0+1+2+3 = 5",
+       "why": "add"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Open circle for \\(<\\) and \\(>\\); closed circle for \\(\\le\\) and \\(\\ge\\).",
+    "When listing integers, check whether each end is included; decimal ends are never integers."
+   ],
+   "tip": "Say it out loud: the circle is 'filled' only when the value is allowed."
+  },
+  {
+   "id": "7-6",
+   "title": "Solving linear inequalities (including three-part and negatives)",
+   "rule": {
+    "heading": "Solve like an equation, with ONE extra rule",
+    "points": [
+     "Solve the same way as an equation: x terms on one side, plain numbers on the other.",
+     "For a three-part inequality, split it into two, solve each, then join them.",
+     "Multiply or divide by a NEGATIVE number: reverse the sign.",
+     "Why? 5 > 2, but -5 < -2. Making numbers negative flips their order."
+    ],
+    "tex": [
+     "-3x > 9 \\Rightarrow x < -3"
+    ]
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Solve \\(10q - 12 < 48 + 5q\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Solving an inequality works like solving an equation, step by step. There is only one new rule to learn, which we will meet when we divide by a negative number.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "We solve an inequality in the same way as an equation: get the q's on one side and the plain numbers on the other. There is 10q on the left and 5q on the right, so I take 5q away from both sides.",
+       "write": "10q - 5q - 12 < 48",
+       "mark": "underline"
+      },
+      {
+       "say": "That leaves 5q - 12 < 48. Now I add 12 to both sides to move the plain number across, which gives 5q < 60.",
+       "write": "5q < 60",
+       "mark": null
+      },
+      {
+       "say": "I divide both sides by 5. I am dividing by a positive number, so the sign stays the same. The answer is q < 12.",
+       "write": "q < 12",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "10q - 5q < 48 + 12",
+       "why": "collect terms"
+      },
+      {
+       "tex": "5q < 60",
+       "why": "simplify"
+      },
+      {
+       "tex": "q < 12",
+       "why": "divide by 5"
+      }
+     ],
+     "answer": "\\(q < 12\\)",
+     "label": "Basic inequality",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Solve \\(-3x > 9\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "I want x on its own, so I divide both sides by -3. This is the special case: I'm dividing by a negative number, and when that happens, the inequality sign has to flip around.",
+       "write": "-3x > 9",
+       "mark": "circle"
+      },
+      {
+       "say": "9 divided by -3 is -3. And the sign flips, so the greater-than becomes less-than. The answer is x < -3.",
+       "write": "x < -3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x < \\frac{9}{-3}",
+       "why": "divide by -3 and REVERSE the sign"
+      },
+      {
+       "tex": "x < -3",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x < -3\\)",
+     "label": "Negative number rule"
+    },
+    {
+     "level": "exam",
+     "question": "Solve \\(5 < 1 + 2x \\le 11\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "This is a three-part inequality, with 1 + 2x in the middle. I split it into two separate inequalities, one for the left half and one for the right half, and solve each.",
+       "write": "5 < 1 + 2x \\quad\\text{and}\\quad 1 + 2x \\le 11",
+       "mark": "arrow"
+      },
+      {
+       "say": "Left half: 5 < 1 + 2x. I take 1 from both sides to get 4 < 2x, then divide both sides by 2. That gives 2 < x, which is the same as x > 2.",
+       "write": "x > 2",
+       "mark": null
+      },
+      {
+       "say": "Right half: 1 + 2x is at most 11. I take 1 away to get 2x ≤ 10, then divide by 2, so x ≤ 5.",
+       "write": "x \\le 5",
+       "mark": null
+      },
+      {
+       "say": "Now I join the two results. x is bigger than 2 and at most 5, so I write it as 2 < x ≤ 5.",
+       "write": "2 < x \\le 5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4 < 2x \\Rightarrow x > 2",
+       "why": "left part"
+      },
+      {
+       "tex": "2x \\le 10 \\Rightarrow x \\le 5",
+       "why": "right part"
+      },
+      {
+       "tex": "2 < x \\le 5",
+       "why": "join"
+      }
+     ],
+     "answer": "\\(2 < x \\le 5\\)",
+     "label": "Three-part inequality"
+    },
+    {
+     "level": "exam",
+     "question": "Solve \\(-8 < 2 - 3x \\le 7\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "This one has three parts, and a negative x. I do the same thing as before and split it in two. Then I take care with the negative.",
+       "write": "-8 < 2 - 3x \\quad\\text{and}\\quad 2 - 3x \\le 7",
+       "mark": "arrow"
+      },
+      {
+       "say": "Left half: -8 < 2 - 3x. I take 2 from both sides to get -10 < -3x. Then I divide by -3, a negative, so the sign flips and I get 10/3 > x, which I write as x < 10/3.",
+       "write": "-10 < -3x \\Rightarrow x < \\tfrac{10}{3}",
+       "mark": "circle"
+      },
+      {
+       "say": "Right half: 2 - 3x is at most 7. I take 2 away to get -3x ≤ 5. I divide by -3, which is negative, so the sign flips again to give x ≥ -5/3.",
+       "write": "-3x \\le 5 \\Rightarrow x \\ge -\\tfrac{5}{3}",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I join them. x is at least -5/3 and less than 10/3, so the answer is -5/3 ≤ x < 10/3.",
+       "write": "-\\tfrac{5}{3} \\le x < \\tfrac{10}{3}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "-10 < -3x \\Rightarrow x < \\tfrac{10}{3}",
+       "why": "divide by -3, flip"
+      },
+      {
+       "tex": "-3x \\le 5 \\Rightarrow x \\ge -\\tfrac{5}{3}",
+       "why": "divide by -3, flip"
+      },
+      {
+       "tex": "-\\tfrac{5}{3} \\le x < \\tfrac{10}{3}",
+       "why": "join"
+      }
+     ],
+     "answer": "\\(-\\frac{5}{3} \\le x < \\frac{10}{3}\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Solve \\(7y \\le 21\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "y<=3",
+      "y≤3",
+      "y\\le3",
+      "y\\leq3"
+     ],
+     "options": [],
+     "hint": "Divide by 7.",
+     "solution": [
+      {
+       "tex": "y \\le 3",
+       "why": "divide by 7"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Solve \\(5x - 7 < 3x + 9\\). What is the greatest integer value of \\(x\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Solve for x first.",
+     "solution": [
+      {
+       "tex": "2x < 16 \\Rightarrow x < 8",
+       "why": "collect terms"
+      },
+      {
+       "tex": "\\text{greatest integer } 7",
+       "why": "8 is not included"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(-2x \\ge 10\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "x<=-5",
+      "x≤-5",
+      "x\\le-5",
+      "x\\leq-5"
+     ],
+     "options": [],
+     "hint": "Remember to reverse the sign.",
+     "solution": [
+      {
+       "tex": "x \\le -5",
+       "why": "divide by -2 and flip"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(4 < 3x - 2 \\le 13\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "2<x<=5",
+      "2<x≤5",
+      "2<x\\le5",
+      "2<x\\leq5"
+     ],
+     "options": [],
+     "hint": "Do the same to all three parts.",
+     "solution": [
+      {
+       "tex": "6 < 3x \\le 15",
+       "why": "add 2 throughout"
+      },
+      {
+       "tex": "2 < x \\le 5",
+       "why": "divide by 3"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the sum of all integers satisfying \\(-8 < 2 - 3x \\le 7\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Solve the inequality first.",
+     "solution": [
+      {
+       "tex": "-\\tfrac{5}{3} \\le x < \\tfrac{10}{3}",
+       "why": "solve"
+      },
+      {
+       "tex": "x = -1,0,1,2,3",
+       "why": "integers"
+      },
+      {
+       "tex": "-1+0+1+2+3 = 5",
+       "why": "add"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A student solves \\(-4x < 12\\) and writes \\(x < -3\\). Which statement is right?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "She is right",
+      "She forgot to reverse the sign: \\(x > -3\\)",
+      "She should get \\(x < 3\\)",
+      "She should get \\(x > 3\\)"
+     ],
+     "hint": "You divided by a negative.",
+     "solution": [
+      {
+       "tex": "x > -3",
+       "why": "dividing by -4 reverses the sign"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting to reverse the sign when multiplying or dividing by a negative number.",
+    "In a three-part inequality, whatever you do to one part, do to all three.",
+    "Reverse the sign ONLY when multiplying/dividing by a negative, not when subtracting."
+   ],
+   "tip": "A trick to avoid flipping: move the x term to the side where it is positive."
+  },
+  {
+   "id": "7-7",
+   "title": "Inequality regions (shading unwanted regions)",
+   "rule": {
+    "heading": "Two variables make a region",
+    "points": [
+     "An inequality in x and y describes a region of the graph, with a line as its edge.",
+     "y > ... means the region ABOVE the line. y < ... means the region BELOW.",
+     "< or >: dashed line (not included). ≤ or ≥: solid line (included).",
+     "Exam method: SHADE THE UNWANTED region, so the clear part is the answer.",
+     "Test the point (0, 0): if it works in the inequality, it is in the wanted region. If not, shade it out."
+    ],
+    "tex": [
+     "y > 3x + 2 \\;(\\text{above, broken}),\\quad y \\le 3x + 2 \\;(\\text{below, solid})"
+    ],
+    "visual": {
+     "kind": "plot",
+     "x": [
+      -4,
+      4
+     ],
+     "y": [
+      -6,
+      10
+     ],
+     "fns": [
+      "3*x + 2"
+     ],
+     "points": [],
+     "segments": [],
+     "grid": true
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Show the region \\(y \\ge -x + 3\\) by shading the unwanted region.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -4,
+       6
+      ],
+      "y": [
+       -4,
+       6
+      ],
+      "fns": [
+       "-x + 3"
+      ],
+      "points": [
+       [
+        0,
+        0,
+        "(0,0)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "An inequality with x and y describes a whole area of the graph. The edge of the area is a straight line. We will draw the line, then decide which side of it is wanted.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A graph inequality is shaded to show which points (x, y) work. The first step is to draw the edge of the region, which is the line y = -x + 3. It crosses the y-axis at 3 and the x-axis at 3. The sign includes equals, so I draw it as a solid line.",
+       "write": "y = -x + 3:\\ (0,3),\\ (3,0)",
+       "mark": "underline"
+      },
+      {
+       "say": "Next, I pick an easy test point, the origin (0, 0), where x = 0 and y = 0. I put those into the inequality to see whether the origin is on the wanted side.",
+       "write": "0 \\ge -0 + 3",
+       "mark": "circle"
+      },
+      {
+       "say": "The inequality says 0 is greater than or equal to 3, which is false. So the origin is not in the wanted region.",
+       "write": "0 \\ge 3 \\ \\times",
+       "mark": "box"
+      },
+      {
+       "say": "In an exam we shade the unwanted region. The origin is unwanted, so I shade the side with the origin, which is below the line. The clear space above the line is the answer.",
+       "write": "\\text{shade below the line}",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = -x + 3",
+       "why": "draw solid line"
+      },
+      {
+       "tex": "0 \\ge 3 \\text{ is false}",
+       "why": "test (0,0)"
+      },
+      {
+       "tex": "\\text{shade the side containing } (0,0)",
+       "why": "unwanted region"
+      }
+     ],
+     "answer": "Shade below the solid line \\(y = -x + 3\\); the region above is wanted.",
+     "label": "Question Type 1: shade the unwanted region",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Show the region \\(2x + y \\le 4\\) by shading the unwanted region.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       5
+      ],
+      "y": [
+       -3,
+       8
+      ],
+      "fns": [
+       "-2*x + 4"
+      ],
+      "points": [
+       [
+        0,
+        0,
+        "(0,0)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Here y is not on its own, so I first rearrange the inequality so that it looks like y = ... I take 2x from both sides to get y ≤ -2x + 4.",
+       "write": "y \\le -2x + 4",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I draw the line y = -2x + 4. It goes through (0, 4) and, when y is 0, through (2, 0). The sign includes equals, so the line is solid.",
+       "write": "(0,4),\\ (2,0)",
+       "mark": "underline"
+      },
+      {
+       "say": "I test the origin: put in x = 0 and y = 0 and I get 0 ≤ 4. That is true, so the origin is in the wanted region.",
+       "write": "0 \\le 0 + 4 \\ \\checkmark",
+       "mark": "box"
+      },
+      {
+       "say": "Since the origin is wanted, I shade the other side, the unwanted one. That is the region above the line.",
+       "write": "\\text{shade above}",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y \\le -2x + 4",
+       "why": "make y the subject"
+      },
+      {
+       "tex": "0 \\le 4 \\text{ true}",
+       "why": "test (0,0)"
+      },
+      {
+       "tex": "\\text{shade above the line}",
+       "why": "the side without the origin"
+      }
+     ],
+     "answer": "Shade above the solid line \\(y = -2x + 4\\)."
+    },
+    {
+     "level": "exam",
+     "question": "The unshaded region is the solution. Write down the inequality for the unshaded region shown (the line is broken and the unshaded region is above the line).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       8
+      ],
+      "y": [
+       -5,
+       5
+      ],
+      "fns": [
+       "x - 2"
+      ],
+      "points": [
+       [
+        2,
+        0,
+        "(2,0)"
+       ],
+       [
+        5,
+        3,
+        "(5,3)"
+       ],
+       [
+        0,
+        -2,
+        "(0,-2)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "This time I go backwards: I am given the picture, and I write the inequality. First I need the equation of the line. It cuts the y-axis at -2, so the number part c is -2.",
+       "write": "c = -2",
+       "mark": "underline"
+      },
+      {
+       "say": "The gradient is how steep the line is, found by rise divided by run. From (2, 0) to (5, 3) the line goes up 3 and across 3, so the gradient is 3 over 3, which is 1.",
+       "write": "m = \\frac{3-0}{5-2} = 1",
+       "mark": "circle"
+      },
+      {
+       "say": "So the line is y = x - 2. The line on the picture is broken, which means the points on it are not included. So I use a strict sign, which is just < or >.",
+       "write": "y = x - 2",
+       "mark": "box"
+      },
+      {
+       "say": "The clear (unshaded) region is above the line, so y is greater than the line. The answer is y > x - 2.",
+       "write": "y > x - 2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "c = -2,\\ m = \\frac{3-0}{5-2} = 1",
+       "why": "intercept and gradient"
+      },
+      {
+       "tex": "y = x - 2",
+       "why": "equation of the boundary"
+      },
+      {
+       "tex": "y > x - 2",
+       "why": "broken line, region above"
+      }
+     ],
+     "answer": "\\(y > x - 2\\)",
+     "label": "Reading an inequality from a graph"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "To show \\(y < 2\\) by shading the unwanted region, what do you shade?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Above the broken line \\(y = 2\\)",
+      "Below the broken line \\(y = 2\\)",
+      "Above the solid line \\(y = 2\\)",
+      "Left of the line"
+     ],
+     "hint": "Wanted is below, so unwanted is above.",
+     "solution": [
+      {
+       "tex": "y \\ge 2",
+       "why": "the unwanted region is y at least 2, above the line"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Is the point \\((1, 2)\\) in the region \\(y < x + 2\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "hint": "Substitute x = 1, y = 2.",
+     "solution": [
+      {
+       "tex": "2 < 1 + 2 = 3",
+       "why": "true, so yes"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Rearrange \\(3x - y \\ge 6\\) to make \\(y\\) the subject.",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "y<=3x-6",
+      "y≤3x-6",
+      "y\\le3x-6",
+      "y\\leq3x-6"
+     ],
+     "options": [],
+     "hint": "Dividing by -1 flips the sign.",
+     "solution": [
+      {
+       "tex": "-y \\ge 6 - 3x",
+       "why": "subtract 3x"
+      },
+      {
+       "tex": "y \\le 3x - 6",
+       "why": "multiply by -1 and REVERSE the sign"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "For \\(y > 2x - 1\\), the test point \\((0,0)\\) gives \\(0 > -1\\). So \\((0,0)\\) is:",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "In the wanted region (do not shade it)",
+      "In the unwanted region (shade it)",
+      "On the boundary",
+      "Cannot tell"
+     ],
+     "hint": "Is 0 > -1 true?",
+     "solution": [
+      {
+       "tex": "0 > -1 \\text{ true}",
+       "why": "origin satisfies it, so it is in the wanted region"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The line \\(y = 2x - 1\\) is solid. The unshaded region is BELOW the line. Which inequality describes the unshaded region?",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       4
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "fns": [
+       "2*x - 1"
+      ],
+      "points": [
+       [
+        0,
+        -1,
+        "(0,-1)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(y \\ge 2x - 1\\)",
+      "\\(y \\le 2x - 1\\)",
+      "\\(y < 2x - 1\\)",
+      "\\(y > 2x - 1\\)"
+     ],
+     "hint": "Solid means the line is included; below means less than.",
+     "solution": [
+      {
+       "tex": "y \\le 2x - 1",
+       "why": "solid line, below"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Solid line for \\(\\le, \\ge\\); broken line for \\(<, >\\).",
+    "Rearranging with a negative coefficient of y flips the inequality sign.",
+    "The exam asks you to shade the UNWANTED region: the answer is the clear part."
+   ],
+   "tip": "Always test (0,0) unless the line passes through the origin, then test another easy point like (1,0) or (0,1)."
+  },
+  {
+   "id": "7-8",
+   "title": "Simultaneous inequalities",
+   "rule": {
+    "heading": "Several inequalities at once",
+    "points": [
+     "Turn each inequality into a line and draw all the lines.",
+     "For each inequality, shade the side you do NOT want.",
+     "The space left clear works for ALL the inequalities.",
+     "The corners of that region are where the lines cross."
+    ],
+    "tex": [
+     "y \\ge x,\\quad y \\le 4,\\quad x \\ge 1"
+    ],
+    "visual": {
+     "kind": "plot",
+     "x": [
+      -2,
+      7
+     ],
+     "y": [
+      -2,
+      7
+     ],
+     "fns": [
+      "x",
+      "4"
+     ],
+     "points": [],
+     "segments": [
+      [
+       [
+        1,
+        -2
+       ],
+       [
+        1,
+        7
+       ]
+      ]
+     ],
+     "grid": true
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Show the region \\(y < 2\\) by shading the unwanted region.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -4,
+       5
+      ],
+      "y": [
+       -3,
+       5
+      ],
+      "fns": [
+       "2"
+      ],
+      "points": [],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Sometimes there are several inequalities at once. We draw each one's line, shade out the side we do not want, and the space left clear is the answer.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Now we use several inequalities together. First, one at a time. For y < 2, I draw the horizontal line y = 2. It is dashed (broken) because the sign is strict, meaning the line itself is not included.",
+       "write": "y = 2 \\;(\\text{broken})",
+       "mark": "underline"
+      },
+      {
+       "say": "I want y less than 2, so the wanted region is below the line. We shade the unwanted region, which is above the line.",
+       "write": "\\text{shade above}",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = 2",
+       "why": "broken horizontal line"
+      },
+      {
+       "tex": "\\text{shade } y \\ge 2",
+       "why": "unwanted region"
+      }
+     ],
+     "answer": "Shade above the broken line \\(y = 2\\).",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Show the region \\(y \\le 3x - 1\\) by shading the unwanted region.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       4
+      ],
+      "y": [
+       -6,
+       8
+      ],
+      "fns": [
+       "3*x - 1"
+      ],
+      "points": [
+       [
+        0,
+        -1,
+        "(0,-1)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "The line is y = 3x - 1. It crosses the y-axis at -1, and the gradient (how steep it is) is 3. The sign includes equals, so it is solid.",
+       "write": "y = 3x - 1",
+       "mark": "underline"
+      },
+      {
+       "say": "y is less than or equal to the line, so the wanted points are below it. I shade the unwanted side, which is above the line.",
+       "write": "\\text{shade above}",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = 3x - 1",
+       "why": "solid line"
+      },
+      {
+       "tex": "\\text{shade } y > 3x - 1",
+       "why": "unwanted region, above the line"
+      }
+     ],
+     "answer": "Shade above the solid line \\(y = 3x - 1\\)."
+    },
+    {
+     "level": "exam",
+     "question": "Show the region satisfying \\(y \\ge x,\\ y \\le 4,\\ x \\ge 1\\) by shading the unwanted regions.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -2,
+       7
+      ],
+      "y": [
+       -2,
+       7
+      ],
+      "fns": [
+       "x",
+       "4"
+      ],
+      "points": [
+       [
+        1,
+        1,
+        "(1,1)"
+       ],
+       [
+        1,
+        4,
+        "(1,4)"
+       ],
+       [
+        4,
+        4,
+        "(4,4)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         1,
+         -2
+        ],
+        [
+         1,
+         7
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "We have three inequalities, so I draw three lines: y = x, y = 4 and x = 1. I draw all of them first, and then shade for each one. The sign includes equals, so they are all solid.",
+       "write": "y = x,\\quad y = 4,\\quad x = 1",
+       "mark": "underline"
+      },
+      {
+       "say": "First, y ≥ x. y is at least the line, so the wanted side is above y = x. I shade the unwanted side, which is below that line.",
+       "write": "\\text{shade below } y = x",
+       "mark": "arrow"
+      },
+      {
+       "say": "Second, y ≤ 4. The wanted side is below the line y = 4, so I shade above it.",
+       "write": "\\text{shade above } y = 4",
+       "mark": "arrow"
+      },
+      {
+       "say": "Third, x ≥ 1. This is the right-hand side of the vertical line x = 1, so I shade the left of it.",
+       "write": "\\text{shade left of } x = 1",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now I look at the space that nothing has shaded. It is a triangle, and every point inside it works for all three inequalities.",
+       "write": "\\text{triangle } (1,1),(1,4),(4,4)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=x,\\ y=4,\\ x=1",
+       "why": "boundary lines"
+      },
+      {
+       "tex": "\\text{shade } y<x,\\ y>4,\\ x<1",
+       "why": "unwanted regions"
+      },
+      {
+       "tex": "\\text{vertices } (1,1),(1,4),(4,4)",
+       "why": "unshaded triangle"
+      }
+     ],
+     "answer": "Unshaded triangle with vertices \\((1,1), (1,4), (4,4)\\).",
+     "label": "Question Type 3: simultaneous inequalities"
+    },
+    {
+     "level": "exam",
+     "question": "Show the region satisfying \\(2x + y \\ge 4,\\ y < -x + 5,\\ x \\ge 1\\) by shading the unwanted regions.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -2,
+       6
+      ],
+      "y": [
+       -4,
+       10
+      ],
+      "fns": [
+       "-2*x + 4",
+       "-x + 5"
+      ],
+      "points": [
+       [
+        1,
+        2,
+        "(1,2)"
+       ],
+       [
+        1,
+        4,
+        "(1,4)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         1,
+         -4
+        ],
+        [
+         1,
+         10
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Again there are three inequalities. The first, 2x + y ≥ 4, has y mixed up with other terms, so I rearrange it by taking 2x from both sides. That gives y ≥ -2x + 4.",
+       "write": "y \\ge -2x + 4",
+       "mark": "circle"
+      },
+      {
+       "say": "The three lines are y = -2x + 4, y = -x + 5 and x = 1. The second inequality uses the strict sign <, so that line is dashed. The other two are solid.",
+       "write": "y=-2x+4,\\; y=-x+5,\\; x=1",
+       "mark": "underline"
+      },
+      {
+       "say": "For y ≥ -2x + 4, the wanted side is above, so I shade below. For y < -x + 5, the wanted side is below, so I shade above. For x ≥ 1, I shade left of the line.",
+       "write": "\\text{shade the three unwanted sides}",
+       "mark": "arrow"
+      },
+      {
+       "say": "The space left clear is open to the right. At x = 1 it starts between the heights 2 and 4. Every point in the clear space works for all three.",
+       "write": "(1,2)\\ \\text{and}\\ (1,4)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y \\ge -2x + 4,\\ y < -x + 5,\\ x \\ge 1",
+       "why": "rearranged"
+      },
+      {
+       "tex": "\\text{shade } y<-2x+4,\\ y>-x+5,\\ x<1",
+       "why": "unwanted regions"
+      },
+      {
+       "tex": "\\text{at } x=1: y=2 \\text{ and } y=4",
+       "why": "corner points of the wedge"
+      }
+     ],
+     "answer": "Unshaded region: between the two lines, to the right of \\(x = 1\\)."
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "The unshaded region for \\(y \\ge x,\\ y \\le 4,\\ x \\ge 1\\) is a triangle with vertices \\((1,1), (1,4), (4,4)\\). Find its area.",
+     "visual": null,
+     "type": "num",
+     "answer": 4.5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Base 4 - 1, height 4 - 1.",
+     "solution": [
+      {
+       "tex": "\\text{base}=3,\\ \\text{height}=3",
+       "why": "right-angled triangle"
+      },
+      {
+       "tex": "\\tfrac12 \\times 3 \\times 3 = 4.5",
+       "why": "area"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Which point satisfies all of \\(y \\ge x,\\ y \\le 4,\\ x \\ge 1\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\((0, 3)\\)",
+      "\\((2, 3)\\)",
+      "\\((3, 2)\\)",
+      "\\((2, 5)\\)"
+     ],
+     "hint": "Test each inequality.",
+     "solution": [
+      {
+       "tex": "(2,3): 3 \\ge 2,\\ 3 \\le 4,\\ 2 \\ge 1",
+       "why": "all true"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "How many points with integer coordinates satisfy \\(x \\ge 1,\\ y \\ge 1,\\ x + y \\le 4\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "List by x = 1, 2, 3.",
+     "solution": [
+      {
+       "tex": "(1,1),(1,2),(1,3),(2,1),(2,2),(3,1)",
+       "why": "list them"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "At which point do the lines \\(x + y = 5\\) and \\(y = 1\\) meet?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\((1, 4)\\)",
+      "\\((5, 1)\\)",
+      "\\((4, 1)\\)",
+      "\\((6, 1)\\)"
+     ],
+     "hint": "Put y = 1 into the first line.",
+     "solution": [
+      {
+       "tex": "x + 1 = 5 \\Rightarrow x = 4",
+       "why": "so (4, 1)"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Show on a grid the region \\(x \\ge 0,\\ y \\ge 0,\\ x + y \\le 5\\) by shading the unwanted regions. State the vertices of the unshaded region.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -2,
+       7
+      ],
+      "y": [
+       -2,
+       7
+      ],
+      "fns": [
+       "5 - x"
+      ],
+      "points": [
+       [
+        0,
+        0,
+        "(0,0)"
+       ],
+       [
+        5,
+        0,
+        "(5,0)"
+       ],
+       [
+        0,
+        5,
+        "(0,5)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "type": "self",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Three lines, three unwanted regions.",
+     "solution": [
+      {
+       "tex": "x = 0,\\ y = 0,\\ x + y = 5",
+       "why": "boundary lines"
+      },
+      {
+       "tex": "\\text{shade } x<0,\\ y<0,\\ x+y>5",
+       "why": "unwanted regions"
+      },
+      {
+       "tex": "(0,0),\\ (5,0),\\ (0,5)",
+       "why": "triangle left unshaded"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Shade the UNWANTED side each time, then read the clear region at the end.",
+    "Use broken lines for \\(<, >\\) and solid for \\(\\le, \\ge\\) on every boundary.",
+    "Vertical line: \\(x \\ge 1\\) wants the right-hand side, so shade the left."
+   ],
+   "tip": "Label each line with its equation as you draw it, so you do not shade the wrong side."
+  },
+  {
+   "id": "7-9",
+   "title": "Completing the square",
+   "rule": {
+    "heading": "Rewriting a quadratic as a square plus a number",
+    "points": [
+     "A perfect square looks like x² + 10x + 25 = (x + 5)². Most quadratics are not like that, but we can rewrite them so they are.",
+     "Find a, b and c. a is the number in front of x², b is the number in front of x, and c is the number on its own. When a = 1, use the pattern below.",
+     "When a is not 1, take a out as a factor of the x² and x terms first.",
+     "It is used to solve equations, and later to find the turning point of a graph."
+    ],
+    "tex": [
+     "x^2 + bx + c = \\left(x + \\frac{b}{2}\\right)^2 - \\left(\\frac{b}{2}\\right)^2 + c"
+    ]
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Complete the square for \\(x^2 + 6x + 5\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Completing the square means rewriting a quadratic like x² + 6x + 5 as a bracket squared plus a number, like (x + 3)² - 4. This form helps us solve equations and find turning points.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Completing the square means rewriting x² + 6x + 5 in the form (x + something)² + a number. In x² + bx + c, b is the number in front of x. Here b = 6 and c = 5, and half of b is 3.",
+       "write": "(x + \\tfrac{6}{2})^2 - (\\tfrac{6}{2})^2 + 5",
+       "mark": "underline"
+      },
+      {
+       "say": "Use the pattern: the bracket (x + 3) squared, then subtract the square of that 3, and keep the 5. The bracket (x + 3)² gives an extra 9 that was never there, so I take it away again.",
+       "write": "(x+3)^2 - 9 + 5",
+       "mark": null
+      },
+      {
+       "say": "Now tidy up. -9 + 5 is -4. So x² + 6x + 5 is the same as (x + 3)² - 4.",
+       "write": "(x+3)^2 - 4",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\left(x+\\tfrac62\\right)^2 - \\left(\\tfrac62\\right)^2 + 5",
+       "why": "formula with b = 6, c = 5"
+      },
+      {
+       "tex": "(x+3)^2 - 9 + 5",
+       "why": "simplify"
+      },
+      {
+       "tex": "(x+3)^2 - 4",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\((x+3)^2 - 4\\)",
+     "label": "Complete the square",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Solve \\(x^2 - 4x + 1 = 0\\) by completing the square.",
+     "visual": null,
+     "board": [
+      {
+       "say": "We want to solve x² - 4x + 1 = 0. Here b = -4 and c = 1. Half of b is -2, so the bracket is (x - 2).",
+       "write": "(x - 2)^2 - (-2)^2 + 1 = 0",
+       "mark": "underline"
+      },
+      {
+       "say": "Using the pattern, I write (x - 2)², subtract the square of -2, which is 4, and keep the 1. -4 + 1 is -3, so the equation is (x - 2)² - 3 = 0.",
+       "write": "(x-2)^2 - 3 = 0",
+       "mark": "circle"
+      },
+      {
+       "say": "I add 3 to both sides, so (x - 2)² = 3. Then I take the square root of both sides. There are two possible roots, positive and negative, so I write plus or minus root 3.",
+       "write": "(x-2)^2 = 3 \\Rightarrow x - 2 = \\pm\\sqrt3",
+       "mark": null
+      },
+      {
+       "say": "I add 2 to both sides to get x = 2 plus or minus root 3. On a calculator, that gives 3.73 for the plus and 0.268 for the minus.",
+       "write": "x = 2 \\pm \\sqrt3 = 3.73,\\ 0.268",
+       "mark": "box",
+       "calc": "2 + √ 3 ="
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(x-2)^2 - 4 + 1 = 0",
+       "why": "complete the square"
+      },
+      {
+       "tex": "(x-2)^2 = 3",
+       "why": "rearrange"
+      },
+      {
+       "tex": "x = 2 \\pm \\sqrt{3}",
+       "why": "square root, both signs"
+      },
+      {
+       "tex": "x = 3.73 \\text{ or } 0.268",
+       "why": "3 s.f."
+      }
+     ],
+     "answer": "\\(x = 3.73\\) or \\(x = 0.268\\) (3 s.f.)",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "Complete the square for \\(2x^2 + 8x + 3\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Now the number in front of x² is 2, not 1, so the pattern does not work yet. First I take 2 out as a common factor of every term, and 8 divided by 2 is 4 and 3 divided by 2 is three halves.",
+       "write": "2\\left(x^2 + 4x + \\tfrac32\\right)",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I complete the square on what is inside the bracket. Half of 4 is 2, so the bracket is (x + 2)². I subtract 2 squared, which is 4, and keep the three halves.",
+       "write": "2\\left((x+2)^2 - 4 + \\tfrac32\\right)",
+       "mark": null
+      },
+      {
+       "say": "-4 plus three halves is -5/2. So inside the big bracket I now have (x + 2)² - 5/2.",
+       "write": "2\\left((x+2)^2 - \\tfrac52\\right)",
+       "mark": null
+      },
+      {
+       "say": "Finally I multiply the 2 back in. 2 times (x + 2)² stays as it is, and 2 times -5/2 is -5. So the answer is 2(x + 2)² - 5.",
+       "write": "2(x+2)^2 - 5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2\\left(x^2+4x+\\tfrac32\\right)",
+       "why": "factor out 2"
+      },
+      {
+       "tex": "2\\left((x+2)^2 - 4 + \\tfrac32\\right)",
+       "why": "complete the square inside"
+      },
+      {
+       "tex": "2(x+2)^2 - 5",
+       "why": "multiply by 2"
+      }
+     ],
+     "answer": "\\(2(x+2)^2 - 5\\)",
+     "label": "When a is not 1"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Write \\(x^2 - 10x + 9\\) in the form \\((x+p)^2 + q\\). What is \\(q\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": -16,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Half of -10 is -5.",
+     "solution": [
+      {
+       "tex": "(x-5)^2 - 25 + 9",
+       "why": "complete the square"
+      },
+      {
+       "tex": "(x-5)^2 - 16",
+       "why": "so q = -16"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Write \\(x^2 + 8x + 3\\) as \\((x+p)^2 + q\\). Find \\(q\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -13,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "p = 4.",
+     "solution": [
+      {
+       "tex": "(x+4)^2 - 16 + 3",
+       "why": "complete the square"
+      },
+      {
+       "tex": "(x+4)^2 - 13",
+       "why": "q = -13"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(x^2 + 2x - 7 = 0\\) by completing the square. Give the larger root to 2 decimal places.",
+     "visual": null,
+     "type": "num",
+     "answer": 1.83,
+     "tol": 0.01,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "x = -1 ± √8.",
+     "solution": [
+      {
+       "tex": "(x+1)^2 - 1 - 7 = 0",
+       "why": "complete the square"
+      },
+      {
+       "tex": "(x+1)^2 = 8 \\Rightarrow x = -1 \\pm \\sqrt8",
+       "why": "solve"
+      },
+      {
+       "tex": "x = 1.83 \\text{ or } -3.83",
+       "why": "calculator"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "What is the minimum value of \\(x^2 - 6x + 11\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "A square is never negative.",
+     "solution": [
+      {
+       "tex": "(x-3)^2 - 9 + 11",
+       "why": "complete the square"
+      },
+      {
+       "tex": "(x-3)^2 + 2",
+       "why": "minimum when bracket is 0: value 2"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve \\(2x^2 - 4x - 1 = 0\\) by completing the square. Give the larger root to 2 decimal places.",
+     "visual": null,
+     "type": "num",
+     "answer": 2.22,
+     "tol": 0.01,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Factor out 2 first.",
+     "solution": [
+      {
+       "tex": "2\\left(x^2 - 2x - \\tfrac12\\right) = 0",
+       "why": "factor out 2"
+      },
+      {
+       "tex": "2\\left((x-1)^2 - \\tfrac32\\right) = 0",
+       "why": "complete the square"
+      },
+      {
+       "tex": "(x-1)^2 = \\tfrac32 \\Rightarrow x = 1 \\pm \\sqrt{1.5}",
+       "why": "solve"
+      },
+      {
+       "tex": "x = 2.22 \\text{ or } -0.22",
+       "why": "calculator"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Half of b, then square it: \\((b/2)^2\\), not \\(b^2/2\\).",
+    "When \\(a \\ne 1\\), factor out \\(a\\) from the \\(x^2\\) and \\(x\\) terms only, then multiply back at the end.",
+    "Square-rooting gives plus AND minus."
+   ],
+   "tip": "In \\((x - h)^2 + k\\) the turning point of the graph is \\((h, k)\\): this is why completing the square is so useful."
+  },
+  {
+   "id": "7-10",
+   "title": "The quadratic formula",
+   "rule": {
+    "heading": "When it will not factorise nicely",
+    "points": [
+     "For ax² + bx + c = 0, find a, b and c, and keep their signs.",
+     "Put them into the formula. The ± means two answers: one using +, and one using -.",
+     "Round to 3 significant figures unless told otherwise.",
+     "It is very handy when the answers are decimals or contain roots."
+    ],
+    "tex": [
+     "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}"
+    ]
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Solve \\(x^2 - 5x + 2 = 0\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The quadratic formula is a recipe that solves any equation of the form ax² + bx + c = 0. We read off the three numbers a, b and c, then put them into the formula.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The quadratic formula solves any equation of the form ax² + bx + c = 0. First I read off a, b and c. a is the number in front of x², b is the number in front of x, and c is the number alone. Here a = 1, b = -5 and c = 2. Watch the minus on the 5.",
+       "write": "a = 1,\\ b = -5,\\ c = 2",
+       "mark": "underline"
+      },
+      {
+       "say": "I put them into the formula. Minus b is minus negative 5, which is plus 5. And b squared is 25, because a negative times a negative is a positive.",
+       "write": "x = \\frac{-(-5) \\pm \\sqrt{(-5)^2 - 4(1)(2)}}{2(1)}",
+       "mark": "circle"
+      },
+      {
+       "say": "Under the root sign, 25 - 4 times 1 times 2 is 25 - 8, which is 17. So I have 5 plus or minus root 17, all over 2.",
+       "write": "x = \\frac{5 \\pm \\sqrt{17}}{2}",
+       "mark": null
+      },
+      {
+       "say": "The plus sign gives 4.56 and the minus sign gives 0.438. The plus or minus means two answers, so I do the calculation twice.",
+       "write": "x = 4.56 \\text{ or } x = 0.438",
+       "mark": "box",
+       "calc": "( 5 + √ 17 ) ÷ 2 ="
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "a=1,\\ b=-5,\\ c=2",
+       "why": "identify"
+      },
+      {
+       "tex": "x = \\frac{5 \\pm \\sqrt{25-8}}{2}",
+       "why": "substitute"
+      },
+      {
+       "tex": "x = 4.56 \\text{ or } 0.438",
+       "why": "3 s.f."
+      }
+     ],
+     "answer": "\\(x = 4.56\\) or \\(x = 0.438\\)",
+     "label": "Quadratic formula",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "Solve \\(2x^2 + 3x - 4 = 0\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The equation is 2x² + 3x - 4 = 0. So a = 2, b = 3 and c = -4. The c has a minus sign, and I must keep it.",
+       "write": "a = 2,\\ b = 3,\\ c = -4",
+       "mark": "underline"
+      },
+      {
+       "say": "The part under the root is b² - 4ac. b² is 9. And -4 times 2 times -4 is +32, because two negatives make a positive. So I get 9 + 32 = 41.",
+       "write": "b^2 - 4ac = 9 + 32 = 41",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I put it all in: minus b is -3, and 2a is 4. So x equals -3 plus or minus root 41, all over 4.",
+       "write": "x = \\frac{-3 \\pm \\sqrt{41}}{4}",
+       "mark": null
+      },
+      {
+       "say": "I work out the two answers with a calculator: the plus gives 0.851 and the minus gives -2.35.",
+       "write": "x = 0.851 \\text{ or } -2.35",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "b^2 - 4ac = 9 + 32 = 41",
+       "why": "discriminant"
+      },
+      {
+       "tex": "x = \\frac{-3 \\pm \\sqrt{41}}{4}",
+       "why": "substitute"
+      },
+      {
+       "tex": "x = 0.851 \\text{ or } -2.35",
+       "why": "3 s.f."
+      }
+     ],
+     "answer": "\\(x = 0.851\\) or \\(x = -2.35\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Solve \\(5x^2 + 2x - 3 = 0\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Here a = 5, b = 2 and c = -3. Under the root sign, b² is 4 and -4ac is -4 times 5 times -3, which is +60. So 4 + 60 = 64.",
+       "write": "b^2 - 4ac = 4 + 60 = 64",
+       "mark": "circle"
+      },
+      {
+       "say": "64 is a perfect square, because 8 times 8 is 64. So the root is a whole number, 8, and the formula gives -2 plus or minus 8, over 10.",
+       "write": "x = \\frac{-2 \\pm 8}{10}",
+       "mark": null
+      },
+      {
+       "say": "Using plus: -2 + 8 is 6, and 6 over 10 is 0.6. Using minus: -2 - 8 is -10, and -10 over 10 is -1.",
+       "write": "x = 0.6 \\text{ or } x = -1",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "b^2 - 4ac = 64",
+       "why": "discriminant"
+      },
+      {
+       "tex": "x = \\frac{-2 \\pm 8}{10}",
+       "why": "substitute"
+      },
+      {
+       "tex": "x = 0.6 \\text{ or } -1",
+       "why": "two solutions"
+      }
+     ],
+     "answer": "\\(x = 0.6\\) or \\(x = -1\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "For \\(x^2 - 5x + 2 = 0\\), work out \\(b^2 - 4ac\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 17,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "a = 1, b = -5, c = 2.",
+     "solution": [
+      {
+       "tex": "(-5)^2 - 4(1)(2) = 25 - 8 = 17",
+       "why": "discriminant"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Solve \\(x^2 - 3x - 2 = 0\\). Give the positive solution to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 3.56,
+     "tol": 0.01,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "b = -3, c = -2.",
+     "solution": [
+      {
+       "tex": "x = \\frac{3 \\pm \\sqrt{9 + 8}}{2}",
+       "why": "substitute"
+      },
+      {
+       "tex": "x = 3.56 \\text{ or } -0.562",
+       "why": "calculator"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(3x^2 + 5x - 1 = 0\\). Give the negative solution to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": -1.85,
+     "tol": 0.01,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Discriminant is 37.",
+     "solution": [
+      {
+       "tex": "x = \\frac{-5 \\pm \\sqrt{25 + 12}}{6}",
+       "why": "substitute"
+      },
+      {
+       "tex": "x = 0.180 \\text{ or } -1.85",
+       "why": "calculator"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(2x^2 - 7x + 4 = 0\\). Give the smaller solution to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.719,
+     "tol": 0.01,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "b = -7.",
+     "solution": [
+      {
+       "tex": "x = \\frac{7 \\pm \\sqrt{49 - 32}}{4}",
+       "why": "substitute"
+      },
+      {
+       "tex": "x = 2.78 \\text{ or } 0.719",
+       "why": "calculator"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve \\(x^2 + x - 1 = 0\\). Give the positive solution to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.618,
+     "tol": 0.005,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "a = b = 1, c = -1.",
+     "solution": [
+      {
+       "tex": "x = \\frac{-1 \\pm \\sqrt{5}}{2}",
+       "why": "substitute"
+      },
+      {
+       "tex": "x = 0.618 \\text{ or } -1.62",
+       "why": "calculator"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "If \\(b^2 - 4ac < 0\\), the quadratic equation has:",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Two solutions",
+      "One solution",
+      "No real solutions",
+      "Three solutions"
+     ],
+     "hint": "Can you square-root a negative number?",
+     "solution": [
+      {
+       "tex": "\\sqrt{\\text{negative}}",
+       "why": "is not a real number"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Sign of b: if b = -5 then -b = +5 and b squared is +25 (use brackets).",
+    "Divide the WHOLE top by 2a, not just the root.",
+    "Write the equation as = 0 before reading off a, b, c."
+   ],
+   "tip": "Type the formula into your calculator with brackets, once for plus and once for minus. Or use the calculator's equation mode to double check."
+  },
+  {
+   "id": "7-11",
+   "title": "Algebraic fractions",
+   "rule": {
+    "heading": "Simplify, multiply, divide, add and subtract",
+    "points": [
+     "To simplify, divide the top and bottom by their HCF (the biggest number or letter that goes into both). You can cancel factors, which are multiplied, not terms, which are added.",
+     "Factorise first: difference of two squares, common factors and so on.",
+     "To multiply: factorise, cancel, then multiply what is left. To divide: flip the second fraction, then multiply.",
+     "To add or subtract: make the bottoms the same, combine the tops, then simplify."
+    ],
+    "tex": [
+     "\\frac{18x^2}{12x} = \\frac{3x}{2}",
+     "\\frac{x^2 - 9}{x + 3} = \\frac{(x-3)(x+3)}{x+3} = x - 3"
+    ]
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Simplify \\(\\dfrac{18x^2}{12x}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "An algebraic fraction is a fraction with letters in it. We use the same ideas as for normal fractions, but we factorise first so we can see what cancels.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "An algebraic fraction is a fraction with letters in it. To simplify, we divide the top and bottom by the same thing. The biggest thing both can be divided by is the HCF, the highest common factor. 18 and 12 share a 6, and both have an x, so the HCF is 6x.",
+       "write": "\\text{HCF} = 6x",
+       "mark": "underline"
+      },
+      {
+       "say": "I divide the top, 18x², by 6x, and I divide the bottom, 12x, by 6x. Whatever I do to the top I must also do to the bottom.",
+       "write": "\\frac{18x^2 \\div 6x}{12x \\div 6x}",
+       "mark": "circle"
+      },
+      {
+       "say": "18x² divided by 6x is 3x. 12x divided by 6x is 2. So the simplified answer is 3x over 2.",
+       "write": "\\frac{3x}{2}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{HCF} = 6x",
+       "why": "numbers and letters"
+      },
+      {
+       "tex": "\\frac{3x}{2}",
+       "why": "divide top and bottom by 6x"
+      }
+     ],
+     "answer": "\\(\\dfrac{3x}{2}\\)",
+     "label": "Simplify using HCF",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Simplify \\(\\dfrac{x^2 - 9}{x + 3}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "We can only cancel things that are multiplied, so first I try to factorise the top. x² - 9 is a difference of two squares, which means one square minus another: x² minus 3².",
+       "write": "x^2 - 3^2",
+       "mark": "underline"
+      },
+      {
+       "say": "A difference of two squares factorises into two brackets, (x - 3)(x + 3). So the fraction becomes (x - 3)(x + 3) over (x + 3).",
+       "write": "\\frac{(x-3)(x+3)}{x+3}",
+       "mark": "circle"
+      },
+      {
+       "say": "Now the bracket (x + 3) is on the top and the bottom, so it cancels. I am left with x - 3.",
+       "write": "x - 3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x^2 - 9 = (x-3)(x+3)",
+       "why": "difference of two squares"
+      },
+      {
+       "tex": "\\frac{(x-3)(x+3)}{x+3} = x - 3",
+       "why": "cancel x + 3"
+      }
+     ],
+     "answer": "\\(x - 3\\)",
+     "label": "Factorise first"
+    },
+    {
+     "level": "exam",
+     "question": "Simplify \\(\\dfrac{x^2 - 4}{x} \\times \\dfrac{3x}{2(x+2)}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "To multiply fractions with letters, I first factorise everything I can. x² - 4 is also a difference of two squares, so it becomes (x - 2)(x + 2).",
+       "write": "\\frac{(x-2)(x+2)}{x} \\times \\frac{3x}{2(x+2)}",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I can cancel anything that appears on the top of one fraction and the bottom of the other. The bracket (x + 2) cancels, and so does the x. That leaves (x - 2) over 1 times 3 over 2.",
+       "write": "\\frac{(x-2)}{1} \\times \\frac{3}{2}",
+       "mark": null
+      },
+      {
+       "say": "I multiply the tops together and the bottoms together. The answer is 3(x - 2) over 2.",
+       "write": "\\frac{3(x-2)}{2}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{(x-2)(x+2)}{x} \\times \\frac{3x}{2(x+2)}",
+       "why": "factorise"
+      },
+      {
+       "tex": "\\frac{3(x-2)}{2}",
+       "why": "cancel common factors"
+      }
+     ],
+     "answer": "\\(\\dfrac{3(x-2)}{2}\\)",
+     "label": "Multiplication"
+    },
+    {
+     "level": "exam",
+     "question": "Simplify \\(\\dfrac{4x}{x^2 - 1} \\div \\dfrac{2}{x - 1}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "To divide by a fraction, I flip the second fraction upside down and then multiply instead. I only flip the second one. So the problem becomes 4x over (x² - 1) times (x - 1) over 2.",
+       "write": "\\frac{4x}{x^2-1} \\times \\frac{x-1}{2}",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I factorise x² - 1. It is a difference of two squares, so it is (x - 1)(x + 1). Now I can see the bracket (x - 1) on the top and bottom.",
+       "write": "\\frac{4x}{(x-1)(x+1)} \\times \\frac{x-1}{2}",
+       "mark": null
+      },
+      {
+       "say": "The bracket (x - 1) cancels, and 4 over 2 cancels to 2. That leaves 2x over (x + 1).",
+       "write": "\\frac{2x}{x+1}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{4x}{(x-1)(x+1)} \\times \\frac{x-1}{2}",
+       "why": "flip and factorise"
+      },
+      {
+       "tex": "\\frac{2x}{x+1}",
+       "why": "cancel"
+      }
+     ],
+     "answer": "\\(\\dfrac{2x}{x+1}\\)",
+     "label": "Division"
+    },
+    {
+     "level": "exam",
+     "question": "Simplify \\(\\dfrac{1}{x+2} - \\dfrac{2}{x-2}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "To add or subtract fractions, they need the same bottom, called a common denominator. I can't just cancel here. A safe choice is to multiply the two bottoms together: (x + 2)(x - 2).",
+       "write": "(x+2)(x-2)",
+       "mark": "underline"
+      },
+      {
+       "say": "To get the common bottom, I multiply the first fraction's top and bottom by (x - 2), and the second fraction's top and bottom by (x + 2). Now both fractions have the same bottom, so I can combine the tops.",
+       "write": "\\frac{(x-2) - 2(x+2)}{(x+2)(x-2)}",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I expand the top. The minus sign in front of 2(x + 2) applies to everything in the bracket. So x - 2 - 2x - 4, and collecting terms gives -x - 6.",
+       "write": "x - 2 - 2x - 4 = -x - 6",
+       "mark": null
+      },
+      {
+       "say": "The answer is -x - 6 over (x + 2)(x - 2), which I can also write as -x - 6 over x² - 4.",
+       "write": "\\frac{-x-6}{x^2-4}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{(x-2)}{(x+2)(x-2)} - \\frac{2(x+2)}{(x+2)(x-2)}",
+       "why": "common denominator"
+      },
+      {
+       "tex": "\\frac{x-2-2x-4}{(x+2)(x-2)}",
+       "why": "combine numerators"
+      },
+      {
+       "tex": "\\frac{-x-6}{x^2-4}",
+       "why": "simplify"
+      }
+     ],
+     "answer": "\\(\\dfrac{-x-6}{x^2-4}\\)",
+     "label": "Subtraction"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Simplify \\(\\dfrac{20y^2}{15y}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "4y/3",
+      "(4y)/3",
+      "4/3y",
+      "4y÷3"
+     ],
+     "options": [],
+     "hint": "HCF is 5y.",
+     "solution": [
+      {
+       "tex": "\\frac{20y^2}{15y} = \\frac{4y}{3}",
+       "why": "HCF is 5y"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Simplify \\(\\dfrac{2x^2 - 6x}{4x}\\).",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\dfrac{x-3}{2}\\)",
+      "\\(\\dfrac{x-6}{2}\\)",
+      "\\(x - 3\\)",
+      "\\(\\dfrac{x^2 - 3}{2}\\)"
+     ],
+     "hint": "Factorise the top: common factor 2x.",
+     "solution": [
+      {
+       "tex": "\\frac{2x(x-3)}{4x}",
+       "why": "factorise"
+      },
+      {
+       "tex": "\\frac{x-3}{2}",
+       "why": "cancel 2x"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify \\(\\dfrac{x^2 - x - 6}{x^2 - 9}\\).",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\dfrac{x-2}{x-3}\\)",
+      "\\(\\dfrac{x+2}{x+3}\\)",
+      "\\(\\dfrac{x+2}{x-3}\\)",
+      "\\(\\dfrac{2}{3}\\)"
+     ],
+     "hint": "Factorise top as a trinomial, bottom as difference of squares.",
+     "solution": [
+      {
+       "tex": "\\frac{(x-3)(x+2)}{(x-3)(x+3)}",
+       "why": "factorise both"
+      },
+      {
+       "tex": "\\frac{x+2}{x+3}",
+       "why": "cancel x - 3"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify \\(\\dfrac{x(x-4)}{x-2} \\times \\dfrac{x^2-4}{2x}\\).",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\dfrac{(x-4)(x-2)}{2}\\)",
+      "\\(2(x-4)(x+2)\\)",
+      "\\(\\dfrac{(x-4)(x+2)}{2}\\)",
+      "\\(\\dfrac{x-4}{2}\\)"
+     ],
+     "hint": "Factorise x squared minus 4.",
+     "solution": [
+      {
+       "tex": "\\frac{x(x-4)}{x-2} \\times \\frac{(x-2)(x+2)}{2x}",
+       "why": "factorise"
+      },
+      {
+       "tex": "\\frac{(x-4)(x+2)}{2}",
+       "why": "cancel x and x - 2"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Write \\(\\dfrac{3}{x+1} + \\dfrac{2}{x-1}\\) as a single fraction in its simplest form.",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\dfrac{5x-1}{x^2-1}\\)",
+      "\\(\\dfrac{5}{x^2-1}\\)",
+      "\\(\\dfrac{5x+1}{x^2-1}\\)",
+      "\\(\\dfrac{5}{2x}\\)"
+     ],
+     "hint": "Common denominator (x+1)(x-1).",
+     "solution": [
+      {
+       "tex": "\\frac{3(x-1) + 2(x+1)}{(x+1)(x-1)}",
+       "why": "common denominator"
+      },
+      {
+       "tex": "\\frac{5x - 1}{x^2 - 1}",
+       "why": "simplify"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "You can only cancel FACTORS (things multiplied), never terms added or subtracted: \\(\\frac{x+3}{3} \\ne x\\).",
+    "When subtracting fractions, put brackets round the second numerator before expanding.",
+    "Division: flip only the SECOND fraction."
+   ],
+   "tip": "Factorise first, always. The HCF is often hiding inside a bracket."
+  }
+ ],
+ "recap": [
+  "Simultaneous equations: two equations, and we find the x and y that work in both. Use substitution (swap a letter for what it equals) or elimination (add or subtract to remove a letter).",
+  "Inequalities solve like equations, but you reverse the sign when you multiply or divide by a negative number. Split three-part ones into two.",
+  "Inequality regions: draw the edge line (solid for ≤ or ≥, dashed for < or >), test the point (0, 0), and shade the unwanted region.",
+  "Completing the square rewrites x² + bx + c as a bracket squared plus a number. Take out a first if a is not 1.",
+  "The quadratic formula solves ax² + bx + c = 0. Be careful with the signs of b and c.",
+  "Algebraic fractions: factorise first, cancel only factors, flip the second fraction to divide, and use a common denominator to add or subtract."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Solve \\(y = x + 3\\) and \\(x + y = 11\\). Find \\(x\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 4,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Substitute y = x + 3.",
+   "solution": [
+    {
+     "tex": "2x + 3 = 11",
+     "why": "substitute"
+    },
+    {
+     "tex": "x = 4",
+     "why": "solve"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Solve \\(2x + y = 7\\) and \\(x - y = 2\\). Give \\(x + y\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 4,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Add the equations.",
+   "solution": [
+    {
+     "tex": "3x = 9 \\Rightarrow x = 3",
+     "why": "add"
+    },
+    {
+     "tex": "y = 1,\\ x + y = 4",
+     "why": "back-substitute"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Solve \\(3x + 2y = 12\\) and \\(2x + 3y = 13\\) to find \\(y\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 3,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Multiply both equations.",
+   "solution": [
+    {
+     "tex": "6x+4y=24,\\ 6x+9y=39",
+     "why": "multiply"
+    },
+    {
+     "tex": "5y = 15 \\Rightarrow y = 3",
+     "why": "subtract"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Solve \\(-3x > 12\\).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "x<-4"
+   ],
+   "options": [],
+   "hint": "Reverse the sign.",
+   "solution": [
+    {
+     "tex": "x < -4",
+     "why": "divide by -3, reverse the sign"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "How many integers satisfy \\(-3 < 2x + 1 \\le 7\\)?",
+   "visual": null,
+   "type": "num",
+   "answer": 5,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Solve the inequality, then list.",
+   "solution": [
+    {
+     "tex": "-4 < 2x \\le 6",
+     "why": "subtract 1"
+    },
+    {
+     "tex": "-2 < x \\le 3",
+     "why": "divide by 2"
+    },
+    {
+     "tex": "x = -1,0,1,2,3",
+     "why": "five integers"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Write \\(x^2 + 4x - 5\\) in the form \\((x+p)^2 + q\\). What is \\(q\\)?",
+   "visual": null,
+   "type": "num",
+   "answer": -9,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "p = 2.",
+   "solution": [
+    {
+     "tex": "(x+2)^2 - 4 - 5",
+     "why": "complete the square"
+    },
+    {
+     "tex": "(x+2)^2 - 9",
+     "why": "q = -9"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Solve \\(2x^2 - 7x + 4 = 0\\). Give the larger solution to 3 s.f.",
+   "visual": null,
+   "type": "num",
+   "answer": 2.78,
+   "tol": 0.01,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "a = 2, b = -7, c = 4.",
+   "solution": [
+    {
+     "tex": "x = \\frac{7 \\pm \\sqrt{17}}{4}",
+     "why": "formula"
+    },
+    {
+     "tex": "x = 2.78 \\text{ or } 0.719",
+     "why": "calculator"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Simplify \\(\\dfrac{x^2 - 9}{x^2 + 3x} \\div \\dfrac{x - 3}{2}\\).",
+   "visual": null,
+   "type": "mcq",
+   "answer": 1,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [
+    "\\(\\dfrac{x}{2}\\)",
+    "\\(\\dfrac{2}{x}\\)",
+    "\\(\\dfrac{2(x-3)}{x}\\)",
+    "\\(\\dfrac{2}{x+3}\\)"
+   ],
+   "hint": "Factorise, flip the second fraction, cancel.",
+   "solution": [
+    {
+     "tex": "\\frac{(x-3)(x+3)}{x(x+3)} \\times \\frac{2}{x-3}",
+     "why": "factorise and flip"
+    },
+    {
+     "tex": "\\frac{2}{x}",
+     "why": "cancel"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2057 @@
+{
+ "id": 3,
+ "title": "Algebra Basics",
+ "tagline": "letters are just numbers in disguise",
+ "intro": "Algebra is simply arithmetic where letters stand for numbers we don't know yet. In this chapter we'll learn to write expressions from words, swap letters for numbers (substitution), tidy up by collecting like terms, expand brackets and use the index laws on letters. Everything in the later algebra chapters builds on these rules.",
+ "sections": [
+  {
+   "id": "3-1",
+   "title": "Variables and writing expressions",
+   "rule": {
+    "heading": "Letters stand for numbers",
+    "points": [
+     "A variable is a letter that stands for a number we don't know yet, or one that can change. If x = 4 then 2x = 8; if x = 10 then 2x = 20.",
+     "Any letter works: x, y, z, a, b, m...",
+     "An algebraic expression is a mix of numbers, letters and operations (+, −, ×, ÷). It has no equals sign.",
+     "Algebra turns words into expressions, and it links to formulas such as \\(v=\\frac dt\\) and to equations."
+    ],
+    "tex": [
+     "\\text{sum of a number and 13}\\ \\to\\ m+13",
+     "\\text{ten times a number}\\ \\to\\ 10x"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Write an expression for (a) the sum of a number and 13, (b) ten times a number.",
+     "visual": null,
+     "board": [
+      {
+       "say": "In algebra we use a letter to stand for a number we don't know. That letter is called a variable, because its value can change. Writing 2x means 2 times x, so if x is 4, then 2x is 8.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Our job in this section is to translate words into maths. We spot the key words, like 'sum', 'times' or 'cubed', and turn each one into a symbol.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The number is unknown, so I give it a letter, say m. 'Sum' means the result of adding, so 'the sum of a number and 13' is m plus 13.",
+       "write": "m+13",
+       "mark": "circle"
+      },
+      {
+       "say": "Next: ten times a number. This time I'll use x, because the letter doesn't matter. Ten times x is written 10x, with no times sign.",
+       "write": "10\\times x=10x",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "m+13",
+       "why": "sum means add"
+      },
+      {
+       "tex": "10x",
+       "why": "ten times x"
+      }
+     ],
+     "answer": "\\(m+13\\) and \\(10x\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Write an expression for (a) an unknown number cubed, (b) a third of a number plus 3.",
+     "visual": null,
+     "board": [
+      {
+       "say": "'Cubed' means multiplied by itself three times, which we write as a power of three. I'll call the number y, so it's y to the power 3.",
+       "write": "y^3",
+       "mark": "box"
+      },
+      {
+       "say": "A third of a number z means z divided by three. Then 'plus 3' means I add three on the end. So it's z over 3, plus 3.",
+       "write": "\\frac{z}{3}+3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y^3",
+       "why": "cubed = power 3"
+      },
+      {
+       "tex": "\\frac z3+3",
+       "why": "a third of z, plus 3"
+      }
+     ],
+     "answer": "\\(y^3\\) and \\(\\frac z3+3\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Write an expression for 'five less than a number n'.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "n-5"
+     ],
+     "hint": "'5 less than n' means start with n and take 5 away.",
+     "solution": [
+      {
+       "tex": "n-5",
+       "why": "5 less than n"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Write an expression for 'seven times a number k'.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "7k"
+     ],
+     "hint": "'Times' means multiply. In algebra we write the number first, then the letter, with no times sign.",
+     "solution": [
+      {
+       "tex": "7k",
+       "why": "7 times k"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write an expression for 'twice a number n, plus 5'.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "2n+5",
+      "5+2n"
+     ],
+     "hint": "'Twice' means times 2. Write that part first, then add 5.",
+     "solution": [
+      {
+       "tex": "2n+5",
+       "why": "2n then add 5"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write an expression for 'the square of a number n, minus 4'.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "n^2-4",
+      "n²-4"
+     ],
+     "hint": "'The square of' a number means the number to the power 2. Then subtract 4.",
+     "solution": [
+      {
+       "tex": "n^2-4",
+       "why": "square then subtract"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Write an expression for '3 more than 4 times a number n'.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "4n+3",
+      "3+4n"
+     ],
+     "hint": "Do the 'four times' part first, then add the 3.",
+     "solution": [
+      {
+       "tex": "4n+3",
+       "why": "4 times n, 3 more"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which expression means 'half of a number x, minus 6'?",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(\\frac x2-6\\)",
+      "\\(\\frac{x-6}2\\)",
+      "\\(2x-6\\)",
+      "\\(\\frac 6x-2\\)"
+     ],
+     "answer": 0,
+     "hint": "'Half of x' means x divided by 2. Then take away 6.",
+     "solution": [
+      {
+       "tex": "\\frac x2-6",
+       "why": "half of x then minus 6"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "'5 less than n' is n − 5, not 5 − n.",
+    "Thinking a letter is one fixed number. It can change value."
+   ],
+   "tip": "Pick any letter, say what it stands for, then translate word by word."
+  },
+  {
+   "id": "3-2",
+   "title": "Rules for writing algebra",
+   "rule": {
+    "heading": "Conventions for algebraic expressions",
+    "points": [
+     "1. No multiplication sign: write 2y, not 2×y.",
+     "2. Never write 1 in front of a letter: write k, not 1k.",
+     "3. The coefficient (the number in front of a letter) goes before the letter: 2z, not z2.",
+     "4. Use powers for repeated multiplication: x², not xx.",
+     "5. Write division as a fraction: z/2, not z ÷ 2.",
+     "6. A power only applies to the letter or number immediately before it: 3x² means 3 × x².",
+     "7. A power outside brackets applies to everything inside: (3x)² = 3²x² = 9x²."
+    ],
+    "tex": [
+     "3x^2\\ne(3x)^2",
+     "(3x)^2=9x^2"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Write each expression properly: (a) 2 × y, (b) 1k, (c) z2, (d) x × x, (e) z ÷ 2.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Algebra has some writing conventions, which just means agreed ways of writing things so that everyone reads them the same way. They keep expressions short and clear.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The most important idea here is about powers. A power only belongs to whatever sits directly before it, unless there are brackets. We'll see why that matters.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Rule one: drop the times sign. Two times y is just 2y.",
+       "write": "2\\times y=2y",
+       "mark": "circle"
+      },
+      {
+       "say": "Rule two: nobody writes a one in front of a letter, because 1 times k is just k.",
+       "write": "1k=k",
+       "mark": "circle"
+      },
+      {
+       "say": "Rule three: the number goes before the letter, so z2 is written 2z. Rule four: repeated multiplication is a power, so x times x is x squared.",
+       "write": "z2=2z,\\quad x\\times x=x^2",
+       "mark": "arrow"
+      },
+      {
+       "say": "Rule five: we write a division as a fraction. z divided by two is z over 2.",
+       "write": "z\\div2=\\frac z2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2y,\\ k,\\ 2z,\\ x^2,\\ \\frac z2",
+       "why": "the five rules"
+      }
+     ],
+     "answer": "\\(2y,\\ k,\\ 2z,\\ x^2,\\ \\frac z2\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Expand (3x)² and compare with 3x².",
+     "visual": null,
+     "board": [
+      {
+       "say": "Where does the power go? In 3x², the little two sits only on the x. So it means 3 times x times x.",
+       "write": "3x^2=3\\times x\\times x",
+       "mark": "underline"
+      },
+      {
+       "say": "With brackets, the power applies to everything inside. So (3x) squared is 3 squared times x squared.",
+       "write": "(3x)^2=3^2\\times x^2",
+       "mark": "arrow"
+      },
+      {
+       "say": "Three squared is three times three, which is nine. So (3x) squared is 9x².",
+       "write": "(3x)^2=9x^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3x^2=3\\times x\\times x",
+       "why": "power on x only"
+      },
+      {
+       "tex": "(3x)^2=3^2x^2=9x^2",
+       "why": "power on both"
+      }
+     ],
+     "answer": "\\(3x^2\\text{ vs }9x^2\\)"
+    },
+    {
+     "level": "exam",
+     "question": "When x = 2, find the value of (a) 3x² and (b) (3x)².",
+     "visual": null,
+     "board": [
+      {
+       "say": "First I substitute 2 for x, which means replacing the letter with its value. In 3x², only the x is squared: 2 squared is 4, and 3 times 4 is 12.",
+       "write": "3\\times2^2=3\\times4=12",
+       "mark": "box"
+      },
+      {
+       "say": "For (3x)², I do the bracket first: 3 times 2 is 6. Then I square it: 6 squared is 36.",
+       "write": "(3\\times2)^2=6^2=36",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3x^2=3\\times2^2=12",
+       "why": "square x only"
+      },
+      {
+       "tex": "(3x)^2=6^2=36",
+       "why": "bracket first"
+      }
+     ],
+     "answer": "\\(12\\text{ and }36\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Write 4 × b in the correct form.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "4b"
+     ],
+     "hint": "Rule 1: don't write a times sign between a number and a letter.",
+     "solution": [
+      {
+       "tex": "4b",
+       "why": "rule 1"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Write p × p × p as a power.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "p^3",
+      "p³"
+     ],
+     "hint": "Three copies of p multiplied together make a power. How many times does p appear?",
+     "solution": [
+      {
+       "tex": "p^3",
+       "why": "rule 4"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write c ÷ 5 as a fraction.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "c/5",
+      "\\frac{c}{5}"
+     ],
+     "hint": "Write the division as a fraction, with c on the top.",
+     "solution": [
+      {
+       "tex": "\\frac c5",
+       "why": "rule 5"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Expand (2y)².",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "4y^2",
+      "4y²"
+     ],
+     "hint": "The power outside the brackets applies to both the 2 and the y.",
+     "solution": [
+      {
+       "tex": "2^2y^2=4y^2",
+       "why": "rule 7"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Expand (5a)³.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "125a^3",
+      "125a³"
+     ],
+     "hint": "Cube both the 5 and the a. Work out 5 × 5 × 5.",
+     "solution": [
+      {
+       "tex": "5^3a^3=125a^3",
+       "why": "rule 7"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which equals (2x)³?",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(8x^3\\)",
+      "\\(2x^3\\)",
+      "\\(6x^3\\)",
+      "\\(8x\\)"
+     ],
+     "answer": 0,
+     "hint": "Cube both the 2 and the x. Work out 2 × 2 × 2.",
+     "solution": [
+      {
+       "tex": "2^3x^3=8x^3",
+       "why": "rule 7"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Squaring only the letter when there are brackets, or squaring the number when there aren't.",
+    "Writing z2 or 1k out of habit."
+   ],
+   "tip": "Brackets decide who gets the power."
+  },
+  {
+   "id": "3-3",
+   "title": "Constructing expressions from scenarios",
+   "rule": {
+    "heading": "Turn the story into an expression",
+    "points": [
+     "Name the unknown with a letter, then build the expression step by step.",
+     "Tidy up at the end by collecting like terms (terms with the same letter and power).",
+     "If it's a shape question, draw a picture and label it."
+    ],
+    "tex": [
+     "2p+(p-3)=3p-3"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A person's age is a. Write expressions for (a) their age in 5 years, (b) their age 5 years ago, (c) their sister's age if she is twice as old.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Many questions describe a situation in words, and we have to turn the story into an expression. The key idea: pick a letter for the unknown quantity, then describe everything else using that letter.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "We build the expression one piece at a time. At the end we tidy it up by adding together the terms that have the same letter.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The age is a. 'In five years' means five years later, so we add five: a plus 5.",
+       "write": "a+5",
+       "mark": "box"
+      },
+      {
+       "say": "'Five years ago' means five years earlier, so we take away five: a minus 5.",
+       "write": "a-5",
+       "mark": "box"
+      },
+      {
+       "say": "'Twice as old' means two times a. We write 2a, with no times sign.",
+       "write": "2a",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "a+5",
+       "why": "in 5 years"
+      },
+      {
+       "tex": "a-5",
+       "why": "5 years ago"
+      },
+      {
+       "tex": "2a",
+       "why": "twice as old"
+      }
+     ],
+     "answer": "\\(a+5,\\ a-5,\\ 2a\\)"
+    },
+    {
+     "level": "medium",
+     "question": "A pen costs £p and a pencil costs £3 less. Write an expression for the total cost of 2 pens and 1 pencil.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The pen costs p pounds. The pencil is three pounds less, so it costs p minus 3.",
+       "write": "\\text{pen}=p,\\ \\text{pencil}=p-3",
+       "mark": "underline"
+      },
+      {
+       "say": "I need two pens and one pencil. Two pens cost 2p, and I add the pencil, which is p minus 3 in brackets.",
+       "write": "2p+(p-3)",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now I tidy up by collecting like terms. 2p plus p is 3p, and the minus 3 stays. The total is 3p minus 3.",
+       "write": "3p-3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{pen}=p,\\ \\text{pencil}=p-3",
+       "why": "name the costs"
+      },
+      {
+       "tex": "2p+(p-3)",
+       "why": "2 pens + 1 pencil"
+      },
+      {
+       "tex": "3p-3",
+       "why": "collect like terms"
+      }
+     ],
+     "answer": "\\(3p-3\\)"
+    },
+    {
+     "level": "exam",
+     "question": "A square has side s. Write an expression for the total length of 3 such squares placed side by side.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 240 90'><rect x='10' y='10' width='70' height='60' fill='none' stroke='currentColor' stroke-width='2'/><rect x='80' y='10' width='70' height='60' fill='none' stroke='currentColor' stroke-width='2'/><rect x='150' y='10' width='70' height='60' fill='none' stroke='currentColor' stroke-width='2'/><text x='45' y='86' font-size='14' text-anchor='middle' fill='currentColor'>s</text><text x='115' y='86' font-size='14' text-anchor='middle' fill='currentColor'>s</text><text x='185' y='86' font-size='14' text-anchor='middle' fill='currentColor'>s</text></svg>"
+     },
+     "board": [
+      {
+       "say": "I picture three squares in a row, each with side s. The total length is the three sides added up: s plus s plus s.",
+       "write": "s+s+s",
+       "mark": "arrow"
+      },
+      {
+       "say": "Three lots of s is 3s.",
+       "write": "3s",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "s+s+s",
+       "why": "3 sides in a row"
+      },
+      {
+       "tex": "3s",
+       "why": "simplify"
+      }
+     ],
+     "answer": "\\(3s\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Simplify 2yy.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "2y^2",
+      "2y²"
+     ],
+     "hint": "'yy' means y times y. Write repeated multiplication as a power.",
+     "solution": [
+      {
+       "tex": "2\\times y\\times y=2y^2",
+       "why": "rule 4"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Sam is n years old. His brother is 4 years younger. Write an expression for the sum of their ages.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "2n-4",
+      "n+(n-4)"
+     ],
+     "hint": "If Sam is n, his brother is 4 years younger, so take 4 away from n. Then add the two ages.",
+     "solution": [
+      {
+       "tex": "n+(n-4)=2n-4",
+       "why": "add and tidy"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A book costs £b and a pen costs £2 more. Write an expression for the cost of 3 books and 2 pens (simplified).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "5b+4"
+     ],
+     "hint": "The pen costs b + 2. Find the cost of 3 books and of 2 pens, then add them and tidy up.",
+     "solution": [
+      {
+       "tex": "3b+2(b+2)=3b+2b+4",
+       "why": "expand"
+      },
+      {
+       "tex": "5b+4",
+       "why": "simplify"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A rectangle has length x cm and width 3 cm less than the length. Write a simplified expression for its perimeter.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "4x-6"
+     ],
+     "hint": "The width is x − 3. A rectangle's perimeter is its two lengths plus its two widths.",
+     "solution": [
+      {
+       "tex": "2x+2(x-3)=4x-6",
+       "why": "simplify"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A ticket costs £12 and each snack costs £3. Write an expression for the cost of x snacks.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "12+3x",
+      "3x+12"
+     ],
+     "hint": "There's a fixed cost of £12, plus £3 for each snack. How much do x snacks cost?",
+     "solution": [
+      {
+       "tex": "12+3x",
+       "why": "fixed + variable"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "In a triangle two sides are x cm and (x + 2) cm, and the third side is twice the first. The perimeter is 38 cm. Find x.",
+     "visual": null,
+     "type": "num",
+     "answer": 9,
+     "tol": 0,
+     "hint": "Add up all three sides (the third is 2x) and put that equal to 38.",
+     "solution": [
+      {
+       "tex": "4x+2=38",
+       "why": "perimeter"
+      },
+      {
+       "tex": "x=9",
+       "why": "solve"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Writing 'p − 3 for the pencil' as 3 − p.",
+    "Forgetting brackets when you multiply a whole expression."
+   ],
+   "tip": "Write down what each unknown quantity is, on its own line, before combining."
+  },
+  {
+   "id": "3-4",
+   "title": "Substitution",
+   "rule": {
+    "heading": "Replace the letter with a number",
+    "points": [
+     "A variable is a letter that stands for an unknown number. An expression is the whole thing (no equals sign). Substitution means replacing the variable with a given number.",
+     "Put the number in brackets so it's clear what is being done to it.",
+     "For squares of negatives, use brackets first: (−3)² = 9."
+    ],
+    "tex": [
+     "5+2x,\\ x=10:\\ 5+2(10)=25"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the value of each expression when x = 5: (a) 4x, (b) x + 7, (c) 10 − x.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Substitution means swapping each letter in an expression for a number we're told to use. Then we work out the answer with ordinary arithmetic.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A good habit: when you swap in the number, put it in brackets. That keeps the operations clear, especially when the number is negative.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "4x means 4 times x. I swap the x for 5, in brackets: 4 times 5, which is 20.",
+       "write": "4(5)=20",
+       "mark": "box"
+      },
+      {
+       "say": "Next, x plus 7. I swap in 5: 5 plus 7 is 12.",
+       "write": "5+7=12",
+       "mark": "box"
+      },
+      {
+       "say": "And 10 minus x. I swap in 5: 10 minus 5 is 5.",
+       "write": "10-5=5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4x=4(5)=20",
+       "why": "substitute"
+      },
+      {
+       "tex": "x+7=5+7=12",
+       "why": "substitute"
+      },
+      {
+       "tex": "10-x=10-5=5",
+       "why": "substitute"
+      }
+     ],
+     "answer": "\\(20,\\ 12,\\ 5\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Find the value of 2a + 3b when a = 4 and b = 6.",
+     "visual": null,
+     "board": [
+      {
+       "say": "I rewrite the expression and replace each letter with its number, in brackets. 2a becomes 2 times 4, and 3b becomes 3 times 6.",
+       "write": "2(4)+3(6)",
+       "mark": "circle"
+      },
+      {
+       "say": "BIDMAS says multiply before adding. 2 times 4 is 8, and 3 times 6 is 18.",
+       "write": "8+18",
+       "mark": "arrow"
+      },
+      {
+       "say": "Then I add: 8 plus 18 is 26.",
+       "write": "26",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2a+3b=2(4)+3(6)",
+       "why": "substitute"
+      },
+      {
+       "tex": "=8+18",
+       "why": "multiply"
+      },
+      {
+       "tex": "=26",
+       "why": "add"
+      }
+     ],
+     "answer": "\\(26\\)"
+    },
+    {
+     "level": "exam",
+     "question": "A T-shirt costs $8 and a hoodie costs $25. (a) Write an expression for the cost of x T-shirts and y hoodies. (b) Find the cost when x = 3 and y = 2.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Each T-shirt costs 8, so x T-shirts cost 8 times x, which is 8x. Each hoodie is 25, so y hoodies cost 25y. I add them together.",
+       "write": "8x+25y",
+       "mark": "box"
+      },
+      {
+       "say": "For part (b), I substitute x equals three and y equals two, putting the numbers in brackets.",
+       "write": "8(3)+25(2)",
+       "mark": "circle"
+      },
+      {
+       "say": "Multiplying first: 8 times 3 is 24, and 25 times 2 is 50. Adding gives 24 plus 50, which is 74 dollars.",
+       "write": "24+50=74",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "8x+25y",
+       "why": "expression"
+      },
+      {
+       "tex": "8(3)+25(2)",
+       "why": "substitute"
+      },
+      {
+       "tex": "=74",
+       "why": "answer: $74"
+      }
+     ],
+     "answer": "\\(8x+25y;\\ \\$74\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Evaluate 3a + 4b when a = 2 and b = 5.",
+     "visual": null,
+     "type": "num",
+     "answer": 26,
+     "tol": 0,
+     "hint": "Swap in a = 2 and b = 5, using brackets. Multiply first, then add.",
+     "solution": [
+      {
+       "tex": "3(2)+4(5)=6+20=26",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Evaluate x² − 3x when x = 4.",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "hint": "Replace x with 4 everywhere. x² means 4 × 4, and 3x means 3 × 4.",
+     "solution": [
+      {
+       "tex": "4^2-3(4)=16-12=4",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Evaluate 5 − 2x when x = −3.",
+     "visual": null,
+     "type": "num",
+     "answer": 11,
+     "tol": 0,
+     "hint": "Put −3 in brackets when you swap it in. Multiply before you subtract.",
+     "solution": [
+      {
+       "tex": "5-2(-3)=5+6=11",
+       "why": "minus a negative"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Evaluate 2x² when x = −3.",
+     "visual": null,
+     "type": "num",
+     "answer": 18,
+     "tol": 0,
+     "hint": "Square first, then multiply by 2. Put the −3 in brackets: (−3)² means (−3) × (−3).",
+     "solution": [
+      {
+       "tex": "2(-3)^2=2\\times9=18",
+       "why": "square first"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Use v = d/t to find v when d = 150 and t = 2.5.",
+     "visual": null,
+     "type": "num",
+     "answer": 60,
+     "tol": 0,
+     "hint": "Swap in d = 150 and t = 2.5, then divide.",
+     "solution": [
+      {
+       "tex": "v=\\frac{150}{2.5}=60",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Evaluate 3x² − 2x + 1 when x = −2.",
+     "visual": null,
+     "type": "num",
+     "answer": 17,
+     "tol": 0,
+     "hint": "Swap in −2 using brackets. Do the powers first, then the multiplying, then add and subtract.",
+     "solution": [
+      {
+       "tex": "3(4)-2(-2)+1=12+4+1",
+       "why": "careful signs"
+      },
+      {
+       "tex": "=17",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Reading 4x as 4 and x side by side (45). It means 4 times x.",
+    "Not bracketing a negative: −3² and (−3)² are different.",
+    "Forgetting BIDMAS: multiply before you add."
+   ],
+   "tip": "Always write the number in brackets after replacing the letter."
+  },
+  {
+   "id": "3-5",
+   "title": "Terms, like terms and simplifying",
+   "rule": {
+    "heading": "Collecting like terms",
+    "points": [
+     "A term is a part of an expression between + or − signs. A coefficient is the number multiplying a letter. A constant is a number on its own.",
+     "A fraction counts as ONE term even with an operation inside it, as long as there's no + or − outside it.",
+     "Like terms have the same letters with the same powers; the order of the letters doesn't matter.",
+     "You can only add or subtract like terms."
+    ],
+    "tex": [
+     "5x+7x=12x",
+     "4ab\\text{ and }-2ba\\text{ are like terms}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "In 4x + 3y − 5, name the terms, the coefficients and the constant.",
+     "visual": null,
+     "board": [
+      {
+       "say": "An expression is built from small pieces called terms, separated by plus and minus signs. Simplifying means adding up the pieces that are the same kind.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Think of it like fruit: 3 apples plus 2 apples is 5 apples, but apples and pears can't be combined. 'Like terms' are the same kind of thing, such as 3x and 5x.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Terms are the parts separated by plus and minus signs. Here they are 4x, 3y, and minus 5. The minus sign belongs to the term after it.",
+       "write": "4x,\\ 3y,\\ -5",
+       "mark": "circle"
+      },
+      {
+       "say": "The coefficient is the number that multiplies a letter. In 4x it's 4, and in 3y it's 3.",
+       "write": "4,\\ 3",
+       "mark": "underline"
+      },
+      {
+       "say": "The constant is the number on its own, with no letter. Here it's minus 5.",
+       "write": "-5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{terms}: 4x,\\ 3y,\\ -5",
+       "why": "three terms"
+      },
+      {
+       "tex": "\\text{coefficients}: 4,\\ 3",
+       "why": "number × variable"
+      },
+      {
+       "tex": "\\text{constant}: -5",
+       "why": "number alone"
+      }
+     ],
+     "answer": "Terms 4x, 3y, −5; coefficients 4 and 3; constant −5"
+    },
+    {
+     "level": "medium",
+     "question": "Which of 6a, −2b, 4a, a, 3b are like terms?",
+     "visual": null,
+     "board": [
+      {
+       "say": "Like terms have exactly the same letter with the same power. Starting with 6a, the other terms with a are 4a and a. So those three are like terms.",
+       "write": "6a,\\ 4a,\\ a",
+       "mark": "circle"
+      },
+      {
+       "say": "Now minus 2b. The only other term with b is 3b, so those two are like terms.",
+       "write": "-2b,\\ 3b",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "6a,\\ 4a,\\ a",
+       "why": "all a"
+      },
+      {
+       "tex": "-2b,\\ 3b",
+       "why": "all b"
+      }
+     ],
+     "answer": "a-terms and b-terms form two groups"
+    },
+    {
+     "level": "exam",
+     "question": "Simplify 4a + 2b − 3a.",
+     "visual": null,
+     "board": [
+      {
+       "say": "I rearrange the expression so the like terms sit together, keeping the sign in front of each term. That's 4a minus 3a, then plus 2b.",
+       "write": "4a-3a+2b",
+       "mark": "arrow"
+      },
+      {
+       "say": "4a minus 3a is one a, which we write as just a. The b term has no partner, so it stays: a plus 2b.",
+       "write": "a+2b",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4a-3a+2b",
+       "why": "group like terms"
+      },
+      {
+       "tex": "a+2b",
+       "why": "collect"
+      }
+     ],
+     "answer": "\\(a+2b\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Simplify 5x + 7x.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "12x"
+     ],
+     "hint": "These are like terms (both have x), so add the coefficients, the numbers in front.",
+     "solution": [
+      {
+       "tex": "12x",
+       "why": "5+7"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Simplify 9y − 3y.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "6y"
+     ],
+     "hint": "Both are y terms, so subtract the coefficients: 9 − 3.",
+     "solution": [
+      {
+       "tex": "6y",
+       "why": "subtract"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify 8m − 3m + 2n + n.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "5m+3n"
+     ],
+     "hint": "Collect the m terms, then the n terms. Remember n on its own means 1n.",
+     "solution": [
+      {
+       "tex": "5m+3n",
+       "why": "collect"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which pair are like terms?",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(3z^2\\text{ and }9z^3\\)",
+      "\\(4ab\\text{ and }-2ba\\)",
+      "\\(2x\\text{ and }3y\\)",
+      "\\(2x\\text{ and }2x^2\\)"
+     ],
+     "answer": 1,
+     "hint": "Like terms have the same letters with the same powers. The order of the letters doesn't matter.",
+     "solution": [
+      {
+       "tex": "4ab\\text{ and }-2ba",
+       "why": "order does not matter"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "How many terms are in 3x/2 + (5y − 2)/3 − 7?",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "hint": "A fraction counts as one term unless there's a + or − outside it. Count the pieces separated by + and − signs outside the fractions.",
+     "solution": [
+      {
+       "tex": "\\frac{3x}2,\\ \\frac{5y-2}3,\\ -7",
+       "why": "three terms"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Simplify 3a + 4b − 2a − 6b + 5.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "a-2b+5",
+      "5+a-2b"
+     ],
+     "hint": "Group the a terms, then the b terms, then the number on its own. Keep each sign with its term.",
+     "solution": [
+      {
+       "tex": "3a-2a=a,\\ 4b-6b=-2b",
+       "why": "collect"
+      },
+      {
+       "tex": "a-2b+5",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Adding unlike terms: 2x + 3y is not 5xy.",
+    "Dropping the sign in front of a term when you rearrange.",
+    "Thinking 5y² and 3y are like terms. The powers must match."
+   ],
+   "tip": "Circle or underline each family of like terms in a different colour before you collect them."
+  },
+  {
+   "id": "3-6",
+   "title": "Multiplying and dividing terms",
+   "rule": {
+    "heading": "Multiply coefficients, then use index laws on letters",
+    "points": [
+     "To multiply: multiply the coefficients (the numbers), then multiply the letters using the index rule (add the powers).",
+     "To divide: divide the coefficients, then subtract the powers of any letters that appear on the top and the bottom.",
+     "You do NOT need like terms to multiply or divide."
+    ],
+    "tex": [
+     "3x^2\\times4x=12x^3",
+     "\\frac{10xy}{5x}=2y"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Simplify 3x² × 4x.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Multiplying and dividing terms is different from adding and subtracting: the terms don't have to be 'like'. We treat the numbers and each letter as separate little problems.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "For letters we use the index rules we met earlier: multiplying means adding the powers, and dividing means subtracting them.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Coefficients first: the numbers 3 and 4 multiply to give 12.",
+       "write": "3\\times4=12",
+       "mark": "circle"
+      },
+      {
+       "say": "Now the letters: x squared times x. A lone x has an invisible power of one. Same base, so I add the powers: 2 plus 1 is 3.",
+       "write": "x^2\\times x^1=x^{2+1}=x^3",
+       "mark": "arrow"
+      },
+      {
+       "say": "I put the number and the letter back together: 12x cubed.",
+       "write": "12x^3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(3\\times4)\\times(x^2\\times x)",
+       "why": "separate"
+      },
+      {
+       "tex": "=12x^{2+1}",
+       "why": "add the powers"
+      },
+      {
+       "tex": "=12x^3",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(12x^3\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Simplify 10xy ÷ 5x.",
+     "visual": null,
+     "board": [
+      {
+       "say": "I divide the coefficients: ten divided by five is two.",
+       "write": "\\frac{10}{5}=2",
+       "mark": "circle"
+      },
+      {
+       "say": "The x appears on the top and on the bottom, so it cancels. By the index rule, x to the power one minus one is x to the power zero, which is 1. That leaves y.",
+       "write": "\\frac{xy}{x}=y",
+       "mark": "arrow"
+      },
+      {
+       "say": "Putting it together, we're left with 2y.",
+       "write": "2y",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{10}{5}\\times\\frac{xy}{x}",
+       "why": "separate"
+      },
+      {
+       "tex": "=2\\times y",
+       "why": "cancel x"
+      },
+      {
+       "tex": "=2y",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(2y\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Simplify \\(\\frac{4a^2b\\times6b^2c}{8ab^3}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "I do the top first. Coefficients: 4 times 6 is 24. a squared stays. b times b squared is b cubed, because I add the powers 1 and 2. And c stays.",
+       "write": "\\frac{24a^2b^3c}{8ab^3}",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I divide: 24 over 8 is 3.",
+       "write": "\\frac{24}{8}=3",
+       "mark": "arrow"
+      },
+      {
+       "say": "For the letters, a squared over a leaves a. The b cubed on the top and bottom cancels completely, and c remains. The answer is 3ac.",
+       "write": "3ac",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{24a^2b^3c}{8ab^3}",
+       "why": "multiply the top"
+      },
+      {
+       "tex": "=3\\times a^{2-1}\\times b^{3-3}\\times c",
+       "why": "divide"
+      },
+      {
+       "tex": "=3ac",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(3ac\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Simplify 2x × 5x³.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "10x^4",
+      "10x⁴"
+     ],
+     "hint": "Multiply 2 × 5, then add the powers of x. (x on its own has power 1.)",
+     "solution": [
+      {
+       "tex": "10x^{1+3}=10x^4",
+       "why": "multiply"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Simplify 5y × 2z.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "10yz",
+      "10zy"
+     ],
+     "hint": "Different letters can't combine into one power. Multiply the numbers and write the letters side by side.",
+     "solution": [
+      {
+       "tex": "10yz",
+       "why": "multiply"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify 3ab × 4ac × 2.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "24a^2bc",
+      "24a²bc"
+     ],
+     "hint": "Multiply the numbers 3 × 4 × 2, then collect the letters. The two a's multiply to make a power.",
+     "solution": [
+      {
+       "tex": "24a^2bc",
+       "why": "multiply"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify 6a²b ÷ 3a.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "2ab"
+     ],
+     "hint": "Divide 6 by 3, then divide the letters by subtracting the powers of a.",
+     "solution": [
+      {
+       "tex": "2ab",
+       "why": "divide"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Simplify 12x³y / (4xy²).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "3x^2/y",
+      "3x²/y",
+      "\\frac{3x^2}{y}"
+     ],
+     "hint": "Divide 12 by 4, then deal with each letter. For y, the bottom has the higher power.",
+     "solution": [
+      {
+       "tex": "3x^{3-1}y^{1-2}=3x^2y^{-1}=\\frac{3x^2}y",
+       "why": "index laws"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Simplify (6x³y² × 2xy) / (4x²y).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "3x^2y^2",
+      "3x²y²"
+     ],
+     "hint": "Multiply out the top first, then divide by the bottom: numbers first, then each letter.",
+     "solution": [
+      {
+       "tex": "\\frac{12x^4y^3}{4x^2y}=3x^2y^2",
+       "why": "simplify"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Multiplying the coefficients but also adding them to the powers. The coefficients get multiplied; only the powers get added.",
+    "Cancelling an x on the top and bottom when the terms are added, not multiplied.",
+    "Forgetting the invisible power 1: x is x¹."
+   ],
+   "tip": "Treat the numbers, then each letter, as separate little problems."
+  },
+  {
+   "id": "3-7",
+   "title": "Expanding brackets",
+   "rule": {
+    "heading": "Multiply everything inside the bracket",
+    "points": [
+     "Expanding a bracket means multiplying the term outside by every term inside: a(b + c) = ab + ac.",
+     "After expanding, collect like terms.",
+     "A negative outside the bracket flips the signs inside. For example −3 × −4 = +12."
+    ],
+    "tex": [
+     "a(b+c)=ab+ac",
+     "-3(y-4)=-3y+12"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Expand 3(x + 4).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A bracket groups terms together. When a number or letter sits right in front of a bracket, it multiplies everything inside. Expanding means writing that out without the brackets.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The key idea: the outside term must be multiplied by EVERY term inside, not just the first one.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The 3 outside the bracket multiplies everything inside. Three times x first: that's 3x.",
+       "write": "3\\times x=3x",
+       "mark": "arrow"
+      },
+      {
+       "say": "And three times four: that's 12.",
+       "write": "3\\times4=12",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now I join them with the plus sign: 3x plus 12.",
+       "write": "3x+12",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3\\times x+3\\times4",
+       "why": "multiply each term"
+      },
+      {
+       "tex": "3x+12",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(3x+12\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Expand and simplify 3x + 2(x + 4).",
+     "visual": null,
+     "board": [
+      {
+       "say": "I expand the bracket first. Two times x is 2x, and two times four is 8. The 3x out in front stays where it is.",
+       "write": "3x+2x+8",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now 3x and 2x are like terms, so they combine to make 5x. The 8 is a constant, so it stays: 5x plus 8.",
+       "write": "5x+8",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3x+2x+8",
+       "why": "expand"
+      },
+      {
+       "tex": "5x+8",
+       "why": "collect like terms"
+      }
+     ],
+     "answer": "\\(5x+8\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Expand and simplify (a) −3(y − 4) and (b) 3x − 2(x − 5).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Minus three times y is minus 3y. Minus three times minus four: two negatives make a positive, so it's plus twelve.",
+       "write": "-3y+12",
+       "mark": "box"
+      },
+      {
+       "say": "Second one: the minus 2 multiplies the bracket. Minus two times x is minus 2x. Minus two times minus five is plus ten. The 3x at the front stays.",
+       "write": "3x-2x+10",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now I combine the like terms: 3x minus 2x is x. The answer is x plus 10.",
+       "write": "x+10",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "-3\\times y=-3y,\\ -3\\times(-4)=+12",
+       "why": "signs"
+      },
+      {
+       "tex": "3x-2x+10",
+       "why": "expand with the minus 2"
+      },
+      {
+       "tex": "x+10",
+       "why": "collect"
+      }
+     ],
+     "answer": "\\(-3y+12;\\ x+10\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Expand 7(t + 1).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "7t+7"
+     ],
+     "hint": "Multiply the 7 by each term inside the bracket: 7 × t and 7 × 1.",
+     "solution": [
+      {
+       "tex": "7t+7",
+       "why": "expand"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Expand 5(a − 2).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "5a-10"
+     ],
+     "hint": "Multiply the 5 by each term inside. Be careful with the sign on the 2.",
+     "solution": [
+      {
+       "tex": "5a-10",
+       "why": "expand"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Expand and simplify 2x + 3(x + 5).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "5x+15"
+     ],
+     "hint": "Expand 3(x + 5) first, then collect the like terms with the 2x.",
+     "solution": [
+      {
+       "tex": "2x+3x+15=5x+15",
+       "why": "collect"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Expand 4(2x + 3).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "8x+12"
+     ],
+     "hint": "Multiply 4 by each term inside the bracket. For 4 × 2x, multiply the numbers.",
+     "solution": [
+      {
+       "tex": "8x+12",
+       "why": "expand"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Expand and simplify 2(3x − 1) − 4(x − 2).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "2x+6",
+      "6+2x"
+     ],
+     "hint": "Expand each bracket separately. The −4 multiplies both x and −2, and a negative times a negative is a positive.",
+     "solution": [
+      {
+       "tex": "6x-2-4x+8",
+       "why": "expand"
+      },
+      {
+       "tex": "2x+6",
+       "why": "collect"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Expand and simplify 3(x + 2) + 2(x − 5).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "5x-4"
+     ],
+     "hint": "Expand each bracket separately, then collect the like terms and the constants.",
+     "solution": [
+      {
+       "tex": "3x+6+2x-10",
+       "why": "expand"
+      },
+      {
+       "tex": "5x-4",
+       "why": "collect"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Only multiplying the first term inside the bracket.",
+    "Losing the sign: −2(x − 5) is −2x + 10, not −2x − 10.",
+    "Forgetting to collect like terms after expanding."
+   ],
+   "tip": "Draw arrows from the outside term to each term inside, so none get missed."
+  },
+  {
+   "id": "3-8",
+   "title": "Indices with algebra",
+   "rule": {
+    "heading": "Index laws apply to letters too",
+    "points": [
+     "Index notation: 4³ = 4 × 4 × 4. The base is 4 and the index (the small raised number) is 3.",
+     "Multiplying: a^m × a^n = a^{m+n}. Dividing: a^m ÷ a^n = a^{m−n}. Power of a power: (a^m)^n = a^{mn}.",
+     "a⁰ = 1, and a^{−n} = 1/aⁿ (a negative index means 'one over').",
+     "a^{1/n} is the n-th root of a, and a^{m/n} = (ⁿ√a)^m."
+    ],
+    "tex": [
+     "a^m\\times a^n=a^{m+n}",
+     "a^m\\div a^n=a^{m-n}",
+     "(a^m)^n=a^{mn}",
+     "a^0=1,\\quad a^{-n}=\\frac1{a^n}",
+     "a^{\\frac1n}=\\sqrt[n]{a},\\quad a^{\\frac mn}=\\left(\\sqrt[n]a\\right)^m"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Simplify 3x²y⁴ × 2x³y.",
+     "visual": null,
+     "board": [
+      {
+       "say": "These are the same index rules we used on numbers, now with letters. In x⁴, the x is the base and the little 4 is the index, also called the power. It means four lots of x multiplied together.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The rules: multiplying adds the indices, dividing subtracts them, and a power of a power multiplies them. A negative index means 'one over', and a zero index gives 1.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Coefficients first: 3 times 2 is 6.",
+       "write": "3\\times2=6",
+       "mark": "circle"
+      },
+      {
+       "say": "For x: x squared times x cubed. Same base, multiplying, so I add the powers: 2 plus 3 is 5.",
+       "write": "x^{2+3}=x^5",
+       "mark": "arrow"
+      },
+      {
+       "say": "For y: y to the 4 times y. A lone y has a hidden power of one, so I add 4 and 1 to get 5.",
+       "write": "y^{4+1}=y^5",
+       "mark": "arrow"
+      },
+      {
+       "say": "Putting it all together: 6, x to the 5, y to the 5.",
+       "write": "6x^5y^5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(3\\times2)x^{2+3}y^{4+1}",
+       "why": "add the powers"
+      },
+      {
+       "tex": "=6x^5y^5",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(6x^5y^5\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Simplify \\(\\frac{(2a^{-2})^3}{4a^{-1}}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "First the brackets. The power 3 applies to everything inside: the 2 and the a to the minus 2. 2 cubed is 8, and for a power of a power I multiply: minus 2 times 3 is minus 6. So the top is 8 a to the minus 6.",
+       "write": "\\frac{2^3a^{-6}}{4a^{-1}}=\\frac{8a^{-6}}{4a^{-1}}",
+       "mark": "arrow"
+      },
+      {
+       "say": "Coefficients: 8 over 4 is 2. For a, dividing means subtracting the powers: minus 6 minus minus 1 is minus 6 plus 1, which is minus 5.",
+       "write": "2a^{-6-(-1)}=2a^{-5}",
+       "mark": "circle"
+      },
+      {
+       "say": "A negative power means 'one over', so a to the minus 5 moves underneath as a to the 5. The answer is 2 over a to the 5.",
+       "write": "\\frac{2}{a^5}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{8a^{-6}}{4a^{-1}}",
+       "why": "power of a power"
+      },
+      {
+       "tex": "=2a^{-6+1}=2a^{-5}",
+       "why": "divide: subtract"
+      },
+      {
+       "tex": "=\\frac{2}{a^5}",
+       "why": "positive index"
+      }
+     ],
+     "answer": "\\(2a^{-5}=\\frac2{a^5}\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Simplify \\(\\left(x^{\\frac32}y^{-\\frac12}\\right)^2\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The whole bracket is squared, so it's a power of a power. I multiply each index by 2.",
+       "write": "x^{\\frac32\\times2}y^{-\\frac12\\times2}",
+       "mark": "arrow"
+      },
+      {
+       "say": "Three halves times two is three. Minus a half times two is minus one. So we have x cubed, y to the minus 1.",
+       "write": "x^3y^{-1}",
+       "mark": "circle"
+      },
+      {
+       "say": "A negative power means 'one over', so y to the minus one is one over y. The answer is x cubed over y.",
+       "write": "\\frac{x^3}{y}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x^{\\frac32\\times2}y^{-\\frac12\\times2}",
+       "why": "multiply indices"
+      },
+      {
+       "tex": "=x^3y^{-1}",
+       "why": "simplify"
+      },
+      {
+       "tex": "=\\frac{x^3}{y}",
+       "why": "positive index"
+      }
+     ],
+     "answer": "\\(\\frac{x^3}{y}\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Simplify x⁵ × x².",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x^7",
+      "x⁷"
+     ],
+     "hint": "Same base, multiplying: add the powers.",
+     "solution": [
+      {
+       "tex": "x^7",
+       "why": "5+2"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Simplify a⁸ ÷ a³.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "a^5",
+      "a⁵"
+     ],
+     "hint": "Same base, dividing: subtract the powers.",
+     "solution": [
+      {
+       "tex": "a^5",
+       "why": "8−3"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify (m³)⁴.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "m^12",
+      "m¹²"
+     ],
+     "hint": "Power of a power: multiply the powers.",
+     "solution": [
+      {
+       "tex": "m^{12}",
+       "why": "3×4"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Evaluate 5x⁰ (x ≠ 0).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "hint": "Any non-zero number to the power 0 is 1. So what is 5 × 1?",
+     "solution": [
+      {
+       "tex": "5\\times1=5",
+       "why": "zero power"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Evaluate 27^(2/3).",
+     "visual": null,
+     "type": "num",
+     "answer": 9,
+     "tol": 0,
+     "hint": "A fractional power means a root and a power. The bottom of the fraction, 3, is the root. Do the root first.",
+     "solution": [
+      {
+       "tex": "\\left(\\sqrt[3]{27}\\right)^2=3^2=9",
+       "why": "root then power"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Simplify (4x⁻²y³)/(2xy⁻¹) and give the answer with positive indices.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "2y^4/x^3",
+      "2y⁴/x³"
+     ],
+     "hint": "Divide the coefficients, then subtract the powers for each letter. Watch the negative indices.",
+     "solution": [
+      {
+       "tex": "2x^{-2-1}y^{3-(-1)}=2x^{-3}y^4",
+       "why": "index laws"
+      },
+      {
+       "tex": "\\frac{2y^4}{x^3}",
+       "why": "positive index"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Multiplying the coefficient by the power: (2a)³ is 8a³, not 6a³.",
+    "Subtracting the indices in the wrong order for division (it's top minus bottom).",
+    "Thinking a^{-n} is negative: it means one over aⁿ."
+   ],
+   "tip": "Always write the invisible 1 in front of letters and as hidden powers."
+  }
+ ],
+ "recap": [
+  "A variable is a letter that stands for a number; an expression has no equals sign.",
+  "Follow the writing rules: 2y, x², z/2, and (3x)² = 9x².",
+  "Substitution: replace each letter by its number, using brackets.",
+  "Only like terms (same letters, same powers) combine; but you can multiply or divide any terms.",
+  "Expanding: multiply everything inside the bracket by the outside term, and mind the signs.",
+  "Index laws: add the powers to multiply, subtract to divide, multiply for a power of a power."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Write an expression for 'six more than three times a number n'.",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "3n+6",
+    "6+3n"
+   ],
+   "hint": "Do the 'three times a number' part first, then the 'six more'.",
+   "solution": [
+    {
+     "tex": "3n+6",
+     "why": "translate"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Evaluate 2a + 3b when a = 4 and b = 6.",
+   "visual": null,
+   "type": "num",
+   "answer": 26,
+   "tol": 0,
+   "hint": "Replace a with 4 and b with 6, using brackets. Multiply before adding.",
+   "solution": [
+    {
+     "tex": "2(4)+3(6)=26",
+     "why": "substitute"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Simplify 4a + 2b − 3a + 5b.",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "a+7b"
+   ],
+   "hint": "Group the a terms and the b terms. Keep each sign with its term.",
+   "solution": [
+    {
+     "tex": "a+7b",
+     "why": "collect"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Expand and simplify 3x + 2(x + 4).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "5x+8"
+   ],
+   "hint": "Expand the bracket first, then collect like terms.",
+   "solution": [
+    {
+     "tex": "5x+8",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Simplify 3x²y⁴ × 2x³y.",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "6x^5y^5",
+    "6x⁵y⁵"
+   ],
+   "hint": "Multiply the numbers, then add the powers of each letter. Remember y on its own is y¹.",
+   "solution": [
+    {
+     "tex": "6x^5y^5",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Simplify (4a²b × 6b²c) / (8ab³).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "3ac"
+   ],
+   "hint": "Multiply the top first, then divide the numbers and subtract the powers.",
+   "solution": [
+    {
+     "tex": "\\frac{24a^2b^3c}{8ab^3}=3ac",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Find the value of 3x² − 2(x − 5) when x = 4.",
+   "visual": null,
+   "type": "num",
+   "answer": 50,
+   "tol": 0,
+   "hint": "Substitute x = 4 using brackets. Work out the bracket first, then the power, then the multiplying.",
+   "solution": [
+    {
+     "tex": "3(4)^2-2(4-5)",
+     "why": "substitute"
+    },
+    {
+     "tex": "48-2(-1)=48+2",
+     "why": "minus a negative"
+    },
+    {
+     "tex": "=50",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Simplify (x^{3/2} y^{-1/2})² and write with positive indices.",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "x^3/y",
+    "x³/y"
+   ],
+   "hint": "The bracket is squared, so double each index. Then write the negative index as 'one over'.",
+   "solution": [
+    {
+     "tex": "x^3y^{-1}=\\frac{x^3}{y}",
+     "why": "answer"
+    }
+   ]
+  }
+ ]
+}

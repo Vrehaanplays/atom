@@ -1,0 +1,3005 @@
+{
+ "id": 10,
+ "title": "Gradient, Differentiation, Kinematics",
+ "tagline": "slopes of curves, turning points and moving graphs",
+ "intro": "In this chapter we learn how to measure how steeply a curve climbs at any point, first with tangents and then with the much faster power rule of differentiation. We then use differentiation to find tangents and turning points, and finish with distance-time and speed-time graphs. It's a big topic, but every question follows the same short routines.",
+ "sections": [
+  {
+   "id": "10-1",
+   "title": "Gradient of a curve using a tangent",
+   "rule": {
+    "heading": "A tangent gives the gradient at a point",
+    "points": [
+     "A straight line has the same gradient everywhere. A curve's gradient changes from point to point.",
+     "A tangent touches the curve at exactly one point and points in the same direction as the curve there.",
+     "Draw the tangent with a ruler, pick two points on the tangent, then use rise over run.",
+     "Gradient = rate of change of the y variable per 1 unit of the x variable."
+    ],
+    "tex": [
+     "\\text{gradient}=\\frac{y_2-y_1}{x_2-x_1}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The graph shows \\(y=x^2+1\\). Find the gradient of the curve at the point \\((1,2)\\) by drawing a tangent.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -2,
+       3
+      ],
+      "y": [
+       -1,
+       6
+      ],
+      "fns": [
+       "x*x+1"
+      ],
+      "points": [
+       [
+        1,
+        2,
+        "(1, 2)"
+       ],
+       [
+        0,
+        0,
+        "(0, 0)"
+       ],
+       [
+        2,
+        4,
+        "(2, 4)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -0.5,
+         -1
+        ],
+        [
+         2.5,
+         5
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "A curve has a different gradient (how steep it is) at every point, so first I locate the point (1, 2) on the curve.",
+       "write": "\\text{point }(1,2)",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I pull out my ruler and draw a straight line that just touches the curve at that point and nowhere else. That is the tangent.",
+       "write": "\\text{tangent at }(1,2)",
+       "mark": "underline"
+      },
+      {
+       "say": "Pick two clear points on my tangent, far apart so the answer is accurate: (0, 0) and (2, 4).",
+       "write": "(0,0)\\ \\text{and}\\ (2,4)",
+       "mark": "circle"
+      },
+      {
+       "say": "Two points means I can find the gradient: rise over run.",
+       "write": "m=\\frac{4-0}{2-0}",
+       "mark": "arrow"
+      },
+      {
+       "say": "And that gives a gradient of two.",
+       "write": "m=2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Tangent through }(0,0)\\text{ and }(2,4)",
+       "why": "draw the tangent, read two points on it"
+      },
+      {
+       "tex": "m=\\frac{4-0}{2-0}",
+       "why": "gradient formula"
+      },
+      {
+       "tex": "m=2",
+       "why": "answer"
+      }
+     ],
+     "answer": "The gradient is \\(2\\).",
+     "label": "Question Type 1 (drawing a tangent)",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "The graph shows \\(y=\\frac{4}{x}\\). Find the gradient of the curve at the point \\((2,2)\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       6
+      ],
+      "y": [
+       -1,
+       6
+      ],
+      "fns": [
+       "4/x"
+      ],
+      "points": [
+       [
+        2,
+        2,
+        "(2, 2)"
+       ],
+       [
+        0,
+        4,
+        "(0, 4)"
+       ],
+       [
+        4,
+        0,
+        "(4, 0)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         0.5,
+         3.5
+        ],
+        [
+         5,
+         -1
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Same routine: locate (2, 2), then draw a line that touches the curve only at this point.",
+       "write": "\\text{point }(2,2)",
+       "mark": "circle"
+      },
+      {
+       "say": "The tangent comes down from the top left to the bottom right, so I already expect a negative gradient.",
+       "write": "\\text{tangent slopes downwards}",
+       "mark": "underline"
+      },
+      {
+       "say": "It passes through (0, 4) and (4, 0). Two points, so rise over run.",
+       "write": "(0,4)\\ \\text{and}\\ (4,0)",
+       "mark": "circle"
+      },
+      {
+       "say": "Careful with the order: y2 minus y1 on top, x2 minus x1 on the bottom.",
+       "write": "m=\\frac{0-4}{4-0}",
+       "mark": "arrow"
+      },
+      {
+       "say": "That gives negative one.",
+       "write": "m=-1",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Tangent through }(0,4)\\text{ and }(4,0)",
+       "why": "draw tangent at (2, 2)"
+      },
+      {
+       "tex": "m=\\frac{0-4}{4-0}",
+       "why": "rise over run"
+      },
+      {
+       "tex": "m=-1",
+       "why": "answer: the curve is going down"
+      }
+     ],
+     "answer": "The gradient is \\(-1\\).",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "The height \\(h\\) cm of water in a tank after \\(t\\) minutes is \\(h=10-\\frac14t^2\\). (a) By drawing a tangent at \\(t=4\\), find the gradient of the graph. (b) What does your answer mean?",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       7
+      ],
+      "y": [
+       0,
+       11
+      ],
+      "fns": [
+       "10-x*x/4"
+      ],
+      "points": [
+       [
+        4,
+        6,
+        "(4, 6)"
+       ],
+       [
+        2,
+        10,
+        "(2, 10)"
+       ],
+       [
+        6,
+        2,
+        "(6, 2)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         1,
+         12
+        ],
+        [
+         6.5,
+         1
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "At t = 4 the height is 10 minus a quarter of 16, which is 6. So the point is (4, 6).",
+       "write": "(4,6)",
+       "mark": "circle"
+      },
+      {
+       "say": "Draw the tangent there. I read two points on it: (2, 10) and (6, 2).",
+       "write": "(2,10)\\ \\text{and}\\ (6,2)",
+       "mark": "circle"
+      },
+      {
+       "say": "Gradient: 10 minus 2 over 2 minus 6.",
+       "write": "m=\\frac{10-2}{2-6}",
+       "mark": "arrow"
+      },
+      {
+       "say": "That is negative two. Part (b): gradient is the rate of change of the y variable per unit of the x variable.",
+       "write": "m=-2",
+       "mark": "box"
+      },
+      {
+       "say": "h is height in cm and t is minutes, so the unit is centimetres per minute. The minus means it is going DOWN.",
+       "write": "-2\\ \\text{cm per minute}",
+       "mark": "underline"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Tangent at }(4,6)\\text{ through }(2,10),(6,2)",
+       "why": "draw and read points"
+      },
+      {
+       "tex": "m=\\frac{10-2}{2-6}=-2",
+       "why": "gradient"
+      },
+      {
+       "tex": "\\text{Water level is falling at }2\\text{ cm per minute at }t=4",
+       "why": "gradient = rate of change, units cm/min"
+      }
+     ],
+     "answer": "(a) \\(-2\\). (b) At \\(t=4\\) the height of water is decreasing at \\(2\\) cm per minute.",
+     "label": "Question Type 2 (with context)",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "The curve \\(y=x^3\\) is shown with a tangent drawn at \\((1,1)\\) passing through \\((0,-2)\\) and \\((2,4)\\). Find the gradient of the tangent.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       3
+      ],
+      "y": [
+       -3,
+       9
+      ],
+      "fns": [
+       "x*x*x"
+      ],
+      "points": [
+       [
+        1,
+        1,
+        "(1, 1)"
+       ],
+       [
+        0,
+        -2,
+        "(0, -2)"
+       ],
+       [
+        2,
+        4,
+        "(2, 4)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -0.5,
+         -3.5
+        ],
+        [
+         2.5,
+         8
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Use the two points on the tangent, not the point on the curve.",
+     "solution": [
+      {
+       "tex": "m=\\frac{4-(-2)}{2-0}",
+       "why": "rise over run"
+      },
+      {
+       "tex": "m=3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Which statement describes a tangent to a curve?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "options": [
+      "A line that cuts the curve at two points",
+      "A straight line that touches the curve at one point and has the same direction as the curve there",
+      "A line joining the start and end of the curve",
+      "A line parallel to the x-axis"
+     ],
+     "hint": "Think of a ruler just kissing the curve.",
+     "solution": [
+      {
+       "tex": "\\text{touches at exactly one point, same direction}",
+       "why": "definition of a tangent"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A tangent to \\(y=x^2\\) at \\((3,9)\\) passes through \\((2,3)\\) and \\((4,15)\\). Find the gradient of the curve at \\((3,9)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Use the two points on the tangent.",
+     "solution": [
+      {
+       "tex": "m=\\frac{15-3}{4-2}",
+       "why": "rise over run"
+      },
+      {
+       "tex": "m=\\frac{12}{2}=6",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The distance \\(d\\) km of a boat from a harbour after \\(t\\) hours has a tangent at \\(t=2\\) passing through \\((0,1)\\) and \\((4,13)\\). Find the gradient of the curve at \\(t=2\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "km/h",
+     "accept": [],
+     "options": [],
+     "hint": "Rise over run using the tangent points.",
+     "solution": [
+      {
+       "tex": "m=\\frac{13-1}{4-0}",
+       "why": "rise over run"
+      },
+      {
+       "tex": "m=3",
+       "why": "so 3 km/h"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "In the water tank question, a tangent at \\(t=8\\) has gradient \\(-2/3\\). What does this mean? Answer with 'falling' or 'rising' and the rate in cm per minute (e.g. falling 2).",
+     "visual": null,
+     "type": "text",
+     "answer": "falling2/3",
+     "accept": [
+      "falling2/3",
+      "falling0.67",
+      "falling0.666",
+      "falling0.6667"
+     ],
+     "options": [],
+     "hint": "Negative gradient means decreasing. Write falling then the size, e.g. falling 2/3.",
+     "solution": [
+      {
+       "tex": "m=-\\frac{2}{3}",
+       "why": "negative means the height is decreasing"
+      },
+      {
+       "tex": "\\text{falling at }\\tfrac23\\text{ cm per minute}",
+       "why": "units are cm per minute"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Drawing the tangent so it cuts the curve instead of just touching it - the accuracy of your gradient depends on it.",
+    "Picking two points that are very close together on the tangent - choose points far apart.",
+    "Subtracting in a different order on top and bottom (y2 - y1 over x1 - x2) - this flips the sign.",
+    "Forgetting the unit: gradient of a graph is 'y unit per x unit', e.g. cm per minute."
+   ],
+   "tip": "Exam tip: tangent answers are accepted within a range, so a long ruler line and two far-apart points will keep you inside it."
+  },
+  {
+   "id": "10-2",
+   "title": "Differentiation: the power rule",
+   "rule": {
+    "heading": "Multiply by the power, reduce the power by 1",
+    "points": [
+     "Drawing tangents is slow and inaccurate. Differentiation makes a formula for the gradient at ANY point.",
+     "To differentiate \\(ax^n\\): multiply the coefficient by the power, then reduce the power by 1.",
+     "A constant differentiates to 0 (a flat line has no gradient).",
+     "Differentiate a sum term by term. Expand brackets first."
+    ],
+    "tex": [
+     "y=ax^n \\Rightarrow \\frac{dy}{dx}=anx^{n-1}",
+     "y=k \\Rightarrow \\frac{dy}{dx}=0"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Differentiate \\(y=5x^4\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "First I write dy by dx, which is the symbol for the gradient (how steep the curve is) at any point.",
+       "write": "\\frac{dy}{dx}=",
+       "mark": "underline"
+      },
+      {
+       "say": "Step one: multiply the power by the coefficient. Four times five.",
+       "write": "4\\times5",
+       "mark": "circle"
+      },
+      {
+       "say": "Step two: reduce the power of x by one. Four minus one is three.",
+       "write": "x^{4-1}",
+       "mark": "circle"
+      },
+      {
+       "say": "Put it together.",
+       "write": "\\frac{dy}{dx}=20x^3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=5x^4",
+       "why": "start"
+      },
+      {
+       "tex": "\\frac{dy}{dx}=4\\times5\\,x^{4-1}",
+       "why": "multiply by the power, then reduce the power by 1"
+      },
+      {
+       "tex": "\\frac{dy}{dx}=20x^3",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(\\dfrac{dy}{dx}=20x^3\\)",
+     "label": "Question Type 1 (one term)"
+    },
+    {
+     "level": "medium",
+     "question": "Differentiate \\(y=3x^5-4x^2+6\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Several terms? No panic. Break it down and differentiate each term separately.",
+       "write": "3x^5\\ \\ -4x^2\\ \\ +6",
+       "mark": "underline"
+      },
+      {
+       "say": "3x to the 5: five times three is fifteen, power down to four.",
+       "write": "15x^4",
+       "mark": "circle"
+      },
+      {
+       "say": "Minus 4x squared: two times minus four is minus eight, and x squared becomes x to the one, which is just x.",
+       "write": "-8x",
+       "mark": "circle"
+      },
+      {
+       "say": "The 6 is a constant, a flat line with no gradient, so it becomes zero.",
+       "write": "+0",
+       "mark": "circle"
+      },
+      {
+       "say": "Now combine the differentiated terms.",
+       "write": "\\frac{dy}{dx}=15x^4-8x",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{d}{dx}(3x^5)=15x^4",
+       "why": "5 x 3 = 15, power 5 - 1 = 4"
+      },
+      {
+       "tex": "\\frac{d}{dx}(-4x^2)=-8x",
+       "why": "2 x (-4) = -8, power 2 - 1 = 1"
+      },
+      {
+       "tex": "\\frac{d}{dx}(6)=0",
+       "why": "constant"
+      },
+      {
+       "tex": "\\frac{dy}{dx}=15x^4-8x",
+       "why": "combine"
+      }
+     ],
+     "answer": "\\(\\dfrac{dy}{dx}=15x^4-8x\\)",
+     "label": "Question Type 2 (several terms)"
+    },
+    {
+     "level": "medium",
+     "question": "Find \\(\\dfrac{dy}{dx}\\) for \\(y=(x-2)(x+5)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "There's a bracket, and I can't differentiate a product of brackets with the power rule, so I expand first.",
+       "write": "(x-2)(x+5)",
+       "mark": "underline"
+      },
+      {
+       "say": "x squared plus 5x minus 2x minus 10.",
+       "write": "x^2+5x-2x-10",
+       "mark": "circle"
+      },
+      {
+       "say": "Collect like terms.",
+       "write": "y=x^2+3x-10",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now differentiate each term separately: x squared gives 2x, 3x gives 3, and the 10 disappears.",
+       "write": "\\frac{dy}{dx}=2x+3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=x^2+5x-2x-10=x^2+3x-10",
+       "why": "expand the brackets first"
+      },
+      {
+       "tex": "\\frac{dy}{dx}=2x+3",
+       "why": "differentiate term by term"
+      }
+     ],
+     "answer": "\\(\\dfrac{dy}{dx}=2x+3\\)",
+     "label": "Question Type 3 (brackets)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\(y=6x^4-2x\\). Find the value of \\(\\frac{dy}{dx}\\) when \\(x=1\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 22,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Differentiate first, then substitute x = 1.",
+     "solution": [
+      {
+       "tex": "\\frac{dy}{dx}=24x^3-2",
+       "why": "6 x 4 = 24; -2x gives -2"
+      },
+      {
+       "tex": "x=1:\\ 24-2=22",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Differentiate \\(y=7x^3\\). Give \\(\\frac{dy}{dx}\\) in the form ax^b (type e.g. 3x^2).",
+     "visual": null,
+     "type": "text",
+     "answer": "21x^2",
+     "accept": [
+      "21x^2",
+      "21x²"
+     ],
+     "options": [],
+     "hint": "Multiply the power by the coefficient first.",
+     "solution": [
+      {
+       "tex": "\\frac{dy}{dx}=3\\times7x^{2}=21x^2",
+       "why": "multiply, reduce"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Differentiate \\(y=x^3+5x^2-9x+4\\). Type your answer like 3x^2+10x-9.",
+     "visual": null,
+     "type": "text",
+     "answer": "3x^2+10x-9",
+     "accept": [
+      "3x^2+10x-9",
+      "3x²+10x-9"
+     ],
+     "options": [],
+     "hint": "Four terms, four separate differentiations.",
+     "solution": [
+      {
+       "tex": "\\frac{dy}{dx}=3x^2+10x-9",
+       "why": "term by term; the constant 4 gives 0"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Expand and differentiate \\(y=(x+3)(x-4)\\). Type like 2x-1.",
+     "visual": null,
+     "type": "text",
+     "answer": "2x-1",
+     "accept": [
+      "2x-1"
+     ],
+     "options": [],
+     "hint": "x^2 - 4x + 3x - 12.",
+     "solution": [
+      {
+       "tex": "y=x^2-x-12",
+       "why": "expand"
+      },
+      {
+       "tex": "\\frac{dy}{dx}=2x-1",
+       "why": "differentiate"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Differentiate \\(y=\\dfrac{4}{x^2}+3x\\). Type like -8x^-3+3 (use ^ for powers).",
+     "visual": null,
+     "type": "text",
+     "answer": "-8x^-3+3",
+     "accept": [
+      "-8x^-3+3",
+      "-8x^(-3)+3",
+      "3-8x^-3",
+      "3-8x^(-3)",
+      "-8/x^3+3",
+      "3-8/x^3"
+     ],
+     "options": [],
+     "hint": "Rewrite 4/x^2 as 4x^-2 before differentiating.",
+     "solution": [
+      {
+       "tex": "y=4x^{-2}+3x",
+       "why": "write 1/x^2 as x to the minus 2"
+      },
+      {
+       "tex": "\\frac{dy}{dx}=-8x^{-3}+3",
+       "why": "power rule works for negative powers too"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting to REDUCE the power (writing 20x^4 instead of 20x^3).",
+    "Differentiating a constant and getting the constant back - it is always 0.",
+    "Not expanding brackets first.",
+    "Mixing up -8x and the x^1 rule: x^1 differentiates to 1, so 5x gives 5 (the x vanishes)."
+   ],
+   "tip": "Say it like a chant: multiply by the power, reduce the power by one."
+  },
+  {
+   "id": "10-3",
+   "title": "Gradient at a point and equation of a tangent",
+   "rule": {
+    "heading": "Differentiate, substitute, then y = mx + c",
+    "points": [
+     "To get the gradient at a point: differentiate, then substitute the x-value into \\(\\frac{dy}{dx}\\).",
+     "To get the tangent: find the gradient m, find the y-value of the point, then use \\(y=mx+c\\).",
+     "Substitute the point into \\(y=mx+c\\) to find c."
+    ],
+    "tex": [
+     "m=\\frac{dy}{dx}\\Big|_{x=a}",
+     "y=mx+c"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the gradient of \\(y=x^3-2x\\) at \\(x=2\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Earlier we'd draw a tangent. Now we can use differentiation. First step: differentiate.",
+       "write": "y=x^3-2x",
+       "mark": "underline"
+      },
+      {
+       "say": "x cubed: three comes to the front and the power drops to two. Minus 2x: becomes minus 2.",
+       "write": "\\frac{dy}{dx}=3x^2-2",
+       "mark": "circle"
+      },
+      {
+       "say": "This is the equation for the gradient. To get the gradient at x = 2, I substitute 2 in.",
+       "write": "\\frac{dy}{dx}=3(2)^2-2",
+       "mark": "arrow"
+      },
+      {
+       "say": "3 times 4 is 12, minus 2 gives 10.",
+       "write": "=12-2=10",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{dy}{dx}=3x^2-2",
+       "why": "differentiate"
+      },
+      {
+       "tex": "x=2:\\ 3(2)^2-2",
+       "why": "substitute"
+      },
+      {
+       "tex": "=10",
+       "why": "gradient at x = 2 is 10"
+      }
+     ],
+     "answer": "The gradient is \\(10\\).",
+     "label": "Question Type 1 (gradient at a point)"
+    },
+    {
+     "level": "medium",
+     "question": "Find the equation of the tangent to \\(y=x^3-4x\\) at the point where \\(x=2\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       4
+      ],
+      "y": [
+       -12,
+       12
+      ],
+      "fns": [
+       "x*x*x-4*x"
+      ],
+      "points": [
+       [
+        2,
+        0,
+        "(2, 0)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         0.5,
+         -12
+        ],
+        [
+         3,
+         8
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "To write a straight line I need two things: the gradient and a point to get c. Gradient first, so differentiate.",
+       "write": "\\frac{dy}{dx}=3x^2-4",
+       "mark": "underline"
+      },
+      {
+       "say": "Substitute x = 2.",
+       "write": "m=3(2)^2-4=8",
+       "mark": "circle"
+      },
+      {
+       "say": "Now the point on the tangent. The x-value is 2, so I put x = 2 into the ORIGINAL equation, not the gradient one.",
+       "write": "y=2^3-4(2)=0",
+       "mark": "arrow"
+      },
+      {
+       "say": "So I know the gradient is 8 and the point (2, 0) is on the line. Substitute into y = mx + c.",
+       "write": "0=8(2)+c",
+       "mark": "circle"
+      },
+      {
+       "say": "c is minus 16, and now I can write the tangent.",
+       "write": "c=-16",
+       "mark": "box"
+      },
+      {
+       "say": "The equation of the tangent.",
+       "write": "y=8x-16",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{dy}{dx}=3x^2-4",
+       "why": "differentiate"
+      },
+      {
+       "tex": "m=3(2)^2-4=8",
+       "why": "gradient at x = 2"
+      },
+      {
+       "tex": "y=2^3-4(2)=0\\Rightarrow(2,0)",
+       "why": "point on the curve (original equation)"
+      },
+      {
+       "tex": "0=8(2)+c\\Rightarrow c=-16",
+       "why": "find c"
+      },
+      {
+       "tex": "y=8x-16",
+       "why": "tangent"
+      }
+     ],
+     "answer": "\\(y=8x-16\\)",
+     "label": "Question Type 2 (equation of a tangent)"
+    },
+    {
+     "level": "exam",
+     "question": "Find the equation of the tangent to \\(y=x^3+x\\) at the point where \\(x=1\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Differentiate first: 3x squared plus 1.",
+       "write": "\\frac{dy}{dx}=3x^2+1",
+       "mark": "underline"
+      },
+      {
+       "say": "At x = 1 the gradient is 3 plus 1, four.",
+       "write": "m=3+1=4",
+       "mark": "circle"
+      },
+      {
+       "say": "Point: put x = 1 into the original equation, 1 plus 1, which is two. So (1, 2).",
+       "write": "y=1^3+1=2",
+       "mark": "arrow"
+      },
+      {
+       "say": "Use y = mx + c with m = 4 and the point (1, 2): 2 = 4 + c.",
+       "write": "2=4(1)+c",
+       "mark": "circle"
+      },
+      {
+       "say": "So c is minus 2.",
+       "write": "c=-2",
+       "mark": "box"
+      },
+      {
+       "say": "Tangent.",
+       "write": "y=4x-2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{dy}{dx}=3x^2+1",
+       "why": "differentiate"
+      },
+      {
+       "tex": "m=3(1)^2+1=4",
+       "why": "gradient"
+      },
+      {
+       "tex": "y=1+1=2",
+       "why": "point (1, 2)"
+      },
+      {
+       "tex": "2=4+c\\Rightarrow c=-2",
+       "why": "c"
+      },
+      {
+       "tex": "y=4x-2",
+       "why": "tangent"
+      }
+     ],
+     "answer": "\\(y=4x-2\\)",
+     "label": "Exam style"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the gradient of \\(y=x^2+3x\\) at \\(x=4\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 11,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Differentiate, then put x = 4 into dy/dx.",
+     "solution": [
+      {
+       "tex": "\\frac{dy}{dx}=2x+3",
+       "why": "differentiate"
+      },
+      {
+       "tex": "2(4)+3=11",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the gradient of \\(y=2x^3-5x+1\\) at \\(x=-1\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "(-1) squared is positive.",
+     "solution": [
+      {
+       "tex": "\\frac{dy}{dx}=6x^2-5",
+       "why": "differentiate"
+      },
+      {
+       "tex": "6(1)-5=1",
+       "why": "x = -1 squared is 1"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The tangent to \\(y=x^2+2x\\) at \\(x=3\\) has equation \\(y=mx+c\\). Find \\(m\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "m is the gradient at x = 3.",
+     "solution": [
+      {
+       "tex": "\\frac{dy}{dx}=2x+2",
+       "why": "differentiate"
+      },
+      {
+       "tex": "m=2(3)+2=8",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The tangent to \\(y=x^2+2x\\) at \\(x=3\\) is \\(y=8x+c\\). Find \\(c\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -9,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Put x = 3 into the original curve to get y.",
+     "solution": [
+      {
+       "tex": "y=9+6=15",
+       "why": "point (3, 15)"
+      },
+      {
+       "tex": "15=8(3)+c\\Rightarrow c=-9",
+       "why": "find c"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the equation of the tangent to \\(y=2x^3-x\\) at \\(x=1\\). Type like y=ax+b.",
+     "visual": null,
+     "type": "text",
+     "answer": "y=5x-4",
+     "accept": [
+      "y=5x-4"
+     ],
+     "options": [],
+     "hint": "m = 6(1) - 1; y = 2 - 1.",
+     "solution": [
+      {
+       "tex": "\\frac{dy}{dx}=6x^2-1,\\ m=5",
+       "why": "gradient"
+      },
+      {
+       "tex": "y=2-1=1",
+       "why": "point (1, 1)"
+      },
+      {
+       "tex": "1=5+c\\Rightarrow c=-4",
+       "why": "c"
+      },
+      {
+       "tex": "y=5x-4",
+       "why": "tangent"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Substituting x into dy/dx to get the y-coordinate. y comes from the ORIGINAL equation; the gradient comes from dy/dx.",
+    "Forgetting to give the final answer as an equation 'y = mx + c'.",
+    "Sign errors when c is negative: 0 = 16 + c gives c = -16, not 16."
+   ],
+   "tip": "Layout it as three lines: gradient, point, then c. Examiners give marks for each."
+  },
+  {
+   "id": "10-4",
+   "title": "Turning points and the second derivative",
+   "rule": {
+    "heading": "At a turning point the gradient is zero",
+    "points": [
+     "Turning points are maximum or minimum points, where the curve is momentarily flat.",
+     "Step 1: find \\(\\frac{dy}{dx}\\). Step 2: solve \\(\\frac{dy}{dx}=0\\) to get the x-values.",
+     "Step 3: substitute each x into the ORIGINAL equation to get y.",
+     "Step 4: differentiate again to get \\(\\frac{d^2y}{dx^2}\\) and substitute each x.",
+     "Positive \\(\\frac{d^2y}{dx^2}\\) means minimum (curve bends up, a smile). Negative means maximum (a frown)."
+    ],
+    "tex": [
+     "\\frac{dy}{dx}=0",
+     "\\frac{d^2y}{dx^2}>0\\Rightarrow\\text{minimum}",
+     "\\frac{d^2y}{dx^2}<0\\Rightarrow\\text{maximum}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the turning point of \\(y=x^2-6x+5\\) and say whether it is a maximum or minimum.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       7
+      ],
+      "y": [
+       -6,
+       8
+      ],
+      "fns": [
+       "x*x-6*x+5"
+      ],
+      "points": [
+       [
+        3,
+        -4,
+        "(3, -4)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "A turning point is where the curve stops going up and starts going down (or the reverse), so the gradient is zero there. So first, differentiate to get the gradient equation.",
+       "write": "\\frac{dy}{dx}=2x-6",
+       "mark": "underline"
+      },
+      {
+       "say": "Set it equal to zero and solve for x. 2x equals 6, so x is 3.",
+       "write": "2x-6=0\\Rightarrow x=3",
+       "mark": "circle"
+      },
+      {
+       "say": "That's the x-coordinate. For y, I go back to the ORIGINAL equation: 9 minus 18 plus 5.",
+       "write": "y=3^2-6(3)+5=-4",
+       "mark": "arrow"
+      },
+      {
+       "say": "The turning point is (3, negative 4).",
+       "write": "(3,-4)",
+       "mark": "box"
+      },
+      {
+       "say": "Is it a max or min? The coefficient of x squared is positive, so the graph is a smiley U shape, so it's a minimum.",
+       "write": "\\text{minimum}",
+       "mark": "underline"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{dy}{dx}=2x-6",
+       "why": "differentiate"
+      },
+      {
+       "tex": "2x-6=0\\Rightarrow x=3",
+       "why": "gradient = 0"
+      },
+      {
+       "tex": "y=9-18+5=-4",
+       "why": "substitute into y"
+      },
+      {
+       "tex": "(3,-4)\\ \\text{minimum}",
+       "why": "positive x^2 gives a U shape"
+      }
+     ],
+     "answer": "Turning point \\((3,-4)\\), a minimum.",
+     "label": "Question Type 1 (quadratic)"
+    },
+    {
+     "level": "medium",
+     "question": "Find and classify the turning points of \\(y=x^3-6x^2+9x\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       5
+      ],
+      "y": [
+       -3,
+       7
+      ],
+      "fns": [
+       "x*x*x-6*x*x+9*x"
+      ],
+      "points": [
+       [
+        1,
+        4,
+        "max (1, 4)"
+       ],
+       [
+        3,
+        0,
+        "min (3, 0)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Differentiate. 3x squared, minus 12x, plus 9.",
+       "write": "\\frac{dy}{dx}=3x^2-12x+9",
+       "mark": "underline"
+      },
+      {
+       "say": "Set to zero. To make life easier, divide everything by 3 first.",
+       "write": "x^2-4x+3=0",
+       "mark": "circle"
+      },
+      {
+       "say": "Factorise: x minus 1, x minus 3. So x is 1 or 3.",
+       "write": "(x-1)(x-3)=0",
+       "mark": "arrow"
+      },
+      {
+       "say": "Back in the original equation for y. x = 1 gives 4. x = 3 gives 0.",
+       "write": "y(1)=4,\\ y(3)=0",
+       "mark": "circle"
+      },
+      {
+       "say": "To decide max or min I need the second derivative. Differentiate dy/dx again: 6x minus 12 (the 9 disappears).",
+       "write": "\\frac{d^2y}{dx^2}=6x-12",
+       "mark": "underline"
+      },
+      {
+       "say": "x = 1: negative six, so the point (1, 4) is a maximum. x = 3: positive six, so (3, 0) is a minimum.",
+       "write": "x=1:-6\\ ;\\ x=3:+6",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{dy}{dx}=3x^2-12x+9=0",
+       "why": "gradient = 0"
+      },
+      {
+       "tex": "x^2-4x+3=0\\Rightarrow x=1,\\ 3",
+       "why": "divide by 3, factorise"
+      },
+      {
+       "tex": "(1,4)\\ \\text{and}\\ (3,0)",
+       "why": "substitute into y"
+      },
+      {
+       "tex": "\\frac{d^2y}{dx^2}=6x-12",
+       "why": "second derivative"
+      },
+      {
+       "tex": "x=1:-6<0\\Rightarrow\\text{max};\\ x=3:+6>0\\Rightarrow\\text{min}",
+       "why": "classify"
+      }
+     ],
+     "answer": "\\((1,4)\\) is a maximum and \\((3,0)\\) is a minimum.",
+     "label": "Question Type 2 (cubic, second derivative)"
+    },
+    {
+     "level": "exam",
+     "question": "Find and classify the turning points of \\(y=x^3-9x^2+15x\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Same recipe, I'll go through it. Differentiate.",
+       "write": "\\frac{dy}{dx}=3x^2-18x+15",
+       "mark": "underline"
+      },
+      {
+       "say": "Set equal to zero, divide by three, factorise.",
+       "write": "x^2-6x+5=(x-1)(x-5)=0",
+       "mark": "circle"
+      },
+      {
+       "say": "So x is 1 or 5. Substitute into the original: y at 1 is 7, y at 5 is minus 25.",
+       "write": "(1,7),\\ (5,-25)",
+       "mark": "arrow"
+      },
+      {
+       "say": "Second derivative: 6x minus 18.",
+       "write": "\\frac{d^2y}{dx^2}=6x-18",
+       "mark": "underline"
+      },
+      {
+       "say": "At x = 1 it's negative twelve, so maximum. At x = 5 it's positive twelve, so minimum.",
+       "write": "x=1:-12;\\ x=5:+12",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{dy}{dx}=3x^2-18x+15=0",
+       "why": "gradient = 0"
+      },
+      {
+       "tex": "(x-1)(x-5)=0\\Rightarrow x=1,5",
+       "why": "solve"
+      },
+      {
+       "tex": "y(1)=1-9+15=7;\\ y(5)=125-225+75=-25",
+       "why": "y-values"
+      },
+      {
+       "tex": "\\frac{d^2y}{dx^2}=6x-18",
+       "why": "second derivative"
+      },
+      {
+       "tex": "x=1:-12\\ (\\text{max});\\ x=5:12\\ (\\text{min})",
+       "why": "classify"
+      }
+     ],
+     "answer": "\\((1,7)\\) is a maximum; \\((5,-25)\\) is a minimum.",
+     "label": "Exam style"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the x-coordinate of the turning point of \\(y=x^2-10x+3\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Differentiate and put it equal to zero.",
+     "solution": [
+      {
+       "tex": "\\frac{dy}{dx}=2x-10=0",
+       "why": "set gradient to 0"
+      },
+      {
+       "tex": "x=5",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the y-coordinate of the turning point of \\(y=x^2-10x+3\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -22,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Use x = 5 in the original equation.",
+     "solution": [
+      {
+       "tex": "x=5",
+       "why": "from dy/dx = 0"
+      },
+      {
+       "tex": "y=25-50+3=-22",
+       "why": "substitute into y"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "For a turning point, \\(\\frac{d^2y}{dx^2}=-4\\). What type of turning point is it?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "options": [
+      "Minimum",
+      "Maximum",
+      "Point of inflection",
+      "Cannot tell"
+     ],
+     "hint": "Negative second derivative means the curve bends downwards.",
+     "solution": [
+      {
+       "tex": "\\frac{d^2y}{dx^2}<0",
+       "why": "negative means maximum"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the turning point of \\(y=3+4x-x^2\\). Type like (a,b).",
+     "visual": null,
+     "type": "text",
+     "answer": "(2,7)",
+     "accept": [
+      "(2,7)",
+      "2,7"
+     ],
+     "options": [],
+     "hint": "Set 4 - 2x = 0.",
+     "solution": [
+      {
+       "tex": "\\frac{dy}{dx}=4-2x=0\\Rightarrow x=2",
+       "why": "gradient zero"
+      },
+      {
+       "tex": "y=3+8-4=7",
+       "why": "substitute"
+      },
+      {
+       "tex": "\\frac{d^2y}{dx^2}=-2<0\\Rightarrow\\text{max}",
+       "why": "classify"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the turning points of \\(y=x^3-3x\\) and classify them. Type the two points as (a,b),(c,d) with the minimum first.",
+     "visual": null,
+     "type": "text",
+     "answer": "(1,-2),(-1,2)",
+     "accept": [
+      "(1,-2),(-1,2)",
+      "(1,-2)(-1,2)",
+      "1,-2,-1,2"
+     ],
+     "options": [],
+     "hint": "Divide 3x^2 - 3 = 0 by 3.",
+     "solution": [
+      {
+       "tex": "\\frac{dy}{dx}=3x^2-3=0\\Rightarrow x=\\pm1",
+       "why": "gradient zero"
+      },
+      {
+       "tex": "y(1)=-2,\\ y(-1)=2",
+       "why": "y-values"
+      },
+      {
+       "tex": "\\frac{d^2y}{dx^2}=6x",
+       "why": "second derivative"
+      },
+      {
+       "tex": "x=1:6>0\\ \\text{(min)};\\ x=-1:-6<0\\ \\text{(max)}",
+       "why": "classify"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Finding y by putting x into dy/dx - use the original equation.",
+    "Forgetting the negative root, e.g. x^2 = 1 gives x = 1 AND x = -1.",
+    "Mixing up max and min: positive second derivative is a MINIMUM (smile).",
+    "Stopping after finding the x-values - the question usually wants coordinates."
+   ],
+   "tip": "Positive second derivative = smile = minimum."
+  },
+  {
+   "id": "10-5",
+   "title": "Sketching a cubic using differentiation",
+   "rule": {
+    "heading": "Shape, intercepts, turning points",
+    "points": [
+     "Positive \\(x^3\\) goes from bottom left to top right (up, wiggle, up). Negative \\(x^3\\) is flipped.",
+     "Find the y-intercept (put x = 0) and the x-intercepts (put y = 0).",
+     "Use differentiation to find and classify turning points.",
+     "Plot all points and join them with a smooth curve."
+    ],
+    "tex": [
+     "y=0\\rightarrow x\\text{-intercepts};\\quad x=0\\rightarrow y\\text{-intercept}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "exam",
+     "question": "Sketch the graph of \\(y=(x-1)^2(x-4)\\), showing the intercepts and turning points.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       5
+      ],
+      "y": [
+       -6,
+       4
+      ],
+      "fns": [
+       "(x-1)*(x-1)*(x-4)"
+      ],
+      "points": [
+       [
+        1,
+        0,
+        "max (1, 0)"
+       ],
+       [
+        3,
+        -4,
+        "min (3, -4)"
+       ],
+       [
+        4,
+        0,
+        "(4, 0)"
+       ],
+       [
+        0,
+        -4,
+        "(0, -4)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Shape first. The x cubed term is positive, so it starts low on the left and ends high on the right.",
+       "write": "y\\sim+x^3",
+       "mark": "underline"
+      },
+      {
+       "say": "y-intercept: put x = 0. Minus 1 squared is 1, times minus 4 gives minus 4.",
+       "write": "(0,-4)",
+       "mark": "circle"
+      },
+      {
+       "say": "x-intercepts: set y = 0. So x = 1 (a repeated root) or x = 4.",
+       "write": "x=1,\\ x=4",
+       "mark": "circle"
+      },
+      {
+       "say": "Expand to differentiate: x cubed minus 6x squared plus 9x minus 4. Then dy by dx is 3x squared minus 12x plus 9.",
+       "write": "\\frac{dy}{dx}=3x^2-12x+9=0",
+       "mark": "arrow"
+      },
+      {
+       "say": "That gives x = 1 or 3. At x = 3, y is 4 times minus 1, so minus 4. At x = 1, y is 0 - and look, the turning point is also an x-intercept! That's why I only have four points.",
+       "write": "(1,0),\\ (3,-4)",
+       "mark": "highlight"
+      },
+      {
+       "say": "Second derivative 6x minus 12: negative at x = 1 so (1, 0) is a maximum; positive at x = 3 so (3, -4) is a minimum. Now join the dots smoothly.",
+       "write": "(1,0)\\ \\text{max};\\ (3,-4)\\ \\text{min}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=(x-1)^2(x-4)\\Rightarrow\\text{positive cubic shape}",
+       "why": "shape"
+      },
+      {
+       "tex": "x=0:\\ y=-4",
+       "why": "y-intercept"
+      },
+      {
+       "tex": "y=0:\\ x=1,\\ x=4",
+       "why": "x-intercepts"
+      },
+      {
+       "tex": "\\frac{dy}{dx}=3x^2-12x+9=0\\Rightarrow x=1,3",
+       "why": "turning points"
+      },
+      {
+       "tex": "(1,0)\\ \\text{max};\\ (3,-4)\\ \\text{min}",
+       "why": "second derivative 6x - 12"
+      }
+     ],
+     "answer": "Maximum \\((1,0)\\) (touches the x-axis), minimum \\((3,-4)\\), crosses the x-axis at \\((4,0)\\), y-intercept \\((0,-4)\\).",
+     "label": "Sketching"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "For \\(y=x^3-3x^2\\), find the y-intercept.",
+     "visual": null,
+     "type": "num",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Substitute x = 0.",
+     "solution": [
+      {
+       "tex": "x=0\\Rightarrow y=0",
+       "why": "put x = 0"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "For \\(y=x^3-3x^2\\), find the x-intercepts. Type like 0,3.",
+     "visual": null,
+     "type": "text",
+     "answer": "0,3",
+     "accept": [
+      "0,3",
+      "3,0",
+      "x=0,x=3",
+      "x=3,x=0"
+     ],
+     "options": [],
+     "hint": "Factorise x^2 out.",
+     "solution": [
+      {
+       "tex": "x^2(x-3)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=0\\ \\text{or}\\ x=3",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "For \\(y=x^3-3x^2\\), find the turning points. Type the maximum first, as (a,b),(c,d).",
+     "visual": null,
+     "type": "text",
+     "answer": "(0,0),(2,-4)",
+     "accept": [
+      "(0,0),(2,-4)",
+      "(0,0)(2,-4)",
+      "0,0,2,-4"
+     ],
+     "options": [],
+     "hint": "Factorise 3x^2 - 6x.",
+     "solution": [
+      {
+       "tex": "\\frac{dy}{dx}=3x^2-6x=3x(x-2)=0",
+       "why": "gradient zero"
+      },
+      {
+       "tex": "x=0:\\ y=0;\\ x=2:\\ y=-4",
+       "why": "y-values"
+      },
+      {
+       "tex": "\\frac{d^2y}{dx^2}=6x-6:\\ x=0\\to-6\\ (\\max);\\ x=2\\to6\\ (\\min)",
+       "why": "classify"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Sketch \\(y=x^3-3x^2\\), labelling the intercepts and turning points.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       4
+      ],
+      "y": [
+       -5,
+       3
+      ],
+      "fns": [
+       "x*x*x-3*x*x"
+      ],
+      "points": [
+       [
+        0,
+        0,
+        "max (0, 0)"
+       ],
+       [
+        2,
+        -4,
+        "min (2, -4)"
+       ],
+       [
+        3,
+        0,
+        "(3, 0)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "type": "self",
+     "answer": "",
+     "options": [],
+     "hint": "Find shape, intercepts, then turning points.",
+     "solution": [
+      {
+       "tex": "\\text{Shape: positive cubic}",
+       "why": "up, down, up"
+      },
+      {
+       "tex": "\\text{Intercepts: }(0,0),\\ (3,0)",
+       "why": "y = 0 gives x = 0 (repeated) or 3"
+      },
+      {
+       "tex": "\\text{Max }(0,0),\\ \\text{min }(2,-4)",
+       "why": "from dy/dx = 0"
+      },
+      {
+       "tex": "\\text{Draw a smooth curve through the points}",
+       "why": "finish"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting that a repeated root means the curve just touches the x-axis and turns around.",
+    "Drawing straight lines between points instead of a smooth curve.",
+    "Not checking the turning points are consistent with the shape (a positive cubic has max on the left, min on the right)."
+   ],
+   "tip": "If a turning point sits on the x-axis it counts as both - say so."
+  },
+  {
+   "id": "10-6",
+   "title": "Distance-time graphs",
+   "rule": {
+    "heading": "Gradient = speed",
+    "points": [
+     "A distance-time graph shows how far from the start an object is over time.",
+     "Upward slope: moving away. Horizontal: stationary. Downward slope: returning.",
+     "The gradient is the speed. A negative gradient just means moving back towards the start (the speed is the size of it).",
+     "The unit of speed comes from the axes: km and minutes give km/min."
+    ],
+    "tex": [
+     "\\text{speed}=\\frac{\\text{distance}}{\\text{time}}=\\text{gradient}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A cyclist rides away from home for 30 min, rests for 20 min, then cycles back in 30 min. (a) How long was the cyclist moving? (b) How long did the cyclist rest? (c) Find the speed going away. (d) Find the speed returning.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       90
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "fns": [],
+      "points": [
+       [
+        30,
+        6,
+        "(30, 6)"
+       ],
+       [
+        50,
+        6,
+        "(50, 6)"
+       ],
+       [
+        80,
+        0,
+        "(80, 0)"
+       ],
+       [
+        0,
+        0,
+        "(0, 0)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         30,
+         6
+        ]
+       ],
+       [
+        [
+         30,
+         6
+        ],
+        [
+         50,
+         6
+        ]
+       ],
+       [
+        [
+         50,
+         6
+        ],
+        [
+         80,
+         0
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Look at the three segments. First goes up, then flat, then down.",
+       "write": "\\text{up, flat, down}",
+       "mark": "underline"
+      },
+      {
+       "say": "(a) Moving time: 30 going away plus 30 coming back. Coming home still counts as moving!",
+       "write": "30+30=60\\ \\text{min}",
+       "mark": "circle"
+      },
+      {
+       "say": "(b) The flat part is from 30 to 50. 50 minus 30.",
+       "write": "50-30=20\\ \\text{min}",
+       "mark": "circle"
+      },
+      {
+       "say": "(c) Speed is the gradient, meaning how steeply the line climbs. Away: from (0, 0) to (30, 6). 6 minus 0, over 30 minus 0.",
+       "write": "\\frac{6-0}{30-0}=0.2",
+       "mark": "arrow"
+      },
+      {
+       "say": "Because distance is in km and time in minutes, the unit is km per minute.",
+       "write": "0.2\\ \\text{km/min}",
+       "mark": "box"
+      },
+      {
+       "say": "(d) Returning: (50, 6) to (80, 0). 6 minus 0 over 50 minus 80 gives minus 0.2. The minus sign just means getting closer to home, so the speed is 0.2 km/min.",
+       "write": "\\frac{6-0}{50-80}=-0.2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{(a) }30+30=60\\ \\text{min}",
+       "why": "moving time"
+      },
+      {
+       "tex": "\\text{(b) }50-30=20\\ \\text{min}",
+       "why": "flat section"
+      },
+      {
+       "tex": "\\text{(c) }\\frac{6-0}{30-0}=0.2\\ \\text{km/min}",
+       "why": "gradient of first segment"
+      },
+      {
+       "tex": "\\text{(d) }\\frac{6-0}{50-80}=-0.2\\Rightarrow0.2\\ \\text{km/min}",
+       "why": "negative = returning"
+      }
+     ],
+     "answer": "(a) 60 min (b) 20 min (c) 0.2 km/min (d) 0.2 km/min back towards home",
+     "label": "Question Type 1 (reading the graph)"
+    },
+    {
+     "level": "medium",
+     "question": "Draw a distance-time graph for a hiker who walks 3 km in the first 20 minutes, rests for 5 minutes, walks another 2 km in 10 minutes, walks back 4 km in 16 minutes, rests for 9 minutes and then walks home in 12 minutes.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       80
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "fns": [],
+      "points": [
+       [
+        20,
+        3,
+        "(20, 3)"
+       ],
+       [
+        25,
+        3,
+        "(25, 3)"
+       ],
+       [
+        35,
+        5,
+        "(35, 5)"
+       ],
+       [
+        51,
+        1,
+        "(51, 1)"
+       ],
+       [
+        60,
+        1,
+        "(60, 1)"
+       ],
+       [
+        72,
+        0,
+        "(72, 0)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         20,
+         3
+        ]
+       ],
+       [
+        [
+         20,
+         3
+        ],
+        [
+         25,
+         3
+        ]
+       ],
+       [
+        [
+         25,
+         3
+        ],
+        [
+         35,
+         5
+        ]
+       ],
+       [
+        [
+         35,
+         5
+        ],
+        [
+         51,
+         1
+        ]
+       ],
+       [
+        [
+         51,
+         1
+        ],
+        [
+         60,
+         1
+        ]
+       ],
+       [
+        [
+         60,
+         1
+        ],
+        [
+         72,
+         0
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "I build it one segment at a time, using the cumulative time. Start at (0, 0). Walk 3 km in 20 minutes: up to (20, 3).",
+       "write": "(0,0)\\to(20,3)",
+       "mark": "circle"
+      },
+      {
+       "say": "Rest for 5 minutes: horizontal line to (25, 3).",
+       "write": "(25,3)",
+       "mark": "circle"
+      },
+      {
+       "say": "Another 2 km in 10 minutes: distance becomes 5 km, time 35. So (35, 5).",
+       "write": "(35,5)",
+       "mark": "circle"
+      },
+      {
+       "say": "Walks BACK 4 km in 16 minutes: distance goes down to 1 km at time 51. A negative gradient.",
+       "write": "(51,1)",
+       "mark": "arrow"
+      },
+      {
+       "say": "Rest for 9 minutes: flat to (60, 1).",
+       "write": "(60,1)",
+       "mark": "circle"
+      },
+      {
+       "say": "Finally home in 12 minutes: from (60, 1) down to (72, 0). Done.",
+       "write": "(72,0)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(0,0)\\to(20,3)",
+       "why": "3 km in 20 min"
+      },
+      {
+       "tex": "(20,3)\\to(25,3)",
+       "why": "rest"
+      },
+      {
+       "tex": "(25,3)\\to(35,5)",
+       "why": "+2 km, +10 min"
+      },
+      {
+       "tex": "(35,5)\\to(51,1)",
+       "why": "-4 km, +16 min"
+      },
+      {
+       "tex": "(51,1)\\to(60,1)",
+       "why": "rest 9 min"
+      },
+      {
+       "tex": "(60,1)\\to(72,0)",
+       "why": "home in 12 min"
+      }
+     ],
+     "answer": "Points on the graph: \\((0,0),(20,3),(25,3),(35,5),(51,1),(60,1),(72,0)\\).",
+     "label": "Question Type 2 (drawing the graph)"
+    },
+    {
+     "level": "exam",
+     "question": "A runner runs 6 km in 24 minutes, rests for 16 minutes, then jogs home in 40 minutes. (a) Draw the graph. (b) How far from home after 20 min? (c) Compare the outward and return speeds.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       90
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "fns": [],
+      "points": [
+       [
+        24,
+        6,
+        "(24, 6)"
+       ],
+       [
+        40,
+        6,
+        "(40, 6)"
+       ],
+       [
+        80,
+        0,
+        "(80, 0)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         24,
+         6
+        ]
+       ],
+       [
+        [
+         24,
+         6
+        ],
+        [
+         40,
+         6
+        ]
+       ],
+       [
+        [
+         40,
+         6
+        ],
+        [
+         80,
+         0
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Draw: (0, 0) to (24, 6), then flat to (40, 6), then down to (80, 0). Make sure the first corner is at 24, not 25.",
+       "write": "(24,6),(40,6),(80,0)",
+       "mark": "circle"
+      },
+      {
+       "say": "(b) After 20 minutes it is on the first slope. Gradient is 6 over 24, a quarter, so 20 times a quarter.",
+       "write": "20\\times\\frac{1}{4}=5\\ \\text{km}",
+       "mark": "circle"
+      },
+      {
+       "say": "(c) Outward speed is the gradient of the first piece.",
+       "write": "\\frac{6-0}{24-0}=\\frac14=0.25",
+       "mark": "arrow"
+      },
+      {
+       "say": "Return: (40, 6) to (80, 0), so 6 over minus 40. We only care about the size.",
+       "write": "\\frac{6-0}{40-80}=-0.15",
+       "mark": "arrow"
+      },
+      {
+       "say": "0.25 is bigger than 0.15, so the outward speed is greater.",
+       "write": "0.25>0.15",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(0,0)\\to(24,6)\\to(40,6)\\to(80,0)",
+       "why": "draw"
+      },
+      {
+       "tex": "d=\\frac14\\times20=5\\ \\text{km}",
+       "why": "after 20 min"
+      },
+      {
+       "tex": "\\text{out}=0.25,\\ \\text{return}=0.15\\ \\text{km/min}",
+       "why": "gradients"
+      },
+      {
+       "tex": "0.25>0.15",
+       "why": "outward is faster"
+      }
+     ],
+     "answer": "(b) 5 km (c) Outward speed \\(0.25\\) km/min is greater than return speed \\(0.15\\) km/min.",
+     "label": "Exam style"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A graph goes from \\((0,0)\\) to \\((15,3)\\) (km, min). Find the speed in km/min.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       30
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "fns": [],
+      "points": [
+       [
+        15,
+        3,
+        "(15, 3)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         15,
+         3
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 0.2,
+     "tol": 0,
+     "unit": "km/min",
+     "accept": [],
+     "options": [],
+     "hint": "Gradient = distance / time.",
+     "solution": [
+      {
+       "tex": "\\frac{3}{15}=0.2",
+       "why": "gradient"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "On a distance-time graph, a horizontal line means the object is...",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "options": [
+      "moving at constant speed",
+      "stationary",
+      "accelerating",
+      "moving backwards"
+     ],
+     "hint": "Distance is not changing.",
+     "solution": [
+      {
+       "tex": "\\text{distance not changing}",
+       "why": "so the object is stationary"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A car travels 90 km in 1.5 hours. Find its speed in km/h.",
+     "visual": null,
+     "type": "num",
+     "answer": 60,
+     "tol": 0,
+     "unit": "km/h",
+     "accept": [],
+     "options": [],
+     "hint": "Use km and hours.",
+     "solution": [
+      {
+       "tex": "\\frac{90}{1.5}=60",
+       "why": "speed = distance / time"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "On a graph, an object returns from \\((40,6)\\) to \\((80,0)\\) (km, min). What is the size of its speed in km/min?",
+     "visual": null,
+     "type": "num",
+     "answer": 0.15,
+     "tol": 0,
+     "unit": "km/min",
+     "accept": [],
+     "options": [],
+     "hint": "Ignore the minus sign when asked for speed.",
+     "solution": [
+      {
+       "tex": "\\frac{6}{40}=0.15",
+       "why": "size of gradient"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A bus goes 4 km in 10 min, waits 5 min, then goes 6 km further in 15 min. At what time (minutes after the start) does it finish, and how far is it from the start? Type like 30,10.",
+     "visual": null,
+     "type": "text",
+     "answer": "30,10",
+     "accept": [
+      "30,10",
+      "30min,10km"
+     ],
+     "options": [],
+     "hint": "Add the times and the distances.",
+     "solution": [
+      {
+       "tex": "10+5+15=30\\ \\text{min}",
+       "why": "total time"
+      },
+      {
+       "tex": "4+6=10\\ \\text{km}",
+       "why": "total distance"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Calling a returning section 'negative speed' - speed is the size; the negative gradient shows direction.",
+    "Reading the time of the flat section wrongly - subtract the two end times.",
+    "Forgetting that time to travel back also counts as moving time.",
+    "Drawing the corner at 25 when the question says 24 - be careful with the scale."
+   ],
+   "tip": "Always copy the units from the axes: km and minutes give km/min."
+  },
+  {
+   "id": "10-7",
+   "title": "Speed-time graphs",
+   "rule": {
+    "heading": "Gradient = acceleration, area = distance",
+    "points": [
+     "A speed-time graph shows how fast something is moving at each moment.",
+     "Positive gradient: accelerating. Horizontal: constant speed. Downward slope: decelerating. On the x-axis: stationary.",
+     "Acceleration = gradient, in m/s\\(^2\\) when speed is in m/s and time in s.",
+     "Distance travelled = area under the graph (split into triangles, rectangles and trapeziums)."
+    ],
+    "tex": [
+     "a=\\frac{\\Delta v}{\\Delta t}",
+     "\\text{distance}=\\text{area under graph}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A car accelerates uniformly from \\(0\\) to \\(20\\) m/s in \\(10\\) s, travels at \\(20\\) m/s for \\(15\\) s, then decelerates to rest in \\(5\\) s. (a) When is it accelerating? (b) When is it at constant speed? (c) Find the deceleration. (d) Find the total distance.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       32
+      ],
+      "y": [
+       0,
+       24
+      ],
+      "fns": [],
+      "points": [
+       [
+        10,
+        20,
+        "(10, 20)"
+       ],
+       [
+        25,
+        20,
+        "(25, 20)"
+       ],
+       [
+        30,
+        0,
+        "(30, 0)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         10,
+         20
+        ]
+       ],
+       [
+        [
+         10,
+         20
+        ],
+        [
+         25,
+         20
+        ]
+       ],
+       [
+        [
+         25,
+         20
+        ],
+        [
+         30,
+         0
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "(a) The slope goes up between t = 0 and t = 10, so that's when it's accelerating.",
+       "write": "0\\le t\\le10",
+       "mark": "circle"
+      },
+      {
+       "say": "(b) Horizontal line from 10 to 25. Constant speed doesn't mean not moving. It's moving at a steady 20.",
+       "write": "10\\le t\\le25",
+       "mark": "circle"
+      },
+      {
+       "say": "(c) Deceleration, which is slowing down, is the gradient of the last piece: from (25, 20) to (30, 0). 20 minus 0 over 25 minus 30.",
+       "write": "\\frac{20-0}{25-30}=-4",
+       "mark": "arrow"
+      },
+      {
+       "say": "Speed in metres per second divided by seconds gives metres per second squared. The deceleration is 4 m/s squared.",
+       "write": "4\\ \\text{m/s}^2",
+       "mark": "box"
+      },
+      {
+       "say": "(d) Distance is the area under the graph. Split into a triangle, a rectangle and a triangle. Triangle one: half times 10 times 20 is 100.",
+       "write": "\\tfrac12(10)(20)=100",
+       "mark": "circle"
+      },
+      {
+       "say": "Rectangle: 15 wide by 20 high is 300. Last triangle: half times 5 times 20 is 50.",
+       "write": "15\\times20=300;\\ \\tfrac12(5)(20)=50",
+       "mark": "circle"
+      },
+      {
+       "say": "Add them up: 100 plus 300 plus 50.",
+       "write": "100+300+50=450\\ \\text{m}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{(a) }0\\text{ to }10\\text{ s}",
+       "why": "upward slope"
+      },
+      {
+       "tex": "\\text{(b) }10\\text{ to }25\\text{ s}",
+       "why": "horizontal"
+      },
+      {
+       "tex": "\\text{(c) }a=\\frac{20-0}{25-30}=-4\\Rightarrow4\\ \\text{m/s}^2\\text{ deceleration}",
+       "why": "gradient"
+      },
+      {
+       "tex": "\\text{(d) }100+300+50=450\\ \\text{m}",
+       "why": "area under the graph"
+      }
+     ],
+     "answer": "(a) 0 to 10 s (b) 10 to 25 s (c) \\(4\\) m/s\\(^2\\) deceleration (d) \\(450\\) m",
+     "label": "Question Type 1 (reading the graph)"
+    },
+    {
+     "level": "medium",
+     "question": "A scooter accelerates uniformly from 0 to 12 m/s in 4 s, travels at 12 m/s for 5 s, accelerates uniformly to 24 m/s in the next 6 s, and then travels at 24 m/s for 4 s. Find both accelerations and the total distance.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       20
+      ],
+      "y": [
+       0,
+       28
+      ],
+      "fns": [],
+      "points": [
+       [
+        4,
+        12,
+        "(4, 12)"
+       ],
+       [
+        9,
+        12,
+        "(9, 12)"
+       ],
+       [
+        15,
+        24,
+        "(15, 24)"
+       ],
+       [
+        19,
+        24,
+        "(19, 24)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         12
+        ]
+       ],
+       [
+        [
+         4,
+         12
+        ],
+        [
+         9,
+         12
+        ]
+       ],
+       [
+        [
+         9,
+         12
+        ],
+        [
+         15,
+         24
+        ]
+       ],
+       [
+        [
+         15,
+         24
+        ],
+        [
+         19,
+         24
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Careful drawing: (0, 0), (4, 12), (9, 12), (15, 24), (19, 24). Time adds up: 4, then 4 plus 5, then 9 plus 6, then 15 plus 4.",
+       "write": "(0,0),(4,12),(9,12),(15,24),(19,24)",
+       "mark": "circle"
+      },
+      {
+       "say": "First acceleration: 12 minus 0 over 4 minus 0.",
+       "write": "\\frac{12-0}{4-0}=3\\ \\text{m/s}^2",
+       "mark": "arrow"
+      },
+      {
+       "say": "Second: from (9, 12) to (15, 24). 24 minus 12 over 15 minus 9.",
+       "write": "\\frac{24-12}{15-9}=2\\ \\text{m/s}^2",
+       "mark": "arrow"
+      },
+      {
+       "say": "Distance: triangle 4 times 12 over 2 is 24. Rectangle 5 by 12 is 60. Trapezium 12 plus 24 over 2 times 6 is 108. Last rectangle 4 by 24 is 96.",
+       "write": "24+60+108+96",
+       "mark": "circle"
+      },
+      {
+       "say": "Add them up: 288 metres.",
+       "write": "288\\ \\text{m}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "a_1=\\frac{12}{4}=3\\ \\text{m/s}^2",
+       "why": "first slope"
+      },
+      {
+       "tex": "a_2=\\frac{24-12}{15-9}=2\\ \\text{m/s}^2",
+       "why": "second slope"
+      },
+      {
+       "tex": "\\tfrac12(4)(12)+5\\times12+\\tfrac12(12+24)(6)+4\\times24",
+       "why": "area pieces"
+      },
+      {
+       "tex": "24+60+108+96=288\\ \\text{m}",
+       "why": "total distance"
+      }
+     ],
+     "answer": "\\(3\\) m/s\\(^2\\), \\(2\\) m/s\\(^2\\), \\(288\\) m",
+     "label": "Question Type 2 (drawing and areas)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A downward sloping line on a speed-time graph shows...",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "options": [
+      "constant speed",
+      "deceleration",
+      "the object is at rest",
+      "acceleration"
+     ],
+     "hint": "Speed is going down.",
+     "solution": [
+      {
+       "tex": "\\text{speed decreasing}",
+       "why": "deceleration"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A speed-time graph goes from \\((0,0)\\) to \\((8,24)\\) (m/s, s). Find the acceleration.",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "m/s²",
+     "accept": [],
+     "options": [],
+     "hint": "Speed change divided by time.",
+     "solution": [
+      {
+       "tex": "\\frac{24}{8}=3",
+       "why": "gradient"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A train travels at 15 m/s for 40 s. Find the distance travelled (area under the graph).",
+     "visual": null,
+     "type": "num",
+     "answer": 600,
+     "tol": 0,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "Area of a rectangle.",
+     "solution": [
+      {
+       "tex": "15\\times40=600",
+       "why": "rectangle"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A car slows from 30 m/s to rest in 6 s. Find the distance travelled.",
+     "visual": null,
+     "type": "num",
+     "answer": 90,
+     "tol": 0,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "The shape under the graph is a triangle.",
+     "solution": [
+      {
+       "tex": "\\tfrac12\\times6\\times30=90",
+       "why": "area of triangle"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A cyclist accelerates from 2 m/s to 10 m/s in 5 s, then travels at 10 m/s for 10 s. Find the total distance.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       17
+      ],
+      "y": [
+       0,
+       12
+      ],
+      "fns": [],
+      "points": [
+       [
+        0,
+        2,
+        "(0, 2)"
+       ],
+       [
+        5,
+        10,
+        "(5, 10)"
+       ],
+       [
+        15,
+        10,
+        "(15, 10)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         0,
+         2
+        ],
+        [
+         5,
+         10
+        ]
+       ],
+       [
+        [
+         5,
+         10
+        ],
+        [
+         15,
+         10
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 130,
+     "tol": 0,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "Trapezium then rectangle.",
+     "solution": [
+      {
+       "tex": "\\tfrac12(2+10)(5)=30",
+       "why": "trapezium"
+      },
+      {
+       "tex": "10\\times10=100",
+       "why": "rectangle"
+      },
+      {
+       "tex": "30+100=130",
+       "why": "total"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Writing the unit of acceleration as m/s - it is m/s squared.",
+    "Forgetting that a minus gradient is deceleration (the question may ask for 'deceleration' as a positive value).",
+    "Using a triangle formula for a trapezium under the graph, or forgetting a piece.",
+    "Mixing up distance-time (gradient = speed) with speed-time (gradient = acceleration)."
+   ],
+   "tip": "Split the area under the graph into simple shapes and write each area separately for method marks."
+  }
+ ],
+ "recap": [
+  "Gradient of a curve at a point = gradient of the tangent (rise over run).",
+  "Differentiate: multiply by the power, reduce the power by one; constants go to 0.",
+  "Gradient at x = a: differentiate then substitute. Tangent: gradient, point, then y = mx + c.",
+  "Turning points: dy/dx = 0. Second derivative positive = minimum, negative = maximum.",
+  "Distance-time: gradient = speed. Speed-time: gradient = acceleration, area = distance."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Differentiate \\(y=4x^3-7x+2\\) and find the gradient at \\(x=2\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 41,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Differentiate first.",
+   "solution": [
+    {
+     "tex": "\\frac{dy}{dx}=12x^2-7",
+     "why": "differentiate"
+    },
+    {
+     "tex": "12(4)-7=41",
+     "why": "substitute"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the equation of the tangent to \\(y=x^2-3x\\) at \\(x=4\\). Type like y=ax+b.",
+   "visual": null,
+   "type": "text",
+   "answer": "y=5x-16",
+   "accept": [
+    "y=5x-16"
+   ],
+   "options": [],
+   "hint": "m = 2(4) - 3 = 5, y = 16 - 12 = 4.",
+   "solution": [
+    {
+     "tex": "\\frac{dy}{dx}=2x-3\\Rightarrow m=5",
+     "why": "gradient"
+    },
+    {
+     "tex": "y=16-12=4",
+     "why": "point (4, 4)"
+    },
+    {
+     "tex": "4=20+c\\Rightarrow c=-16",
+     "why": "c"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the turning point of \\(y=x^2+8x+3\\) and say whether it is a minimum or maximum. Type like (a,b)max.",
+   "visual": null,
+   "type": "text",
+   "answer": "(-4,-13)min",
+   "accept": [
+    "(-4,-13)min",
+    "(-4,-13)minimum"
+   ],
+   "options": [],
+   "hint": "Set 2x + 8 = 0.",
+   "solution": [
+    {
+     "tex": "\\frac{dy}{dx}=2x+8=0\\Rightarrow x=-4",
+     "why": "gradient 0"
+    },
+    {
+     "tex": "y=16-32+3=-13",
+     "why": "substitute"
+    },
+    {
+     "tex": "\\frac{d^2y}{dx^2}=2>0\\Rightarrow\\text{min}",
+     "why": "classify"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Find and classify the turning points of \\(y=2x^3-9x^2+12x\\). Type the maximum first as (a,b),(c,d).",
+   "visual": null,
+   "type": "text",
+   "answer": "(1,5),(2,4)",
+   "accept": [
+    "(1,5),(2,4)",
+    "(1,5)(2,4)",
+    "1,5,2,4"
+   ],
+   "options": [],
+   "hint": "Divide through by 6.",
+   "solution": [
+    {
+     "tex": "\\frac{dy}{dx}=6x^2-18x+12=0\\Rightarrow x^2-3x+2=0",
+     "why": "gradient zero"
+    },
+    {
+     "tex": "x=1,\\ x=2",
+     "why": "factorise"
+    },
+    {
+     "tex": "y(1)=5,\\ y(2)=4",
+     "why": "y-values"
+    },
+    {
+     "tex": "\\frac{d^2y}{dx^2}=12x-18:\\ x=1\\to-6\\ (\\max),\\ x=2\\to6\\ (\\min)",
+     "why": "classify"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "A distance-time graph has points \\((10,4)\\) and \\((30,12)\\) on one straight segment (km, min). Find the speed in km/min.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.4,
+   "tol": 0,
+   "unit": "km/min",
+   "accept": [],
+   "options": [],
+   "hint": "y2-y1 over x2-x1.",
+   "solution": [
+    {
+     "tex": "\\frac{12-4}{30-10}=0.4",
+     "why": "gradient"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "A speed-time graph goes from \\((0,0)\\) to \\((5,20)\\), flat to \\((15,20)\\), then down to \\((20,0)\\) (m/s, s). Find the total distance.",
+   "visual": {
+    "kind": "plot",
+    "x": [
+     0,
+     22
+    ],
+    "y": [
+     0,
+     24
+    ],
+    "fns": [],
+    "points": [
+     [
+      5,
+      20,
+      "(5, 20)"
+     ],
+     [
+      15,
+      20,
+      "(15, 20)"
+     ],
+     [
+      20,
+      0,
+      "(20, 0)"
+     ]
+    ],
+    "segments": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       20
+      ]
+     ],
+     [
+      [
+       5,
+       20
+      ],
+      [
+       15,
+       20
+      ]
+     ],
+     [
+      [
+       15,
+       20
+      ],
+      [
+       20,
+       0
+      ]
+     ]
+    ],
+    "grid": true
+   },
+   "type": "num",
+   "answer": 300,
+   "tol": 0,
+   "unit": "m",
+   "accept": [],
+   "options": [],
+   "hint": "Triangle + rectangle + triangle.",
+   "solution": [
+    {
+     "tex": "\\tfrac12(5)(20)=50",
+     "why": "triangle"
+    },
+    {
+     "tex": "10\\times20=200",
+     "why": "rectangle"
+    },
+    {
+     "tex": "\\tfrac12(5)(20)=50",
+     "why": "triangle"
+    },
+    {
+     "tex": "50+200+50=300",
+     "why": "total"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "For this speed-time graph, find the magnitude of the deceleration in m/s\\(^2\\).",
+   "visual": {
+    "kind": "plot",
+    "x": [
+     0,
+     22
+    ],
+    "y": [
+     0,
+     24
+    ],
+    "fns": [],
+    "points": [
+     [
+      5,
+      20,
+      "(5, 20)"
+     ],
+     [
+      15,
+      20,
+      "(15, 20)"
+     ],
+     [
+      20,
+      0,
+      "(20, 0)"
+     ]
+    ],
+    "segments": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       20
+      ]
+     ],
+     [
+      [
+       5,
+       20
+      ],
+      [
+       15,
+       20
+      ]
+     ],
+     [
+      [
+       15,
+       20
+      ],
+      [
+       20,
+       0
+      ]
+     ]
+    ],
+    "grid": true
+   },
+   "type": "num",
+   "answer": 4,
+   "tol": 0,
+   "unit": "m/s²",
+   "accept": [],
+   "options": [],
+   "hint": "Gradient of the final slope.",
+   "solution": [
+    {
+     "tex": "\\frac{0-20}{20-15}=-4",
+     "why": "gradient of the last piece"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2061 @@
+{
+ "id": 6,
+ "title": "Quadratic expressions and equations",
+ "tagline": "expand it, factorise it, solve it",
+ "intro": "A quadratic is an expression where the highest power of x is x squared, like x² + 3x − 10. We start by expanding brackets (multiplying them out) with a grid, then run it backwards with factorising (putting it back into brackets). We learn two special shortcuts, then solve quadratic equations using the fact that if two things multiply to zero, one of them must be zero.",
+ "sections": [
+  {
+   "id": "6-1",
+   "title": "Expanding two brackets",
+   "rule": {
+    "heading": "Quadratic expressions and the grid method",
+    "points": [
+     "A quadratic expression has x² as its highest power: ax² + bx + c, where a is not 0.",
+     "To expand two brackets, multiply every term in one bracket by every term in the other, then collect like terms (add terms with the same letter part).",
+     "Grid method: draw a 2 by 2 grid, put one bracket's terms along the top and the other's down the side, multiply to fill each box, then add up the boxes."
+    ],
+    "tex": [
+     "ax^2+bx+c\\quad(a\\neq0)",
+     "(x-5)(x+2)=x^2+2x-5x-10=x^2-3x-10"
+    ],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "",
+      "x",
+      "-5"
+     ],
+     "rows": [
+      [
+       "x",
+       "x^2",
+       "-5x"
+      ],
+      [
+       "+2",
+       "+2x",
+       "-10"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Expand \\((x-5)(x+2)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Expanding means multiplying out brackets. With two brackets like (x − 5)(x + 2), every term in the first bracket must be multiplied by every term in the second.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A grid keeps this tidy. We write the terms of one bracket across the top and the other down the side, multiply to fill each box, then add everything up.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "I like the grid method because it is neat. I draw a 2 by 2 grid. I put x and minus five across the top, and x and plus two down the side. Each box will be one multiplication.",
+       "write": "\\text{grid: }x,-5\\ \\text{ by }\\ x,+2",
+       "mark": "box"
+      },
+      {
+       "say": "In the first row: x times x is x squared. And minus five times x is minus five x.",
+       "write": "x^2,\\ -5x",
+       "mark": "circle"
+      },
+      {
+       "say": "In the second row: x times two is two x. And minus five times two is minus ten.",
+       "write": "+2x,\\ -10",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I add up all four boxes. The two x terms are like terms: minus five x plus two x makes minus three x.",
+       "write": "x^2-5x+2x-10",
+       "mark": "underline"
+      },
+      {
+       "say": "So our answer is x squared minus three x minus ten. That is a quadratic expression.",
+       "write": "x^2-3x-10",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(x-5)(x+2)=x^2+2x-5x-10",
+       "why": "multiply every term by every term"
+      },
+      {
+       "tex": "=x^2-3x-10",
+       "why": "collect like terms"
+      }
+     ],
+     "answer": "\\(x^2-3x-10\\)",
+     "label": "Question Type 1 (grid method)"
+    },
+    {
+     "level": "medium",
+     "question": "Expand \\(\\left(x+\\frac13\\right)(x-6)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "There are fractions here, but the method is the same. Draw the grid and multiply each pair. x times x is x squared.",
+       "write": "x^2",
+       "mark": "circle"
+      },
+      {
+       "say": "A third times x is a third x, and x times minus six is minus six x.",
+       "write": "+\\frac13x,\\ -6x",
+       "mark": null
+      },
+      {
+       "say": "A third times minus six is minus two. (A third of six is two, and the sign is minus.)",
+       "write": "-2",
+       "mark": "circle"
+      },
+      {
+       "say": "Now collect the x terms: a third x minus six x. Six is eighteen thirds, so a third minus eighteen thirds is minus seventeen thirds.",
+       "write": "\\frac13x-6x=-\\frac{17}{3}x",
+       "mark": "underline"
+      },
+      {
+       "say": "So the final answer is x squared minus seventeen thirds x minus two.",
+       "write": "x^2-\\frac{17}{3}x-2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x^2-6x+\\tfrac13x-2",
+       "why": "grid"
+      },
+      {
+       "tex": "x^2-\\tfrac{17}{3}x-2",
+       "why": "collect like terms"
+      }
+     ],
+     "answer": "\\(x^2-\\frac{17}{3}x-2\\)",
+     "label": "Question Type 2 (with fractions)"
+    },
+    {
+     "level": "exam",
+     "question": "Expand and simplify \\((2x-5)(x+4)-(x^2-4x+6)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "First I expand the two brackets with a grid: 2x times x is 2x squared. 2x times 4 is 8x. Minus five times x is minus 5x. Minus five times 4 is minus 20. Adding them: 2x squared plus 3x minus 20.",
+       "write": "2x^2+8x-5x-20",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I write the whole sum out. I am subtracting the whole bracket, x squared minus 4x plus 6, so I keep it in brackets for now.",
+       "write": "2x^2+3x-20-(x^2-4x+6)",
+       "mark": "underline"
+      },
+      {
+       "say": "The minus sign outside the bracket multiplies every term inside, so every sign flips. Minus x squared stays minus, minus times minus four x becomes plus four x, and minus times plus six is minus six.",
+       "write": "2x^2+3x-20-x^2+4x-6",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now I collect like terms. 2x squared minus x squared is x squared. 3x plus 4x is 7x. Minus 20 minus 6 is minus 26.",
+       "write": "x^2+7x-26",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(2x-5)(x+4)=2x^2+3x-20",
+       "why": "expand"
+      },
+      {
+       "tex": "2x^2+3x-20-x^2+4x-6",
+       "why": "subtract the whole bracket"
+      },
+      {
+       "tex": "x^2+7x-26",
+       "why": "simplify"
+      }
+     ],
+     "answer": "\\(x^2+7x-26\\)",
+     "label": "Question Type 3 (expand and simplify)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Expand \\((x+3)(x+5)=x^2+bx+15\\). Find \\(b\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "",
+     "hint": "Use a grid: x times x, x times 5, 3 times x, and 3 times 5. Then find the x total.",
+     "solution": [
+      {
+       "tex": "x^2+5x+3x+15",
+       "why": "grid"
+      },
+      {
+       "tex": "b=8",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Expand \\((x+3)(x+5)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x^2+8x+15",
+      "x2+8x+15"
+     ],
+     "hint": "Draw a grid with x and 3 on one side, x and 5 on the other. Multiply each pair.",
+     "solution": [
+      {
+       "tex": "x^2+5x+3x+15",
+       "why": "grid"
+      },
+      {
+       "tex": "x^2+8x+15",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Expand \\(\\left(x+\\frac12\\right)(x-8)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x^2-15/2x-4",
+      "x^2-7.5x-4",
+      "x^2-(15/2)x-4"
+     ],
+     "hint": "Draw a grid with x and 1/2 on one side, x and −8 on the other. Multiply each pair, then collect x terms.",
+     "solution": [
+      {
+       "tex": "x^2-8x+\\tfrac12x-4",
+       "why": "grid"
+      },
+      {
+       "tex": "x^2-\\tfrac{15}{2}x-4",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Expand \\((3x-2)(2x+5)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "6x^2+11x-10"
+     ],
+     "hint": "Draw a grid with 3x and −2 on one side, 2x and 5 on the other. Multiply each pair carefully.",
+     "solution": [
+      {
+       "tex": "6x^2+15x-4x-10",
+       "why": "grid"
+      },
+      {
+       "tex": "6x^2+11x-10",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Expand and simplify \\((x+4)(x-3)-(x^2-2x)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "3x-12"
+     ],
+     "hint": "Expand the first two brackets, then subtract the whole second bracket: every sign inside it flips.",
+     "solution": [
+      {
+       "tex": "x^2+x-12-x^2+2x",
+       "why": "expand and distribute the minus"
+      },
+      {
+       "tex": "3x-12",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "When subtracting a bracket, the sign of every term inside flips.",
+    "Forgetting the negative sign on a term in the grid (−5 times 2 is −10).",
+    "Not collecting like terms at the end."
+   ],
+   "tip": "Always write the grid, even for easy ones. It stops sign slips."
+  },
+  {
+   "id": "6-2",
+   "title": "Expanding three brackets",
+   "rule": {
+    "heading": "Two brackets first",
+    "points": [
+     "For three brackets, expand two of them first and tidy up the answer.",
+     "Then multiply that result by the third bracket. The grid is now 3 by 2, because the first answer has three terms.",
+     "Finish by collecting like terms."
+    ],
+    "tex": [
+     "(x+2)(x-3)(x+1)=(x^2-x-6)(x+1)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Expand and simplify \\((x+2)(x-3)(x+1)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "With three brackets, do not panic. The trick is to handle them two at a time: expand the first two, tidy up, then multiply that answer by the last bracket.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The trick is to go slowly. I take the first two brackets and expand them with a 2 by 2 grid. That gives x squared minus x minus six.",
+       "write": "(x+2)(x-3)=x^2-x-6",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I multiply that result by the third bracket, x plus one. The first answer has three terms, so this grid is 3 by 2: x squared, minus x and minus six across the top, x and one down the side.",
+       "write": "(x^2-x-6)(x+1)",
+       "mark": "box"
+      },
+      {
+       "say": "Row one: x squared times x is x cubed. x squared times one is x squared. Then in the next boxes: minus x times x is minus x squared.",
+       "write": "x^3+x^2-x^2",
+       "mark": null
+      },
+      {
+       "say": "More boxes: minus x times one is minus x. Minus six times x is minus six x. And minus six times one is minus six.",
+       "write": "-x-6x-6",
+       "mark": "underline"
+      },
+      {
+       "say": "Now collect like terms. The x squared terms cancel (plus x squared and minus x squared). Minus x and minus 6x make minus 7x. The answer is x cubed minus 7x minus 6.",
+       "write": "x^3-7x-6",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(x+2)(x-3)=x^2-x-6",
+       "why": "expand two brackets"
+      },
+      {
+       "tex": "(x^2-x-6)(x+1)=x^3+x^2-x^2-x-6x-6",
+       "why": "multiply by the third"
+      },
+      {
+       "tex": "x^3-7x-6",
+       "why": "collect like terms"
+      }
+     ],
+     "answer": "\\(x^3-7x-6\\)",
+     "label": "Question Type 1 (three brackets)"
+    },
+    {
+     "level": "medium",
+     "question": "Expand and simplify \\(\\left(x+\\frac12\\right)(2x-3)(x-2)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "I do two brackets first: x plus a half times 2x minus three. That gives 2x squared minus 3x plus x minus three halves, which tidies to 2x squared minus 2x minus three halves.",
+       "write": "2x^2-3x+x-\\frac32=2x^2-2x-\\frac32",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I multiply that by x minus two. Two x squared times x is two x cubed, and two x squared times minus two is minus four x squared.",
+       "write": "2x^3-4x^2",
+       "mark": "underline"
+      },
+      {
+       "say": "Next, minus two x times x is minus two x squared, and minus two x times minus two is plus four x.",
+       "write": "-2x^2+4x",
+       "mark": null
+      },
+      {
+       "say": "Last row: minus three halves times x is minus three halves x. Minus three halves times minus two is plus three.",
+       "write": "-\\frac32x+3",
+       "mark": null
+      },
+      {
+       "say": "Now I collect like terms. Minus four x squared and minus two x squared make minus six x squared. Four x minus one and a half x is two and a half x. The answer is 2x cubed minus 6x squared plus five halves x plus 3.",
+       "write": "2x^3-6x^2+\\frac52x+3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\left(x+\\tfrac12\\right)(2x-3)=2x^2-2x-\\tfrac32",
+       "why": "first two brackets"
+      },
+      {
+       "tex": "\\left(2x^2-2x-\\tfrac32\\right)(x-2)",
+       "why": "multiply by third"
+      },
+      {
+       "tex": "2x^3-6x^2+\\tfrac52x+3",
+       "why": "simplify"
+      }
+     ],
+     "answer": "\\(2x^3-6x^2+\\frac52x+3\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Expand and simplify \\((x+1)(x+2)(x+3)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x^3+6x^2+11x+6"
+     ],
+     "hint": "Multiply two brackets first: (x + 1)(x + 2). Then multiply the answer by (x + 3).",
+     "solution": [
+      {
+       "tex": "(x+1)(x+2)=x^2+3x+2",
+       "why": "first two"
+      },
+      {
+       "tex": "(x^2+3x+2)(x+3)=x^3+6x^2+11x+6",
+       "why": "times the third"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Expand and simplify \\(x(x+2)(x-2)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x^3-4x"
+     ],
+     "hint": "Multiply (x + 2)(x − 2) first, using a grid. Then multiply the answer by x.",
+     "solution": [
+      {
+       "tex": "(x+2)(x-2)=x^2-4",
+       "why": "difference of two squares"
+      },
+      {
+       "tex": "x^3-4x",
+       "why": "multiply by x"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Expand and simplify \\((x-1)(x+4)(x-2)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x^3+x^2-10x+8"
+     ],
+     "hint": "Multiply the first two brackets, (x − 1)(x + 4), using a grid. Then multiply by the third.",
+     "solution": [
+      {
+       "tex": "(x-1)(x+4)=x^2+3x-4",
+       "why": "first two"
+      },
+      {
+       "tex": "(x^2+3x-4)(x-2)=x^3+x^2-10x+8",
+       "why": "times third"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Expand and simplify \\((2x+1)(x-3)(x+1)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "2x^3-3x^2-8x-3"
+     ],
+     "hint": "Multiply (x − 3)(x + 1) first. Then multiply the answer by (2x + 1).",
+     "solution": [
+      {
+       "tex": "(x-3)(x+1)=x^2-2x-3",
+       "why": "first two"
+      },
+      {
+       "tex": "(2x+1)(x^2-2x-3)=2x^3-4x^2-6x+x^2-2x-3",
+       "why": "multiply"
+      },
+      {
+       "tex": "2x^3-3x^2-8x-3",
+       "why": "collect"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Trying to multiply all three brackets at once. Always do two first.",
+    "Dropping terms when filling the bigger grid.",
+    "Forgetting to collect like terms at the end."
+   ],
+   "tip": "Check your answer by putting x = 1 into the original and the answer. Both should give the same number."
+  },
+  {
+   "id": "6-3",
+   "title": "Squaring a binomial",
+   "rule": {
+    "heading": "(a + b) squared is NOT a squared plus b squared",
+    "points": [
+     "Squaring means multiplying something by itself. (x + 3)² means (x + 3)(x + 3). A binomial is an expression with two terms, like x + 3.",
+     "Shortcut: square the first term, square the last term, and the middle term is 2 times the first term times the last term.",
+     "The last term, when squared, is always positive."
+    ],
+    "tex": [
+     "(a+b)^2=a^2+2ab+b^2",
+     "(a-b)^2=a^2-2ab+b^2"
+    ],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "",
+      "x",
+      "+3"
+     ],
+     "rows": [
+      [
+       "x",
+       "x^2",
+       "+3x"
+      ],
+      [
+       "+3",
+       "+3x",
+       "+9"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Expand \\((x+6)^2\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A very common mistake is to square each part separately and write (x + 6)² as x² + 36. That is wrong. Squaring means multiplying the bracket by itself, which creates a middle term.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "There is a quick pattern for any bracket squared: first term squared, plus two times first times last, plus last term squared. Let's see it.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Big warning first: x plus six, all squared, is not x squared plus 36. If you expand (x + 6)(x + 6) with a grid, you get a middle term too.",
+       "write": "(x+6)^2\\neq x^2+36",
+       "mark": "underline"
+      },
+      {
+       "say": "The pattern starts with the first term squared. That is x squared.",
+       "write": "x^2",
+       "mark": "circle"
+      },
+      {
+       "say": "The last term squared is six times six, which is 36.",
+       "write": "36",
+       "mark": "circle"
+      },
+      {
+       "say": "The middle term is two times the first term times the last term: two times x times six, which is 12x. This is the part people forget.",
+       "write": "2\\times x\\times 6=12x",
+       "mark": "arrow"
+      },
+      {
+       "say": "Put it together: x squared plus 12x plus 36.",
+       "write": "x^2+12x+36",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{first}=x^2",
+       "why": "square the first term"
+      },
+      {
+       "tex": "\\text{last}=6^2=36",
+       "why": "square the last term"
+      },
+      {
+       "tex": "\\text{middle}=2(x)(6)=12x",
+       "why": "twice the product"
+      },
+      {
+       "tex": "x^2+12x+36",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x^2+12x+36\\)",
+     "label": "Question Type 1 (positive)"
+    },
+    {
+     "level": "warm-up",
+     "question": "Expand \\((x-5)^2\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Same method for subtraction. The first term squared is x squared.",
+       "write": "x^2",
+       "mark": "circle"
+      },
+      {
+       "say": "The last term is minus five, and minus five squared is positive 25, because a negative times a negative is positive. It is not minus 25.",
+       "write": "(-5)^2=25",
+       "mark": "underline"
+      },
+      {
+       "say": "The middle term is two times the first term times the last term. Two times x times minus five is minus ten x.",
+       "write": "2(-5)(x)=-10x",
+       "mark": "arrow"
+      },
+      {
+       "say": "Put it together: x squared minus ten x plus 25.",
+       "write": "x^2-10x+25",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x^2",
+       "why": "first"
+      },
+      {
+       "tex": "(-5)^2=25",
+       "why": "last"
+      },
+      {
+       "tex": "2(x)(-5)=-10x",
+       "why": "middle"
+      },
+      {
+       "tex": "x^2-10x+25",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x^2-10x+25\\)",
+     "label": "Question Type 2 (subtraction)"
+    },
+    {
+     "level": "medium",
+     "question": "Expand \\((2x+5)^2\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Now the number in front of x is not one. The first term is 2x, and we square all of it: two times two is four, and x times x is x squared. So 4x squared.",
+       "write": "4x^2",
+       "mark": "circle"
+      },
+      {
+       "say": "The last term is five squared, which is 25.",
+       "write": "25",
+       "mark": "circle"
+      },
+      {
+       "say": "Middle term: two times 2x times five. Two times two is four, times five is twenty, so 20x.",
+       "write": "2(2x)(5)=20x",
+       "mark": "arrow"
+      },
+      {
+       "say": "Put them together: 4x squared plus 20x plus 25.",
+       "write": "4x^2+20x+25",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(2x)^2=4x^2",
+       "why": "first"
+      },
+      {
+       "tex": "5^2=25",
+       "why": "last"
+      },
+      {
+       "tex": "2(2x)(5)=20x",
+       "why": "middle"
+      },
+      {
+       "tex": "4x^2+20x+25",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(4x^2+20x+25\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Expand \\(\\left(2x-\\frac13\\right)^2\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Fractions follow the same recipe. The first term is 2x. Squaring it gives four x squared.",
+       "write": "(2x)^2=4x^2",
+       "mark": "circle"
+      },
+      {
+       "say": "The last term is minus a third. Squaring it: minus a third times minus a third is plus one ninth.",
+       "write": "\\left(-\\frac13\\right)^2=\\frac19",
+       "mark": "circle"
+      },
+      {
+       "say": "The middle term is two times 2x times minus a third. Two times 2x is 4x, and 4x times minus a third is minus four thirds x.",
+       "write": "2(2x)\\left(-\\frac13\\right)=-\\frac43x",
+       "mark": "arrow"
+      },
+      {
+       "say": "Put it all together: 4x squared minus four thirds x plus one ninth.",
+       "write": "4x^2-\\frac43x+\\frac19",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(2x)^2=4x^2",
+       "why": "first"
+      },
+      {
+       "tex": "\\left(-\\tfrac13\\right)^2=\\tfrac19",
+       "why": "last"
+      },
+      {
+       "tex": "2(2x)\\left(-\\tfrac13\\right)=-\\tfrac43x",
+       "why": "middle"
+      },
+      {
+       "tex": "4x^2-\\tfrac43x+\\tfrac19",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(4x^2-\\frac43x+\\frac19\\)",
+     "label": "Question Type 3 (with fractions)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Expand \\((x+7)^2\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x^2+14x+49"
+     ],
+     "hint": "Use first squared, plus twice first times last, plus last squared. Here first = x and last = 7.",
+     "solution": [
+      {
+       "tex": "x^2+14x+49",
+       "why": "x^2, 2(7)x, 7^2"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Expand \\((x-4)^2\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x^2-8x+16"
+     ],
+     "hint": "First squared is x². The last term is −4. What is (−4)²?",
+     "solution": [
+      {
+       "tex": "x^2-8x+16",
+       "why": "x^2, 2(-4)x, (-4)^2"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Expand \\((3x+2)^2\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "9x^2+12x+4"
+     ],
+     "hint": "The first term is 3x. Square all of it, number and letter.",
+     "solution": [
+      {
+       "tex": "(3x)^2=9x^2",
+       "why": "first"
+      },
+      {
+       "tex": "2(3x)(2)=12x",
+       "why": "middle"
+      },
+      {
+       "tex": "9x^2+12x+4",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Expand \\((5x-1)^2\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "25x^2-10x+1"
+     ],
+     "hint": "First squared is 25x². The last term is −1. The middle term is 2 × 5x × (−1).",
+     "solution": [
+      {
+       "tex": "25x^2-10x+1",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which is the correct expansion of \\((x-3)^2\\)?",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(x^2-9\\)",
+      "\\(x^2+9\\)",
+      "\\(x^2-6x+9\\)",
+      "\\(x^2-6x-9\\)"
+     ],
+     "answer": 2,
+     "hint": "Write (x − 3)(x − 3) out, or use the pattern. What is the sign of the last term, (−3)²?",
+     "solution": [
+      {
+       "tex": "x^2-6x+9",
+       "why": "(x-3)(x-3)"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "(x + 3)² is NOT x² + 9. You must include the middle term.",
+    "(−5)² = +25, so the last term of (x − 5)² is +25.",
+    "Forgetting to double the product for the middle term."
+   ],
+   "tip": "The last term of a squared binomial is always positive."
+  },
+  {
+   "id": "6-4",
+   "title": "Factorising quadratics",
+   "rule": {
+    "heading": "Put it back into brackets",
+    "points": [
+     "Factorising a quadratic means putting it back into brackets. It is expanding in reverse.",
+     "For x² + bx + c: find two numbers that multiply to give c and add to give b. Call them p and q. The answer is (x + p)(x + q).",
+     "When the number in front of x² (called a) is not 1: (1) multiply a by c, (2) find two numbers that multiply to ac and add to b, (3) put them in brackets with x, (4) divide the numbers by a, (5) if a fraction is left, move its denominator in front of x."
+    ],
+    "tex": [
+     "x^2+bx+c=(x+p)(x+q),\\ pq=c,\\ p+q=b"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Factorise \\(x^2+7x+10\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Factorising a quadratic is the reverse of expanding. We start with something like x² + 7x + 10 and want to write it as two brackets multiplied together.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The key idea: we need two numbers that multiply to give the last number (10) and add to give the middle number (7).",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "I compare with the general form: x squared plus b x plus c. Here b is the number in front of x, which is seven, and c is the last number, which is ten.",
+       "write": "b=7,\\ c=10",
+       "mark": "circle"
+      },
+      {
+       "say": "I need two numbers that multiply to give ten and add to give seven. I start by listing the pairs of factors of ten: one and ten, and two and five.",
+       "write": "1\\times10,\\ 2\\times5",
+       "mark": "underline"
+      },
+      {
+       "say": "Which pair adds to seven? One plus ten is eleven: no. Two plus five is seven: yes!",
+       "write": "2+5=7",
+       "mark": "box"
+      },
+      {
+       "say": "Now I put those numbers in brackets with x: x plus two, times x plus five.",
+       "write": "(x+2)(x+5)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "pq=10,\\ p+q=7",
+       "why": "find the pair"
+      },
+      {
+       "tex": "p=2,\\ q=5",
+       "why": "only 2 and 5 work"
+      },
+      {
+       "tex": "(x+2)(x+5)",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\((x+2)(x+5)\\)",
+     "label": "Case 1 (c positive)"
+    },
+    {
+     "level": "medium",
+     "question": "Factorise \\(x^2-x-12\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Now c is negative, minus twelve. That means one of my two numbers is positive and one is negative, because a negative times a positive gives a negative. So each pair of factors has two possible sign choices.",
+       "write": "b=-1,\\ c=-12",
+       "mark": "circle"
+      },
+      {
+       "say": "Pairs that multiply to minus twelve include minus three and four, and three and minus four. There are others too, like one and minus twelve, but I am looking for the one that adds to minus one.",
+       "write": "(-3)(4),\\ (3)(-4),\\ \\dots",
+       "mark": "underline"
+      },
+      {
+       "say": "Minus three plus four is plus one, the wrong sign. Three plus minus four is minus one. That is the pair I want.",
+       "write": "3+(-4)=-1",
+       "mark": "box"
+      },
+      {
+       "say": "So the brackets are x plus three and x minus four.",
+       "write": "(x+3)(x-4)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "pq=-12,\\ p+q=-1",
+       "why": "conditions"
+      },
+      {
+       "tex": "p=3,\\ q=-4",
+       "why": "the right pair"
+      },
+      {
+       "tex": "(x+3)(x-4)",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\((x+3)(x-4)\\)",
+     "label": "Case 2 (c negative)"
+    },
+    {
+     "level": "exam",
+     "question": "Factorise \\(2x^2+7x+3\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Here the number in front of x squared is two, not one. So I use the five-step method. Step one: multiply that number by the last number. Two times three is six. I write a new expression with x squared on its own: x squared plus 7x plus 6.",
+       "write": "x^2+7x+6",
+       "mark": "circle"
+      },
+      {
+       "say": "Step two: find two numbers that multiply to six and add to seven. That is one and six, because one times six is six and one plus six is seven.",
+       "write": "1\\times6=6,\\ 1+6=7",
+       "mark": "underline"
+      },
+      {
+       "say": "Step three: put them in brackets with x: x plus one, times x plus six.",
+       "write": "(x+1)(x+6)",
+       "mark": "arrow"
+      },
+      {
+       "say": "Step four: divide the numbers by the original number in front of x squared, which is two. One over two stays a half. Six over two is three.",
+       "write": "\\left(x+\\frac12\\right)(x+3)",
+       "mark": "arrow"
+      },
+      {
+       "say": "Step five: a fraction is left in the first bracket. I move its denominator, two, in front of x. So x plus a half becomes 2x plus 1.",
+       "write": "(2x+1)(x+3)",
+       "mark": "box"
+      },
+      {
+       "say": "Check: expand it. 2x times x is 2x squared, 2x times 3 is 6x, 1 times x is x, and 1 times 3 is 3. That gives 2x squared plus 7x plus 3, the same as the start. Correct.",
+       "write": "2x^2+7x+3\\ \\checkmark",
+       "mark": "highlight"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2\\times3=6:\\ x^2+7x+6",
+       "why": "step 1: multiply a by c"
+      },
+      {
+       "tex": "1\\times6=6,\\ 1+6=7",
+       "why": "step 2: pair"
+      },
+      {
+       "tex": "(x+1)(x+6)",
+       "why": "step 3: brackets"
+      },
+      {
+       "tex": "\\left(x+\\tfrac12\\right)(x+3)",
+       "why": "step 4: divide by a = 2"
+      },
+      {
+       "tex": "(2x+1)(x+3)",
+       "why": "step 5: clear the fraction"
+      }
+     ],
+     "answer": "\\((2x+1)(x+3)\\)",
+     "label": "Case 3 (a is not 1)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Factorise \\(x^2+9x+20\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(x+4)(x+5)",
+      "(x+5)(x+4)"
+     ],
+     "hint": "Find two numbers that multiply to 20 and add to 9. List the factor pairs of 20.",
+     "solution": [
+      {
+       "tex": "4\\times5=20,\\ 4+5=9",
+       "why": "pair"
+      },
+      {
+       "tex": "(x+4)(x+5)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Factorise \\(x^2+4x-21\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(x+7)(x-3)",
+      "(x-3)(x+7)"
+     ],
+     "hint": "Find two numbers that multiply to −21 and add to 4. One will be positive and one negative.",
+     "solution": [
+      {
+       "tex": "7\\times(-3)=-21,\\ 7+(-3)=4",
+       "why": "pair"
+      },
+      {
+       "tex": "(x+7)(x-3)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Factorise \\(x^2-8x+15\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(x-3)(x-5)",
+      "(x-5)(x-3)"
+     ],
+     "hint": "Find two numbers that multiply to 15 and add to −8. Both must be negative.",
+     "solution": [
+      {
+       "tex": "(-3)(-5)=15,\\ -3-5=-8",
+       "why": "pair"
+      },
+      {
+       "tex": "(x-3)(x-5)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Factorise \\(4x^2-x-5\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(4x-5)(x+1)",
+      "(x+1)(4x-5)"
+     ],
+     "hint": "The number in front of x² is 4, so multiply 4 by −5 first. Then find a pair that multiplies to that and adds to −1.",
+     "solution": [
+      {
+       "tex": "x^2-x-20",
+       "why": "multiply a and c"
+      },
+      {
+       "tex": "(-5)(4)=-20,\\ -5+4=-1",
+       "why": "pair"
+      },
+      {
+       "tex": "(x-5)(x+4)\\to\\left(x-\\tfrac54\\right)(x+1)",
+       "why": "divide by 4"
+      },
+      {
+       "tex": "(4x-5)(x+1)",
+       "why": "clear the fraction"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Factorise \\(3x^2+10x+8\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(3x+4)(x+2)",
+      "(x+2)(3x+4)"
+     ],
+     "hint": "The number in front of x² is 3, so multiply 3 by 8 first. Then find a pair that multiplies to that and adds to 10.",
+     "solution": [
+      {
+       "tex": "x^2+10x+24:\\ 4\\times6=24,\\ 4+6=10",
+       "why": "transform"
+      },
+      {
+       "tex": "(x+4)(x+6)\\to\\left(x+\\tfrac43\\right)(x+2)",
+       "why": "divide by 3"
+      },
+      {
+       "tex": "(3x+4)(x+2)",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing a pair that multiplies correctly but does not add to b.",
+    "Sign mix-up when c is negative: one number in the pair is positive and one is negative.",
+    "In the method for a not equal to 1, forgetting to divide by a, or leaving a fraction in the bracket."
+   ],
+   "tip": "Always expand your answer to check it."
+  },
+  {
+   "id": "6-5",
+   "title": "Special factorisation cases",
+   "rule": {
+    "heading": "Difference of two squares and perfect squares",
+    "points": [
+     "Difference of two squares: x² − a² = (x − a)(x + a). It needs a MINUS sign between two perfect squares (numbers or letters that are something squared).",
+     "A perfect square trinomial (an expression with three terms) has a first and last term that are squares, and a middle term equal to twice their product. It factorises as one bracket squared.",
+     "x² + a² (a plus sign between squares) cannot be factorised."
+    ],
+    "tex": [
+     "x^2-a^2=(x-a)(x+a)",
+     "x^2\\pm2ax+a^2=(x\\pm a)^2"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Factorise \\(x^2-16\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Two patterns come up a lot, so it is worth recognising them. The first is a difference of two squares: something squared, minus something else squared. It factorises into two brackets that are the same except for the sign.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The second is a perfect square: it factorises into one bracket multiplied by itself.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "At first glance this does not look like two squares, but sixteen is four times four, so sixteen is four squared. That means I can rewrite it.",
+       "write": "16=4^2",
+       "mark": "circle"
+      },
+      {
+       "say": "So x squared minus 16 is x squared minus four squared. Something squared, take away something squared. That is a difference of two squares.",
+       "write": "x^2-4^2",
+       "mark": "underline"
+      },
+      {
+       "say": "The answer is two brackets with the same numbers but opposite signs: x minus four, and x plus four.",
+       "write": "(x-4)(x+4)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x^2-16=x^2-4^2",
+       "why": "rewrite"
+      },
+      {
+       "tex": "(x-4)(x+4)",
+       "why": "difference of two squares"
+      }
+     ],
+     "answer": "\\((x-4)(x+4)\\)",
+     "label": "Difference of two squares"
+    },
+    {
+     "level": "medium",
+     "question": "Factorise \\(9x^2-25\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Nine x squared is three x all squared, because three times three is nine and x times x is x squared. And 25 is five squared.",
+       "write": "9x^2=(3x)^2,\\ 25=5^2",
+       "mark": "circle"
+      },
+      {
+       "say": "So I can rewrite it as three x squared, take away five squared. Again it is a difference of two squares.",
+       "write": "(3x)^2-5^2",
+       "mark": "underline"
+      },
+      {
+       "say": "Now I apply the pattern. One bracket has a minus and one has a plus: three x minus five, times three x plus five.",
+       "write": "(3x-5)(3x+5)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(3x)^2-5^2",
+       "why": "rewrite"
+      },
+      {
+       "tex": "(3x-5)(3x+5)",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\((3x-5)(3x+5)\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Factorise \\(x^2-6x+9\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "This looks like a perfect square. The first term, x squared, is x times x. The last term, nine, is minus three times minus three (and also three times three).",
+       "write": "x^2=x\\cdot x,\\ 9=(-3)(-3)",
+       "mark": "circle"
+      },
+      {
+       "say": "I check the middle term. Two times x times minus three is minus six x. It matches the middle term in the question, so it really is a perfect square.",
+       "write": "2(x)(-3)=-6x",
+       "mark": "box"
+      },
+      {
+       "say": "So it factorises as one bracket, squared: x minus three, all squared.",
+       "write": "(x-3)^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x^2=x^2,\\ 9=3^2",
+       "why": "first and last are squares"
+      },
+      {
+       "tex": "2(x)(-3)=-6x",
+       "why": "middle term matches"
+      },
+      {
+       "tex": "(x-3)^2",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\((x-3)^2\\)",
+     "label": "Perfect square trinomial"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Factorise \\(x^2-9\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(x-3)(x+3)",
+      "(x+3)(x-3)"
+     ],
+     "hint": "Is this a difference of two squares? What number squared makes 9?",
+     "solution": [
+      {
+       "tex": "(x-3)(x+3)",
+       "why": "difference of two squares"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Factorise \\(x^2-14x+49\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(x-7)^2",
+      "(x-7)(x-7)"
+     ],
+     "hint": "Is the middle term twice the product of x and 7? Check that first.",
+     "solution": [
+      {
+       "tex": "2(x)(-7)=-14x",
+       "why": "middle term"
+      },
+      {
+       "tex": "(x-7)^2",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Factorise \\(x^2+10x+25\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(x+5)^2",
+      "(x+5)(x+5)"
+     ],
+     "hint": "Is this a perfect square? 25 is 5 squared. Check that the middle term is 2 × x × 5.",
+     "solution": [
+      {
+       "tex": "(x+5)^2",
+       "why": "perfect square"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Factorise \\(16x^2-25\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(4x-5)(4x+5)",
+      "(4x+5)(4x-5)"
+     ],
+     "hint": "Write 16x² as (4x)² and 25 as 5². Then use the pattern for a difference of squares.",
+     "solution": [
+      {
+       "tex": "(4x)^2-5^2",
+       "why": "rewrite"
+      },
+      {
+       "tex": "(4x-5)(4x+5)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which of these cannot be factorised using real numbers?",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(x^2-25\\)",
+      "\\(x^2+25\\)",
+      "\\(x^2-10x+25\\)",
+      "\\(4x^2-1\\)"
+     ],
+     "answer": 1,
+     "hint": "Look for a minus sign between two squares. Which expression has a plus sign instead?",
+     "solution": [
+      {
+       "tex": "x^2+25\\ \\text{is a sum of squares}",
+       "why": "cannot be factorised"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Difference of squares must have a minus sign: x² + 25 cannot be factorised.",
+    "A perfect square gives one bracket squared, not two different brackets.",
+    "Forgetting to square-root the number in front: 9x² is (3x)²."
+   ],
+   "tip": "Spot the special cases first. They save lots of time."
+  },
+  {
+   "id": "6-6",
+   "title": "Solving quadratic equations",
+   "rule": {
+    "heading": "Zero-product rule",
+    "points": [
+     "Make one side of the equation equal to 0, then factorise. Quadratic means the highest power of x is 2.",
+     "Zero-product rule: if A × B = 0, then A = 0 or B = 0. That is because the only way two numbers multiply to zero is if one of them is zero. This gives two solutions.",
+     "Check each solution by putting it back into the original equation."
+    ],
+    "tex": [
+     "(x-p)(x-q)=0\\Rightarrow x=p\\ \\text{or}\\ x=q"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Solve \\(x^2-3x=0\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Here we meet an equation with x squared in it. These often have two answers. The key idea is the zero-product rule: if two things multiply to give zero, then at least one of them must be zero.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "So the plan is: get one side equal to zero, factorise the other side into brackets, then set each bracket equal to zero.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The equation already equals zero. There is no plain number term, so both terms have x in common. I take out the common factor x, and what is left is x minus three in the bracket.",
+       "write": "x(x-3)=0",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I have x times (x minus three) equals zero. By the zero-product rule, one of these two parts must be zero. The first possibility is that x is zero.",
+       "write": "x=0",
+       "mark": "arrow"
+      },
+      {
+       "say": "The second possibility is that the bracket is zero: x minus three equals zero. Add three to both sides: x is three. So there are two solutions.",
+       "write": "x-3=0\\Rightarrow x=3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x(x-3)=0",
+       "why": "common factor"
+      },
+      {
+       "tex": "x=0\\ \\text{or}\\ x-3=0",
+       "why": "zero-product rule"
+      },
+      {
+       "tex": "x=0,\\ 3",
+       "why": "answers"
+      }
+     ],
+     "answer": "\\(x=0\\) or \\(x=3\\)",
+     "label": "Question Type 1 (no constant)"
+    },
+    {
+     "level": "medium",
+     "question": "Solve \\(x^2+5x+6=0\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "First I factorise. I need two numbers that multiply to six and add to five. Three and two work, because three times two is six and three plus two is five.",
+       "write": "3\\times2=6,\\ 3+2=5",
+       "mark": "underline"
+      },
+      {
+       "say": "So the brackets are x plus three and x plus two, and their product equals zero.",
+       "write": "(x+3)(x+2)=0",
+       "mark": "circle"
+      },
+      {
+       "say": "By the zero-product rule, one of the brackets is zero. x plus three equals zero gives x equals minus three. x plus two equals zero gives x equals minus two.",
+       "write": "x=-3,\\ x=-2",
+       "mark": "box"
+      },
+      {
+       "say": "Let's check x equals minus two in the original: minus two squared is four, five times minus two is minus ten, and four minus ten plus six is zero. It works.",
+       "write": "4-10+6=0\\ \\checkmark",
+       "mark": "highlight"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(x+3)(x+2)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=-3\\ \\text{or}\\ x=-2",
+       "why": "zero-product"
+      },
+      {
+       "tex": "(-2)^2+5(-2)+6=0",
+       "why": "check"
+      }
+     ],
+     "answer": "\\(x=-3\\) or \\(x=-2\\)",
+     "label": "Question Type 2 (factorise)"
+    },
+    {
+     "level": "medium",
+     "question": "Solve \\(x^2=4x\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "This equation does not equal zero yet, so I must rearrange first. I move 4x across to the left, where it becomes minus 4x. Now one side is zero.",
+       "write": "x^2-4x=0",
+       "mark": "circle"
+      },
+      {
+       "say": "Now both terms have x in common. I take it out: x times (x minus four) equals zero.",
+       "write": "x(x-4)=0",
+       "mark": "underline"
+      },
+      {
+       "say": "By the zero-product rule, x is zero or x minus four is zero, so x is zero or x is four.",
+       "write": "x=0\\ \\text{or}\\ x=4",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x^2-4x=0",
+       "why": "rearrange to equal 0"
+      },
+      {
+       "tex": "x(x-4)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=0,\\ 4",
+       "why": "answers"
+      }
+     ],
+     "answer": "\\(x=0\\) or \\(x=4\\)",
+     "label": "Question Type 3 (rearrange first)"
+    },
+    {
+     "level": "exam",
+     "question": "Solve \\(4x^2-81=0\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "There is no middle term here, and 4x squared minus 81 is a difference of two squares: 4x squared is two x all squared, and 81 is nine squared.",
+       "write": "(2x)^2-9^2=0",
+       "mark": "circle"
+      },
+      {
+       "say": "I factorise using the pattern: two x minus nine, times two x plus nine, equals zero.",
+       "write": "(2x-9)(2x+9)=0",
+       "mark": "underline"
+      },
+      {
+       "say": "By the zero-product rule, each bracket can be zero. Two x minus nine equals zero gives two x equals nine. Two x plus nine equals zero gives two x equals minus nine.",
+       "write": "2x=9\\ \\text{or}\\ 2x=-9",
+       "mark": "arrow"
+      },
+      {
+       "say": "Divide each by two. So x is nine halves, or x is minus nine halves.",
+       "write": "x=\\frac92\\ \\text{or}\\ x=-\\frac92",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(2x-9)(2x+9)=0",
+       "why": "difference of two squares"
+      },
+      {
+       "tex": "2x=\\pm9",
+       "why": "zero-product"
+      },
+      {
+       "tex": "x=\\pm\\tfrac92",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x=\\pm\\frac92\\)",
+     "label": "Question Type 4 (special case)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Solve \\(x^2-7x=0\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x=0,x=7",
+      "x=7,x=0",
+      "0,7",
+      "7,0"
+     ],
+     "hint": "Both terms have x in common. Take x out of both to get a bracket.",
+     "solution": [
+      {
+       "tex": "x(x-7)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=0,\\ 7",
+       "why": "answers"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(x^2-6x+8=0\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x=2,x=4",
+      "x=4,x=2",
+      "2,4",
+      "4,2"
+     ],
+     "hint": "Factorise first: find two numbers that multiply to 8 and add to −6. Both are negative.",
+     "solution": [
+      {
+       "tex": "(x-2)(x-4)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=2,\\ 4",
+       "why": "answers"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(x^2-9=0\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x=3,x=-3",
+      "x=-3,x=3",
+      "3,-3",
+      "-3,3",
+      "x=±3",
+      "±3"
+     ],
+     "hint": "This is a difference of two squares. What number squared makes 9?",
+     "solution": [
+      {
+       "tex": "(x-3)(x+3)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=\\pm3",
+       "why": "answers"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(x^2=6x-8\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x=2,x=4",
+      "x=4,x=2",
+      "2,4",
+      "4,2"
+     ],
+     "hint": "The equation must equal 0 first. Move 6x and 8 to the left side.",
+     "solution": [
+      {
+       "tex": "x^2-6x+8=0",
+       "why": "rearrange"
+      },
+      {
+       "tex": "(x-2)(x-4)=0\\Rightarrow x=2,4",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve \\(2x^2+7x+3=0\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x=-3,x=-1/2",
+      "x=-1/2,x=-3",
+      "-3,-1/2",
+      "-1/2,-3",
+      "-3,-0.5",
+      "-0.5,-3",
+      "x=-3,x=-0.5",
+      "x=-0.5,x=-3"
+     ],
+     "hint": "You factorised 2x² + 7x + 3 in the last section. Use that result and set each bracket to 0.",
+     "solution": [
+      {
+       "tex": "(2x+1)(x+3)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=-\\tfrac12\\ \\text{or}\\ x=-3",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve \\(x^2-14x+49=0\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x=7",
+      "7"
+     ],
+     "hint": "Is x² − 14x + 49 a perfect square? Check the middle term: 2 × x × (−7).",
+     "solution": [
+      {
+       "tex": "(x-7)^2=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=7",
+       "why": "repeated root"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Dividing both sides by x in x² = 4x. You lose the solution x = 0.",
+    "Forgetting that the equation must equal 0 before you factorise.",
+    "Giving only one solution. There are usually two."
+   ],
+   "tip": "Check your solutions in the original equation. It is a quick way to save marks."
+  },
+  {
+   "id": "6-7",
+   "title": "Quadratic formula",
+   "rule": {
+    "heading": "When it will not factorise",
+    "points": [
+     "For ax² + bx + c = 0, you can always use the quadratic formula, even when it will not factorise. The formula is x = (−b ± √(b² − 4ac)) ÷ 2a. The ± means 'plus or minus', which gives two answers.",
+     "Write down a, b and c first, with their signs. (a is the number in front of x², b is the number in front of x, c is the plain number.) Work out b² − 4ac first. This part is called the discriminant.",
+     "If b² − 4ac is negative, there are no real solutions, because you cannot take the square root of a negative number."
+    ],
+    "tex": [
+     "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "Solve \\(x^2+3x-5=0\\), giving answers to 2 decimal places.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Some quadratics cannot be factorised neatly. For those we have the quadratic formula, which always works. The equation must be in the form a x squared plus b x plus c equals zero.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "We identify a, b and c, work out one small piece under the square root, called the discriminant, then put everything into the formula.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "This one does not factorise nicely, so I use the formula. I compare with a x squared plus b x plus c. The number in front of x squared is one, so a is 1. The number in front of x is 3, so b is 3. The plain number is minus five, so c is minus 5.",
+       "write": "a=1,\\ b=3,\\ c=-5",
+       "mark": "circle"
+      },
+      {
+       "say": "I work out b squared minus 4 a c first, the discriminant. Nine minus four times one times minus five. Four times one times minus five is minus twenty, and minus minus twenty is plus twenty, so nine plus twenty is 29.",
+       "write": "b^2-4ac=9+20=29",
+       "mark": "underline"
+      },
+      {
+       "say": "Now I put it into the formula: minus b is minus three, plus or minus the square root of 29, all over two a, which is two.",
+       "write": "x=\\frac{-3\\pm\\sqrt{29}}{2}",
+       "mark": "arrow"
+      },
+      {
+       "say": "On the calculator, I do it twice. Minus three plus root 29, all over 2, gives about 1.19. Minus three minus root 29, all over 2, gives about minus 4.19. I round to 2 decimal places as asked.",
+       "write": "x\\approx1.19\\ \\text{or}\\ x\\approx-4.19",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "a=1,\\ b=3,\\ c=-5",
+       "why": "identify"
+      },
+      {
+       "tex": "b^2-4ac=29",
+       "why": "discriminant"
+      },
+      {
+       "tex": "x=\\tfrac{-3\\pm\\sqrt{29}}{2}",
+       "why": "formula"
+      },
+      {
+       "tex": "x=1.19\\ \\text{or}\\ -4.19",
+       "why": "2 d.p."
+      }
+     ],
+     "answer": "\\(x\\approx1.19\\) or \\(x\\approx-4.19\\)",
+     "label": "Quadratic formula",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "medium",
+     "q": "Solve \\(x^2-4x+1=0\\). Give the larger root to 2 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 3.73,
+     "tol": 0.01,
+     "unit": "",
+     "hint": "Write a, b and c first. Here a = 1, b = −4, c = 1. Use b² − 4ac, with brackets around −4.",
+     "solution": [
+      {
+       "tex": "x=\\tfrac{4\\pm\\sqrt{12}}{2}",
+       "why": "formula"
+      },
+      {
+       "tex": "x=3.73\\ \\text{or}\\ 0.27",
+       "why": "2 d.p."
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(2x^2+5x-1=0\\). Give the smaller root to 2 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": -2.69,
+     "tol": 0.01,
+     "unit": "",
+     "hint": "Write a, b and c: a = 2, b = 5, c = −1. Work out b² − 4ac first.",
+     "solution": [
+      {
+       "tex": "x=\\tfrac{-5\\pm\\sqrt{33}}{4}",
+       "why": "formula"
+      },
+      {
+       "tex": "x=0.19\\ \\text{or}\\ -2.69",
+       "why": "2 d.p."
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the value of \\(b^2-4ac\\) for \\(3x^2-2x-4=0\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 52,
+     "tol": 0,
+     "unit": "",
+     "hint": "a, b and c here are 3, −2 and −4. Use brackets around −2 when you square it.",
+     "solution": [
+      {
+       "tex": "(-2)^2-4(3)(-4)=4+48",
+       "why": "substitute"
+      },
+      {
+       "tex": "52",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "If \\(b^2-4ac<0\\), the equation has:",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "two solutions",
+      "one solution",
+      "no real solutions",
+      "infinite solutions"
+     ],
+     "answer": 2,
+     "hint": "Think about the square root part. Can you square-root a negative number and get a real answer?",
+     "solution": [
+      {
+       "tex": "\\sqrt{\\text{negative}}\\ \\text{is not real}",
+       "why": "no real solutions"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting brackets around a negative b: (−4)² = 16, not −16.",
+    "Dividing only the square root by 2a, instead of the whole top line.",
+    "Using the formula when the equation does not equal 0 yet."
+   ],
+   "tip": "The formula is part of the Extended syllabus. Learn it."
+  }
+ ],
+ "recap": [
+  "Expand with a grid: multiply every term in one bracket by every term in the other, then collect like terms (terms with the same letter part).",
+  "(a + b)² = a² + 2ab + b². Never just a² + b².",
+  "To factorise x² + bx + c: find two numbers that multiply to c and add to b. If the number in front of x² is not 1, multiply it by c first, find the pair, then divide back at the end.",
+  "Difference of two squares: x² − a² = (x − a)(x + a). A perfect square gives one bracket squared.",
+  "To solve a quadratic equation: make one side 0, factorise, and set each bracket equal to 0. Use the quadratic formula when it will not factorise."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Expand and simplify \\((x+4)(x-6)\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "x^2-2x-24"
+   ],
+   "hint": "Use a grid: x times x, x times −6, 4 times x, and 4 times −6. Then collect the x terms.",
+   "solution": [
+    {
+     "tex": "x^2-6x+4x-24",
+     "why": "grid"
+    },
+    {
+     "tex": "x^2-2x-24",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Expand \\((x-8)^2\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "x^2-16x+64"
+   ],
+   "hint": "Use the pattern: first squared, twice first times last, last squared. The last term is −8.",
+   "solution": [
+    {
+     "tex": "x^2-16x+64",
+     "why": "square, double, square"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Expand and simplify \\((x-2)(x+3)(x+1)\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "x^3+2x^2-5x-6"
+   ],
+   "hint": "Expand two brackets first, (x − 2)(x + 3). Then multiply that answer by (x + 1).",
+   "solution": [
+    {
+     "tex": "(x-2)(x+3)=x^2+x-6",
+     "why": "first two"
+    },
+    {
+     "tex": "(x^2+x-6)(x+1)=x^3+2x^2-5x-6",
+     "why": "times third"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Factorise \\(x^2-3x-28\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "(x-7)(x+4)",
+    "(x+4)(x-7)"
+   ],
+   "hint": "Find two numbers that multiply to −28 and add to −3. One is positive and one is negative.",
+   "solution": [
+    {
+     "tex": "(-7)(4)=-28,\\ -7+4=-3",
+     "why": "pair"
+    },
+    {
+     "tex": "(x-7)(x+4)",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Factorise \\(6x^2+x-2\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "(3x+2)(2x-1)",
+    "(2x-1)(3x+2)"
+   ],
+   "hint": "Multiply 6 by −2 first, to get −12. Find a pair that multiplies to −12 and adds to 1.",
+   "solution": [
+    {
+     "tex": "x^2+x-12\\to(x+4)(x-3)",
+     "why": "transform"
+    },
+    {
+     "tex": "\\left(x+\\tfrac46\\right)(x-\\tfrac36)=\\left(x+\\tfrac23\\right)\\left(x-\\tfrac12\\right)",
+     "why": "divide by 6"
+    },
+    {
+     "tex": "(3x+2)(2x-1)",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Factorise \\(25x^2-36\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "(5x-6)(5x+6)",
+    "(5x+6)(5x-6)"
+   ],
+   "hint": "25x² is (5x)² and 36 is 6². Use the difference of two squares pattern.",
+   "solution": [
+    {
+     "tex": "(5x)^2-6^2=(5x-6)(5x+6)",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Solve \\(x^2+2x-15=0\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "x=3,x=-5",
+    "x=-5,x=3",
+    "3,-5",
+    "-5,3"
+   ],
+   "hint": "Factorise first: find two numbers that multiply to −15 and add to 2. Then set each bracket to 0.",
+   "solution": [
+    {
+     "tex": "(x+5)(x-3)=0",
+     "why": "factorise"
+    },
+    {
+     "tex": "x=-5\\ \\text{or}\\ x=3",
+     "why": "solve"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Solve \\(x^2-5x+2=0\\). Give the larger root to 2 d.p.",
+   "visual": null,
+   "type": "num",
+   "answer": 4.56,
+   "tol": 0.01,
+   "unit": "",
+   "hint": "Write a, b, c: a = 1, b = −5, c = 2. Use the quadratic formula.",
+   "solution": [
+    {
+     "tex": "x=\\tfrac{5\\pm\\sqrt{17}}{2}",
+     "why": "formula"
+    },
+    {
+     "tex": "x=4.56\\ \\text{or}\\ 0.44",
+     "why": "2 d.p."
+    }
+   ]
+  }
+ ]
+}

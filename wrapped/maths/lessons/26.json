@@ -1,0 +1,1567 @@
+{
+ "id": 26,
+ "title": "Functions",
+ "tagline": "input in, rule applied, one output out",
+ "intro": "A function is a rule that takes an input and gives exactly one output. In this chapter we learn the notation, the ways to show a function, domain and range, composite functions and inverse functions. It all comes down to careful substitution and rearranging.",
+ "sections": [
+  {
+   "id": "26-1",
+   "title": "Function notation and images",
+   "rule": {
+    "heading": "What is a function?",
+    "points": [
+     "A function is a rule that takes an input and gives exactly one output.",
+     "If output = 3x + 2 we write f(x) = 3x + 2. f is the name, x is the input.",
+     "f(3) means: put 3 in place of x. The output is called the image of 3."
+    ],
+    "tex": [
+     "f(x)=3x+2\\ \\Rightarrow\\ f(3)=3(3)+2=11"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Given \\(f(x)=3x+2\\), find (a) \\(f(3)\\)  (b) \\(f(10)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "f of 3 means the input is 3, so everywhere I see x I put a 3.",
+       "write": "f(3)=3(3)+2",
+       "mark": "underline"
+      },
+      {
+       "say": "Nine plus two is eleven. That output, 11, is the image of 3.",
+       "write": "=9+2=11",
+       "mark": "box"
+      },
+      {
+       "say": "Same again with 10 as the input.",
+       "write": "f(10)=3(10)+2=32",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "f(3)=3(3)+2=11",
+       "why": "substitute 3"
+      },
+      {
+       "tex": "f(10)=3(10)+2=32",
+       "why": "substitute 10"
+      }
+     ],
+     "answer": "(a) 11 (b) 32",
+     "label": "Worked example 1"
+    },
+    {
+     "level": "medium",
+     "question": "Given \\(g(x)=x^2-1\\), find \\(g(-2)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Substitute minus two. Careful, the bracket matters when I square a negative.",
+       "write": "g(-2)=(-2)^2-1",
+       "mark": "circle"
+      },
+      {
+       "say": "Minus two squared is positive four. Then minus one.",
+       "write": "=4-1=3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "g(-2)=(-2)^2-1",
+       "why": "use brackets"
+      },
+      {
+       "tex": "=4-1=3",
+       "why": "answer"
+      }
+     ],
+     "answer": "3"
+    },
+    {
+     "level": "exam",
+     "question": "Given \\(f(x)=3x+2\\), find the value of \\(x\\) for which \\(f(x)=17\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "This time I know the OUTPUT, not the input. So I set the expression equal to 17.",
+       "write": "3x+2=17",
+       "mark": "underline"
+      },
+      {
+       "say": "Take away two from both sides.",
+       "write": "3x=15",
+       "mark": null
+      },
+      {
+       "say": "Divide by three.",
+       "write": "x=5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3x+2=17",
+       "why": "f(x)=17"
+      },
+      {
+       "tex": "3x=15",
+       "why": "subtract 2"
+      },
+      {
+       "tex": "x=5",
+       "why": "divide by 3"
+      }
+     ],
+     "answer": "\\(x=5\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\(g(x)=4x-1\\). Find \\(g(2)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Put 2 in place of x.",
+     "solution": [
+      {
+       "tex": "4(2)-1=7",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "\\(g(x)=4x-1\\). Find \\(g(5)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 19,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Put 5 in place of x.",
+     "solution": [
+      {
+       "tex": "4(5)-1=19",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(h(x)=x^2-3x\\). Find \\(h(-2)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Use brackets: (-2)^2 - 3(-2).",
+     "solution": [
+      {
+       "tex": "(-2)^2-3(-2)",
+       "why": "substitute"
+      },
+      {
+       "tex": "=4+6=10",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(f(x)=2x+5\\). What is the image of 4?",
+     "visual": null,
+     "type": "num",
+     "answer": 13,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Image of 4 means f(4).",
+     "solution": [
+      {
+       "tex": "f(4)=2(4)+5=13",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(f(x)=3x+2\\). Find \\(x\\) when \\(f(x)=20\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Solve 3x + 2 = 20.",
+     "solution": [
+      {
+       "tex": "3x+2=20",
+       "why": "set equal"
+      },
+      {
+       "tex": "3x=18",
+       "why": "subtract 2"
+      },
+      {
+       "tex": "x=6",
+       "why": "divide by 3"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(f(x)=5-2x\\). Find \\(f(-3)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 11,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Careful with -2 x (-3).",
+     "solution": [
+      {
+       "tex": "f(-3)=5-2(-3)",
+       "why": "substitute"
+      },
+      {
+       "tex": "=5+6=11",
+       "why": "negative x negative"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Use brackets when substituting a negative: \\((-2)^2=4\\), not \\(-4\\).",
+    "f(x) does NOT mean f times x.",
+    "f(x) = number means solve an equation; f(number) means substitute."
+   ],
+   "tip": "'Image of 4' is just another way of asking for f(4)."
+  },
+  {
+   "id": "26-2",
+   "title": "Ways to represent a function",
+   "rule": {
+    "heading": "Five representations of f(x) = x + 2",
+    "points": [
+     "Function machine: input -> (+2) -> output.",
+     "Mapping diagram: arrows from each input to its output.",
+     "Set of ordered pairs: {(-1, 1), (0, 2), (1, 3), (2, 4)}.",
+     "Table of values: x row and f(x) row.",
+     "Graph: plot the points (x, f(x))."
+    ],
+    "tex": [
+     "\\{(-1,1),(0,2),(1,3),(2,4)\\}"
+    ],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "x",
+      "-1",
+      "0",
+      "1",
+      "2"
+     ],
+     "rows": [
+      [
+       "f(x)",
+       "1",
+       "2",
+       "3",
+       "4"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Given the mapping 1 -> 4, 2 -> 5, 3 -> 6, write (a) the set of ordered pairs, (b) the table of values.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 220 120'><text x='20' y='15' font-size='13' fill='currentColor'>Input</text><text x='150' y='15' font-size='13' fill='currentColor'>Output</text><text x='30' y='45' font-size='14' fill='currentColor'>1</text><text x='30' y='70' font-size='14' fill='currentColor'>2</text><text x='30' y='95' font-size='14' fill='currentColor'>3</text><text x='160' y='45' font-size='14' fill='currentColor'>4</text><text x='160' y='70' font-size='14' fill='currentColor'>5</text><text x='160' y='95' font-size='14' fill='currentColor'>6</text><line x1='50' y1='41' x2='150' y2='41' stroke='currentColor'/><line x1='50' y1='66' x2='150' y2='66' stroke='currentColor'/><line x1='50' y1='91' x2='150' y2='91' stroke='currentColor'/></svg>"
+     },
+     "board": [
+      {
+       "say": "Each arrow becomes a pair: input first, output second. Start with the curly brackets for a set.",
+       "write": "\\{\\ \\}",
+       "mark": "underline"
+      },
+      {
+       "say": "One goes to four, two goes to five, three goes to six.",
+       "write": "\\{(1,4),(2,5),(3,6)\\}",
+       "mark": "box"
+      },
+      {
+       "say": "A table is the same information laid out: inputs along the top, outputs underneath.",
+       "write": "x:\\ 1,2,3\\quad y:\\ 4,5,6",
+       "mark": "highlight"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\{(1,4),(2,5),(3,6)\\}",
+       "why": "(input, output)"
+      },
+      {
+       "tex": "\\begin{array}{c|ccc}x&1&2&3\\\\\\hline y&4&5&6\\end{array}",
+       "why": "table of values"
+      }
+     ],
+     "answer": "\\(\\{(1,4),(2,5),(3,6)\\}\\)",
+     "label": "Worked example 2"
+    },
+    {
+     "level": "medium",
+     "question": "For \\(f(x)=x+2\\), complete a table of values for \\(x=-1,0,1,2\\) and plot the graph.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       4
+      ],
+      "y": [
+       -1,
+       6
+      ],
+      "fns": [
+       "x + 2"
+      ],
+      "points": [
+       [
+        -1,
+        1,
+        "(-1,1)"
+       ],
+       [
+        0,
+        2,
+        "(0,2)"
+       ],
+       [
+        1,
+        3,
+        "(1,3)"
+       ],
+       [
+        2,
+        4,
+        "(2,4)"
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Put each x into the machine: add two.",
+       "write": "f(-1)=-1+2=1",
+       "mark": "underline"
+      },
+      {
+       "say": "Zero gives two, one gives three, two gives four.",
+       "write": "f(0)=2,\\ f(1)=3,\\ f(2)=4",
+       "mark": null
+      },
+      {
+       "say": "Each column is a point to plot: (-1,1), (0,2), (1,3), (2,4). Join them with a straight line.",
+       "write": "(-1,1),(0,2),(1,3),(2,4)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\begin{array}{c|cccc}x&-1&0&1&2\\\\\\hline f(x)&1&2&3&4\\end{array}",
+       "why": "table"
+      },
+      {
+       "tex": "(-1,1),(0,2),(1,3),(2,4)",
+       "why": "points to plot"
+      }
+     ],
+     "answer": "Straight line through \\((0,2)\\) with gradient 1"
+    },
+    {
+     "level": "exam",
+     "question": "A function is \\(f(x)=2x-1\\) with inputs \\(x=0,1,2,3\\). Write the set of ordered pairs.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Calculate each output first. Zero gives minus one.",
+       "write": "f(0)=-1",
+       "mark": null
+      },
+      {
+       "say": "One gives one, two gives three, three gives five.",
+       "write": "f(1)=1,\\ f(2)=3,\\ f(3)=5",
+       "mark": null
+      },
+      {
+       "say": "Now package them as pairs inside curly brackets.",
+       "write": "\\{(0,-1),(1,1),(2,3),(3,5)\\}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "f(0)=-1,f(1)=1,f(2)=3,f(3)=5",
+       "why": "outputs"
+      },
+      {
+       "tex": "\\{(0,-1),(1,1),(2,3),(3,5)\\}",
+       "why": "pairs"
+      }
+     ],
+     "answer": "\\(\\{(0,-1),(1,1),(2,3),(3,5)\\}\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "For \\(f(x)=x+3\\) with inputs 1, 2, 3, write the set of ordered pairs (e.g. {(1,2),(2,3)}).",
+     "visual": null,
+     "type": "text",
+     "answer": "",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "{(1,4),(2,5),(3,6)}",
+      "(1,4),(2,5),(3,6)"
+     ],
+     "options": [],
+     "hint": "Add 3 to each input.",
+     "solution": [
+      {
+       "tex": "\\{(1,4),(2,5),(3,6)\\}",
+       "why": "(x, x+3)"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Which function machine represents \\(f(x)=3x+2\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "x3 then +2",
+      "+2 then x3",
+      "x2 then +3",
+      "+3 then x2"
+     ],
+     "hint": "Order of operations: multiply first.",
+     "solution": [
+      {
+       "tex": "x\\to\\times3\\to+2",
+       "why": "multiply then add"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A table gives \\(f(x)=x^2\\) for \\(x=-2,-1,0,1,2\\). What is the value of f(x) at \\(x=-2\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Square the input.",
+     "solution": [
+      {
+       "tex": "(-2)^2=4",
+       "why": "square"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The set \\(\\{(1,3),(2,5),(3,7)\\}\\) belongs to which function?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(f(x)=2x+1\\)",
+      "\\(f(x)=x+2\\)",
+      "\\(f(x)=3x\\)",
+      "\\(f(x)=x^2+2\\)"
+     ],
+     "hint": "Test x=1 then x=2.",
+     "solution": [
+      {
+       "tex": "2(1)+1=3,\\ 2(2)+1=5,\\ 2(3)+1=7",
+       "why": "works for all three"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Complete a table of values for \\(f(x)=x^2-1\\), \\(x=-2\\) to \\(2\\), then sketch the graph.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       3
+      ],
+      "y": [
+       -2,
+       4
+      ],
+      "fns": [
+       "x*x - 1"
+      ],
+      "grid": true
+     },
+     "type": "self",
+     "answer": "Parabola with minimum (0,-1), through (-1,0), (1,0), (-2,3), (2,3).",
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Remember f(-2) and f(2) are equal.",
+     "solution": [
+      {
+       "tex": "\\begin{array}{c|ccccc}x&-2&-1&0&1&2\\\\\\hline f(x)&3&0&-1&0&3\\end{array}",
+       "why": "table"
+      },
+      {
+       "tex": "\\text{U-shaped curve, lowest point }(0,-1)",
+       "why": "graph"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "An ordered pair is (input, output), in that order.",
+    "A function must give exactly one output for each input.",
+    "Put the pairs inside curly brackets { } when asked for a set."
+   ],
+   "tip": "All five representations hold the same information, practise switching between them."
+  },
+  {
+   "id": "26-3",
+   "title": "Domain and range",
+   "rule": {
+    "heading": "Domain = inputs, Range = outputs",
+    "points": [
+     "Domain: the set of allowed input values.",
+     "Range: the set of all outputs produced.",
+     "Never divide by zero: exclude any x that makes a denominator 0.",
+     "Never take the square root of a negative: the inside must be 0 or more."
+    ],
+    "tex": [
+     "f(x)=\\frac{5}{x-3}:\\ x\\neq3"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "For \\(\\{(1,4),(2,5),(3,6)\\}\\) state the domain and the range.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Domain is the inputs, the first number in each pair.",
+       "write": "\\text{Domain}=\\{1,2,3\\}",
+       "mark": "underline"
+      },
+      {
+       "say": "Range is all the outputs, the second numbers.",
+       "write": "\\text{Range}=\\{4,5,6\\}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Domain}=\\{1,2,3\\}",
+       "why": "first numbers"
+      },
+      {
+       "tex": "\\text{Range}=\\{4,5,6\\}",
+       "why": "second numbers"
+      }
+     ],
+     "answer": "Domain \\(\\{1,2,3\\}\\), range \\(\\{4,5,6\\}\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Find the domain of \\(f(x)=\\dfrac{5}{x-3}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "I can't divide by zero, so I need to find which x makes the bottom zero.",
+       "write": "x-3=0",
+       "mark": "circle"
+      },
+      {
+       "say": "That's x equals three. That's the one value I'm not allowed.",
+       "write": "x=3",
+       "mark": "box"
+      },
+      {
+       "say": "So the domain is every real number except three.",
+       "write": "x\\in\\mathbb{R},\\ x\\neq3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x-3\\neq0",
+       "why": "denominator cannot be zero"
+      },
+      {
+       "tex": "x\\neq3",
+       "why": "solve"
+      },
+      {
+       "tex": "\\text{all real numbers except }3",
+       "why": "domain"
+      }
+     ],
+     "answer": "All real numbers except \\(x=3\\)",
+     "label": "Worked example 3"
+    },
+    {
+     "level": "exam",
+     "question": "Find the domain of \\(f(x)=\\sqrt{x-2}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A square root of a negative isn't a real number, so the inside has to be zero or bigger.",
+       "write": "x-2\\ge0",
+       "mark": "underline"
+      },
+      {
+       "say": "Add two to both sides.",
+       "write": "x\\ge2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x-2\\ge0",
+       "why": "inside the root cannot be negative"
+      },
+      {
+       "tex": "x\\ge2",
+       "why": "domain"
+      }
+     ],
+     "answer": "\\(x\\ge2\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "State the range of \\(\\{(1,4),(2,5),(3,6)\\}\\).",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\{4,5,6\\}\\)",
+      "\\(\\{1,2,3\\}\\)",
+      "\\(\\{1,4\\}\\)",
+      "\\(\\{1,2,3,4,5,6\\}\\)"
+     ],
+     "hint": "Range = outputs.",
+     "solution": [
+      {
+       "tex": "\\{4,5,6\\}",
+       "why": "second numbers"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the domain of \\(f(x)=\\dfrac{1}{x+4}\\).",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(x\\neq-4\\)",
+      "\\(x\\neq4\\)",
+      "\\(x\\neq0\\)",
+      "\\(x\\ge-4\\)"
+     ],
+     "hint": "When is x + 4 = 0?",
+     "solution": [
+      {
+       "tex": "x+4=0\\Rightarrow x=-4",
+       "why": "excluded value"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(f(x)=\\dfrac{7}{2x-6}\\) is undefined at \\(x=\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Solve 2x - 6 = 0.",
+     "solution": [
+      {
+       "tex": "2x-6=0",
+       "why": "denominator zero"
+      },
+      {
+       "tex": "x=3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The domain of \\(f(x)=\\sqrt{x+5}\\) is",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(x\\ge-5\\)",
+      "\\(x\\le-5\\)",
+      "\\(x\\ge5\\)",
+      "\\(x\\neq-5\\)"
+     ],
+     "hint": "Inside of the root must be at least 0.",
+     "solution": [
+      {
+       "tex": "x+5\\ge0",
+       "why": "non-negative"
+      },
+      {
+       "tex": "x\\ge-5",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "What is the smallest whole-number input allowed in \\(f(x)=\\sqrt{3x-7}\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "3x - 7 >= 0, so x >= 7/3.",
+     "solution": [
+      {
+       "tex": "3x-7\\ge0",
+       "why": "root condition"
+      },
+      {
+       "tex": "x\\ge\\tfrac73=2.33...",
+       "why": "solve"
+      },
+      {
+       "tex": "3",
+       "why": "smallest whole number"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Domain is INPUTS, range is OUTPUTS, don't swap them.",
+    "Only exclude values that break the function (division by zero, root of a negative)."
+   ],
+   "tip": "'Domain' comes before 'range' alphabetically, just like input comes before output."
+  },
+  {
+   "id": "26-4",
+   "title": "Composite functions",
+   "rule": {
+    "heading": "fg(x) = f(g(x))",
+    "points": [
+     "Do the function nearest x FIRST. fg(x) means apply g, then f.",
+     "The output of the first function becomes the input of the second.",
+     "In general fg(x) is not equal to gf(x)."
+    ],
+    "tex": [
+     "fg(x)=f\\big(g(x)\\big)",
+     "fg(x)\\neq gf(x)\\ \\text{(usually)}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "\\(f(x)=2x+3\\) and \\(g(x)=x^2\\). Find \\(fg(2)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "fg means g first. g of two is two squared.",
+       "write": "g(2)=2^2=4",
+       "mark": "underline"
+      },
+      {
+       "say": "Now that four becomes the input of f.",
+       "write": "fg(2)=f(4)",
+       "mark": "arrow"
+      },
+      {
+       "say": "Two times four plus three is eleven.",
+       "write": "f(4)=2(4)+3=11",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "g(2)=4",
+       "why": "inside function first"
+      },
+      {
+       "tex": "f(4)=2(4)+3=11",
+       "why": "feed into f"
+      }
+     ],
+     "answer": "11",
+     "label": "Worked example 4"
+    },
+    {
+     "level": "medium",
+     "question": "\\(f(x)=x+4\\) and \\(g(x)=3x\\). Find (a) \\(fg(2)\\) (b) \\(gf(2)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "fg first. g of two is six.",
+       "write": "g(2)=6",
+       "mark": "underline"
+      },
+      {
+       "say": "f of six is ten.",
+       "write": "fg(2)=f(6)=10",
+       "mark": "box"
+      },
+      {
+       "say": "Reverse it. f of two is six.",
+       "write": "f(2)=6",
+       "mark": "underline"
+      },
+      {
+       "say": "g of six is eighteen. Different from ten! So fg and gf aren't the same.",
+       "write": "gf(2)=g(6)=18",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "fg(2)=f(6)=10",
+       "why": "g first"
+      },
+      {
+       "tex": "gf(2)=g(6)=18",
+       "why": "f first"
+      },
+      {
+       "tex": "10\\neq18",
+       "why": "order matters"
+      }
+     ],
+     "answer": "(a) 10 (b) 18",
+     "label": "Worked example 5"
+    },
+    {
+     "level": "exam",
+     "question": "\\(f(x)=2x+3\\) and \\(g(x)=x^2\\). Find an expression for (a) \\(fg(x)\\) (b) \\(gf(x)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "fg of x: put the whole of g(x), which is x squared, into f in place of x.",
+       "write": "fg(x)=f(x^2)=2x^2+3",
+       "mark": "box"
+      },
+      {
+       "say": "gf of x: put the whole of f(x) into g, so the bracket gets squared.",
+       "write": "gf(x)=g(2x+3)=(2x+3)^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "fg(x)=f(x^2)=2x^2+3",
+       "why": "replace x in f by x^2"
+      },
+      {
+       "tex": "gf(x)=(2x+3)^2=4x^2+12x+9",
+       "why": "replace x in g by 2x+3"
+      }
+     ],
+     "answer": "(a) \\(2x^2+3\\) (b) \\((2x+3)^2=4x^2+12x+9\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\(f(x)=x+2\\), \\(g(x)=2x\\). Find \\(fg(3)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "g(3) first.",
+     "solution": [
+      {
+       "tex": "g(3)=6",
+       "why": "g first"
+      },
+      {
+       "tex": "f(6)=8",
+       "why": "then f"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "\\(f(x)=x+2\\), \\(g(x)=2x\\). Find \\(gf(3)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "f(3) first.",
+     "solution": [
+      {
+       "tex": "f(3)=5",
+       "why": "f first"
+      },
+      {
+       "tex": "g(5)=10",
+       "why": "then g"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(f(x)=x^2\\), \\(g(x)=x-3\\). Find \\(fg(5)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "g(5) first.",
+     "solution": [
+      {
+       "tex": "g(5)=2",
+       "why": "g first"
+      },
+      {
+       "tex": "f(2)=4",
+       "why": "then f"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(f(x)=3x-1\\). Find \\(ff(2)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 14,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Apply f twice.",
+     "solution": [
+      {
+       "tex": "f(2)=5",
+       "why": "first f"
+      },
+      {
+       "tex": "f(5)=14",
+       "why": "second f"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(f(x)=3x-1\\), \\(g(x)=x+4\\). Find \\(fg(x)\\).",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(3x+11\\)",
+      "\\(3x+3\\)",
+      "\\(3x+3x\\)",
+      "\\(3x-5\\)"
+     ],
+     "hint": "Replace x in f with x + 4.",
+     "solution": [
+      {
+       "tex": "3(x+4)-1",
+       "why": "substitute g(x) into f"
+      },
+      {
+       "tex": "3x+11",
+       "why": "expand"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(f(x)=3x-1\\), \\(g(x)=x+4\\). Find \\(gf(x)\\).",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(3x+3\\)",
+      "\\(3x+11\\)",
+      "\\(3x-5\\)",
+      "\\(3x+4\\)"
+     ],
+     "hint": "Replace x in g with 3x - 1.",
+     "solution": [
+      {
+       "tex": "(3x-1)+4",
+       "why": "substitute f(x) into g"
+      },
+      {
+       "tex": "3x+3",
+       "why": "simplify"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "fg(x) means g FIRST, then f. Read it right to left.",
+    "fg(x) and gf(x) are usually different.",
+    "Substitute the whole expression, bracket it when squaring."
+   ],
+   "tip": "Write g(2) = ... on one line, then f( that answer ) on the next. Don't try it in one go."
+  },
+  {
+   "id": "26-5",
+   "title": "Inverse functions",
+   "rule": {
+    "heading": "Undo the function in three steps",
+    "points": [
+     "The inverse reverses the original: if f adds 5, f^-1 subtracts 5.",
+     "1. Write y = f(x).  2. Make x the subject.  3. Swap: replace y with x, and x with f^-1(x)."
+    ],
+    "tex": [
+     "y=3x+4\\ \\Rightarrow\\ x=\\frac{y-4}{3}\\ \\Rightarrow\\ f^{-1}(x)=\\frac{x-4}{3}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the inverse of \\(f(x)=3x+4\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Step one, swap f of x for y.",
+       "write": "y=3x+4",
+       "mark": "underline"
+      },
+      {
+       "say": "Step two, make x the subject. Subtract four, then divide by three.",
+       "write": "3x=y-4\\ \\Rightarrow\\ x=\\frac{y-4}{3}",
+       "mark": "arrow"
+      },
+      {
+       "say": "Step three, replace y by x and x by f inverse of x.",
+       "write": "f^{-1}(x)=\\frac{x-4}{3}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=3x+4",
+       "why": "start"
+      },
+      {
+       "tex": "x=\\frac{y-4}{3}",
+       "why": "make x the subject"
+      },
+      {
+       "tex": "f^{-1}(x)=\\frac{x-4}{3}",
+       "why": "swap names"
+      }
+     ],
+     "answer": "\\(f^{-1}(x)=\\dfrac{x-4}{3}\\)",
+     "label": "How to find an inverse"
+    },
+    {
+     "level": "medium",
+     "question": "Find the inverse of \\(f(x)=2x+7\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Write y equals 2x plus 7.",
+       "write": "y=2x+7",
+       "mark": null
+      },
+      {
+       "say": "Subtract seven, then divide by two.",
+       "write": "2x=y-7,\\ x=\\frac{y-7}{2}",
+       "mark": "underline"
+      },
+      {
+       "say": "Replace y with x.",
+       "write": "f^{-1}(x)=\\frac{x-7}{2}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=2x+7",
+       "why": "start"
+      },
+      {
+       "tex": "x=\\frac{y-7}{2}",
+       "why": "rearrange"
+      },
+      {
+       "tex": "f^{-1}(x)=\\frac{x-7}{2}",
+       "why": "swap"
+      }
+     ],
+     "answer": "\\(\\dfrac{x-7}{2}\\)",
+     "label": "Worked example 6"
+    },
+    {
+     "level": "exam",
+     "question": "\\(f(x)=4x-3\\). Find \\(f^{-1}(x)\\) and then \\(f^{-1}(21)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "y equals 4x minus 3. Add three to both sides.",
+       "write": "4x=y+3",
+       "mark": "underline"
+      },
+      {
+       "say": "Divide by four, then swap the letters.",
+       "write": "f^{-1}(x)=\\frac{x+3}{4}",
+       "mark": "box"
+      },
+      {
+       "say": "To finish, put 21 into the inverse.",
+       "write": "f^{-1}(21)=\\frac{21+3}{4}=\\frac{24}{4}=6",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=4x-3\\Rightarrow x=\\frac{y+3}{4}",
+       "why": "rearrange"
+      },
+      {
+       "tex": "f^{-1}(x)=\\frac{x+3}{4}",
+       "why": "swap"
+      },
+      {
+       "tex": "f^{-1}(21)=6",
+       "why": "substitute 21"
+      }
+     ],
+     "answer": "\\(f^{-1}(x)=\\dfrac{x+3}{4}\\), \\(f^{-1}(21)=6\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "The inverse of \\(f(x)=x+5\\) is",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(x-5\\)",
+      "\\(5-x\\)",
+      "\\(\\frac{1}{x+5}\\)",
+      "\\(5x\\)"
+     ],
+     "hint": "Undo adding 5.",
+     "solution": [
+      {
+       "tex": "y=x+5\\Rightarrow x=y-5",
+       "why": "rearrange"
+      },
+      {
+       "tex": "f^{-1}(x)=x-5",
+       "why": "swap"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find \\(f^{-1}(x)\\) when \\(f(x)=3x-6\\).",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\frac{x+6}{3}\\)",
+      "\\(\\frac{x-6}{3}\\)",
+      "\\(3x+6\\)",
+      "\\(\\frac{x}{3}+6\\)"
+     ],
+     "hint": "Add 6, then divide by 3.",
+     "solution": [
+      {
+       "tex": "y=3x-6\\Rightarrow 3x=y+6",
+       "why": "add 6"
+      },
+      {
+       "tex": "f^{-1}(x)=\\frac{x+6}{3}",
+       "why": "divide and swap"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(f(x)=2x+3\\). Find \\(f^{-1}(9)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Inverse is (x-3)/2.",
+     "solution": [
+      {
+       "tex": "f^{-1}(x)=\\frac{x-3}{2}",
+       "why": "find inverse"
+      },
+      {
+       "tex": "f^{-1}(9)=\\frac62=3",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find \\(f^{-1}(x)\\) for \\(f(x)=5-2x\\).",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\frac{5-x}{2}\\)",
+      "\\(\\frac{x-5}{2}\\)",
+      "\\(\\frac{x+5}{2}\\)",
+      "\\(5-\\frac{x}{2}\\)"
+     ],
+     "hint": "y = 5 - 2x, so 2x = 5 - y.",
+     "solution": [
+      {
+       "tex": "2x=5-y",
+       "why": "rearrange"
+      },
+      {
+       "tex": "x=\\frac{5-y}{2}",
+       "why": "divide"
+      },
+      {
+       "tex": "f^{-1}(x)=\\frac{5-x}{2}",
+       "why": "swap"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(f(x)=5-2x\\). Find \\(f^{-1}(3)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Use f^-1(x) = (5 - x)/2.",
+     "solution": [
+      {
+       "tex": "f^{-1}(3)=\\frac{5-3}{2}",
+       "why": "substitute"
+      },
+      {
+       "tex": "=1",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(f(x)=3x+2\\). Find \\(f(5)\\); then check that \\(f^{-1}(f(5))=5\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 17,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Apply f to 5.",
+     "solution": [
+      {
+       "tex": "f(5)=3(5)+2=17",
+       "why": "substitute"
+      },
+      {
+       "tex": "f^{-1}(17)=\\frac{17-2}{3}=5",
+       "why": "the inverse undoes f"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "f^-1(x) does NOT mean 1/f(x).",
+    "Remember to swap y back to x at the end.",
+    "Do the reverse operations in reverse order (undo the last step first)."
+   ],
+   "tip": "Check: f^-1(f(x)) must give back x. Try a number."
+  }
+ ],
+ "recap": [
+  "f(x) is the rule; f(3) means substitute 3. The output is the image.",
+  "A function can be a machine, mapping, ordered pairs, table or graph.",
+  "Domain = allowed inputs, range = outputs. Exclude division by zero and square roots of negatives.",
+  "fg(x) = f(g(x)): do g first. fg and gf are usually different.",
+  "Inverse: y = f(x), make x the subject, swap letters."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "\\(f(x)=3x+2\\). Find \\(f(-4)\\).",
+   "visual": null,
+   "type": "num",
+   "answer": -10,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Substitute -4.",
+   "solution": [
+    {
+     "tex": "3(-4)+2=-12+2",
+     "why": "substitute"
+    },
+    {
+     "tex": "-10",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "\\(f(x)=x^2+1\\). Find the value of \\(x>0\\) such that \\(f(x)=10\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 3,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "x^2 = 9.",
+   "solution": [
+    {
+     "tex": "x^2+1=10",
+     "why": "set equal"
+    },
+    {
+     "tex": "x^2=9",
+     "why": "subtract 1"
+    },
+    {
+     "tex": "x=3",
+     "why": "positive root"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the domain of \\(f(x)=\\dfrac{2}{x+1}\\).",
+   "visual": null,
+   "type": "mcq",
+   "answer": 0,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [
+    "\\(x\\neq-1\\)",
+    "\\(x\\neq1\\)",
+    "\\(x\\neq2\\)",
+    "\\(x>-1\\)"
+   ],
+   "hint": "Bottom cannot be 0.",
+   "solution": [
+    {
+     "tex": "x+1=0\\Rightarrow x=-1",
+     "why": "excluded"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "\\(f(x)=2x+3\\), \\(g(x)=x^2\\). Find \\(gf(1)\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 25,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "f(1) first.",
+   "solution": [
+    {
+     "tex": "f(1)=5",
+     "why": "inner"
+    },
+    {
+     "tex": "g(5)=25",
+     "why": "outer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "\\(f(x)=x+4\\), \\(g(x)=3x\\). Find \\(fg(2)\\)+\\(gf(2)\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 28,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "10 + 18.",
+   "solution": [
+    {
+     "tex": "fg(2)=10",
+     "why": "g then f"
+    },
+    {
+     "tex": "gf(2)=18",
+     "why": "f then g"
+    },
+    {
+     "tex": "28",
+     "why": "sum"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "\\(f(x)=2x+7\\). Find \\(f^{-1}(x)\\).",
+   "visual": null,
+   "type": "mcq",
+   "answer": 0,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [
+    "\\(\\frac{x-7}{2}\\)",
+    "\\(\\frac{x+7}{2}\\)",
+    "\\(2x-7\\)",
+    "\\(\\frac{x}{2}-7\\)"
+   ],
+   "hint": "Undo +7 then x2.",
+   "solution": [
+    {
+     "tex": "x=\\frac{y-7}{2}",
+     "why": "rearrange"
+    },
+    {
+     "tex": "f^{-1}(x)=\\frac{x-7}{2}",
+     "why": "swap"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "\\(f(x)=4x-3\\). Find \\(f^{-1}(21)\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 6,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Inverse is (x+3)/4.",
+   "solution": [
+    {
+     "tex": "f^{-1}(x)=\\frac{x+3}{4}",
+     "why": "invert"
+    },
+    {
+     "tex": "\\frac{24}{4}=6",
+     "why": "substitute"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "\\(f(x)=3x-1\\), \\(g(x)=x+4\\). Which is \\(fg(x)\\)?",
+   "visual": null,
+   "type": "mcq",
+   "answer": 0,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [
+    "\\(3x+11\\)",
+    "\\(3x+3\\)",
+    "\\(3x+4\\)",
+    "\\(x+11\\)"
+   ],
+   "hint": "Put x+4 into f.",
+   "solution": [
+    {
+     "tex": "3(x+4)-1=3x+11",
+     "why": "substitute and expand"
+    }
+   ]
+  }
+ ]
+}

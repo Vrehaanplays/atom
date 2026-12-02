@@ -1,0 +1,2001 @@
+{
+ "id": 20,
+ "title": "Mean, Mode, Median, Range, Interquartile Range",
+ "tagline": "find the typical value, then measure the spread",
+ "intro": "An average is a single number that represents a whole data set, and the spread tells us how varied the data is. In this chapter we calculate the mode, median, mean, range and interquartile range from lists, frequency tables, stem-and-leaf diagrams and grouped data.",
+ "sections": [
+  {
+   "id": "20-1",
+   "title": "Averages: mode, median and mean",
+   "rule": {
+    "heading": "Three averages",
+    "points": [
+     "An average is one value that represents a whole set of data. Which one you get depends on the type of average.",
+     "Mode: the value that appears most often. Median: the middle value when the data is in order. Mean: add all the values and divide by how many there are.",
+     "With an even number of values, the median is the mean of the middle pair.",
+     "Use the mode for the most common value, the median when there is an extreme value, and the mean when the data is fairly balanced."
+    ],
+    "tex": [
+     "\\text{mean} = \\frac{\\text{sum of all values}}{\\text{number of values}}",
+     "\\text{median position} = \\frac{n+1}{2}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the mode, median and mean of 3, 7, 4, 9, 7, 10, 2.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The very first thing I do is put the data in order from smallest to largest. The median needs the middle position, so the order matters.",
+       "write": "2, 3, 4, 7, 7, 9, 10",
+       "mark": "underline"
+      },
+      {
+       "say": "Mode means most frequent. The number 7 appears twice and nothing else repeats.",
+       "write": "mode = 7",
+       "mark": "box"
+      },
+      {
+       "say": "There are 7 values, so the middle one is the 4th. Counting in: 2, 3, 4, then 7.",
+       "write": "median = 7",
+       "mark": "box"
+      },
+      {
+       "say": "Mean: add everything up and divide by how many numbers there are. That is 42 divided by 7.",
+       "write": "(2+3+4+7+7+9+10) ÷ 7 = 42 ÷ 7 = 6",
+       "mark": "box",
+       "calc": "( 2 + 3 + 4 + 7 + 7 + 9 + 10 ) ÷ 7 ="
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2,3,4,7,7,9,10",
+       "why": "ordered"
+      },
+      {
+       "tex": "\\text{mode} = 7",
+       "why": "most frequent"
+      },
+      {
+       "tex": "\\text{median} = 7",
+       "why": "4th of 7 values"
+      },
+      {
+       "tex": "\\text{mean} = \\tfrac{42}{7} = 6",
+       "why": "total divided by count"
+      }
+     ],
+     "answer": "Mode 7, median 7, mean 6",
+     "label": "Worked Example 1",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "Find the median and the mean of 12, 15, 14, 13, 16, 50. Which is the better average?",
+     "visual": null,
+     "board": [
+      {
+       "say": "Order first: 12, 13, 14, 15, 16, 50.",
+       "write": "12 13 14 15 16 50",
+       "mark": "underline"
+      },
+      {
+       "say": "Six values, so the middle is a pair: the 3rd and 4th, which are 14 and 15. The median is the mean of those two.",
+       "write": "(14 + 15) ÷ 2 = 14.5",
+       "mark": "box"
+      },
+      {
+       "say": "The mean is the total, 120, divided by 6.",
+       "write": "120 ÷ 6 = 20",
+       "mark": "box"
+      },
+      {
+       "say": "50 is an extreme value, it drags the mean up to 20, which is bigger than almost every value. The median is the better representative here.",
+       "write": "median is better",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "12,13,14,15,16,50",
+       "why": "ordered"
+      },
+      {
+       "tex": "\\text{median} = \\tfrac{14+15}{2} = 14.5",
+       "why": "middle pair"
+      },
+      {
+       "tex": "\\text{mean} = \\tfrac{120}{6} = 20",
+       "why": "total / count"
+      },
+      {
+       "tex": "\\text{the extreme value 50 inflates the mean}",
+       "why": "use median"
+      }
+     ],
+     "answer": "Median 14.5, mean 20. The median is a better representative because of the extreme value 50.",
+     "label": "Medium question",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the mode of 5, 3, 8, 5, 2, 5, 9.",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{5 appears three times}",
+       "why": "most frequent"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the median of 7, 2, 9, 4, 5.",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "hint": "Order the numbers first.",
+     "solution": [
+      {
+       "tex": "2,4,5,7,9",
+       "why": "order"
+      },
+      {
+       "tex": "\\text{middle} = 5",
+       "why": "3rd value"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Find the median of 3, 5, 7, 11.",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac{5+7}{2}=6",
+       "why": "even count: mean of middle pair"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Find the mean of 6, 8, 4, 10, 2.",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac{30}{5}=6",
+       "why": "total / count"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Which average is best to use for the data 1, 2, 2, 3, 100?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{100 is an extreme value}",
+       "why": "median is not affected"
+      }
+     ],
+     "options": [
+      "Mean",
+      "Median",
+      "Range"
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The mean of five numbers is 12. Four of them are 10, 11, 12 and 15. Find the fifth number.",
+     "visual": null,
+     "type": "num",
+     "answer": 12,
+     "hint": "Find the total first.",
+     "solution": [
+      {
+       "tex": "5\\times12=60",
+       "why": "total of all five"
+      },
+      {
+       "tex": "10+11+12+15=48",
+       "why": "total of four"
+      },
+      {
+       "tex": "60-48=12",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Finding the median without ordering the data first.",
+    "Forgetting to average the middle pair when there is an even number of values.",
+    "Dividing by the wrong count when finding the mean: count the values."
+   ],
+   "tip": "Always write the data in order first: it helps with the mode and the median."
+  },
+  {
+   "id": "20-2",
+   "title": "Spread: the range",
+   "rule": {
+    "heading": "Range",
+    "points": [
+     "Spread tells us how much the data varies. Two data sets can have the same average but different spread.",
+     "Range = largest value minus smallest value.",
+     "A bigger range means more spread out. A smaller range means more consistent."
+    ],
+    "tex": [
+     "\\text{range} = \\text{largest} - \\text{smallest}"
+    ],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Data",
+      "Mean",
+      "Range"
+     ],
+     "rows": [
+      [
+       "5, 6, 7",
+       "6",
+       "2"
+      ],
+      [
+       "1, 6, 11",
+       "6",
+       "10"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the range of 18, 5, 9, 12, 7.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Range is the biggest minus the smallest, so I scan for both. Largest is 18, smallest is 5.",
+       "write": "largest 18, smallest 5",
+       "mark": "underline"
+      },
+      {
+       "say": "18 minus 5.",
+       "write": "18 - 5 = 13",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "18-5=13",
+       "why": "largest minus smallest"
+      }
+     ],
+     "answer": "13"
+    },
+    {
+     "level": "medium",
+     "question": "Two cafes record customers over 7 days. Cafe A: 32, 35, 30, 34, 33, 36, 40. Cafe B: 20, 25, 35, 35, 35, 45, 50. Find (a) the mean, (b) the median, (c) the range for each cafe. (d) Which is more consistent? Which has the higher typical number of customers?",
+     "visual": null,
+     "board": [
+      {
+       "say": "Mean: add up each cafe and divide by 7. Cafe A: 240 divided by 7 is about 34.3.",
+       "write": "A: 240 ÷ 7 ≈ 34.3",
+       "mark": "box",
+       "calc": "( 32 + 35 + 30 + 34 + 33 + 36 + 40 ) ÷ 7 ="
+      },
+      {
+       "say": "Cafe B: 245 divided by 7 is 35. So B has the higher mean.",
+       "write": "B: 245 ÷ 7 = 35",
+       "mark": "box"
+      },
+      {
+       "say": "Median: order the data and find the middle (4th) value. A in order is 30, 32, 33, 34, 35, 36, 40: median 34.",
+       "write": "A median = 34",
+       "mark": "circle"
+      },
+      {
+       "say": "B is already in order: 20, 25, 35, 35, 35, 45, 50. The 4th value is 35.",
+       "write": "B median = 35",
+       "mark": "circle"
+      },
+      {
+       "say": "Range: A is 40 minus 30, which is 10. B is 50 minus 20, which is 30.",
+       "write": "A: 10, B: 30",
+       "mark": "box"
+      },
+      {
+       "say": "Consistent means less spread out, which means a smaller range. So A is more consistent. B has the higher typical number because its mean and median are both higher.",
+       "write": "A consistent; B higher typical",
+       "mark": "underline"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{mean A} = \\tfrac{240}{7} \\approx 34.3,\\ \\text{mean B} = \\tfrac{245}{7} = 35",
+       "why": "sum / 7"
+      },
+      {
+       "tex": "\\text{median A} = 34,\\ \\text{median B} = 35",
+       "why": "4th of 7 ordered values"
+      },
+      {
+       "tex": "\\text{range A} = 10,\\ \\text{range B} = 30",
+       "why": "largest - smallest"
+      },
+      {
+       "tex": "\\text{A is more consistent (smaller range); B has the higher typical number (higher mean and median)}",
+       "why": "compare using the statistics"
+      }
+     ],
+     "answer": "(a) A about 34.3, B 35 (b) 34 and 35 (c) 10 and 30 (d) A more consistent; B higher typical.",
+     "label": "Medium question",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the range of 18, 5, 12, 9, 7.",
+     "visual": null,
+     "type": "num",
+     "answer": 13,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "18-5=13",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "Set P: 5, 6, 7. Set Q: 1, 6, 11. Which set is more spread out?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{ranges: P = 2, Q = 10}",
+       "why": "bigger range = more spread"
+      }
+     ],
+     "options": [
+      "Set P",
+      "Set Q",
+      "Same"
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Cafe A (32, 35, 30, 34, 33, 36, 40): find the mean to 1 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 34.3,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\tfrac{240}{7}=34.29",
+       "why": "to 1 d.p."
+      }
+     ],
+     "tol": 0.05,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Cafe B (20, 25, 35, 35, 35, 45, 50): find the range.",
+     "visual": null,
+     "type": "num",
+     "answer": 30,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "50-20=30",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Class X has a mean mark of 60 and range 8. Class Y has a mean of 60 and range 35. Which class has more consistent marks?",
+     "visual": null,
+     "type": "text",
+     "answer": "classx",
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{Class X: smaller range}",
+       "why": "less spread out"
+      }
+     ],
+     "accept": [
+      "x",
+      "classx"
+     ]
+    }
+   ],
+   "traps": [
+    "Subtracting the first and last values instead of the largest and smallest.",
+    "Saying 'range' is a pair of numbers; it is a single number (the difference)."
+   ],
+   "tip": "When asked to compare, use both an average (typical) and the range (consistency)."
+  },
+  {
+   "id": "20-3",
+   "title": "Averages from a frequency table",
+   "rule": {
+    "heading": "Frequency table: mean, median, mode, range",
+    "points": [
+     "Mode: the value with the highest frequency.",
+     "Median: add a position column (cumulative positions), find position \\(\\frac{n+1}{2}\\), and look up which row it falls in.",
+     "Mean: add an f x x column. Mean = total of f x x divided by total frequency.",
+     "Range: largest value minus smallest value (use the values, not the frequencies)."
+    ],
+    "tex": [
+     "\\text{mean} = \\frac{\\sum fx}{\\sum f}"
+    ],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Value x",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "rows": [
+      [
+       "Frequency f",
+       "3",
+       "5",
+       "4",
+       "2"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The marks of 10 students are 3, 4, 4, 5, 3, 6, 4, 4, 5, 6. Construct a frequency table.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Mark",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      "rows": [
+       [
+        "Frequency",
+        "2",
+        "4",
+        "2",
+        "2"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "The different marks are 3, 4, 5 and 6, so those are my rows.",
+       "write": "values 3 4 5 6",
+       "mark": "underline"
+      },
+      {
+       "say": "Count each one: 3 appears twice, 4 appears four times, 5 twice and 6 twice.",
+       "write": "3:2, 4:4, 5:2, 6:2",
+       "mark": "circle"
+      },
+      {
+       "say": "2 + 4 + 2 + 2 is 10, which matches the number of marks.",
+       "write": "total = 10",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3\\to 2,\\ 4\\to 4,\\ 5\\to 2,\\ 6\\to 2",
+       "why": "tally each value"
+      },
+      {
+       "tex": "2+4+2+2=10",
+       "why": "check"
+      }
+     ],
+     "answer": "Frequencies: 2, 4, 2, 2.",
+     "label": "Worked Example 3"
+    },
+    {
+     "level": "medium",
+     "question": "A cafe records the number of pastries bought by customers: 1 pastry (3 customers), 2 pastries (5), 3 pastries (4), 4 pastries (2). Find the mode, median, mean and range.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Pastries x",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "rows": [
+       [
+        "Frequency f",
+        "3",
+        "5",
+        "4",
+        "2"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Mode is easy: which value has the highest frequency? Two pastries, with 5 customers.",
+       "write": "mode = 2",
+       "mark": "box"
+      },
+      {
+       "say": "For the median I add a position column. Three people bought 1, so they take positions 1 to 3. Five bought 2, positions 4 to 8. Four bought 3, positions 9 to 12. Two bought 4, positions 13 and 14.",
+       "write": "positions: 1-3, 4-8, 9-12, 13-14",
+       "mark": "underline"
+      },
+      {
+       "say": "There are 14 values, so the median sits between the 7th and 8th. Both of those are in the 'two pastries' row.",
+       "write": "(14+1)/2 = 7.5th -> 2",
+       "mark": "circle"
+      },
+      {
+       "say": "For the mean I add an fx column: value times frequency. 3, 10, 12, 8.",
+       "write": "fx: 3, 10, 12, 8",
+       "mark": "underline"
+      },
+      {
+       "say": "Add the fx column: 33. Divide by the total frequency 14: about 2.36.",
+       "write": "33 ÷ 14 = 2.36",
+       "mark": "box",
+       "calc": "( 1 × 3 + 2 × 5 + 3 × 4 + 4 × 2 ) ÷ ( 3 + 5 + 4 + 2 ) ="
+      },
+      {
+       "say": "Range is the biggest value minus the smallest: 4 minus 1.",
+       "write": "range = 3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{mode} = 2",
+       "why": "highest frequency 5"
+      },
+      {
+       "tex": "n = 14,\\ \\tfrac{14+1}{2}=7.5 \\Rightarrow \\text{7th and 8th both } 2",
+       "why": "median = 2"
+      },
+      {
+       "tex": "\\textstyle\\sum fx = 3+10+12+8 = 33",
+       "why": "fx column"
+      },
+      {
+       "tex": "\\text{mean} = \\tfrac{33}{14} \\approx 2.36",
+       "why": "sum fx / sum f"
+      },
+      {
+       "tex": "\\text{range} = 4-1 = 3",
+       "why": "largest - smallest"
+      }
+     ],
+     "answer": "Mode 2, median 2, mean 2.36, range 3",
+     "label": "Worked Example 4",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "A cinema records the number of tickets bought by customers: 1 ticket (5 customers), 2 (8), 3 (6), 4 (4), 5 (2). Find the mode, median, mean and range.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Tickets x",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "rows": [
+       [
+        "Frequency f",
+        "5",
+        "8",
+        "6",
+        "4",
+        "2"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Highest frequency is 8, so the mode is 2 tickets.",
+       "write": "mode = 2",
+       "mark": "box"
+      },
+      {
+       "say": "Total frequency is 5 + 8 + 6 + 4 + 2 = 25. Median position is 26 over 2, the 13th value.",
+       "write": "(25+1)/2 = 13th",
+       "mark": "underline"
+      },
+      {
+       "say": "Positions: 1 to 5, then 6 to 13 for the 2s. So the 13th value is a 2.",
+       "write": "positions 1-5, 6-13, 14-19, 20-23, 24-25",
+       "mark": "circle"
+      },
+      {
+       "say": "fx column: 5, 16, 18, 16, 10. They add to 65. Mean is 65 over 25.",
+       "write": "65 ÷ 25 = 2.6",
+       "mark": "box"
+      },
+      {
+       "say": "Range is 5 minus 1.",
+       "write": "range = 4",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{mode} = 2",
+       "why": "highest frequency 8"
+      },
+      {
+       "tex": "\\tfrac{25+1}{2}=13\\text{th value} = 2",
+       "why": "median"
+      },
+      {
+       "tex": "\\sum fx = 5+16+18+16+10=65",
+       "why": "fx column"
+      },
+      {
+       "tex": "\\tfrac{65}{25}=2.6",
+       "why": "mean"
+      },
+      {
+       "tex": "5-1=4",
+       "why": "range"
+      }
+     ],
+     "answer": "Mode 2, median 2, mean 2.6, range 4",
+     "label": "Hard question",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "In a frequency table, which value is the mode?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{the value with the highest frequency}",
+       "why": "not the highest value"
+      }
+     ],
+     "options": [
+      "The value with the highest frequency",
+      "The highest value",
+      "The highest frequency"
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Shoe sizes: size 4 (3 students), 5 (8), 6 (6), 7 (3). Find the total number of students and the mode.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Size",
+       "4",
+       "5",
+       "6",
+       "7"
+      ],
+      "rows": [
+       [
+        "Frequency",
+        "3",
+        "8",
+        "6",
+        "3"
+       ]
+      ]
+     },
+     "type": "text",
+     "answer": "20,5",
+     "hint": "",
+     "solution": [
+      {
+       "tex": "3+8+6+3=20",
+       "why": "total"
+      },
+      {
+       "tex": "\\text{mode} = 5",
+       "why": "highest frequency"
+      }
+     ],
+     "accept": [
+      "20,5",
+      "20and5",
+      "20;5"
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Using the shoe size table, find the mean.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Size",
+       "4",
+       "5",
+       "6",
+       "7"
+      ],
+      "rows": [
+       [
+        "Frequency",
+        "3",
+        "8",
+        "6",
+        "3"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 5.45,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "12+40+36+21=109",
+       "why": "fx column"
+      },
+      {
+       "tex": "\\tfrac{109}{20}=5.45",
+       "why": "answer"
+      }
+     ],
+     "tol": 0.005,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Goals scored: 0 goals (4 games), 1 goal (6), 2 goals (5), 3 goals (5). Find the mean number of goals.",
+     "visual": null,
+     "type": "num",
+     "answer": 1.55,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "0+6+10+15=31",
+       "why": "fx"
+      },
+      {
+       "tex": "\\tfrac{31}{20}=1.55",
+       "why": "answer"
+      }
+     ],
+     "tol": 0.005,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Same goals data: find the median.",
+     "visual": null,
+     "type": "num",
+     "answer": 1.5,
+     "hint": "n = 20, so the median is between the 10th and 11th.",
+     "solution": [
+      {
+       "tex": "\\text{cumulative: } 4, 10, 15, 20",
+       "why": "positions"
+      },
+      {
+       "tex": "\\text{10th value}=1,\\ \\text{11th value}=2",
+       "why": "n = 20"
+      },
+      {
+       "tex": "\\tfrac{1+2}{2}=1.5",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Same goals data: find the range.",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "3-0=3",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Taking the median of the frequencies instead of using the positions.",
+    "Dividing the fx total by the number of rows. Divide by the total frequency.",
+    "Using frequency as the range: use values."
+   ],
+   "tip": "On the Casio, enter values and frequencies in Statistics mode to get the mean straight away, but still show the fx working in written method."
+  },
+  {
+   "id": "20-4",
+   "title": "Averages from a stem-and-leaf diagram",
+   "rule": {
+    "heading": "Stem-and-leaf averages",
+    "points": [
+     "Read the diagram back into a list of data: stem 2 with leaf 3 means 23 (check the key).",
+     "Then use exactly the same methods as for a list: mode, median (in order), mean, range.",
+     "If no value repeats, there is no mode."
+    ],
+    "tex": [],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Stem",
+      "Leaf"
+     ],
+     "rows": [
+      [
+       "1",
+       "8 9"
+      ],
+      [
+       "2",
+       "0 3 5 7"
+      ],
+      [
+       "3",
+       "1 4"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "The times in minutes taken by students to finish a puzzle are shown. Key: 1 | 8 = 18. Find the mean, median, mode and range.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Stem",
+       "Leaf"
+      ],
+      "rows": [
+       [
+        "1",
+        "8 9"
+       ],
+       [
+        "2",
+        "0 3 5 7"
+       ],
+       [
+        "3",
+        "1 4"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Step one is always to write the data out as a list. Stem 1, leaves 8 and 9: 18, 19. Stem 2: 20, 23, 25, 27. Stem 3: 31, 34.",
+       "write": "18, 19, 20, 23, 25, 27, 31, 34",
+       "mark": "underline"
+      },
+      {
+       "say": "Mean: add them all up and divide by 8, since there are 8 values. The total is 197.",
+       "write": "197 ÷ 8 = 24.6",
+       "mark": "box"
+      },
+      {
+       "say": "Median: 8 values so the middle is a pair, the 4th and 5th. Those are 23 and 25, so the average is 24.",
+       "write": "(23 + 25) ÷ 2 = 24",
+       "mark": "box"
+      },
+      {
+       "say": "Mode: does any value repeat? No. So there is no mode.",
+       "write": "no mode",
+       "mark": "box"
+      },
+      {
+       "say": "Range: 34 minus 18.",
+       "write": "16",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "18,19,20,23,25,27,31,34",
+       "why": "read the diagram"
+      },
+      {
+       "tex": "\\text{mean} = \\tfrac{197}{8} = 24.6",
+       "why": "total / 8"
+      },
+      {
+       "tex": "\\text{median} = \\tfrac{23+25}{2}=24",
+       "why": "middle pair"
+      },
+      {
+       "tex": "\\text{no mode}",
+       "why": "no repeats"
+      },
+      {
+       "tex": "\\text{range} = 34-18 = 16",
+       "why": "largest - smallest"
+      }
+     ],
+     "answer": "Mean 24.6 (24.625), median 24, no mode, range 16",
+     "label": "Worked Example 5",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "The diagram shows minutes spent reading. Key: 1 | 8 = 18. Find the mode, median, mean and range.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Stem",
+       "Leaf"
+      ],
+      "rows": [
+       [
+        "1",
+        "2 5 8"
+       ],
+       [
+        "2",
+        "0 1 4 6 9"
+       ],
+       [
+        "3",
+        "2 5 7"
+       ],
+       [
+        "4",
+        "1"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Write the data out: 12, 15, 18, 20, 21, 24, 26, 29, 32, 35, 37, 41. That is 12 values.",
+       "write": "12 values",
+       "mark": "underline"
+      },
+      {
+       "say": "No value repeats, so there is no mode.",
+       "write": "no mode",
+       "mark": "box"
+      },
+      {
+       "say": "The median is the middle pair, the 6th and 7th: 24 and 26. Their mean is 25.",
+       "write": "(24 + 26) ÷ 2 = 25",
+       "mark": "box"
+      },
+      {
+       "say": "The total is 310, so the mean is 310 over 12, about 25.8.",
+       "write": "310 ÷ 12 = 25.8",
+       "mark": "box"
+      },
+      {
+       "say": "Range: 41 minus 12.",
+       "write": "29",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{no mode}",
+       "why": "no repeats"
+      },
+      {
+       "tex": "\\text{median} = 25",
+       "why": "6th and 7th"
+      },
+      {
+       "tex": "\\text{mean} = \\tfrac{310}{12} \\approx 25.8",
+       "why": "total / 12"
+      },
+      {
+       "tex": "\\text{range} = 29",
+       "why": "41 - 12"
+      }
+     ],
+     "answer": "No mode, median 25, mean 25.8, range 29",
+     "label": "Medium question",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Key: 2 | 3 = 23. List the data: 2 | 1 3 3 8, 3 | 0 5 6, 4 | 2. What is the mode?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Stem",
+       "Leaf"
+      ],
+      "rows": [
+       [
+        "2",
+        "1 3 3 8"
+       ],
+       [
+        "3",
+        "0 5 6"
+       ],
+       [
+        "4",
+        "2"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 23,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "21,23,23,28,30,35,36,42",
+       "why": "list the data"
+      },
+      {
+       "tex": "\\text{23 appears twice}",
+       "why": "mode"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Same diagram: find the median.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Stem",
+       "Leaf"
+      ],
+      "rows": [
+       [
+        "2",
+        "1 3 3 8"
+       ],
+       [
+        "3",
+        "0 5 6"
+       ],
+       [
+        "4",
+        "2"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 29,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac{28+30}{2}=29",
+       "why": "middle pair (4th, 5th of 8)"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Same diagram: find the mean.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Stem",
+       "Leaf"
+      ],
+      "rows": [
+       [
+        "2",
+        "1 3 3 8"
+       ],
+       [
+        "3",
+        "0 5 6"
+       ],
+       [
+        "4",
+        "2"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 29.75,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac{238}{8}=29.75",
+       "why": "answer"
+      }
+     ],
+     "tol": 0.01,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Same diagram: find the range.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Stem",
+       "Leaf"
+      ],
+      "rows": [
+       [
+        "2",
+        "1 3 3 8"
+       ],
+       [
+        "3",
+        "0 5 6"
+       ],
+       [
+        "4",
+        "2"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 21,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "42-21=21",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Reading 2 | 3 as 2 and 3 instead of 23.",
+    "Not ordering the leaves: they should already be, but check.",
+    "Saying a mode exists when no value repeats."
+   ],
+   "tip": "Write the list out first; it makes the working clear and checkable."
+  },
+  {
+   "id": "20-5",
+   "title": "Averages from grouped data",
+   "rule": {
+    "heading": "Modal class and estimated mean",
+    "points": [
+     "For grouped data there is no single mode. We use the modal class: the class with the highest frequency.",
+     "We cannot know the exact values, so the mean is only an ESTIMATE.",
+     "Use the midpoint of each class: midpoint = (lower + upper) / 2. Estimated mean = sum of (f x midpoint) / sum of f."
+    ],
+    "tex": [
+     "\\text{estimated mean} = \\frac{\\sum fm}{\\sum f}"
+    ],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Class",
+      "0 ≤ t < 10",
+      "10 ≤ t < 20",
+      "20 ≤ t < 30"
+     ],
+     "rows": [
+      [
+       "Midpoint",
+       "5",
+       "15",
+       "25"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "A quiz score table: \\(0 \\le s < 10\\): 3, \\(10 \\le s < 20\\): 6, \\(20 \\le s < 30\\): 8, \\(30 \\le s < 40\\): 5. Find the modal class and estimate the mean.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Quiz score s",
+       "0 ≤ s < 10",
+       "10 ≤ s < 20",
+       "20 ≤ s < 30",
+       "30 ≤ s < 40"
+      ],
+      "rows": [
+       [
+        "Frequency",
+        "3",
+        "6",
+        "8",
+        "5"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "First the midpoints, which are the middle values of each class: 5, 15, 25 and 35.",
+       "write": "5, 15, 25, 35",
+       "mark": "underline"
+      },
+      {
+       "say": "Now f times m for each row: 3 times 5 is 15, 6 times 15 is 90, 8 times 25 is 200, 5 times 35 is 175.",
+       "write": "15, 90, 200, 175",
+       "mark": "circle"
+      },
+      {
+       "say": "The modal class is the class with the highest frequency. That is 8, so 20 up to 30.",
+       "write": "modal class: 20 ≤ s < 30",
+       "mark": "box"
+      },
+      {
+       "say": "Total of fm is 480 and total frequency is 22. So the estimated mean is 480 over 22.",
+       "write": "480 ÷ 22 ≈ 21.8",
+       "mark": "box",
+       "calc": "( 15 + 90 + 200 + 175 ) ÷ 22 ="
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "m = 5,\\ 15,\\ 25,\\ 35",
+       "why": "class midpoints"
+      },
+      {
+       "tex": "fm = 15,\\ 90,\\ 200,\\ 175 \\Rightarrow \\textstyle\\sum fm=480",
+       "why": "frequency x midpoint"
+      },
+      {
+       "tex": "\\text{modal class: } 20 \\le s < 30",
+       "why": "highest frequency 8"
+      },
+      {
+       "tex": "\\text{estimated mean} = \\tfrac{480}{22} \\approx 21.8",
+       "why": "sum fm / sum f"
+      }
+     ],
+     "answer": "Modal class \\(20 \\le s < 30\\); estimated mean about 21.8",
+     "label": "Worked Example 6",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "A gym records time spent exercising: \\(0 \\le t < 20\\): 5, \\(20 \\le t < 40\\): 9, \\(40 \\le t < 60\\): 14, \\(60 \\le t < 80\\): 8, \\(80 \\le t < 100\\): 4. Find the modal class and estimate the mean.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Time t",
+       "0 ≤ t < 20",
+       "20 ≤ t < 40",
+       "40 ≤ t < 60",
+       "60 ≤ t < 80",
+       "80 ≤ t < 100"
+      ],
+      "rows": [
+       [
+        "Frequency",
+        "5",
+        "9",
+        "14",
+        "8",
+        "4"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "The highest frequency is 14, so the modal class is 40 up to 60.",
+       "write": "modal class 40 ≤ t < 60",
+       "mark": "box"
+      },
+      {
+       "say": "Midpoints: 10, 30, 50, 70, 90.",
+       "write": "10, 30, 50, 70, 90",
+       "mark": "underline"
+      },
+      {
+       "say": "f times m: 5 times 10 is 50, 9 times 30 is 270, 14 times 50 is 700, 8 times 70 is 560, 4 times 90 is 360.",
+       "write": "50, 270, 700, 560, 360",
+       "mark": "circle"
+      },
+      {
+       "say": "They add up to 1940, and there are 40 people in total. 1940 divided by 40 is 48.5.",
+       "write": "1940 ÷ 40 = 48.5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{modal class: } 40 \\le t < 60",
+       "why": "highest frequency"
+      },
+      {
+       "tex": "\\textstyle\\sum fm = 1940,\\ \\sum f = 40",
+       "why": "totals"
+      },
+      {
+       "tex": "\\text{estimated mean} = 48.5",
+       "why": "1940 / 40"
+      }
+     ],
+     "answer": "Modal class \\(40 \\le t < 60\\); estimated mean 48.5 minutes",
+     "label": "Medium question",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the midpoint of the class \\(30 \\le x < 50\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 40,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac{30+50}{2}=40",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "Times: \\(0 \\le t < 10\\): 6, \\(10 \\le t < 20\\): 10, \\(20 \\le t < 30\\): 4. What is the modal class?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Time t",
+       "0 ≤ t < 10",
+       "10 ≤ t < 20",
+       "20 ≤ t < 30"
+      ],
+      "rows": [
+       [
+        "Frequency",
+        "6",
+        "10",
+        "4"
+       ]
+      ]
+     },
+     "type": "text",
+     "answer": "10≤t<20",
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{highest frequency is 10}",
+       "why": "class 10 to 20"
+      }
+     ],
+     "accept": [
+      "10≤t<20",
+      "10<=t<20",
+      "10-20",
+      "10to20",
+      "10≤t<20"
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Same table: estimate the mean.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Time t",
+       "0 ≤ t < 10",
+       "10 ≤ t < 20",
+       "20 ≤ t < 30"
+      ],
+      "rows": [
+       [
+        "Frequency",
+        "6",
+        "10",
+        "4"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 14,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "m = 5, 15, 25",
+       "why": "midpoints"
+      },
+      {
+       "tex": "6\\times5+10\\times15+4\\times25=280",
+       "why": "fm"
+      },
+      {
+       "tex": "\\tfrac{280}{20}=14",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Why is the mean from a grouped table only an estimate?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{we use midpoints, not the real values}",
+       "why": "exact data is unknown"
+      }
+     ],
+     "options": [
+      "Because the table is small",
+      "Because we do not know the exact values in each class",
+      "Because the frequencies are rounded"
+     ]
+    }
+   ],
+   "traps": [
+    "Using the class boundary instead of the midpoint.",
+    "Dividing by the number of classes instead of the total frequency.",
+    "Saying 'the mean is exactly...' for grouped data."
+   ],
+   "tip": "State the word 'estimate' when you give a mean from grouped data."
+  },
+  {
+   "id": "20-6",
+   "title": "Quartiles and interquartile range",
+   "rule": {
+    "heading": "Quartiles",
+    "points": [
+     "Quartiles split ordered data into four equal parts. Q1 is the lower quartile, Q2 is the median, Q3 is the upper quartile.",
+     "The formulas give the POSITION, not the value. If the position is a decimal, take the value halfway between the two positions.",
+     "Interquartile range (IQR) = Q3 - Q1. It measures the spread of the middle 50% of the data and is less affected by extreme values than the range."
+    ],
+    "tex": [
+     "Q_1 \\text{ position} = \\tfrac14(n+1)",
+     "Q_2 \\text{ position} = \\tfrac12(n+1)",
+     "Q_3 \\text{ position} = \\tfrac34(n+1)",
+     "IQR = Q_3 - Q_1"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find Q1, the median and Q3 of 4, 9, 10, 12, 15, 18, 21, 25, 27, 28, 34, and then the IQR.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The data is already in order. There are 11 values, so n is 11.",
+       "write": "n = 11",
+       "mark": "underline"
+      },
+      {
+       "say": "Q1 position: a quarter of 12 is 3. That is the position, not the value. The 3rd value is 10.",
+       "write": "¼ × 12 = 3 -> Q1 = 10",
+       "mark": "box"
+      },
+      {
+       "say": "Median position: half of 12 is 6. The 6th value is 18.",
+       "write": "½ × 12 = 6 -> 18",
+       "mark": "box"
+      },
+      {
+       "say": "Q3 position: three quarters of 12 is 9. The 9th value is 27.",
+       "write": "¾ × 12 = 9 -> Q3 = 27",
+       "mark": "box"
+      },
+      {
+       "say": "IQR is Q3 minus Q1: 27 minus 10.",
+       "write": "17",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "Q_1: \\tfrac14(11+1)=3 \\Rightarrow 10",
+       "why": "3rd value"
+      },
+      {
+       "tex": "Q_2: \\tfrac12(12)=6 \\Rightarrow 18",
+       "why": "6th value"
+      },
+      {
+       "tex": "Q_3: \\tfrac34(12)=9 \\Rightarrow 27",
+       "why": "9th value"
+      },
+      {
+       "tex": "IQR = 27-10=17",
+       "why": "Q3 - Q1"
+      }
+     ],
+     "answer": "Q1 = 10, median = 18, Q3 = 27, IQR = 17",
+     "label": "Worked Example"
+    },
+    {
+     "level": "medium",
+     "question": "Find the median, range, Q1, Q3 and interquartile range of 6, 8, 9, 12, 15, 17, 20, 24, 30.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The data is in order and n is 9. So n plus 1 is 10.",
+       "write": "n + 1 = 10",
+       "mark": "underline"
+      },
+      {
+       "say": "Median position: half of 10 is 5. The 5th value is 15.",
+       "write": "5th -> 15",
+       "mark": "box"
+      },
+      {
+       "say": "Q1 position: a quarter of 10 is 2.5. That means halfway between the 2nd and 3rd values, 8 and 9. So Q1 is 8.5.",
+       "write": "2.5th -> (8+9)÷2 = 8.5",
+       "mark": "box"
+      },
+      {
+       "say": "Q3 position: three quarters of 10 is 7.5, halfway between the 7th and 8th: 20 and 24. So Q3 is 22.",
+       "write": "7.5th -> (20+24)÷2 = 22",
+       "mark": "box"
+      },
+      {
+       "say": "Range is 30 minus 6, which is 24. IQR is 22 minus 8.5, which is 13.5.",
+       "write": "range 24, IQR 13.5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{median}: \\tfrac12(10)=5 \\Rightarrow 15",
+       "why": "5th value"
+      },
+      {
+       "tex": "Q_1: \\tfrac14(10)=2.5 \\Rightarrow \\tfrac{8+9}{2}=8.5",
+       "why": "between 2nd and 3rd"
+      },
+      {
+       "tex": "Q_3: \\tfrac34(10)=7.5 \\Rightarrow \\tfrac{20+24}{2}=22",
+       "why": "between 7th and 8th"
+      },
+      {
+       "tex": "\\text{range}=30-6=24",
+       "why": "largest - smallest"
+      },
+      {
+       "tex": "IQR=22-8.5=13.5",
+       "why": "Q3 - Q1"
+      }
+     ],
+     "answer": "Median 15, range 24, Q1 = 8.5, Q3 = 22, IQR = 13.5",
+     "label": "Worked Example 7"
+    },
+    {
+     "level": "exam",
+     "question": "The back-to-back stem-and-leaf diagram shows the minutes two classes spent revising for a test (the stem is the tens digit, so Class A's 1 | 5 is 15 and Class B's 1 | 2 is 12). Find the median, Q1, Q3, IQR and range for each class. Which class had the greater spread?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Class A",
+       "Stem",
+       "Class B"
+      ],
+      "rows": [
+       [
+        "9 7 5",
+        "1",
+        "2 4"
+       ],
+       [
+        "8 6 4 1",
+        "2",
+        "1 3 5 8"
+       ],
+       [
+        "9 7 3",
+        "3",
+        "0 2 4"
+       ],
+       [
+        "8 5",
+        "4",
+        "1 6"
+       ],
+       [
+        "2",
+        "5",
+        "0 1"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "First write out each class's data in order. Class A: 15, 17, 19, 21, 24, 26, 28, 33, 37, 39, 45, 48, 52. That is 13 values.",
+       "write": "A: n = 13",
+       "mark": "underline"
+      },
+      {
+       "say": "Positions for 13 values: median is half of 14, which is 7th. Q1 is a quarter of 14, 3.5th. Q3 is three quarters of 14, 10.5th.",
+       "write": "7th, 3.5th, 10.5th",
+       "mark": "circle"
+      },
+      {
+       "say": "Class A: median is the 7th, 28. Q1 is halfway between 19 and 21, so 20. Q3 is halfway between 39 and 45, so 42.",
+       "write": "A: 28, 20, 42",
+       "mark": "box"
+      },
+      {
+       "say": "A: IQR 42 minus 20 is 22. Range 52 minus 15 is 37.",
+       "write": "A: IQR 22, range 37",
+       "mark": "box"
+      },
+      {
+       "say": "Class B: 12, 14, 21, 23, 25, 28, 30, 32, 34, 41, 46, 50, 51. Same positions. Median 30. Q1 is between 21 and 23: 22. Q3 between 41 and 46: 43.5.",
+       "write": "B: 30, 22, 43.5",
+       "mark": "box"
+      },
+      {
+       "say": "B: IQR 43.5 minus 22 is 21.5, and range 51 minus 12 is 39.",
+       "write": "B: IQR 21.5, range 39",
+       "mark": "box"
+      },
+      {
+       "say": "To compare, quote numbers. B has the greater overall spread since its range 39 is bigger than 37. A has the greater middle spread because its IQR 22 is bigger than 21.5.",
+       "write": "B: bigger range; A: bigger IQR",
+       "mark": "underline"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A: \\text{median}=28,\\ Q_1=20,\\ Q_3=42,\\ IQR=22,\\ \\text{range}=37",
+       "why": "positions 7, 3.5, 10.5"
+      },
+      {
+       "tex": "B: \\text{median}=30,\\ Q_1=22,\\ Q_3=43.5,\\ IQR=21.5,\\ \\text{range}=39",
+       "why": "same positions"
+      },
+      {
+       "tex": "\\text{Class B has greater overall spread (range 39 > 37); Class A has greater middle spread (IQR 22 > 21.5)}",
+       "why": "compare numbers"
+      }
+     ],
+     "answer": "A: 28, 20, 42, IQR 22, range 37. B: 30, 22, 43.5, IQR 21.5, range 39. B has the greater range; A has the greater IQR.",
+     "label": "Hard question"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "For 9 ordered data values, which position is Q1?",
+     "visual": null,
+     "type": "num",
+     "answer": 2.5,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac14(9+1)=2.5",
+       "why": "formula"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Data: 3, 5, 7, 8, 10, 12, 14, 17, 19. Find the median.",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac12(10)=5\\text{th value} = 10",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Same data: find Q1.",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac14(10)=2.5 \\Rightarrow \\tfrac{5+7}{2}=6",
+       "why": "between 2nd and 3rd"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Same data: find Q3.",
+     "visual": null,
+     "type": "num",
+     "answer": 15.5,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac34(10)=7.5 \\Rightarrow \\tfrac{14+17}{2}=15.5",
+       "why": "between 7th and 8th"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Same data: find the interquartile range.",
+     "visual": null,
+     "type": "num",
+     "answer": 9.5,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "15.5-6=9.5",
+       "why": "Q3 - Q1"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Data: 2, 4, 5, 7, 8, 9, 12, 15, 20, 21, 30. Find the interquartile range.",
+     "visual": null,
+     "type": "num",
+     "answer": 15,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "n=11,\\ Q_1=3\\text{rd}=5",
+       "why": "position 3"
+      },
+      {
+       "tex": "Q_3=9\\text{th}=20",
+       "why": "position 9"
+      },
+      {
+       "tex": "20-5=15",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Forgetting that the formula gives a position, not the value.",
+    "Using n instead of n + 1 in the formula.",
+    "Not ordering the data before finding quartiles.",
+    "Forgetting to average the two values when the position is x.5."
+   ],
+   "tip": "Quote the numbers when comparing spreads: 'the IQR of A is 22 compared with 21.5 for B'."
+  }
+ ],
+ "recap": [
+  "Mode = most common; median = middle of the ordered data; mean = total / count. Use the median when there is an extreme value.",
+  "Range = largest - smallest. A larger range means more spread out.",
+  "Frequency table: mean = sum of fx / sum of f; find the median using positions.",
+  "Grouped data: modal class is the highest frequency; the mean is an estimate using midpoints.",
+  "Quartile positions are (n+1)/4 and 3(n+1)/4; IQR = Q3 - Q1 measures the middle 50%."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Find the median of 8, 3, 9, 5, 12, 6.",
+   "visual": null,
+   "type": "num",
+   "answer": 7,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "3,5,6,8,9,12",
+     "why": "order"
+    },
+    {
+     "tex": "\\tfrac{6+8}{2}=7",
+     "why": "middle pair"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "warm-up",
+   "q": "Find the range of 14, 22, 9, 31, 18.",
+   "visual": null,
+   "type": "num",
+   "answer": 22,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "31-9=22",
+     "why": "largest - smallest"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "medium",
+   "q": "The mean of 6 numbers is 8. A seventh number is added and the mean becomes 9. Find the seventh number.",
+   "visual": null,
+   "type": "num",
+   "answer": 15,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "6\\times8=48,\\ 7\\times9=63",
+     "why": "totals"
+    },
+    {
+     "tex": "63-48=15",
+     "why": "answer"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "medium",
+   "q": "A frequency table: x = 0, 1, 2, 3 with f = 4, 6, 5, 5. Find the mean.",
+   "visual": null,
+   "type": "num",
+   "answer": 1.55,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\tfrac{0+6+10+15}{20}=1.55",
+     "why": "sum fx / sum f"
+    }
+   ],
+   "tol": 0.005,
+   "unit": ""
+  },
+  {
+   "level": "medium",
+   "q": "Grouped data: \\(0 \\le t < 10\\): 6, \\(10 \\le t < 20\\): 10, \\(20 \\le t < 30\\): 4. Estimate the mean.",
+   "visual": null,
+   "type": "num",
+   "answer": 14,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\tfrac{6(5)+10(15)+4(25)}{20}=14",
+     "why": "midpoints"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "exam",
+   "q": "Stem-and-leaf (key 2 | 1 = 21): 2 | 1 3 3 8; 3 | 0 5 6; 4 | 2. Find the median.",
+   "visual": {
+    "kind": "table",
+    "head": [
+     "Stem",
+     "Leaf"
+    ],
+    "rows": [
+     [
+      "2",
+      "1 3 3 8"
+     ],
+     [
+      "3",
+      "0 5 6"
+     ],
+     [
+      "4",
+      "2"
+     ]
+    ]
+   },
+   "type": "num",
+   "answer": 29,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\tfrac{28+30}{2}=29",
+     "why": "middle pair"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "exam",
+   "q": "Find the interquartile range of 3, 5, 7, 8, 10, 12, 14, 17, 19.",
+   "visual": null,
+   "type": "num",
+   "answer": 9.5,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "Q_3-Q_1=15.5-6=9.5",
+     "why": "positions 7.5 and 2.5"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "exam",
+   "q": "Class P has IQR 12 and range 40. Class Q has IQR 9 and range 25. Which class has the greater spread overall (use range)?",
+   "visual": null,
+   "type": "text",
+   "answer": "classp",
+   "hint": "",
+   "solution": [
+    {
+     "tex": "40 > 25",
+     "why": "larger range"
+    }
+   ],
+   "accept": [
+    "p",
+    "classp"
+   ]
+  }
+ ]
+}

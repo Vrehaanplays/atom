@@ -1,0 +1,2392 @@
+{
+ "id": 16,
+ "title": "Trigonometry Problem Solving",
+ "tagline": "right-angled first, then sine rule, cosine rule and area, even in 3D",
+ "intro": "Chapter 16 takes trigonometry beyond the simple right-angled triangles of last chapter. We start with a step-by-step routine for word problems, then see what sine, cosine and tangent look like for any angle, not just those inside a triangle. After that we meet three new tools for triangles with no right angle: the sine rule, the cosine rule and a half-a-b-sine-C formula for area. We finish by using them in three dimensions.",
+ "sections": [
+  {
+   "id": "16-1",
+   "title": "Problem solving with trigonometry",
+   "rule": {
+    "heading": "Draw it, find the right-angled triangle, pick SOH CAH TOA",
+    "points": [
+     "1. Draw a clear, labelled diagram of the situation.",
+     "2. Find a right-angled triangle in it (one with a square corner) and label the sides and angles you know.",
+     "3. Decide which ratio to use: SOH, CAH or TOA. (Sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, tangent is opposite over adjacent.)",
+     "4. Solve step by step, then answer the original question (an area, a length, an angle...)."
+    ],
+    "tex": [
+     "\\sin\\theta=\\frac OH,\\quad\\cos\\theta=\\frac AH,\\quad\\tan\\theta=\\frac OA"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A support cable \\(14\\text{ m}\\) long joins the top \\(T\\) of a tower to a point \\(A\\) on the road, making an angle of \\(58^\\circ\\) with the road. Find the height of the tower above the road.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='60,160 250,160 60,40' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='70,160 70,150 60,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='155.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>B  (road)</text><text x='52' y='105.0' font-size='14' text-anchor='end' fill='currentColor'>h</text><text x='165.0' y='94.0' font-size='14' text-anchor='start' fill='currentColor'>14 m</text><text x='222' y='152' font-size='13' text-anchor='middle' fill='currentColor'>58°</text><text x='50' y='32' font-size='13' text-anchor='middle' fill='currentColor'>T</text><text x='256' y='178' font-size='13' text-anchor='middle' fill='currentColor'>A</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Many real problems, such as towers, ladders and cables, hide a right-angled triangle. Our job is to find it, label it, and choose the right ratio.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Remember SOH CAH TOA: sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, tangent is opposite over adjacent. The hypotenuse is the longest side, opposite the right angle.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Step one is a clear diagram. I draw the tower standing straight up from the road, with the cable going from the top T down to the point A on the road. That makes a right-angled triangle.",
+       "write": "\\text{draw the triangle}",
+       "mark": "underline"
+      },
+      {
+       "say": "Looking from the 58 degree angle, the height of the tower is across from the angle, so it is the opposite. The 14 metre cable is the longest side, so it is the hypotenuse. Opposite and hypotenuse means sine, so sin 58 equals h over 14.",
+       "write": "\\sin58^\\circ=\\frac{h}{14}",
+       "mark": "circle"
+      },
+      {
+       "say": "I want h on its own, so I multiply both sides by 14. This gives h equals 14 times sin 58.",
+       "write": "h=14\\sin58^\\circ",
+       "mark": "circle",
+       "calc": "14 x sin 58 ="
+      },
+      {
+       "say": "My calculator gives 11.9, so the tower is 11.9 metres high.",
+       "write": "h=11.9\\text{ m}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sin58^\\circ=\\frac{h}{14}",
+       "why": "SOH"
+      },
+      {
+       "tex": "h=14\\sin58^\\circ",
+       "why": "multiply by 14"
+      },
+      {
+       "tex": "h=11.9\\text{ m}\\ (3\\text{ s.f.})",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(11.9\\text{ m}\\)",
+     "label": "Worked Example (tower and cable)",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "A cable joins the top of a vertical pole to the ground \\(10\\text{ m}\\) from its base. The cable makes an angle of \\(63^\\circ\\) with the ground. Find the length of the cable.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='60,160 250,160 60,40' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='70,160 70,150 60,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='155.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>10 m</text><text x='52' y='105.0' font-size='14' text-anchor='end' fill='currentColor'>pole</text><text x='165.0' y='94.0' font-size='14' text-anchor='start' fill='currentColor'>x</text><text x='222' y='152' font-size='13' text-anchor='middle' fill='currentColor'>63°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "I draw it: the pole standing upright, 10 metres along the ground to the point where the cable is fixed, and the cable as the sloping side.",
+       "write": "\\text{draw the triangle}",
+       "mark": "underline"
+      },
+      {
+       "say": "I know the side next to the 63 degree angle (the adjacent, 10 m) and I want the cable, which is the hypotenuse. Adjacent and hypotenuse means cosine, so cos 63 equals 10 over x.",
+       "write": "\\cos63^\\circ=\\frac{10}{x}",
+       "mark": "circle"
+      },
+      {
+       "say": "The unknown x is on the bottom of the fraction, so it swaps places with cos 63. That gives x equals 10 divided by cos 63.",
+       "write": "x=\\frac{10}{\\cos63^\\circ}",
+       "mark": "circle",
+       "calc": "10 ÷ cos 63 ="
+      },
+      {
+       "say": "The calculator gives about 22, so the cable is 22.0 metres long.",
+       "write": "x=22.0\\text{ m}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\cos63^\\circ=\\frac{10}{x}",
+       "why": "CAH"
+      },
+      {
+       "tex": "x=\\frac{10}{\\cos63^\\circ}",
+       "why": "rearrange"
+      },
+      {
+       "tex": "x=22.0\\text{ m}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(22.0\\text{ m}\\)",
+     "label": "Practice 1 (cable to the ground)",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "A roof has a triangular cross-section. The sloping side is \\(10\\text{ m}\\), it makes an angle of \\(38^\\circ\\) with the horizontal base, and the base is \\(14\\text{ m}\\). Find the area of the triangular section.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='60,160 250,160 60,40' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='70,160 70,150 60,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='155.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>7 m</text><text x='52' y='105.0' font-size='14' text-anchor='end' fill='currentColor'>h</text><text x='165.0' y='94.0' font-size='14' text-anchor='start' fill='currentColor'>10 m</text><text x='222' y='152' font-size='13' text-anchor='middle' fill='currentColor'>38°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The area of a triangle is half the base times the perpendicular height. That means a height at a right angle to the base. The slope is not that height, so I must find the height first.",
+       "write": "A=\\tfrac12bh",
+       "mark": "underline"
+      },
+      {
+       "say": "I draw a line straight down from the top to the base, which splits the roof into two right-angled triangles. In the right-angled triangle, the slope of 10 m is the hypotenuse and the height is across from the 38 degree angle, so it is the opposite. Opposite and hypotenuse means sine: sin 38 equals h over 10.",
+       "write": "\\sin38^\\circ=\\frac{h}{10}",
+       "mark": "circle"
+      },
+      {
+       "say": "So h equals 10 times sin 38, which is 6.16 metres.",
+       "write": "h=10\\sin38^\\circ=6.16\\text{ m}",
+       "mark": "circle",
+       "calc": "10 x sin 38 ="
+      },
+      {
+       "say": "Now I use the whole triangle for the area: a half times the base 14 times the height 6.16.",
+       "write": "A=\\tfrac12\\times14\\times6.16",
+       "mark": "box",
+       "calc": "1÷2 x 14 x 6.16 ="
+      },
+      {
+       "say": "That comes to 43.1 square metres. The unit is squared because it is an area.",
+       "write": "43.1\\text{ m}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "h=10\\sin38^\\circ=6.16\\text{ m}",
+       "why": "find the height with SOH"
+      },
+      {
+       "tex": "A=\\tfrac12\\times14\\times6.16",
+       "why": "area of a triangle"
+      },
+      {
+       "tex": "A=43.1\\text{ m}^2",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(43.1\\text{ m}^2\\)",
+     "label": "Practice 2 (area of the roof)",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A cable \\(20\\text{ m}\\) long makes an angle of \\(55^\\circ\\) with the ground. How high up does it reach (3 s.f.)?",
+     "visual": null,
+     "type": "num",
+     "answer": 16.383040885779835,
+     "tol": 0.05,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "Height is opposite, cable is hypotenuse.",
+     "solution": [
+      {
+       "tex": "20\\sin55^\\circ=16.4",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A kite string is \\(30\\text{ m}\\) long and makes \\(40^\\circ\\) with the horizontal. How high is the kite (3 s.f.)?",
+     "visual": null,
+     "type": "num",
+     "answer": 19.283628290596177,
+     "tol": 0.05,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "SOH.",
+     "solution": [
+      {
+       "tex": "30\\sin40^\\circ=19.3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A \\(8\\text{ m}\\) pole has a wire from its top to the ground \\(6\\text{ m}\\) from its base. Find the angle the wire makes with the ground (1 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 53.13010235415598,
+     "tol": 0.05,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Opposite 8, adjacent 6.",
+     "solution": [
+      {
+       "tex": "\\tan^{-1}\\frac86=53.1",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The sloping side of an isosceles roof is \\(8\\text{ m}\\) and the base angles are \\(35^\\circ\\). Find the vertical height of the roof (3 s.f.).",
+     "visual": null,
+     "type": "num",
+     "answer": 4.588611490808368,
+     "tol": 0.02,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "Height is opposite to 35, slope is hypotenuse.",
+     "solution": [
+      {
+       "tex": "8\\sin35^\\circ=4.59",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "An isosceles triangular gable has sloping sides of \\(12\\text{ m}\\) and base angles of \\(40^\\circ\\). Find its area (3 s.f.).",
+     "visual": null,
+     "type": "num",
+     "answer": 70.90615821687898,
+     "tol": 0.2,
+     "unit": "m^2",
+     "accept": [],
+     "options": [],
+     "hint": "Height 12 sin 40; half-base 12 cos 40; area = (half-base) x height.",
+     "solution": [
+      {
+       "tex": "h=12\\sin40^\\circ=7.71,\\ \\text{half base}=12\\cos40^\\circ=9.19",
+       "why": "right-angled half"
+      },
+      {
+       "tex": "A=9.19\\times7.71=70.9\\text{ m}^2",
+       "why": "area = half-base x height"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "From the top of a \\(30\\text{ m}\\) lighthouse the angle of depression to a boat is \\(12^\\circ\\). How far is the boat from the foot of the lighthouse (3 s.f.)?",
+     "visual": null,
+     "type": "num",
+     "answer": 141.13890328435363,
+     "tol": 0.5,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "The angle of depression equals the angle of elevation from the boat: tan 12 = 30 / d.",
+     "solution": [
+      {
+       "tex": "\\tan12^\\circ=\\frac{30}{d}",
+       "why": "TOA"
+      },
+      {
+       "tex": "d=\\frac{30}{\\tan12^\\circ}=141\\text{ m}",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using the sloping side as the height. The height must be perpendicular.",
+    "Skipping the diagram - always draw one first."
+   ],
+   "tip": "Write 'find the height first' on a two-step question like the roof, then the area."
+  },
+  {
+   "id": "16-2",
+   "title": "Trigonometric graphs for any angle",
+   "rule": {
+    "heading": "Sine, cosine and tangent for angles beyond 90 degrees",
+    "points": [
+     "Sine, cosine and tangent can be worked out for ANY angle, including angles bigger than 90 or 180 degrees, or even negative ones.",
+     "y = sin of the angle makes a smooth wave that repeats every 360 degrees and always stays between -1 and 1. It starts at 0, reaches 1 at 90 degrees and -1 at 270 degrees.",
+     "y = cos of the angle is the same wave shifted along: it starts at 1 when the angle is 0. It also repeats every 360 degrees and stays between -1 and 1.",
+     "y = tan of the angle passes through the origin and repeats every 180 degrees. It shoots up towards infinity near 90 and 270 degrees. The vertical lines it never touches are called asymptotes, and tan 90 is undefined."
+    ],
+    "tex": [
+     "\\sin\\theta,\\cos\\theta\\in[-1,1]\\qquad\\text{period of }\\sin,\\cos=360^\\circ\\qquad\\text{period of }\\tan=180^\\circ"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Use the sine graph to find \\(\\sin90^\\circ\\), \\(\\sin180^\\circ\\) and \\(\\sin270^\\circ\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -360,
+       360
+      ],
+      "y": [
+       -1.5,
+       1.5
+      ],
+      "fns": [
+       "sin(x*PI/180)"
+      ],
+      "points": [
+       [
+        90,
+        1,
+        "(90, 1)"
+       ],
+       [
+        270,
+        -1,
+        "(270, -1)"
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "So far sine, cosine and tangent only worked for angles in a right-angled triangle. But we can work them out for any angle, and their graphs show the pattern.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "On a graph, the angle goes along the bottom and the value of sin (or cos or tan) of that angle is the height of the curve.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "I look at the sine graph. For each angle along the bottom, the value of sine is how high the curve is above that angle.",
+       "write": "y=\\sin\\theta",
+       "mark": "underline"
+      },
+      {
+       "say": "At 90 degrees the curve is at the very top of the wave. The height is 1, so sin 90 is 1.",
+       "write": "\\sin90^\\circ=1",
+       "mark": "circle"
+      },
+      {
+       "say": "At 180 degrees the curve crosses the horizontal axis, so the height is 0. So sin 180 is 0.",
+       "write": "\\sin180^\\circ=0",
+       "mark": "circle"
+      },
+      {
+       "say": "At 270 degrees the curve is at the very bottom of the wave, so sin 270 is minus 1.",
+       "write": "\\sin270^\\circ=-1",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sin90^\\circ=1",
+       "why": "read the peak"
+      },
+      {
+       "tex": "\\sin180^\\circ=0",
+       "why": "crosses the axis"
+      },
+      {
+       "tex": "\\sin270^\\circ=-1",
+       "why": "read the trough"
+      }
+     ],
+     "answer": "\\(1,\\ 0,\\ -1\\)",
+     "label": "Sine graph",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Use the cosine graph to write down \\(\\cos0^\\circ\\) and \\(\\cos180^\\circ\\). What is the greatest and the least value of \\(\\cos\\theta\\)?",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -360,
+       360
+      ],
+      "y": [
+       -1.5,
+       1.5
+      ],
+      "fns": [
+       "cos(x*PI/180)"
+      ],
+      "points": [
+       [
+        0,
+        1,
+        "(0, 1)"
+       ],
+       [
+        180,
+        -1,
+        "(180, -1)"
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "The cosine graph starts at the top when the angle is 0. The height there is 1, so cos 0 is 1.",
+       "write": "\\cos0^\\circ=1",
+       "mark": "circle"
+      },
+      {
+       "say": "The curve then comes down and reaches the bottom at 180 degrees. The height there is minus 1, so cos 180 is minus 1.",
+       "write": "\\cos180^\\circ=-1",
+       "mark": "circle"
+      },
+      {
+       "say": "Like sine, the cosine curve never goes above 1 or below minus 1. So the greatest value is 1 and the least value is minus 1.",
+       "write": "-1\\le\\cos\\theta\\le1",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\cos0^\\circ=1",
+       "why": "start of the wave"
+      },
+      {
+       "tex": "\\cos180^\\circ=-1",
+       "why": "bottom of the wave"
+      },
+      {
+       "tex": "-1\\le\\cos\\theta\\le1",
+       "why": "range"
+      }
+     ],
+     "answer": "\\(1\\) and \\(-1\\); between \\(-1\\) and \\(1\\)",
+     "label": "Cosine graph",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Describe the tangent graph: where does it cross the axis, how often does it repeat, and what happens at \\(90^\\circ\\)?",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -360,
+       360
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "fns": [
+       "tan(x*PI/180)"
+      ],
+      "points": [
+       [
+        45,
+        1,
+        "(45, 1)"
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "The tangent graph goes through the origin (the point where both axes are 0), because tan 0 is 0.",
+       "write": "\\tan0^\\circ=0",
+       "mark": "circle"
+      },
+      {
+       "say": "As the angle gets close to 90 degrees, the curve rises more and more steeply but never reaches a height. If you type tan 90 into the calculator, you get an error, because tan 90 is undefined.",
+       "write": "\\tan90^\\circ=\\text{undefined}",
+       "mark": "underline"
+      },
+      {
+       "say": "The vertical line at 90 degrees that the curve gets closer to but never touches is called an asymptote. The whole pattern repeats every 180 degrees.",
+       "write": "\\text{period }180^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\tan0^\\circ=0",
+       "why": "through the origin"
+      },
+      {
+       "tex": "\\text{asymptotes at }90^\\circ,270^\\circ,\\ldots",
+       "why": "undefined there"
+      },
+      {
+       "tex": "\\tan(\\theta+180^\\circ)=\\tan\\theta",
+       "why": "period 180"
+      }
+     ],
+     "answer": "Through the origin; repeats every \\(180^\\circ\\); asymptote at \\(90^\\circ\\)",
+     "label": "Tangent graph",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Write down \\(\\sin90^\\circ\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Top of the sine wave.",
+     "solution": [
+      {
+       "tex": "\\sin90^\\circ=1",
+       "why": "read the graph"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Write down \\(\\cos180^\\circ\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Bottom of the cosine wave.",
+     "solution": [
+      {
+       "tex": "\\cos180^\\circ=-1",
+       "why": "read the graph"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "After how many degrees does the tangent graph repeat?",
+     "visual": null,
+     "type": "num",
+     "answer": 180,
+     "tol": 0,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Period of tan.",
+     "solution": [
+      {
+       "tex": "180^\\circ",
+       "why": "period"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which of these graphs starts at 1 when \\(\\theta=0\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Sine",
+      "Cosine",
+      "Tangent"
+     ],
+     "hint": "Check: sin 0 = 0, cos 0 = 1, tan 0 = 0.",
+     "solution": [
+      {
+       "tex": "\\cos0^\\circ=1",
+       "why": "cosine"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which of these is NOT a possible value of \\(\\sin\\theta\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(-0.8\\)",
+      "\\(0.5\\)",
+      "\\(1.2\\)"
+     ],
+     "hint": "Sine is always between -1 and 1.",
+     "solution": [
+      {
+       "tex": "1.2>1",
+       "why": "impossible"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Typing tan 90 into the calculator and trusting a big number - it is undefined.",
+    "Mixing up where the graphs start: sine starts at 0, cosine at 1."
+   ],
+   "tip": "Learn the shapes: sin starts at 0 and rises, cos starts at 1 and falls, tan is a series of steep curves."
+  },
+  {
+   "id": "16-3",
+   "title": "Solving trig equations from 0 to 360",
+   "rule": {
+    "heading": "Find one angle, then use the symmetry rule for the others",
+    "points": [
+     "Sine: two angles that add up to 180 degrees have the same sine, so the second solution is 180 minus the first.",
+     "Cosine: two angles that add up to 360 degrees have the same cosine, so the second solution is 360 minus the first.",
+     "Tangent: repeats every 180 degrees, so the second solution is the first plus 180.",
+     "Only keep the answers that are in the range the question asks for (for example, 0 to 360).",
+     "No calculator? Use exact values such as sin 30 = 1/2, cos 60 = 1/2, tan 45 = 1. With a calculator use shift sin, shift cos or shift tan to get the first answer, then use the rule above."
+    ],
+    "tex": [
+     "\\sin\\theta=\\sin(180^\\circ-\\theta)\\qquad\\cos\\theta=\\cos(360^\\circ-\\theta)\\qquad\\tan\\theta=\\tan(\\theta+180^\\circ)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find all angles between \\(0^\\circ\\) and \\(360^\\circ\\) such that \\(\\sin\\theta=\\tfrac12\\) (no calculator).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       360
+      ],
+      "y": [
+       -1.5,
+       1.5
+      ],
+      "fns": [
+       "sin(x*PI/180)",
+       "0.5"
+      ],
+      "points": [
+       [
+        30,
+        0.5,
+        "30"
+       ],
+       [
+        150,
+        0.5,
+        "150"
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Sometimes we are given the value of sin, cos or tan and need to find the angle. The trouble is that more than one angle can have the same value, especially between 0 and 360 degrees.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "We find the first angle, then use a pair rule to find the others. For sine, pairs add to 180 degrees. For cosine, pairs add to 360 degrees. For tangent, the answers repeat every 180 degrees.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "No calculator, so I use exact values. I remember that sin 30 equals one half.",
+       "write": "\\sin30^\\circ=\\tfrac12",
+       "mark": "underline"
+      },
+      {
+       "say": "So one answer is 30 degrees. But if I draw the sine wave, it reaches one half twice between 0 and 360. For sine, two angles that add up to 180 have the same value, so the other angle is 180 minus 30, which is 150.",
+       "write": "180-30=150",
+       "mark": "circle"
+      },
+      {
+       "say": "So the answers are 30 degrees and 150 degrees.",
+       "write": "\\theta=30^\\circ,\\ 150^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\theta_1=30^\\circ",
+       "why": "exact value"
+      },
+      {
+       "tex": "\\theta_2=180^\\circ-30^\\circ=150^\\circ",
+       "why": "sine pair adds to 180"
+      },
+      {
+       "tex": "\\theta=30^\\circ,\\ 150^\\circ",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(30^\\circ\\) and \\(150^\\circ\\)",
+     "label": "Question Type 1 (sine, no calculator)",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Solve \\(2\\cos x-1=0\\) for \\(0^\\circ\\le x\\le360^\\circ\\) (no calculator).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       360
+      ],
+      "y": [
+       -1.5,
+       1.5
+      ],
+      "fns": [
+       "cos(x*PI/180)",
+       "0.5"
+      ],
+      "points": [
+       [
+        60,
+        0.5,
+        "60"
+       ],
+       [
+        300,
+        0.5,
+        "300"
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "First I get cos x on its own. I add 1 to both sides to get 2 cos x equals 1, then divide both sides by 2 to get cos x equals one half.",
+       "write": "2\\cos x=1\\Rightarrow\\cos x=\\tfrac12",
+       "mark": "underline"
+      },
+      {
+       "say": "I remember that cos 60 is one half, so one answer is 60 degrees.",
+       "write": "x=60^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "For cosine, the pair adds up to 360, so the other answer is 360 minus 60, which is 300.",
+       "write": "360-60=300",
+       "mark": "circle"
+      },
+      {
+       "say": "So x is 60 degrees and 300 degrees.",
+       "write": "x=60^\\circ,\\ 300^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\cos x=\\tfrac12",
+       "why": "isolate"
+      },
+      {
+       "tex": "x_1=60^\\circ",
+       "why": "exact value"
+      },
+      {
+       "tex": "x_2=360^\\circ-60^\\circ=300^\\circ",
+       "why": "cosine pair adds to 360"
+      }
+     ],
+     "answer": "\\(60^\\circ\\) and \\(300^\\circ\\)",
+     "label": "Question Type 2 (cosine, exact)",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Find all angles between \\(0^\\circ\\) and \\(360^\\circ\\) with \\(\\tan\\theta=1\\) (no calculator).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       360
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "fns": [
+       "tan(x*PI/180)",
+       "1"
+      ],
+      "points": [
+       [
+        45,
+        1,
+        "45"
+       ],
+       [
+        225,
+        1,
+        "225"
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "I use an exact value: tan 45 equals 1. So one answer is 45 degrees.",
+       "write": "\\tan45^\\circ=1",
+       "mark": "underline"
+      },
+      {
+       "say": "The tangent graph repeats every 180 degrees, so the next answer is 45 plus 180, which is 225.",
+       "write": "45+180=225",
+       "mark": "circle"
+      },
+      {
+       "say": "If I added 180 again I would get 405, which is more than 360. That is outside the range the question asks for, so I leave it out.",
+       "write": "405>360",
+       "mark": "arrow"
+      },
+      {
+       "say": "So the answers are 45 degrees and 225 degrees.",
+       "write": "\\theta=45^\\circ,\\ 225^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\theta_1=45^\\circ",
+       "why": "exact value"
+      },
+      {
+       "tex": "\\theta_2=45^\\circ+180^\\circ=225^\\circ",
+       "why": "period 180"
+      },
+      {
+       "tex": "\\text{405 is outside }0\\text{ to }360",
+       "why": "out of range"
+      }
+     ],
+     "answer": "\\(45^\\circ\\) and \\(225^\\circ\\)",
+     "label": "Question Type 3 (tangent)",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Solve \\(2\\cos x-0.6=0\\) for \\(0^\\circ\\le x\\le360^\\circ\\), to 1 d.p.",
+     "visual": null,
+     "board": [
+      {
+       "say": "This time the answer is not an exact value, so I use the calculator. First I get cos x on its own: add 0.6 to both sides, then divide by 2, to get cos x equals 0.3.",
+       "write": "\\cos x=\\frac{0.6}{2}=0.3",
+       "mark": "underline"
+      },
+      {
+       "say": "I use inverse cos (SHIFT, then cos) of 0.3. That gives 72.5 degrees, to 1 decimal place.",
+       "write": "x_1=\\cos^{-1}(0.3)=72.5^\\circ",
+       "mark": "circle",
+       "calc": "shift cos 0.3 ="
+      },
+      {
+       "say": "Now I find the other angle. Cosine pairs add up to 360, so I work out 360 minus 72.5, which is 287.5.",
+       "write": "360-72.5=287.5",
+       "mark": "circle"
+      },
+      {
+       "say": "So the answers are 72.5 degrees and 287.5 degrees.",
+       "write": "x=72.5^\\circ,\\ 287.5^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\cos x=0.3",
+       "why": "isolate"
+      },
+      {
+       "tex": "x_1=\\cos^{-1}0.3=72.5^\\circ",
+       "why": "inverse cos"
+      },
+      {
+       "tex": "x_2=360^\\circ-72.5^\\circ=287.5^\\circ",
+       "why": "cosine pair"
+      }
+     ],
+     "answer": "\\(72.5^\\circ\\) and \\(287.5^\\circ\\)",
+     "label": "Question Type 4 (calculator)",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the other angle between \\(0^\\circ\\) and \\(360^\\circ\\) with the same sine as \\(40^\\circ\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 140,
+     "tol": 0,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "180 - 40.",
+     "solution": [
+      {
+       "tex": "180-40=140",
+       "why": "sine pair"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the other angle between \\(0^\\circ\\) and \\(360^\\circ\\) with the same cosine as \\(70^\\circ\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 290,
+     "tol": 0,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "360 - 70.",
+     "solution": [
+      {
+       "tex": "360-70=290",
+       "why": "cosine pair"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(\\sin\\theta=\\dfrac{\\sqrt3}{2}\\) for \\(0^\\circ\\le\\theta\\le360^\\circ\\) (no calculator).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "60,120",
+      "120,60",
+      "60and120",
+      "120and60",
+      "60°,120°",
+      "θ=60,120"
+     ],
+     "options": [],
+     "hint": "sin 60 = root 3 over 2; the pair adds to 180.",
+     "solution": [
+      {
+       "tex": "\\theta=60^\\circ",
+       "why": "exact value"
+      },
+      {
+       "tex": "180-60=120",
+       "why": "pair"
+      },
+      {
+       "tex": "60^\\circ,\\ 120^\\circ",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(\\tan\\theta=\\sqrt3\\) for \\(0^\\circ\\le\\theta\\le360^\\circ\\) (no calculator).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "60,240",
+      "240,60",
+      "60and240",
+      "240and60",
+      "60°,240°"
+     ],
+     "options": [],
+     "hint": "tan 60 = root 3, then add 180.",
+     "solution": [
+      {
+       "tex": "\\theta=60^\\circ,\\ 60+180=240^\\circ",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve \\(\\sin\\theta=0.8\\) for \\(0^\\circ\\le\\theta\\le360^\\circ\\), to 1 d.p.",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "53.1,126.9",
+      "126.9,53.1",
+      "53.1°,126.9°",
+      "53.1and126.9"
+     ],
+     "options": [],
+     "hint": "shift sin 0.8, then 180 minus it.",
+     "solution": [
+      {
+       "tex": "\\theta_1=53.1^\\circ",
+       "why": "inverse sin"
+      },
+      {
+       "tex": "\\theta_2=180-53.1=126.9^\\circ",
+       "why": "pair"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve \\(3\\cos x=1\\) for \\(0^\\circ\\le x\\le360^\\circ\\), to 1 d.p.",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "70.5,289.5",
+      "289.5,70.5",
+      "70.5°,289.5°",
+      "70.5and289.5"
+     ],
+     "options": [],
+     "hint": "cos x = 1/3, then 360 minus it.",
+     "solution": [
+      {
+       "tex": "x_1=\\cos^{-1}\\tfrac13=70.5^\\circ",
+       "why": "inverse cos"
+      },
+      {
+       "tex": "x_2=360-70.5=289.5^\\circ",
+       "why": "pair"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Giving only one angle when the question says 'find all angles'.",
+    "Using 180 for cosine or 360 for sine - the pair rules are different.",
+    "Including 405 when the range stops at 360."
+   ],
+   "tip": "Sine pairs add to 180, cosine pairs add to 360, tangent adds 180 each time. Chant it."
+  },
+  {
+   "id": "16-4",
+   "title": "The sine rule",
+   "rule": {
+    "heading": "Use it when you have a side and its opposite angle",
+    "points": [
+     "Label the triangle so that side a is opposite angle A, side b is opposite angle B and side c is opposite angle C. (Opposite means directly across from.)",
+     "The sine rule says: a over sin A equals b over sin B equals c over sin C. You only ever use two of the three parts at a time.",
+     "Use it when you know a side together with its opposite angle, plus one more side or angle.",
+     "The angles of a triangle always add up to 180 degrees. This is handy for finding the third angle.",
+     "When finding an angle, sin of the angle has two solutions between 0 and 180 degrees: the angle and 180 minus the angle. This is called the ambiguous case."
+    ],
+    "tex": [
+     "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}",
+     "\\text{finding a side: }a=\\frac{b\\sin A}{\\sin B}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find sides \\(b\\) and \\(c\\): the angles are \\(42^\\circ\\), \\(68^\\circ\\) and the side opposite \\(42^\\circ\\) is \\(9.5\\text{ cm}\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='30,160 270,160 205.98057966092537,1.5463743554245752' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='144.7' y='180.1' font-size='14' text-anchor='middle' fill='currentColor'>c</text><text x='252.9' y='80.1' font-size='14' text-anchor='middle' fill='currentColor'>9.5 cm</text><text x='103.8' y='78.4' font-size='14' text-anchor='middle' fill='currentColor'>b</text><text x='54' y='154' font-size='12' text-anchor='middle' fill='currentColor'>42°</text><text x='246' y='154' font-size='12' text-anchor='middle' fill='currentColor'>68°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The sine rule works in any triangle, even without a right angle. We label the angles with capital letters A, B and C, and the side opposite each angle with the matching small letter: a, b and c.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The sine rule says that each side divided by the sine of its opposite angle gives the same number. Use it when you know a side AND the angle opposite it.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Capital letters are angles, and small letters are the sides opposite them. The 9.5 cm side is opposite the 42 degree angle, so that is my matching pair: 9.5 over sin 42.",
+       "write": "\\frac{9.5}{\\sin42^\\circ}",
+       "mark": "underline"
+      },
+      {
+       "say": "The side b is opposite the 68 degree angle. So I write 9.5 over sin 42 equals b over sin 68.",
+       "write": "\\frac{9.5}{\\sin42^\\circ}=\\frac{b}{\\sin68^\\circ}",
+       "mark": "circle"
+      },
+      {
+       "say": "To get b on its own, I multiply both sides by sin 68. That gives b equals 9.5 over sin 42 times sin 68, which is 13.17.",
+       "write": "b=\\frac{9.5}{\\sin42^\\circ}\\times\\sin68^\\circ=13.17",
+       "mark": "circle",
+       "calc": "9.5 ÷ sin 42 x sin 68 ="
+      },
+      {
+       "say": "For side c, I need the angle opposite it. The angles of a triangle add up to 180, so that angle is 180 minus 42 minus 68, which is 70 degrees.",
+       "write": "C=180-42-68=70^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "The same trick works. I use the pair I already know, 9.5 over sin 42, so c equals 9.5 over sin 42 times sin 70, which is 13.35.",
+       "write": "c=\\frac{9.5}{\\sin42^\\circ}\\times\\sin70^\\circ=13.35",
+       "mark": "circle",
+       "calc": "9.5 ÷ sin 42 x sin 70 ="
+      },
+      {
+       "say": "So b is 13.2 centimetres and c is 13.3 centimetres, to 1 decimal place.",
+       "write": "b=13.2,\\ c=13.3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{9.5}{\\sin42^\\circ}=\\frac{b}{\\sin68^\\circ}",
+       "why": "sine rule"
+      },
+      {
+       "tex": "b=\\frac{9.5\\sin68^\\circ}{\\sin42^\\circ}=13.17\\text{ cm}",
+       "why": "find b"
+      },
+      {
+       "tex": "C=180-42-68=70^\\circ",
+       "why": "third angle"
+      },
+      {
+       "tex": "c=\\frac{9.5\\sin70^\\circ}{\\sin42^\\circ}=13.35\\text{ cm}",
+       "why": "find c"
+      }
+     ],
+     "answer": "\\(b=13.2\\text{ cm}\\), \\(c=13.3\\text{ cm}\\)",
+     "label": "Finding a side",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "Find angle \\(B\\): \\(A=38^\\circ\\), \\(a=11\\text{ cm}\\), \\(b=14\\text{ cm}\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 190' xmlns='http://www.w3.org/2000/svg'><polygon points='30,150 270,150 178.21774121875967,34.199609192490826' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='239.4' y='92.5' font-size='14' text-anchor='middle' fill='currentColor'>11 cm</text><text x='89.0' y='91.8' font-size='14' text-anchor='middle' fill='currentColor'>14 cm</text><text x='54' y='144' font-size='12' text-anchor='middle' fill='currentColor'>38°</text><text x='246' y='144' font-size='12' text-anchor='middle' fill='currentColor'>B = ?</text></svg>"
+     },
+     "board": [
+      {
+       "say": "This time we want an angle, so I turn the sine rule upside down. That puts sin B on top, so we can rearrange more easily: sin B over b equals sin A over a.",
+       "write": "\\frac{\\sin B}{b}=\\frac{\\sin A}{a}",
+       "mark": "underline"
+      },
+      {
+       "say": "I put in the numbers: sin B over 14 equals sin 38 over 11.",
+       "write": "\\frac{\\sin B}{14}=\\frac{\\sin38^\\circ}{11}",
+       "mark": "circle"
+      },
+      {
+       "say": "I multiply both sides by 14 to get sin B on its own. Then I use inverse sine to get the angle itself.",
+       "write": "B=\\sin^{-1}\\!\\left(\\frac{14\\sin38^\\circ}{11}\\right)",
+       "mark": "circle",
+       "calc": "shift sin ( 14 x sin 38 ÷ 11 ) ="
+      },
+      {
+       "say": "The calculator gives 51.6 degrees.",
+       "write": "B=51.6^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{\\sin B}{14}=\\frac{\\sin38^\\circ}{11}",
+       "why": "sine rule flipped"
+      },
+      {
+       "tex": "\\sin B=\\frac{14\\sin38^\\circ}{11}=0.7836",
+       "why": "isolate sin B"
+      },
+      {
+       "tex": "B=51.6^\\circ",
+       "why": "inverse sine"
+      }
+     ],
+     "answer": "\\(51.6^\\circ\\)",
+     "label": "Finding an angle",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "In a triangle \\(a=15\\text{ cm}\\) is opposite angle \\(A\\) and the side \\(12\\text{ cm}\\) is opposite the angle \\(40^\\circ\\). Find the two possible values of \\(A\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 190' xmlns='http://www.w3.org/2000/svg'><polygon points='10,140 140,140 59.797695987931576,72.70227628390532' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='113.0' y='106.4' font-size='14' text-anchor='middle' fill='currentColor'>15</text><text x='21.6' y='107.1' font-size='14' text-anchor='middle' fill='currentColor'>12</text><text x='36' y='134' font-size='11' text-anchor='middle' fill='currentColor'>53.5°</text><text x='118' y='134' font-size='11' text-anchor='middle' fill='currentColor'>40°</text><polygon points='160,140 290,140 -52.91839951667609,-147.74270255834614' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='114.7' y='-12.3' font-size='14' text-anchor='middle' fill='currentColor'>15</text><text x='41.6' y='-6.1' font-size='14' text-anchor='middle' fill='currentColor'>12</text><text x='174' y='134' font-size='11' text-anchor='start' fill='currentColor'>126.5°</text><text x='268' y='134' font-size='11' text-anchor='middle' fill='currentColor'>40°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "It is the same method as before. The side 15 is opposite A, and the side 12 is opposite 40 degrees, so sin A over 15 equals sin 40 over 12.",
+       "write": "\\frac{\\sin A}{15}=\\frac{\\sin40^\\circ}{12}",
+       "mark": "underline"
+      },
+      {
+       "say": "I multiply both sides by 15. That gives sin A equals 15 times sin 40 over 12, which is 0.8035.",
+       "write": "\\sin A=\\frac{15\\sin40^\\circ}{12}=0.8035",
+       "mark": "circle"
+      },
+      {
+       "say": "I use inverse sine, which gives 53.5 degrees.",
+       "write": "A_1=53.5^\\circ",
+       "mark": "circle",
+       "calc": "shift sin ( 15 x sin 40 ÷ 12 ) ="
+      },
+      {
+       "say": "But sine has a partner angle. Two angles that add up to 180 have the same sine, so there is a second answer: 180 minus 53.5 is 126.5 degrees.",
+       "write": "A_2=180-53.5=126.5^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "Both answers work. I check: 126.5 plus 40 is still less than 180, so the triangle really can be drawn in two different ways.",
+       "write": "126.5+40<180",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sin A=\\frac{15\\sin40^\\circ}{12}=0.8035",
+       "why": "sine rule"
+      },
+      {
+       "tex": "A_1=53.5^\\circ",
+       "why": "inverse sine"
+      },
+      {
+       "tex": "A_2=180^\\circ-53.5^\\circ=126.5^\\circ",
+       "why": "second solution"
+      },
+      {
+       "tex": "126.5+40<180\\Rightarrow\\text{valid}",
+       "why": "check"
+      }
+     ],
+     "answer": "\\(A=53.5^\\circ\\) or \\(126.5^\\circ\\)",
+     "label": "Two possible angles (ambiguous case)",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "In triangle \\(ABC\\), \\(A=50^\\circ\\), \\(B=70^\\circ\\) and \\(a=8\\text{ cm}\\). Find \\(b\\) to 3 s.f.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='40,160 260,160 120,40' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='153.9' y='180.5' font-size='14' text-anchor='middle' fill='currentColor'>c</text><text x='204.9' y='99.1' font-size='14' text-anchor='middle' fill='currentColor'>a</text><text x='64.8' y='99.9' font-size='14' text-anchor='middle' fill='currentColor'>b</text><text x='48' y='150' font-size='13' text-anchor='start' fill='currentColor'>A</text><text x='252' y='150' font-size='13' text-anchor='end' fill='currentColor'>B</text><text x='120' y='62' font-size='13' text-anchor='middle' fill='currentColor'>C</text></svg>"
+     },
+     "type": "num",
+     "answer": 9.81345277524542,
+     "tol": 0.02,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "b/sin B = a/sin A.",
+     "solution": [
+      {
+       "tex": "b=\\frac{8\\sin70^\\circ}{\\sin50^\\circ}=9.81",
+       "why": "sine rule"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(A=35^\\circ\\), \\(a=7\\text{ cm}\\), \\(b=9\\text{ cm}\\). Find the acute angle \\(B\\) to 1 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 47.515104982367724,
+     "tol": 0.05,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "sin B / b = sin A / a.",
+     "solution": [
+      {
+       "tex": "\\sin B=\\frac{9\\sin35^\\circ}{7}=0.7375",
+       "why": "isolate"
+      },
+      {
+       "tex": "B=47.5^\\circ",
+       "why": "inverse sine"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "In triangle \\(ABC\\), \\(A=52^\\circ\\), \\(B=71^\\circ\\) and \\(a=120\\text{ m}\\). Find \\(c\\) to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 127.71458726016094,
+     "tol": 0.5,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "Third angle C = 57.",
+     "solution": [
+      {
+       "tex": "C=180-52-71=57^\\circ",
+       "why": "third angle"
+      },
+      {
+       "tex": "c=\\frac{120\\sin57^\\circ}{\\sin52^\\circ}=128\\text{ m}",
+       "why": "sine rule"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(A=30^\\circ\\), \\(a=6\\text{ cm}\\), \\(b=10\\text{ cm}\\). Find the two possible values of angle \\(B\\) to 1 d.p.",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "56.4,123.6",
+      "123.6,56.4",
+      "56.4°,123.6°",
+      "56.4and123.6"
+     ],
+     "options": [],
+     "hint": "sin B = 10 sin30 / 6; then B2 = 180 - B1.",
+     "solution": [
+      {
+       "tex": "\\sin B=\\frac{10\\sin30^\\circ}{6}=0.8333",
+       "why": "sine rule"
+      },
+      {
+       "tex": "B_1=56.4^\\circ,\\ B_2=180-56.4=123.6^\\circ",
+       "why": "two solutions"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Two observers \\(100\\text{ m}\\) apart on a straight road look at a tree. The angles between the road and the tree are \\(48^\\circ\\) and \\(62^\\circ\\). Find the distance from the nearer observer to the tree (3 s.f.).",
+     "visual": null,
+     "type": "num",
+     "answer": 79.0838205003534,
+     "tol": 0.3,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "Third angle is 70. The side opposite the 48 is the one to the nearer observer? Opposite the smaller angle is the shorter side.",
+     "solution": [
+      {
+       "tex": "\\text{apex angle}=180-48-62=70^\\circ",
+       "why": "third angle"
+      },
+      {
+       "tex": "d=\\frac{100\\sin48^\\circ}{\\sin70^\\circ}=79.1\\text{ m}",
+       "why": "sine rule"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Matching a side with the wrong angle - side \\(a\\) is OPPOSITE angle \\(A\\).",
+    "Forgetting the second solution when the question asks for 'two possible angles'.",
+    "Using the sine rule when you have two sides and the angle between them - that's cosine rule."
+   ],
+   "tip": "Write each side next to its opposite angle in a little table before using the rule."
+  },
+  {
+   "id": "16-5",
+   "title": "The cosine rule",
+   "rule": {
+    "heading": "Use it for two sides and the included angle, or three sides",
+    "points": [
+     "The cosine rule finds a side: a squared = b squared + c squared - 2bc cos A. The angle A must be the one OPPOSITE the side on the left.",
+     "Use it when you know two sides and the angle BETWEEN them (the included angle), or when you know all three sides.",
+     "To find an angle, rearrange to: cos A = (b squared + c squared - a squared) divided by 2bc.",
+     "Once you have one angle, you may switch to the sine rule for the others, or keep using the cosine rule."
+    ],
+    "tex": [
+     "a^2=b^2+c^2-2bc\\cos A",
+     "\\cos A=\\frac{b^2+c^2-a^2}{2bc}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find \\(a\\): the sides \\(b=9\\text{ cm}\\) and \\(c=13\\text{ cm}\\) enclose an angle \\(A=52^\\circ\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='30,170 238,170 118.65525244689479,56.52645148063203' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='136.1' y='190.9' font-size='14' text-anchor='middle' fill='currentColor'>13 cm</text><text x='193.3' y='112.5' font-size='14' text-anchor='middle' fill='currentColor'>a</text><text x='59.2' y='113.0' font-size='14' text-anchor='middle' fill='currentColor'>9 cm</text><text x='54' y='164' font-size='12' text-anchor='middle' fill='currentColor'>52°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The cosine rule is the other tool for triangles without a right angle. Use it when you know two sides and the angle between them (the included angle), or when you know all three sides.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The side on the left of the rule, a, is always opposite the angle A that appears in the cos part.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "I know two sides and the angle between them, so I use the cosine rule. The side I am finding, a, goes on the left, and it is opposite the 52 degree angle.",
+       "write": "a^2=b^2+c^2-2bc\\cos A",
+       "mark": "underline"
+      },
+      {
+       "say": "I put in the numbers: b is 9, c is 13 and the angle A is 52. So a squared equals 9 squared plus 13 squared minus 2 times 9 times 13 times cos 52.",
+       "write": "a^2=9^2+13^2-2(9)(13)\\cos52^\\circ",
+       "mark": "circle",
+       "calc": "9 x² + 13 x² − 2 x 9 x 13 x cos 52 ="
+      },
+      {
+       "say": "This works out as 81 plus 169 minus 234 cos 52, which is about 105.9. So a squared is 105.9.",
+       "write": "a^2=105.9",
+       "mark": "circle"
+      },
+      {
+       "say": "We have found a squared, not a. So I must not forget the square root. a equals the square root of 105.9, which is 10.3 cm.",
+       "write": "a=\\sqrt{105.9}=10.3\\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "a^2=9^2+13^2-2(9)(13)\\cos52^\\circ",
+       "why": "cosine rule"
+      },
+      {
+       "tex": "a^2=81+169-234\\cos52^\\circ=105.9",
+       "why": "calculate"
+      },
+      {
+       "tex": "a=10.3\\text{ cm}",
+       "why": "square root"
+      }
+     ],
+     "answer": "\\(10.3\\text{ cm}\\)",
+     "label": "Finding a side",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "Find angle \\(C\\): the sides are \\(12\\text{ cm}\\), \\(8\\text{ cm}\\) and \\(14\\text{ cm}\\) (\\(14\\text{ cm}\\) is opposite \\(C\\)).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='30,170 156,170 118.71428571428571,108.40636794112493' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='86.8' y='189.8' font-size='14' text-anchor='middle' fill='currentColor'>14 cm</text><text x='152.7' y='139.8' font-size='14' text-anchor='middle' fill='currentColor'>8 cm</text><text x='59.4' y='138.6' font-size='14' text-anchor='middle' fill='currentColor'>12 cm</text><text x='118.71428571428571' y='130.40636794112493' font-size='12' text-anchor='middle' fill='currentColor'>C = ?</text></svg>"
+     },
+     "board": [
+      {
+       "say": "I want the angle C. The side opposite C is 14, so 14 squared goes on the left of the rule. The other two sides, 12 and 8, can go either way round.",
+       "write": "14^2=12^2+8^2-2(12)(8)\\cos C",
+       "mark": "underline"
+      },
+      {
+       "say": "14 squared is 196 on the left. On the right, 12 squared plus 8 squared is 208, and then I take away 2 times 12 times 8 times cos C, which is 192 cos C.",
+       "write": "196=208-192\\cos C",
+       "mark": "circle"
+      },
+      {
+       "say": "I rearrange to get cos C on its own. 192 cos C equals 208 minus 196, which is 12, so cos C equals 12 over 192, which is 0.0625.",
+       "write": "\\cos C=\\frac{208-196}{192}=0.0625",
+       "mark": "circle"
+      },
+      {
+       "say": "I use inverse cosine to get the angle: 86.4 degrees.",
+       "write": "C=\\cos^{-1}(0.0625)=86.4^\\circ",
+       "mark": "box",
+       "calc": "shift cos 0.0625 ="
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "14^2=12^2+8^2-2(12)(8)\\cos C",
+       "why": "cosine rule, opposite side on the left"
+      },
+      {
+       "tex": "\\cos C=\\frac{12^2+8^2-14^2}{2(12)(8)}=0.0625",
+       "why": "rearrange"
+      },
+      {
+       "tex": "C=86.4^\\circ",
+       "why": "inverse cosine"
+      }
+     ],
+     "answer": "\\(86.4^\\circ\\)",
+     "label": "Finding an angle",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "Find angles \\(A\\) and \\(B\\): the sides are \\(13\\text{ cm}\\), \\(15\\text{ cm}\\) and \\(10\\text{ cm}\\) (\\(10\\text{ cm}\\) is opposite \\(A\\), \\(13\\text{ cm}\\) opposite \\(B\\)).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='30,170 240,170 167.2,50.4167235772493' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='130.8' y='190.4' font-size='14' text-anchor='middle' fill='currentColor'>15 cm</text><text x='218.7' y='110.0' font-size='14' text-anchor='middle' fill='currentColor'>10 cm</text><text x='83.9' y='109.0' font-size='14' text-anchor='middle' fill='currentColor'>13 cm</text><text x='54' y='164' font-size='12' text-anchor='middle' fill='currentColor'>A</text><text x='216' y='164' font-size='12' text-anchor='middle' fill='currentColor'>B</text></svg>"
+     },
+     "board": [
+      {
+       "say": "We start with A. Its opposite side is 10, so 10 squared goes on the left of the cosine rule. The other two sides are 13 and 15.",
+       "write": "10^2=13^2+15^2-2(13)(15)\\cos A",
+       "mark": "underline"
+      },
+      {
+       "say": "That gives 100 equals 394 minus 390 cos A. So 390 cos A is 294, and cos A is 0.754.",
+       "write": "\\cos A=\\frac{294}{390}=0.754",
+       "mark": "circle"
+      },
+      {
+       "say": "I use inverse cosine, which gives A equals 41.1 degrees.",
+       "write": "A=41.1^\\circ",
+       "mark": "circle",
+       "calc": "shift cos ( 294 ÷ 390 ) ="
+      },
+      {
+       "say": "Now angle B. I could use the cosine rule again, but I now know a side with its opposite angle (10 and A), so the sine rule is quicker: sin B over 13 equals sin A over 10.",
+       "write": "\\frac{\\sin B}{13}=\\frac{\\sin A}{10}",
+       "mark": "underline"
+      },
+      {
+       "say": "Solving gives B equals 58.7 degrees. As a check, the angles must add to 180, so the third angle should be 180 minus 41.1 minus 58.7.",
+       "write": "B=58.7^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\cos A=\\frac{13^2+15^2-10^2}{2(13)(15)}=\\frac{294}{390}=0.754",
+       "why": "cosine rule rearranged"
+      },
+      {
+       "tex": "A=41.1^\\circ",
+       "why": "inverse cosine"
+      },
+      {
+       "tex": "\\sin B=\\frac{13\\sin A}{10}=0.855",
+       "why": "sine rule"
+      },
+      {
+       "tex": "B=58.7^\\circ",
+       "why": "inverse sine (acute)"
+      }
+     ],
+     "answer": "\\(A=41.1^\\circ\\), \\(B=58.7^\\circ\\)",
+     "label": "Using both rules",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Two sides \\(7\\text{ cm}\\) and \\(9\\text{ cm}\\) enclose an angle of \\(60^\\circ\\). Find the third side to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 8.185352771872449,
+     "tol": 0.02,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "a^2 = 49 + 81 - 126 cos 60.",
+     "solution": [
+      {
+       "tex": "a^2=49+81-126\\times0.5=67",
+       "why": "cosine rule"
+      },
+      {
+       "tex": "a=8.19\\text{ cm}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A triangle has sides \\(5\\text{ cm}\\), \\(6\\text{ cm}\\) and \\(7\\text{ cm}\\). Find the largest angle to 1 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 78.46304096718453,
+     "tol": 0.05,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "The largest angle is opposite the longest side (7).",
+     "solution": [
+      {
+       "tex": "\\cos\\theta=\\frac{5^2+6^2-7^2}{2(5)(6)}=0.2",
+       "why": "cosine rule"
+      },
+      {
+       "tex": "\\theta=78.5^\\circ",
+       "why": "inverse cosine"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A triangle has sides \\(14\\text{ cm}\\), \\(9\\text{ cm}\\) and \\(11\\text{ cm}\\). Find the angle \\(A\\) opposite the \\(14\\text{ cm}\\) side to 1 d.p.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='30,170 226,170 108.0,71.04546498517615' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='131.2' y='190.7' font-size='14' text-anchor='middle' fill='currentColor'>14 cm</text><text x='182.0' y='120.1' font-size='14' text-anchor='middle' fill='currentColor'>11 cm</text><text x='53.7' y='120.7' font-size='14' text-anchor='middle' fill='currentColor'>9 cm</text><text x='202' y='164' font-size='12' text-anchor='middle' fill='currentColor'>B</text><text x='108.0' y='93.04546498517615' font-size='12' text-anchor='middle' fill='currentColor'>A</text></svg>"
+     },
+     "type": "num",
+     "answer": 88.26349842406209,
+     "tol": 0.1,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "cos A = (9^2 + 11^2 - 14^2) / (2 x 9 x 11).",
+     "solution": [
+      {
+       "tex": "\\cos A=\\frac{81+121-196}{198}=0.0303",
+       "why": "rearrange"
+      },
+      {
+       "tex": "A=88.3^\\circ",
+       "why": "inverse cosine"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Using the same triangle (\\(9\\), \\(11\\), \\(14\\); \\(A=88.3^\\circ\\) opposite \\(14\\)), find the angle \\(B\\) opposite the \\(9\\text{ cm}\\) side to the nearest degree (use the sine rule).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='30,170 226,170 108.0,71.04546498517615' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='131.2' y='190.7' font-size='14' text-anchor='middle' fill='currentColor'>14 cm</text><text x='182.0' y='120.1' font-size='14' text-anchor='middle' fill='currentColor'>11 cm</text><text x='53.7' y='120.7' font-size='14' text-anchor='middle' fill='currentColor'>9 cm</text><text x='202' y='164' font-size='12' text-anchor='middle' fill='currentColor'>B</text><text x='108.0' y='93.04546498517615' font-size='12' text-anchor='middle' fill='currentColor'>A</text></svg>"
+     },
+     "type": "num",
+     "answer": 40,
+     "tol": 0.6,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "sin B / 9 = sin A / 14.",
+     "solution": [
+      {
+       "tex": "\\sin B=\\frac{9\\sin88.3^\\circ}{14}=0.6425",
+       "why": "sine rule"
+      },
+      {
+       "tex": "B=40^\\circ",
+       "why": "inverse sine"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "In triangle \\(ABC\\), \\(AB=8\\text{ cm}\\), \\(AC=11\\text{ cm}\\) and angle \\(A=70^\\circ\\). Find \\(BC\\) to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 11.171591416386578,
+     "tol": 0.05,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "BC^2 = 8^2 + 11^2 - 2(8)(11)cos70.",
+     "solution": [
+      {
+       "tex": "BC^2=64+121-176\\cos70^\\circ=124.8",
+       "why": "cosine rule"
+      },
+      {
+       "tex": "BC=11.2\\text{ cm}",
+       "why": "square root"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Two ships leave a port at the same time: one sails \\(12\\text{ km}\\) on a bearing of \\(040^\\circ\\), the other \\(15\\text{ km}\\) on a bearing of \\(100^\\circ\\). How far apart are they (3 s.f.)?",
+     "visual": null,
+     "type": "num",
+     "answer": 13.747727084867519,
+     "tol": 0.05,
+     "unit": "km",
+     "accept": [],
+     "options": [],
+     "hint": "The angle between their paths is 100 - 40 = 60.",
+     "solution": [
+      {
+       "tex": "d^2=12^2+15^2-2(12)(15)\\cos60^\\circ=189",
+       "why": "cosine rule"
+      },
+      {
+       "tex": "d=13.7\\text{ km}",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Putting the wrong angle with the side on the left. The angle is OPPOSITE that side.",
+    "Forgetting to square root after finding \\(a^2\\).",
+    "Typing the cosine rule in one go on a calculator without brackets: compute \\(2bc\\cos A\\) carefully."
+   ],
+   "tip": "No right angle + two sides and the angle between them? Cosine rule. Three sides? Cosine rule for an angle."
+  },
+  {
+   "id": "16-6",
+   "title": "Area of a triangle using trigonometry",
+   "rule": {
+    "heading": "Area = half a b sin C",
+    "points": [
+     "The usual area of a triangle is half x base x perpendicular height. That needs the perpendicular height (the height at a right angle to the base).",
+     "If you only know two sides and the angle BETWEEN them: Area = half x a x b x sin C.",
+     "The angle must sit between the two sides you multiply. Sides a and b enclose angle C.",
+     "Why it works: the height is a x sin C, so half x b x height becomes half x a x b x sin C."
+    ],
+    "tex": [
+     "\\text{Area}=\\tfrac12ab\\sin C"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the area of the triangle with sides \\(12\\text{ cm}\\) and \\(15\\text{ cm}\\) enclosing an angle of \\(47^\\circ\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='30,160 210,160 128.20776384899978,54.68506696683946' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='118.8' y='181.0' font-size='14' text-anchor='middle' fill='currentColor'>15 cm</text><text x='64.3' y='106.4' font-size='14' text-anchor='middle' fill='currentColor'>12 cm</text><text x='70' y='150' font-size='12' text-anchor='start' fill='currentColor'>47°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The usual area formula needs the perpendicular height, but often we do not have it. If we know two sides and the angle between them, there is a neat shortcut using sine.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The formula is: area equals a half times a times b times sin C, where C is the angle between sides a and b.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "There is no perpendicular height given, but I know two sides and the angle between them. So I use the formula: area equals half times a times b times sin C.",
+       "write": "A=\\tfrac12ab\\sin C",
+       "mark": "underline"
+      },
+      {
+       "say": "The two sides are 12 and 15, and 47 degrees is the angle between them. So the area is half times 12 times 15 times sin 47.",
+       "write": "A=\\tfrac12(12)(15)\\sin47^\\circ",
+       "mark": "circle",
+       "calc": "1÷2 x 12 x 15 x sin 47 ="
+      },
+      {
+       "say": "That gives 65.8. It is an area, so the unit is square centimetres.",
+       "write": "A=65.8\\text{ cm}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A=\\tfrac12ab\\sin C",
+       "why": "formula"
+      },
+      {
+       "tex": "A=\\tfrac12(12)(15)\\sin47^\\circ",
+       "why": "substitute"
+      },
+      {
+       "tex": "A=65.8\\text{ cm}^2",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(65.8\\text{ cm}^2\\)",
+     "label": "Worked Example",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "Find the area of the triangle with sides \\(18\\text{ m}\\) and \\(13\\text{ m}\\) enclosing an angle of \\(68^\\circ\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='30,160 212,160 83.94334945189132,26.485524942382597' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='125.3' y='180.4' font-size='14' text-anchor='middle' fill='currentColor'>13 m</text><text x='42.3' y='91.9' font-size='14' text-anchor='middle' fill='currentColor'>18 m</text><text x='70' y='150' font-size='12' text-anchor='start' fill='currentColor'>68°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Same idea. The area is half times the two sides, 18 and 13, times the sine of the angle between them, 68 degrees.",
+       "write": "A=\\tfrac12(18)(13)\\sin68^\\circ",
+       "mark": "circle",
+       "calc": "1÷2 x 18 x 13 x sin 68 ="
+      },
+      {
+       "say": "The calculator gives 108.5, which is 108 square metres to 3 significant figures.",
+       "write": "A=108\\text{ m}^2\\ (3\\text{ s.f.})",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A=\\tfrac12(18)(13)\\sin68^\\circ",
+       "why": "formula"
+      },
+      {
+       "tex": "A=108.5\\text{ m}^2",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(108\\text{ m}^2\\) (3 s.f.)",
+     "label": "Practice Question",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "A triangle has two sides \\(8\\text{ cm}\\) and \\(10\\text{ cm}\\) and area \\(24\\text{ cm}^2\\). Find the acute angle between those sides.",
+     "visual": null,
+     "board": [
+      {
+       "say": "This time the area is given and the angle is what we want. I put the numbers into the formula: 24 equals half times 8 times 10 times sin C.",
+       "write": "24=\\tfrac12(8)(10)\\sin C",
+       "mark": "underline"
+      },
+      {
+       "say": "Half of 8 times 10 is 40, so 24 equals 40 sin C. Dividing both sides by 40, sin C equals 0.6.",
+       "write": "\\sin C=\\frac{24}{40}=0.6",
+       "mark": "circle"
+      },
+      {
+       "say": "I use inverse sine of 0.6 to find C, which is 36.9 degrees. We were told the angle is acute (less than 90 degrees), so this is the one we want.",
+       "write": "C=\\sin^{-1}(0.6)=36.9^\\circ",
+       "mark": "box",
+       "calc": "shift sin 0.6 ="
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "24=\\tfrac12(8)(10)\\sin C",
+       "why": "substitute"
+      },
+      {
+       "tex": "\\sin C=0.6",
+       "why": "isolate"
+      },
+      {
+       "tex": "C=36.9^\\circ",
+       "why": "inverse sine"
+      }
+     ],
+     "answer": "\\(36.9^\\circ\\)",
+     "label": "Working backwards",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the area of a triangle with sides \\(10\\text{ cm}\\) and \\(6\\text{ cm}\\) and angle between them \\(30^\\circ\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 15,
+     "tol": 0,
+     "unit": "cm^2",
+     "accept": [],
+     "options": [],
+     "hint": "sin 30 = 1/2.",
+     "solution": [
+      {
+       "tex": "\\tfrac12(10)(6)\\sin30^\\circ=15",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the area of a triangle with sides \\(9\\text{ cm}\\) and \\(14\\text{ cm}\\) and angle between them \\(75^\\circ\\) (3 s.f.).",
+     "visual": null,
+     "type": "num",
+     "answer": 60.853327056211306,
+     "tol": 0.1,
+     "unit": "cm^2",
+     "accept": [],
+     "options": [],
+     "hint": "Half a b sin C.",
+     "solution": [
+      {
+       "tex": "\\tfrac12(9)(14)\\sin75^\\circ=60.9",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A triangle has area \\(40\\text{ cm}^2\\) and two sides \\(10\\text{ cm}\\) and \\(10\\text{ cm}\\). Find the acute angle between them (1 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 53.13010235415599,
+     "tol": 0.05,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "40 = 50 sin C.",
+     "solution": [
+      {
+       "tex": "\\sin C=0.8",
+       "why": "isolate"
+      },
+      {
+       "tex": "C=53.1^\\circ",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "In triangle \\(ABC\\), \\(AB=7\\text{ cm}\\), \\(BC=11\\text{ cm}\\) and angle \\(B=62^\\circ\\). Find the area (3 s.f.).",
+     "visual": null,
+     "type": "num",
+     "answer": 33.99348232506868,
+     "tol": 0.1,
+     "unit": "cm^2",
+     "accept": [],
+     "options": [],
+     "hint": "Angle B is between AB and BC.",
+     "solution": [
+      {
+       "tex": "\\tfrac12(7)(11)\\sin62^\\circ=34.0",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A parallelogram has sides \\(9\\text{ cm}\\) and \\(12\\text{ cm}\\) with an angle of \\(50^\\circ\\) between them. Find its area (3 s.f.). (Hint: it is made of two identical triangles.)",
+     "visual": null,
+     "type": "num",
+     "answer": 82.73279985684962,
+     "tol": 0.2,
+     "unit": "cm^2",
+     "accept": [],
+     "options": [],
+     "hint": "Area = ab sin C.",
+     "solution": [
+      {
+       "tex": "2\\times\\tfrac12(9)(12)\\sin50^\\circ=82.7",
+       "why": "two triangles"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using an angle that is NOT between the two sides.",
+    "Forgetting the units are squared.",
+    "Having the calculator in radian mode."
+   ],
+   "tip": "Spot the two sides first, then the angle that sits between them."
+  },
+  {
+   "id": "16-7",
+   "title": "Trigonometry in three dimensions",
+   "rule": {
+    "heading": "Turn the 3D problem into 2D right-angled triangles",
+    "points": [
+     "A line in space has a \"shadow\" on the floor, called its projection (the line you would see from straight above).",
+     "The angle between a line and a flat surface (a plane) is the angle between the line and its projection on that surface.",
+     "Method: 1. Draw the line and its projection. 2. Spot the right-angled triangle. 3. Draw that triangle flat on its own. 4. Use Pythagoras for lengths and trigonometry for angles.",
+     "You often need more than one triangle: first find a length along the base, then use it in an upright triangle."
+    ],
+    "tex": [
+     "\\text{base diagonal: }\\sqrt{l^2+w^2}\\qquad\\text{space diagonal: }\\sqrt{l^2+w^2+h^2}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A cuboid \\(ABCDEFGH\\) has \\(AB=12\\text{ cm}\\), \\(BC=4\\text{ cm}\\) and height \\(CF=6\\text{ cm}\\). (a) Find \\(AC\\). (b) Find \\(AF\\). (c) Find the angle between \\(AF\\) and the base \\(ABCD\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 215' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='180' x2='200' y2='180' stroke='currentColor' stroke-width='1.8' /><line x1='200' y1='180' x2='250' y2='150' stroke='currentColor' stroke-width='1.8' /><line x1='40' y1='100' x2='200' y2='100' stroke='currentColor' stroke-width='1.8' /><line x1='200' y1='100' x2='250' y2='70' stroke='currentColor' stroke-width='1.8' /><line x1='40' y1='100' x2='90' y2='70' stroke='currentColor' stroke-width='1.8' /><line x1='90' y1='70' x2='250' y2='70' stroke='currentColor' stroke-width='1.8' /><line x1='40' y1='180' x2='40' y2='100' stroke='currentColor' stroke-width='1.8' /><line x1='200' y1='180' x2='200' y2='100' stroke='currentColor' stroke-width='1.8' /><line x1='250' y1='150' x2='250' y2='70' stroke='currentColor' stroke-width='1.8' /><line x1='40' y1='180' x2='90' y2='150' stroke='currentColor' stroke-width='1.8' stroke-dasharray='5 4' opacity='0.7'/><line x1='90' y1='150' x2='250' y2='150' stroke='currentColor' stroke-width='1.8' stroke-dasharray='5 4' opacity='0.7'/><line x1='90' y1='150' x2='90' y2='70' stroke='currentColor' stroke-width='1.8' stroke-dasharray='5 4' opacity='0.7'/><text x='32' y='184' font-size='13' text-anchor='end' fill='currentColor'>A</text><text x='208' y='194' font-size='13' text-anchor='middle' fill='currentColor'>B</text><text x='260' y='154' font-size='13' text-anchor='start' fill='currentColor'>C</text><text x='82' y='154' font-size='13' text-anchor='end' fill='currentColor'>D</text><text x='84' y='64' font-size='13' text-anchor='middle' fill='currentColor'>E</text><text x='258' y='66' font-size='13' text-anchor='start' fill='currentColor'>F</text><text x='204' y='94' font-size='13' text-anchor='middle' fill='currentColor'>G</text><text x='32' y='96' font-size='13' text-anchor='end' fill='currentColor'>H</text><text x='120' y='198' font-size='12' text-anchor='middle' fill='currentColor'>12 cm</text><text x='236' y='176' font-size='12' text-anchor='start' fill='currentColor'>4 cm</text><text x='30' y='142' font-size='12' text-anchor='end' fill='currentColor'>6 cm</text><line x1='40' y1='180' x2='250' y2='150' stroke='currentColor' stroke-width='1.8' stroke-dasharray='2 3'/><line x1='40' y1='180' x2='250' y2='70' stroke='currentColor' stroke-width='1.8' stroke-dasharray='6 3'/></svg>"
+     },
+     "board": [
+      {
+       "say": "Now we use all of this in three dimensions, like boxes and pyramids. The trick is to find right-angled triangles inside the 3D shape and draw each one flat.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A line in space has a projection, which is its shadow on the floor. The angle between the line and the floor is the angle between the line and its shadow.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "For part (a), AC is the diagonal across the floor of the box. It is the hypotenuse of a flat right-angled triangle with sides 12 and 4, so I use Pythagoras: the square root of 12 squared plus 4 squared, which is the square root of 160.",
+       "write": "AC=\\sqrt{12^2+4^2}=\\sqrt{160}",
+       "mark": "circle"
+      },
+      {
+       "say": "That is 12.65 cm.",
+       "write": "AC=12.65\\text{ cm}",
+       "mark": "box"
+      },
+      {
+       "say": "For part (b), I find AF, the line from the corner A up to the top corner F. I draw a new, upright right-angled triangle: AC along the floor and CF going straight up 6 cm. AF is its hypotenuse.",
+       "write": "AF=\\sqrt{12.65^2+6^2}",
+       "mark": "underline"
+      },
+      {
+       "say": "12.65 squared is 160 and 6 squared is 36. They add to 196, so AF is exactly 14 cm.",
+       "write": "AF=14\\text{ cm}",
+       "mark": "box"
+      },
+      {
+       "say": "For part (c), the shadow of AF on the floor is AC. So the angle between AF and the floor is the angle at A in that upright triangle. The adjacent is 12.65 and the hypotenuse is 14, so I use cosine.",
+       "write": "\\cos\\theta=\\frac{12.65}{14}",
+       "mark": "circle"
+      },
+      {
+       "say": "I use inverse cosine of 12.65 over 14, which gives 25.4 degrees.",
+       "write": "\\theta=25.4^\\circ",
+       "mark": "box",
+       "calc": "shift cos ( 12.65 ÷ 14 ) ="
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "AC=\\sqrt{12^2+4^2}=12.65\\text{ cm}",
+       "why": "base triangle ABC"
+      },
+      {
+       "tex": "AF=\\sqrt{AC^2+CF^2}=\\sqrt{160+36}=14\\text{ cm}",
+       "why": "upright triangle ACF"
+      },
+      {
+       "tex": "\\cos\\theta=\\frac{AC}{AF}=\\frac{12.65}{14}",
+       "why": "angle with the base"
+      },
+      {
+       "tex": "\\theta=25.4^\\circ",
+       "why": "inverse cosine"
+      }
+     ],
+     "answer": "(a) \\(12.65\\text{ cm}\\); (b) \\(14\\text{ cm}\\); (c) \\(25.4^\\circ\\)",
+     "label": "Worked Example (cuboid)",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "A square-based pyramid has a base of side \\(10\\text{ cm}\\) and a vertical height of \\(12\\text{ cm}\\) (apex above the centre). Find the length of a sloping edge and the angle it makes with the base.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='60,170 190,170 250,130 120,130' fill='none' stroke='currentColor' stroke-width='1.8' /><line x1='60' y1='170' x2='155' y2='40' stroke='currentColor' stroke-width='1.8' /><line x1='190' y1='170' x2='155' y2='40' stroke='currentColor' stroke-width='1.8' /><line x1='250' y1='130' x2='155' y2='40' stroke='currentColor' stroke-width='1.8' /><line x1='120' y1='130' x2='155' y2='40' stroke='currentColor' stroke-width='1.8' stroke-dasharray='5 4'/><line x1='155' y1='40' x2='155' y2='150' stroke='currentColor' stroke-width='1.8' stroke-dasharray='3 3'/><text x='166' y='98' font-size='12' text-anchor='start' fill='currentColor'>12</text><text x='125' y='188' font-size='12' text-anchor='middle' fill='currentColor'>10</text><text x='155' y='32' font-size='13' text-anchor='middle' fill='currentColor'>V</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The point of the pyramid, the apex, sits directly above the centre of the base. First I need a flat triangle on the base. The diagonal of the square base is the square root of 10 squared plus 10 squared, which is 14.14.",
+       "write": "\\text{base diagonal}=\\sqrt{10^2+10^2}=14.14",
+       "mark": "underline"
+      },
+      {
+       "say": "The centre is halfway along the diagonal, so half of 14.14 is 7.07. This is the shadow of the sloping edge on the floor.",
+       "write": "\\tfrac12(14.14)=7.07",
+       "mark": "circle"
+      },
+      {
+       "say": "Now an upright triangle: 7.07 across the floor and 12 straight up. The sloping edge is the hypotenuse, so I use Pythagoras: 7.07 squared plus 12 squared, then a square root, giving 13.9 cm.",
+       "write": "e=\\sqrt{7.07^2+12^2}=13.9\\text{ cm}",
+       "mark": "circle"
+      },
+      {
+       "say": "For the angle between the edge and the base, the side across from the angle is the height 12 (opposite), and the side next to it is 7.07 (adjacent). Opposite and adjacent means tangent, so the angle is inverse tan of 12 over 7.07, which is 59.5 degrees.",
+       "write": "\\tan\\theta=\\frac{12}{7.07}\\Rightarrow\\theta=59.5^\\circ",
+       "mark": "box",
+       "calc": "shift tan ( 12 ÷ 7.07 ) ="
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\tfrac12\\sqrt{10^2+10^2}=7.07",
+       "why": "half the base diagonal"
+      },
+      {
+       "tex": "e=\\sqrt{7.07^2+12^2}=13.9\\text{ cm}",
+       "why": "Pythagoras"
+      },
+      {
+       "tex": "\\theta=\\tan^{-1}\\frac{12}{7.07}=59.5^\\circ",
+       "why": "angle with the base"
+      }
+     ],
+     "answer": "\\(13.9\\text{ cm}\\) and \\(59.5^\\circ\\)",
+     "label": "Pyramid",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A cuboid has base \\(8\\text{ cm}\\) by \\(6\\text{ cm}\\). Find the length of the diagonal of the base.",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Pythagoras.",
+     "solution": [
+      {
+       "tex": "\\sqrt{8^2+6^2}=10",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The same cuboid has height \\(5\\text{ cm}\\). Find the length of the space diagonal (3 s.f.).",
+     "visual": null,
+     "type": "num",
+     "answer": 11.180339887498949,
+     "tol": 0.05,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Use the base diagonal 10, then 5 up.",
+     "solution": [
+      {
+       "tex": "\\sqrt{10^2+5^2}=\\sqrt{125}=11.2",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the angle between the space diagonal and the base of that cuboid (1 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 26.56505117707799,
+     "tol": 0.05,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Opposite 5, adjacent 10.",
+     "solution": [
+      {
+       "tex": "\\tan\\theta=\\frac5{10}",
+       "why": "TOA"
+      },
+      {
+       "tex": "\\theta=26.6^\\circ",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A vertical pole \\(15\\text{ m}\\) high stands at corner \\(A\\) of a horizontal rectangular field \\(60\\text{ m}\\) by \\(80\\text{ m}\\). Find the angle of elevation of the top of the pole from the opposite corner \\(C\\) (1 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 8.530765609948133,
+     "tol": 0.05,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "AC is the field diagonal (100 m).",
+     "solution": [
+      {
+       "tex": "AC=\\sqrt{60^2+80^2}=100",
+       "why": "diagonal"
+      },
+      {
+       "tex": "\\tan\\theta=\\frac{15}{100}\\Rightarrow\\theta=8.5^\\circ",
+       "why": "angle of elevation"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A square-based pyramid has base side \\(10\\text{ cm}\\) and slant edges of \\(13\\text{ cm}\\). Find its vertical height to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 10.908712114635714,
+     "tol": 0.05,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Half base diagonal = 7.07; the edge is the hypotenuse.",
+     "solution": [
+      {
+       "tex": "\\text{half diagonal}=\\sqrt{50}=7.07",
+       "why": "projection"
+      },
+      {
+       "tex": "h=\\sqrt{13^2-50}=\\sqrt{119}=10.9",
+       "why": "Pythagoras"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using a slanted length as if it were a height. The height must be perpendicular to the base.",
+    "Forgetting to draw each triangle flat before calculating."
+   ],
+   "tip": "Draw the 3D shape once, then redraw each right-angled triangle on its own - it makes the sides obvious."
+  }
+ ],
+ "recap": [
+  "Draw a diagram, find a right-angled triangle, label Opposite, Adjacent and Hypotenuse, and choose SOH CAH TOA.",
+  "Sine and cosine graphs repeat every 360 degrees and stay between -1 and 1; tangent repeats every 180 degrees. Two angles with the same sine add to 180; with the same cosine they add to 360.",
+  "Sine rule: a over sin A equals b over sin B. Use it when you have a side and its opposite angle. Watch out for the ambiguous case, where an angle can have two answers.",
+  "Cosine rule: a squared equals b squared plus c squared minus 2bc cos A. Use it with two sides and the angle between them, or with all three sides.",
+  "Area of a triangle = half a b sin C. In 3D, break the shape into right-angled triangles."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "A ladder \\(6\\text{ m}\\) long makes an angle of \\(70^\\circ\\) with the ground. How high up the wall does it reach (3 s.f.)?",
+   "visual": null,
+   "type": "num",
+   "answer": 5.63815572471545,
+   "tol": 0.03,
+   "unit": "m",
+   "accept": [],
+   "options": [],
+   "hint": "Opposite = H sin.",
+   "solution": [
+    {
+     "tex": "6\\sin70^\\circ=5.64",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Find the other angle between \\(0^\\circ\\) and \\(360^\\circ\\) with the same sine as \\(25^\\circ\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 155,
+   "tol": 0,
+   "unit": "deg",
+   "accept": [],
+   "options": [],
+   "hint": "180 - 25.",
+   "solution": [
+    {
+     "tex": "180-25=155",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Solve \\(\\tan\\theta=1\\) for \\(0^\\circ\\le\\theta\\le360^\\circ\\).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "45,225",
+    "225,45",
+    "45and225",
+    "45°,225°"
+   ],
+   "options": [],
+   "hint": "tan 45 = 1 and period 180.",
+   "solution": [
+    {
+     "tex": "45^\\circ,\\ 225^\\circ",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "In triangle \\(ABC\\), \\(A=40^\\circ\\), \\(B=75^\\circ\\) and \\(a=9\\text{ cm}\\). Find \\(b\\) (3 s.f.).",
+   "visual": null,
+   "type": "num",
+   "answer": 13.52442440643962,
+   "tol": 0.05,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "Sine rule.",
+   "solution": [
+    {
+     "tex": "b=\\frac{9\\sin75^\\circ}{\\sin40^\\circ}=13.5",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the third side of a triangle with sides \\(8\\text{ cm}\\) and \\(11\\text{ cm}\\) and an angle of \\(70^\\circ\\) between them (3 s.f.).",
+   "visual": null,
+   "type": "num",
+   "answer": 11.171591416386578,
+   "tol": 0.05,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "Cosine rule.",
+   "solution": [
+    {
+     "tex": "a^2=185-176\\cos70^\\circ=124.8",
+     "why": "cosine rule"
+    },
+    {
+     "tex": "a=11.2",
+     "why": "square root"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Find the area of a triangle with sides \\(12\\text{ cm}\\) and \\(15\\text{ cm}\\) and an angle of \\(47^\\circ\\) between them (3 s.f.).",
+   "visual": null,
+   "type": "num",
+   "answer": 65.82,
+   "tol": 0.1,
+   "unit": "cm^2",
+   "accept": [],
+   "options": [],
+   "hint": "Half a b sin C.",
+   "solution": [
+    {
+     "tex": "\\tfrac12(12)(15)\\sin47^\\circ=65.8",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A cuboid has \\(AB=12\\text{ cm}\\), \\(BC=4\\text{ cm}\\) and height \\(6\\text{ cm}\\). Find the length of the space diagonal \\(AF\\).",
+   "visual": {
+    "kind": "svg",
+    "svg": "<svg viewBox='0 0 300 215' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='180' x2='200' y2='180' stroke='currentColor' stroke-width='1.8' /><line x1='200' y1='180' x2='250' y2='150' stroke='currentColor' stroke-width='1.8' /><line x1='40' y1='100' x2='200' y2='100' stroke='currentColor' stroke-width='1.8' /><line x1='200' y1='100' x2='250' y2='70' stroke='currentColor' stroke-width='1.8' /><line x1='40' y1='100' x2='90' y2='70' stroke='currentColor' stroke-width='1.8' /><line x1='90' y1='70' x2='250' y2='70' stroke='currentColor' stroke-width='1.8' /><line x1='40' y1='180' x2='40' y2='100' stroke='currentColor' stroke-width='1.8' /><line x1='200' y1='180' x2='200' y2='100' stroke='currentColor' stroke-width='1.8' /><line x1='250' y1='150' x2='250' y2='70' stroke='currentColor' stroke-width='1.8' /><line x1='40' y1='180' x2='90' y2='150' stroke='currentColor' stroke-width='1.8' stroke-dasharray='5 4' opacity='0.7'/><line x1='90' y1='150' x2='250' y2='150' stroke='currentColor' stroke-width='1.8' stroke-dasharray='5 4' opacity='0.7'/><line x1='90' y1='150' x2='90' y2='70' stroke='currentColor' stroke-width='1.8' stroke-dasharray='5 4' opacity='0.7'/><text x='32' y='184' font-size='13' text-anchor='end' fill='currentColor'>A</text><text x='208' y='194' font-size='13' text-anchor='middle' fill='currentColor'>B</text><text x='260' y='154' font-size='13' text-anchor='start' fill='currentColor'>C</text><text x='82' y='154' font-size='13' text-anchor='end' fill='currentColor'>D</text><text x='84' y='64' font-size='13' text-anchor='middle' fill='currentColor'>E</text><text x='258' y='66' font-size='13' text-anchor='start' fill='currentColor'>F</text><text x='204' y='94' font-size='13' text-anchor='middle' fill='currentColor'>G</text><text x='32' y='96' font-size='13' text-anchor='end' fill='currentColor'>H</text><text x='120' y='198' font-size='12' text-anchor='middle' fill='currentColor'>12 cm</text><text x='236' y='176' font-size='12' text-anchor='start' fill='currentColor'>4 cm</text><text x='30' y='142' font-size='12' text-anchor='end' fill='currentColor'>6 cm</text><line x1='40' y1='180' x2='250' y2='150' stroke='currentColor' stroke-width='1.8' stroke-dasharray='2 3'/><line x1='40' y1='180' x2='250' y2='70' stroke='currentColor' stroke-width='1.8' stroke-dasharray='6 3'/></svg>"
+   },
+   "type": "num",
+   "answer": 14,
+   "tol": 0,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "sqrt(144 + 16 + 36).",
+   "solution": [
+    {
+     "tex": "\\sqrt{12^2+4^2+6^2}=\\sqrt{196}=14",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A triangle has sides \\(13\\text{ cm}\\), \\(15\\text{ cm}\\) and \\(10\\text{ cm}\\). Find the angle opposite the \\(10\\text{ cm}\\) side (1 d.p.).",
+   "visual": null,
+   "type": "num",
+   "answer": 41.075348874402046,
+   "tol": 0.1,
+   "unit": "deg",
+   "accept": [],
+   "options": [],
+   "hint": "cos A = (13^2 + 15^2 - 10^2) / (2 x 13 x 15).",
+   "solution": [
+    {
+     "tex": "\\cos A=\\frac{294}{390}=0.754",
+     "why": "cosine rule"
+    },
+    {
+     "tex": "A=41.1^\\circ",
+     "why": "answer"
+    }
+   ]
+  }
+ ]
+}

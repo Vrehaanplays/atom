@@ -1,0 +1,1991 @@
+{
+ "id": 15,
+ "title": "Scale Drawing, Bearing, Trigonometry",
+ "tagline": "scale it, bearing it, SOH CAH TOA it",
+ "intro": "In this chapter we draw things to scale, describe directions using three-figure bearings, and meet trigonometry. Trigonometry is a set of three ratios (sine, cosine and tangent) that connect the angles and the sides of a right-angled triangle, so we can find a missing side or a missing angle. Keep your calculator in degree mode, and label your sides before you start.",
+ "sections": [
+  {
+   "id": "15-1",
+   "title": "Scale drawing",
+   "rule": {
+    "heading": "A scale links the drawing to real life",
+    "points": [
+     "A scale such as 1 cm : 8 km means that 1 cm on the drawing stands for 8 km in real life.",
+     "Drawing to real: multiply by the scale. Real to drawing: divide by the scale.",
+     "To find a scale: write both lengths in the same unit, then divide so the drawing side becomes 1.",
+     "Angle of elevation: the angle looking UP from the horizontal (flat) line. Angle of depression: the angle looking DOWN from the horizontal line."
+    ],
+    "tex": [
+     "\\text{real}=\\text{drawing}\\times\\text{scale}",
+     "1:500\\ \\text{means }1\\text{ cm}=500\\text{ cm}=5\\text{ m}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A map uses the scale \\(1\\text{ cm}:8\\text{ km}\\). Two towns are \\(6\\text{ cm}\\) apart on the map. Find the real distance.",
+     "visual": null,
+     "board": [
+      {
+       "say": "A scale tells you how a drawing or map relates to real life. A scale of 1 cm : 8 km means every 1 cm on the map stands for 8 km on the ground.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "So if we know a length on the map, we multiply by the scale to find the real length.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The scale says that one centimetre on the map is eight kilometres in real life.",
+       "write": "1\\text{ cm}=8\\text{ km}",
+       "mark": "underline"
+      },
+      {
+       "say": "The towns are 6 cm apart on the map. That is six lots of one centimetre, so I need six lots of 8 kilometres. I multiply 6 by 8.",
+       "write": "6\\times8",
+       "mark": "circle"
+      },
+      {
+       "say": "6 times 8 is 48, so the real distance is 48 km.",
+       "write": "48\\text{ km}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "1\\text{ cm}\\to8\\text{ km}",
+       "why": "scale"
+      },
+      {
+       "tex": "6\\times8=48",
+       "why": "multiply by the scale"
+      },
+      {
+       "tex": "48\\text{ km}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(48\\text{ km}\\)",
+     "label": "Question Type 1 (drawing to real)",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "A \\(5\\text{ cm}\\) line on a drawing represents \\(25\\text{ m}\\) in real life. Find the scale in the form \\(1:n\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "To find a scale we compare the drawing length with the real length, but both must be in the same unit first. I turn 25 metres into centimetres, by multiplying by 100, to get 2500 cm.",
+       "write": "25\\text{ m}=2500\\text{ cm}",
+       "mark": "circle"
+      },
+      {
+       "say": "So 5 cm on the paper stands for 2500 cm in real life. As a ratio that is 5 to 2500.",
+       "write": "5:2500",
+       "mark": "underline"
+      },
+      {
+       "say": "The form 1 : n means the drawing side must be 1. So I divide both sides by 5. That gives 1 to 500.",
+       "write": "1:500",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "25\\text{ m}=2500\\text{ cm}",
+       "why": "same units"
+      },
+      {
+       "tex": "5:2500=1:500",
+       "why": "divide by 5"
+      }
+     ],
+     "answer": "\\(1:500\\)",
+     "label": "Question Type 2 (finding the scale)",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "A tree is \\(12\\text{ m}\\) tall. A person stands \\(18\\text{ m}\\) from it and the angle of elevation to the top is \\(34^\\circ\\). Draw a scale diagram using \\(1\\text{ cm}:3\\text{ m}\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 190' xmlns='http://www.w3.org/2000/svg'><line x1='20' y1='160' x2='260' y2='160' stroke='currentColor' stroke-width='1.8'/><line x1='260' y1='160' x2='260' y2='64' stroke='currentColor' stroke-width='1.8' /><line x1='20' y1='160' x2='260' y2='64' stroke='currentColor' stroke-width='1.8' /><polyline points='250,160 250,150 260,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='140' y='180' font-size='14' text-anchor='middle' fill='currentColor'>6 cm  (18 m)</text><text x='272' y='118' font-size='13' text-anchor='start' fill='currentColor'>4 cm</text><text x='130' y='128' font-size='12' text-anchor='middle' fill='currentColor'>scale 1 cm : 3 m</text><text x='60' y='152' font-size='12' text-anchor='start' fill='currentColor'>34°</text><text x='20' y='176' font-size='12' text-anchor='start' fill='currentColor'>person</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A scale diagram is a drawing where every length is shrunk by the same scale. The scale is 1 cm for every 3 m. So I change each real length into a drawing length by dividing by 3. The person is 18 m from the tree, and 18 divided by 3 is 6 cm.",
+       "write": "18\\div3=6\\text{ cm}",
+       "mark": "circle"
+      },
+      {
+       "say": "The tree is 12 metres tall, and 12 divided by 3 is 4 cm.",
+       "write": "12\\div3=4\\text{ cm}",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I draw. I draw a flat ground line 6 cm long. At one end I draw a vertical line 4 cm tall for the tree. Then I join the top of the tree to the other end of the ground line, where the person stands.",
+       "write": "6\\text{ cm},\\ 4\\text{ cm}",
+       "mark": "underline"
+      },
+      {
+       "say": "The angle of elevation is the angle looking up from the ground line to the top of the tree. I measure it with a protractor, and it should be about 34 degrees. That is my check that I drew it right.",
+       "write": "\\approx34^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "18\\text{ m}\\div3=6\\text{ cm}",
+       "why": "ground line"
+      },
+      {
+       "tex": "12\\text{ m}\\div3=4\\text{ cm}",
+       "why": "tree height"
+      },
+      {
+       "tex": "\\text{measure the angle: }\\approx34^\\circ",
+       "why": "check the drawing"
+      }
+     ],
+     "answer": "Ground \\(6\\text{ cm}\\), tree \\(4\\text{ cm}\\), angle \\(\\approx34^\\circ\\)",
+     "label": "Question Type 3 (scale diagram)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A basketball court is \\(28\\text{ m}\\) long and \\(15\\text{ m}\\) wide. Using \\(1\\text{ cm}:2\\text{ m}\\), find its length on the drawing.",
+     "visual": null,
+     "type": "num",
+     "answer": 14,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Real to drawing: divide by 2.",
+     "solution": [
+      {
+       "tex": "28\\div2=14",
+       "why": "divide by the scale"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "With the same scale, find the width on the drawing.",
+     "visual": null,
+     "type": "num",
+     "answer": 7.5,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "15 / 2.",
+     "solution": [
+      {
+       "tex": "15\\div2=7.5",
+       "why": "divide by the scale"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A map has the scale \\(1:50\\,000\\). Two villages are \\(4\\text{ cm}\\) apart on the map. Find the real distance in km.",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "unit": "km",
+     "accept": [],
+     "options": [],
+     "hint": "4 x 50 000 = 200 000 cm, then to km.",
+     "solution": [
+      {
+       "tex": "4\\times50\\,000=200\\,000\\text{ cm}",
+       "why": "multiply"
+      },
+      {
+       "tex": "200\\,000\\text{ cm}=2000\\text{ m}=2\\text{ km}",
+       "why": "convert"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A \\(4\\text{ cm}\\) line on a plan represents \\(60\\text{ m}\\). Find \\(n\\) in the scale \\(1:n\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 1500,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "60 m = 6000 cm; divide by 4.",
+     "solution": [
+      {
+       "tex": "60\\text{ m}=6000\\text{ cm}",
+       "why": "same units"
+      },
+      {
+       "tex": "6000\\div4=1500",
+       "why": "divide"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A map has the scale \\(1:250\\,000\\). A road is \\(7.2\\text{ cm}\\) long on the map. Find its real length in km.",
+     "visual": null,
+     "type": "num",
+     "answer": 18,
+     "tol": 0,
+     "unit": "km",
+     "accept": [],
+     "options": [],
+     "hint": "7.2 x 250 000 cm, then cm to km (divide by 100 000).",
+     "solution": [
+      {
+       "tex": "7.2\\times250\\,000=1\\,800\\,000\\text{ cm}",
+       "why": "multiply"
+      },
+      {
+       "tex": "1\\,800\\,000\\div100\\,000=18",
+       "why": "cm to km"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A flagpole is \\(10\\text{ m}\\) tall and you stand \\(15\\text{ m}\\) from it. Draw a scale diagram and find the angle of elevation of the top (to the nearest degree).",
+     "visual": null,
+     "type": "num",
+     "answer": 33.690067525979785,
+     "tol": 1.5,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Use 1 cm : 2.5 m so the diagram is 6 cm by 4 cm; measure the angle with a protractor.",
+     "solution": [
+      {
+       "tex": "15\\div2.5=6\\text{ cm},\\ 10\\div2.5=4\\text{ cm}",
+       "why": "draw"
+      },
+      {
+       "tex": "\\tan^{-1}\\frac{10}{15}=33.7^\\circ\\approx34^\\circ",
+       "why": "check by calculation"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Mixing units - the drawing is in cm but the real length may be in m or km. Convert first.",
+    "Multiplying instead of dividing when going from real to drawing."
+   ],
+   "tip": "A scale of 1:n always means 1 cm on the drawing is n cm in real life."
+  },
+  {
+   "id": "15-2",
+   "title": "Bearings",
+   "rule": {
+    "heading": "Three-figure bearings: from north, clockwise",
+    "points": [
+     "A bearing is a direction given as an angle measured from the north line, going clockwise (the way a clock hand turns).",
+     "It is always written with three figures, so we put zeros in front: 7 degrees is 007, 51 degrees is 051.",
+     "\"The bearing of A from O\" means: stand at O (the point named after the word \"from\"), face north, and turn clockwise until you face A.",
+     "The back bearing is the bearing for the return journey. Add 180 degrees, or subtract 180 if adding would go over 360."
+    ],
+    "tex": [
+     "\\text{back bearing}=\\text{bearing}\\pm180^\\circ"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Describe the bearing of \\(A\\) from \\(O\\), of \\(B\\) from \\(O\\) and of \\(C\\) from \\(O\\) in the diagrams (angles shown: \\(51^\\circ\\), \\(310^\\circ\\), \\(135^\\circ\\)).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 190' xmlns='http://www.w3.org/2000/svg'><line x1='150' y1='125' x2='150' y2='45' stroke='currentColor' stroke-width='1.8' stroke-dasharray='4 3'/><text x='150' y='39' font-size='13' text-anchor='middle' fill='currentColor'>N</text><circle cx='150' cy='125' r='3' fill='currentColor'/><text x='140' y='141' font-size='14' text-anchor='middle' fill='currentColor'>O</text><line x1='150' y1='125' x2='81.1' y2='67.1' stroke='currentColor' stroke-width='1.8' /><circle cx='81.1' cy='67.1' r='3' fill='currentColor'/><text x='70.3' y='62.2' font-size='14' text-anchor='middle' fill='currentColor'>B</text><path d='M150.0 101.0 A24 24 0 1 1 131.6 109.6' fill='none' stroke='currentColor' stroke-width='1.3'/><text x='166.1' y='163.4' font-size='12' text-anchor='middle' fill='currentColor'>310°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A bearing is a way of giving a direction. We always start by facing north, then turn clockwise (the way the hands of a clock move) until we face the place. The angle we turned is the bearing.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A bearing always has three figures, so a small angle gets zeros at the front, like 051.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "For A, I start facing north and turn clockwise by 51 degrees. A bearing needs three figures, so I write 051.",
+       "write": "051^\\circ",
+       "mark": "box"
+      },
+      {
+       "say": "For B, the arrow points to the left of north. I still measure clockwise, so I go all the way round, and the answer is 310. (The angle measured the short way, anticlockwise, is 50, and 360 minus 50 is also 310.)",
+       "write": "310^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "For C, it is a clockwise turn from north of 135 degrees, so the bearing is 135.",
+       "write": "135^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A:\\ 051^\\circ",
+       "why": "clockwise from north, three figures"
+      },
+      {
+       "tex": "B:\\ 310^\\circ",
+       "why": "clockwise all the way round (360 - 50)"
+      },
+      {
+       "tex": "C:\\ 135^\\circ",
+       "why": "clockwise from north"
+      }
+     ],
+     "answer": "\\(051^\\circ,\\ 310^\\circ,\\ 135^\\circ\\)",
+     "label": "Question Type 1 (reading a bearing)"
+    },
+    {
+     "level": "medium",
+     "question": "The bearing of \\(P\\) from \\(O\\) is \\(065^\\circ\\). Find the bearing of \\(O\\) from \\(P\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 190' xmlns='http://www.w3.org/2000/svg'><line x1='110' y1='150' x2='110' y2='80' stroke='currentColor' stroke-width='1.8' stroke-dasharray='4 3'/><text x='110' y='74' font-size='13' text-anchor='middle' fill='currentColor'>N</text><circle cx='110' cy='150' r='3' fill='currentColor'/><text x='98' y='168' font-size='14' text-anchor='middle' fill='currentColor'>O</text><line x1='110' y1='150' x2='209.7' y2='103.5' stroke='currentColor' stroke-width='1.8' /><circle cx='209.7' cy='103.5' r='3' fill='currentColor'/><text x='221.7' y='108.5' font-size='14' text-anchor='start' fill='currentColor'>P</text><line x1='209.7' y1='103.5' x2='209.7' y2='48.5' stroke='currentColor' stroke-width='1.8' stroke-dasharray='4 3'/><text x='209.7' y='42.5' font-size='13' text-anchor='middle' fill='currentColor'>N</text><text x='191.7' y='129.5' font-size='12' text-anchor='end' fill='currentColor'>115°</text><text x='122' y='120' font-size='12' text-anchor='start' fill='currentColor'>65°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "We want the bearing of O from P, so P is now where we stand. I draw a new north line at P, as well as the one at O.",
+       "write": "\\text{north line at }P",
+       "mark": "underline"
+      },
+      {
+       "say": "The two north lines are parallel (they point the same way), so the angle inside the diagram is 180 minus 65, which is 115 degrees.",
+       "write": "180-65=115^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "But a bearing must be measured clockwise from north, so 115 is not the answer. The clockwise angle from north is the long way round: 360 minus 115 is 245.",
+       "write": "360-115=245^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "There is a quicker way. The back bearing is the bearing plus 180: 065 plus 180 is 245. Same answer, so we are right.",
+       "write": "065+180=245^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{co-interior angle}=180-65=115^\\circ",
+       "why": "parallel north lines"
+      },
+      {
+       "tex": "360-115=245^\\circ",
+       "why": "clockwise from north"
+      },
+      {
+       "tex": "065^\\circ+180^\\circ=245^\\circ",
+       "why": "check with the back-bearing rule"
+      }
+     ],
+     "answer": "\\(245^\\circ\\)",
+     "label": "Question Type 2 (bearing back)"
+    },
+    {
+     "level": "exam",
+     "question": "A ship sails \\(12\\text{ km}\\) due east then \\(5\\text{ km}\\) due north. Find the distance from the start and the bearing of the ship from the start (1 d.p.).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Due east means exactly east, which is bearing 090. Due north is bearing 000. So the ship's path makes a right angle, and the straight-line distance is the hypotenuse. I use Pythagoras: the square root of 12 squared plus 5 squared, which is 13 km.",
+       "write": "\\sqrt{12^2+5^2}=13\\text{ km}",
+       "mark": "circle"
+      },
+      {
+       "say": "For the bearing I need the angle at the start, between the north line and the line to the ship. In this triangle, the side opposite that angle is the east distance, 12, and the side next to it (the adjacent) is the north distance, 5. Opposite and adjacent means we use tan, so tan of the angle is 12 over 5.",
+       "write": "\\tan\\theta=\\frac{12}{5}",
+       "mark": "underline"
+      },
+      {
+       "say": "To get the angle I use inverse tan on my calculator. That gives 67.4 degrees.",
+       "write": "\\theta=67.4^\\circ",
+       "mark": "circle",
+       "calc": "shift tan ( 12 ÷ 5 ) ="
+      },
+      {
+       "say": "The bearing is measured from north, so from the start the ship is on a bearing of 067.4 degrees. I add the zero so it has three figures.",
+       "write": "067.4^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "d=\\sqrt{12^2+5^2}=13\\text{ km}",
+       "why": "Pythagoras"
+      },
+      {
+       "tex": "\\tan\\theta=\\frac{12}5\\Rightarrow\\theta=67.4^\\circ",
+       "why": "angle from north"
+      },
+      {
+       "tex": "\\text{bearing }067.4^\\circ",
+       "why": "three figures"
+      }
+     ],
+     "answer": "\\(13\\text{ km}\\) on a bearing of \\(067.4^\\circ\\)",
+     "label": "Question Type 3 (combining with trig)",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Write \\(7^\\circ\\) as a three-figure bearing.",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "007",
+      "007°"
+     ],
+     "options": [],
+     "hint": "Three figures: pad with zeros.",
+     "solution": [
+      {
+       "tex": "007^\\circ",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "\\(A\\) is on a bearing of \\(051^\\circ\\) from \\(O\\). What is the bearing of \\(O\\) from \\(A\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 231,
+     "tol": 0,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Add 180.",
+     "solution": [
+      {
+       "tex": "051+180=231",
+       "why": "back bearing"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The bearing of \\(Y\\) from \\(X\\) is \\(250^\\circ\\). Find the bearing of \\(X\\) from \\(Y\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 70,
+     "tol": 0,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "250 + 180 is over 360, so subtract 180 instead.",
+     "solution": [
+      {
+       "tex": "250-180=070",
+       "why": "back bearing"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which compass direction has a bearing of \\(180^\\circ\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "North",
+      "East",
+      "South",
+      "West"
+     ],
+     "hint": "North 000, East 090, South 180, West 270.",
+     "solution": [
+      {
+       "tex": "180^\\circ=\\text{south}",
+       "why": "memorise"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A walker goes \\(8\\text{ km}\\) due north and then \\(6\\text{ km}\\) due west. Find the bearing of her final position from the start, to the nearest degree.",
+     "visual": null,
+     "type": "num",
+     "answer": 323.13010235415595,
+     "tol": 1,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Angle west of north is tan^-1(6/8) = 36.9. A west-of-north angle is 360 minus it.",
+     "solution": [
+      {
+       "tex": "\\tan^{-1}\\frac68=36.9^\\circ",
+       "why": "angle west of north"
+      },
+      {
+       "tex": "360-36.9=323.1^\\circ\\approx323^\\circ",
+       "why": "bearing"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Town B is \\(30\\text{ km}\\) from A on a bearing of \\(040^\\circ\\). How far north of A is B, to 3 s.f.?",
+     "visual": null,
+     "type": "num",
+     "answer": 22.98133329356934,
+     "tol": 0.05,
+     "unit": "km",
+     "accept": [],
+     "options": [],
+     "hint": "North component = distance x cos(bearing).",
+     "solution": [
+      {
+       "tex": "30\\cos40^\\circ=22.98\\ldots",
+       "why": "adjacent side"
+      },
+      {
+       "tex": "23.0\\text{ km}",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Writing 7 instead of 007.",
+    "Measuring anticlockwise. If the angle shown is anticlockwise, subtract it from 360.",
+    "Mixing up 'from A' and 'from B': the bearing of A FROM B starts at B."
+   ],
+   "tip": "Always draw a north line at the point you are standing at - one for each bearing."
+  },
+  {
+   "id": "15-3",
+   "title": "Naming the sides and the tangent ratio",
+   "rule": {
+    "heading": "Opposite, adjacent, hypotenuse - relative to the angle",
+    "points": [
+     "In a right-angled triangle, the hypotenuse is the side opposite the right angle (the longest side).",
+     "The opposite side is the side directly across from the angle you are using.",
+     "The adjacent side is the side next to your angle that is not the hypotenuse. (\"Adjacent\" means \"next to\".)",
+     "Set your calculator to DEGREE mode (you should see a small D on the screen).",
+     "The tangent ratio (tan for short) is a number that links an angle to two sides: tan of the angle = opposite divided by adjacent."
+    ],
+    "tex": [
+     "\\tan\\theta=\\frac{O}{A}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "In the triangle \\(ABC\\) with the right angle at \\(B\\), name the hypotenuse, opposite and adjacent for angle \\(\\theta\\) at \\(A\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='38' y='175' font-size='14' text-anchor='middle' fill='currentColor'>B</text><text x='238' y='175' font-size='14' text-anchor='middle' fill='currentColor'>A</text><text x='50' y='22' font-size='14' text-anchor='middle' fill='currentColor'>C</text><text x='246' y='150' font-size='14' text-anchor='start' fill='currentColor'>θ</text><text x='140' y='180' font-size='12' text-anchor='middle' fill='currentColor'>adjacent</text><text x='28' y='100' font-size='12' text-anchor='end' fill='currentColor'>opposite</text><text x='165' y='85' font-size='12' text-anchor='start' fill='currentColor'>hypotenuse</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Now we meet trigonometry. It works with right-angled triangles, which have one square corner (90 degrees). We name the three sides according to the angle we are looking at.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The hypotenuse is the longest side, opposite the right angle. The opposite is the side across from our angle. The adjacent is the side next to our angle that is not the hypotenuse.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Next comes the tangent ratio, tan for short. It is the opposite side divided by the adjacent side, and it tells us how steep the angle is.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The hypotenuse is the easiest. It is across from the right angle at B and it is the longest side, so it is AC.",
+       "write": "AC",
+       "mark": "circle"
+      },
+      {
+       "say": "The opposite is the side directly across from my angle. I stand at A and look across the triangle, and I see side BC.",
+       "write": "BC",
+       "mark": "circle"
+      },
+      {
+       "say": "The adjacent is the side next to A that is not the hypotenuse. That is AB.",
+       "write": "AB",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{hypotenuse}=AC",
+       "why": "opposite the right angle"
+      },
+      {
+       "tex": "\\text{opposite}=BC",
+       "why": "across from the angle at A"
+      },
+      {
+       "tex": "\\text{adjacent}=AB",
+       "why": "next to the angle at A"
+      }
+     ],
+     "answer": "Hypotenuse \\(AC\\), opposite \\(BC\\), adjacent \\(AB\\)",
+     "label": "Question Type 1 (name the sides)"
+    },
+    {
+     "level": "medium",
+     "question": "Find \\(AB\\) using the tangent ratio (angle \\(C=37^\\circ\\), \\(BC=8.5\\text{ cm}\\)).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='140.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>8.5 cm</text><text x='42' y='100.0' font-size='14' text-anchor='end' fill='currentColor'>AB</text><text x='202' y='152' font-size='13' text-anchor='middle' fill='currentColor'>37°</text><text x='38' y='175' font-size='14' text-anchor='middle' fill='currentColor'>B</text><text x='238' y='175' font-size='14' text-anchor='middle' fill='currentColor'>C</text><text x='50' y='22' font-size='14' text-anchor='middle' fill='currentColor'>A</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The angle we are using is 37 degrees at C. From C, the side AB is across from the angle, so it is the opposite. The 8.5 is next to the angle, so it is the adjacent. Opposite and adjacent means the tangent ratio.",
+       "write": "\\tan\\theta=\\frac{O}{A}",
+       "mark": "underline"
+      },
+      {
+       "say": "I put the numbers in: tan of 37 degrees equals the opposite, AB, divided by the adjacent, 8.5.",
+       "write": "\\tan37^\\circ=\\frac{AB}{8.5}",
+       "mark": "circle"
+      },
+      {
+       "say": "I want AB on its own. It is being divided by 8.5, so I multiply both sides by 8.5. This gives AB equals 8.5 times tan 37.",
+       "write": "AB=8.5\\times\\tan37^\\circ",
+       "mark": "circle",
+       "calc": "8.5 x tan 37 ="
+      },
+      {
+       "say": "My calculator says 6.41, so AB is 6.41 centimetres.",
+       "write": "AB=6.41\\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\tan37^\\circ=\\frac{AB}{8.5}",
+       "why": "tan = opp / adj"
+      },
+      {
+       "tex": "AB=8.5\\times\\tan37^\\circ",
+       "why": "multiply by 8.5"
+      },
+      {
+       "tex": "AB=6.41\\text{ cm}",
+       "why": "3 s.f."
+      }
+     ],
+     "answer": "\\(6.41\\text{ cm}\\)",
+     "label": "Question Type 2 (find the opposite)",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "Find \\(BC\\) (angle \\(C=52^\\circ\\), \\(AB=11.3\\text{ cm}\\)).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='140.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>BC</text><text x='42' y='100.0' font-size='14' text-anchor='end' fill='currentColor'>11.3 cm</text><text x='202' y='152' font-size='13' text-anchor='middle' fill='currentColor'>52°</text><text x='38' y='175' font-size='14' text-anchor='middle' fill='currentColor'>B</text><text x='238' y='175' font-size='14' text-anchor='middle' fill='currentColor'>C</text><text x='50' y='22' font-size='14' text-anchor='middle' fill='currentColor'>A</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Same kind of triangle, but now BC is the unknown. From the 52 degree angle, 11.3 is the opposite and BC is the adjacent. Opposite and adjacent again, so tangent. I write tan 52 equals 11.3 over BC.",
+       "write": "\\tan52^\\circ=\\frac{11.3}{BC}",
+       "mark": "circle"
+      },
+      {
+       "say": "BC is on the bottom of the fraction. To get it on its own, it swaps places with tan 52: BC equals 11.3 divided by tan 52.",
+       "write": "BC=\\frac{11.3}{\\tan52^\\circ}",
+       "mark": "underline",
+       "calc": "11.3 ÷ tan 52 ="
+      },
+      {
+       "say": "My calculator gives 8.83, so BC is 8.83 centimetres.",
+       "write": "BC=8.83\\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\tan52^\\circ=\\frac{11.3}{BC}",
+       "why": "tan = opp / adj"
+      },
+      {
+       "tex": "BC=\\frac{11.3}{\\tan52^\\circ}",
+       "why": "rearrange"
+      },
+      {
+       "tex": "BC=8.83\\text{ cm}",
+       "why": "3 s.f."
+      }
+     ],
+     "answer": "\\(8.83\\text{ cm}\\)",
+     "label": "Question Type 3 (find the adjacent)",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "In a right-angled triangle, which side is always the longest?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Opposite",
+      "Adjacent",
+      "Hypotenuse"
+     ],
+     "hint": "It's opposite the right angle.",
+     "solution": [
+      {
+       "tex": "\\text{hypotenuse}",
+       "why": "definition"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A right-angled triangle has angle \\(\\theta=45^\\circ\\) and adjacent \\(7\\text{ cm}\\). Find the opposite. (Hint: \\(\\tan45^\\circ=1\\))",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "tan 45 = 1.",
+     "solution": [
+      {
+       "tex": "7\\tan45^\\circ=7",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A right-angled triangle has angle \\(28^\\circ\\) and adjacent side \\(5.6\\text{ cm}\\). Find the opposite side to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 2.977572817304281,
+     "tol": 0.02,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Opposite = adjacent x tan.",
+     "solution": [
+      {
+       "tex": "5.6\\tan28^\\circ=2.98",
+       "why": "3 s.f."
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A right-angled triangle has angle \\(35^\\circ\\) and opposite side \\(7.4\\text{ cm}\\). Find the adjacent side to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 10.56829524989165,
+     "tol": 0.05,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Adjacent = opposite / tan.",
+     "solution": [
+      {
+       "tex": "\\frac{7.4}{\\tan35^\\circ}=10.6",
+       "why": "3 s.f."
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "You stand \\(45\\text{ m}\\) from the base of a tower. The angle of elevation to the top is \\(32^\\circ\\). Find the height of the tower to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 28.119120835919738,
+     "tol": 0.1,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "Draw the right triangle; 45 is the adjacent.",
+     "solution": [
+      {
+       "tex": "h=45\\tan32^\\circ=28.1\\text{ m}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A ramp makes an angle of \\(65^\\circ\\) with the ground and rises \\(9\\text{ m}\\). How far along the ground does it extend (3 s.f.)?",
+     "visual": null,
+     "type": "num",
+     "answer": 4.196768923394988,
+     "tol": 0.02,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "Rise is the opposite; ground is the adjacent.",
+     "solution": [
+      {
+       "tex": "\\frac{9}{\\tan65^\\circ}=4.20",
+       "why": "3 s.f."
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Labelling opposite/adjacent from the wrong angle - they change when you change angle.",
+    "Calculator in radian mode - check for the D.",
+    "Multiplying when the unknown is the adjacent - divide instead."
+   ],
+   "tip": "Label the triangle O, A, H for the angle you're using before you pick a ratio."
+  },
+  {
+   "id": "15-4",
+   "title": "Finding an angle: inverse trig",
+   "rule": {
+    "heading": "Use shift + tan to undo the ratio",
+    "points": [
+     "When the unknown is the angle, use the inverse function, which undoes tan, sin or cos: written tan to the power minus 1, sin to the power minus 1, or cos to the power minus 1.",
+     "On the calculator: press SHIFT, then tan (or sin or cos), then type the fraction in brackets.",
+     "If tan of the angle = O over A, then the angle = inverse tan of (O over A)."
+    ],
+    "tex": [
+     "\\theta=\\tan^{-1}\\!\\left(\\frac{O}{A}\\right)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the angle \\(\\theta\\) when the opposite is \\(9.2\\text{ cm}\\) and the adjacent is \\(13.7\\text{ cm}\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='140.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>13.7 cm</text><text x='42' y='100.0' font-size='14' text-anchor='end' fill='currentColor'>9.2 cm</text><text x='202' y='152' font-size='13' text-anchor='middle' fill='currentColor'>θ</text><text x='38' y='175' font-size='14' text-anchor='middle' fill='currentColor'>B</text><text x='238' y='175' font-size='14' text-anchor='middle' fill='currentColor'>C</text><text x='50' y='22' font-size='14' text-anchor='middle' fill='currentColor'>A</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Until now we used the ratio to find a side. Sometimes we know the sides and want the angle instead.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "To go from a ratio back to the angle, we use the inverse button on the calculator. It does the opposite job of tan, so it takes a ratio and gives back the angle.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "We know the opposite (9.2) and the adjacent (13.7), so we use tan. I write tan of the angle equals 9.2 over 13.7.",
+       "write": "\\tan\\theta=\\frac{9.2}{13.7}",
+       "mark": "underline"
+      },
+      {
+       "say": "To get the angle on its own I need to undo the tan. I use inverse tan: on the calculator I press SHIFT, then tan, then type the fraction.",
+       "write": "\\theta=\\tan^{-1}\\!\\left(\\frac{9.2}{13.7}\\right)",
+       "mark": "circle",
+       "calc": "shift tan ( 9.2 ÷ 13.7 ) ="
+      },
+      {
+       "say": "The calculator shows 33.9 degrees.",
+       "write": "\\theta=33.9^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\tan\\theta=\\frac{9.2}{13.7}",
+       "why": "opp / adj"
+      },
+      {
+       "tex": "\\theta=\\tan^{-1}\\!\\left(\\frac{9.2}{13.7}\\right)",
+       "why": "inverse tan"
+      },
+      {
+       "tex": "\\theta=33.9^\\circ",
+       "why": "1 d.p."
+      }
+     ],
+     "answer": "\\(33.9^\\circ\\)",
+     "label": "Question Type 1 (inverse tan)",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "A right-angled triangle has opposite \\(5\\text{ cm}\\) and adjacent \\(12\\text{ cm}\\). Find the angle.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Opposite 5 and adjacent 12 means the tangent ratio, and we want the angle, so I use inverse tan of 5 over 12.",
+       "write": "\\theta=\\tan^{-1}\\!\\left(\\frac{5}{12}\\right)",
+       "mark": "circle",
+       "calc": "shift tan ( 5 ÷ 12 ) ="
+      },
+      {
+       "say": "That gives 22.6 degrees.",
+       "write": "\\theta=22.6^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\theta=\\tan^{-1}\\!\\left(\\frac5{12}\\right)",
+       "why": "inverse tan"
+      },
+      {
+       "tex": "\\theta=22.6^\\circ",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(22.6^\\circ\\)",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "A \\(15\\text{ m}\\) building is viewed from \\(20\\text{ m}\\) away. Find the angle of elevation of the top.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The angle of elevation is the angle you look up at, measured from the flat ground. The height of the building is across from that angle, so it is the opposite, and the distance along the ground is the adjacent. So tan of the angle is 15 over 20.",
+       "write": "\\tan\\theta=\\frac{15}{20}",
+       "mark": "underline"
+      },
+      {
+       "say": "I want the angle, so I use inverse tan. 15 divided by 20 is 0.75, so I work out inverse tan of 0.75.",
+       "write": "\\theta=\\tan^{-1}(0.75)",
+       "mark": "circle",
+       "calc": "shift tan 0.75 ="
+      },
+      {
+       "say": "That gives 36.9 degrees.",
+       "write": "\\theta=36.9^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\tan\\theta=\\frac{15}{20}=0.75",
+       "why": "opp / adj"
+      },
+      {
+       "tex": "\\theta=36.9^\\circ",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(36.9^\\circ\\)",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find \\(\\theta\\) if \\(\\tan\\theta=1\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 45,
+     "tol": 0,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Remember \\(\\tan45^\\circ=1\\).",
+     "solution": [
+      {
+       "tex": "\\tan^{-1}1=45",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Opposite \\(5\\text{ cm}\\), adjacent \\(12\\text{ cm}\\): find the angle to 1 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 22.61986494804043,
+     "tol": 0.05,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Use shift tan.",
+     "solution": [
+      {
+       "tex": "\\tan^{-1}\\frac5{12}=22.6",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Opposite \\(4.3\\text{ cm}\\), adjacent \\(3.1\\text{ cm}\\): find the angle to 1 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 54.21102654081667,
+     "tol": 0.05,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Inverse tan of 4.3/3.1.",
+     "solution": [
+      {
+       "tex": "\\tan^{-1}\\frac{4.3}{3.1}=54.2",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A ladder's foot is \\(1.5\\text{ m}\\) from a wall and it reaches \\(4\\text{ m}\\) up. Find the angle between the ladder and the ground (1 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 69.44395478041653,
+     "tol": 0.05,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Opposite 4, adjacent 1.5.",
+     "solution": [
+      {
+       "tex": "\\tan^{-1}\\frac4{1.5}=69.4",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A pole \\(6\\text{ m}\\) tall casts a shadow \\(9\\text{ m}\\) long. Find the angle of elevation of the sun (1 d.p.).",
+     "visual": null,
+     "type": "num",
+     "answer": 33.690067525979785,
+     "tol": 0.05,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Tangent of the angle = 6/9.",
+     "solution": [
+      {
+       "tex": "\\tan^{-1}\\frac69=33.7",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Typing tan instead of shift-tan to find an angle.",
+    "Forgetting brackets around the fraction on the calculator."
+   ],
+   "tip": "Finding a side: ratio on one side of the equation. Finding an angle: inverse button."
+  },
+  {
+   "id": "15-5",
+   "title": "Sine and cosine: SOH CAH TOA",
+   "rule": {
+    "heading": "Pick the ratio from the sides you have",
+    "points": [
+     "Sine, cosine and tangent are three ratios (fractions of side lengths). sin = O over H, cos = A over H, tan = O over A. We remember them as SOH CAH TOA.",
+     "Step 1: label O, A and H for your angle. Step 2: choose the ratio that contains the side you know AND the side you want. Step 3: solve.",
+     "Opposite and hypotenuse: sine. Adjacent and hypotenuse: cosine. Opposite and adjacent: tangent."
+    ],
+    "tex": [
+     "\\sin\\theta=\\frac OH\\qquad\\cos\\theta=\\frac AH\\qquad\\tan\\theta=\\frac OA"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find \\(x\\), the side opposite the \\(41^\\circ\\) angle, when the hypotenuse is \\(14.6\\text{ cm}\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='42' y='100.0' font-size='14' text-anchor='end' fill='currentColor'>x</text><text x='150.0' y='89.0' font-size='14' text-anchor='start' fill='currentColor'>14.6 cm</text><text x='202' y='152' font-size='13' text-anchor='middle' fill='currentColor'>41°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Tangent only uses two of the three sides. Two other ratios let us use the hypotenuse as well: sine (sin) and cosine (cos).",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A helpful way to remember all three is SOH CAH TOA: Sine is Opposite over Hypotenuse, Cosine is Adjacent over Hypotenuse, Tangent is Opposite over Adjacent.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "x is across from the 41 degree angle, so it is the opposite. The 14.6 is across from the right angle, so it is the hypotenuse. Opposite and hypotenuse is SOH, so we use sine.",
+       "write": "\\sin\\theta=\\frac OH",
+       "mark": "underline"
+      },
+      {
+       "say": "I put the numbers in: sin 41 equals x over 14.6.",
+       "write": "\\sin41^\\circ=\\frac{x}{14.6}",
+       "mark": "circle"
+      },
+      {
+       "say": "To get x on its own I multiply both sides by 14.6. So x equals 14.6 times sin 41.",
+       "write": "x=14.6\\times\\sin41^\\circ",
+       "mark": "circle",
+       "calc": "14.6 x sin 41 ="
+      },
+      {
+       "say": "The calculator gives 9.58. I leave the units off x because I am only finding the number.",
+       "write": "x=9.58",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sin41^\\circ=\\frac{x}{14.6}",
+       "why": "SOH"
+      },
+      {
+       "tex": "x=14.6\\sin41^\\circ",
+       "why": "multiply"
+      },
+      {
+       "tex": "x=9.58\\text{ cm}",
+       "why": "3 s.f."
+      }
+     ],
+     "answer": "\\(9.58\\text{ cm}\\)",
+     "label": "Question Type 1 (sine: find opposite)",
+     "calculator": true
+    },
+    {
+     "level": "warm-up",
+     "question": "Find \\(x\\), the side adjacent to the \\(63^\\circ\\) angle, when the hypotenuse is \\(17.2\\text{ cm}\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='140.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>x</text><text x='150.0' y='89.0' font-size='14' text-anchor='start' fill='currentColor'>17.2 cm</text><text x='202' y='152' font-size='13' text-anchor='middle' fill='currentColor'>63°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "x is next to the 63 degree angle and it is not the longest side, so it is the adjacent. I also know the hypotenuse. Adjacent and hypotenuse is CAH, so we use cosine.",
+       "write": "\\cos\\theta=\\frac AH",
+       "mark": "underline"
+      },
+      {
+       "say": "cos 63 equals x over 17.2. I multiply both sides by 17.2, so x equals 17.2 times cos 63.",
+       "write": "x=17.2\\times\\cos63^\\circ",
+       "mark": "circle",
+       "calc": "17.2 x cos 63 ="
+      },
+      {
+       "say": "That is 7.81 centimetres.",
+       "write": "x=7.81\\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\cos63^\\circ=\\frac{x}{17.2}",
+       "why": "CAH"
+      },
+      {
+       "tex": "x=17.2\\cos63^\\circ",
+       "why": "multiply"
+      },
+      {
+       "tex": "x=7.81\\text{ cm}",
+       "why": "3 s.f."
+      }
+     ],
+     "answer": "\\(7.81\\text{ cm}\\)",
+     "label": "Question Type 2 (cosine: find adjacent)",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "A right-angled triangle has angle \\(41^\\circ\\) and adjacent side \\(9.6\\text{ cm}\\). Find the opposite side to 1 d.p.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='140.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>9.6 cm</text><text x='42' y='100.0' font-size='14' text-anchor='end' fill='currentColor'>x</text><text x='202' y='152' font-size='13' text-anchor='middle' fill='currentColor'>41°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "I know the adjacent and I want the opposite. Opposite and adjacent is TOA, so we use tangent. I write tan 41 equals x over 9.6.",
+       "write": "\\tan41^\\circ=\\frac{x}{9.6}",
+       "mark": "underline"
+      },
+      {
+       "say": "Multiplying both sides by 9.6, x equals 9.6 times tan 41. On the calculator this is a multiplication, giving 8.345 and more digits.",
+       "write": "x=9.6\\tan41^\\circ=8.345\\ldots",
+       "mark": "circle",
+       "calc": "9.6 x tan 41 ="
+      },
+      {
+       "say": "I round to one decimal place, as the question asks. That gives 8.3 centimetres.",
+       "write": "8.3\\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\tan41^\\circ=\\frac{x}{9.6}",
+       "why": "TOA"
+      },
+      {
+       "tex": "x=9.6\\tan41^\\circ=8.345",
+       "why": "multiply"
+      },
+      {
+       "tex": "x=8.3\\text{ cm}\\ (1\\text{ d.p.})",
+       "why": "round as asked"
+      }
+     ],
+     "answer": "\\(8.3\\text{ cm}\\)",
+     "label": "Try it yourself 1",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "Find \\(\\theta\\) when the opposite is \\(7.8\\text{ cm}\\) and the hypotenuse is \\(12.5\\text{ cm}\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='42' y='100.0' font-size='14' text-anchor='end' fill='currentColor'>7.8 cm</text><text x='150.0' y='89.0' font-size='14' text-anchor='start' fill='currentColor'>12.5 cm</text><text x='202' y='152' font-size='13' text-anchor='middle' fill='currentColor'>θ</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The opposite is 7.8 and the hypotenuse is 12.5. Opposite and hypotenuse is SOH, so sine, but this time the angle is what we are looking for. I write sin of the angle equals 7.8 over 12.5.",
+       "write": "\\sin\\theta=\\frac{7.8}{12.5}",
+       "mark": "underline"
+      },
+      {
+       "say": "To get the angle I undo the sin with inverse sine: SHIFT, then sin, then the fraction.",
+       "write": "\\theta=\\sin^{-1}\\!\\left(\\frac{7.8}{12.5}\\right)",
+       "mark": "circle",
+       "calc": "shift sin ( 7.8 ÷ 12.5 ) ="
+      },
+      {
+       "say": "That gives 38.6 degrees.",
+       "write": "\\theta=38.6^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sin\\theta=\\frac{7.8}{12.5}",
+       "why": "SOH"
+      },
+      {
+       "tex": "\\theta=\\sin^{-1}(0.624)",
+       "why": "inverse sine"
+      },
+      {
+       "tex": "\\theta=38.6^\\circ",
+       "why": "1 d.p."
+      }
+     ],
+     "answer": "\\(38.6^\\circ\\)",
+     "label": "Try it yourself 2",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "Find \\(\\theta\\) when the adjacent is \\(11.4\\text{ cm}\\) and the hypotenuse is \\(18.2\\text{ cm}\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='140.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>11.4 cm</text><text x='150.0' y='89.0' font-size='14' text-anchor='start' fill='currentColor'>18.2 cm</text><text x='202' y='152' font-size='13' text-anchor='middle' fill='currentColor'>θ</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Adjacent 11.4 and hypotenuse 18.2 is CAH, so cosine. I want the angle, so I will use inverse cos. I write cos of the angle equals 11.4 over 18.2.",
+       "write": "\\cos\\theta=\\frac{11.4}{18.2}",
+       "mark": "underline"
+      },
+      {
+       "say": "I press SHIFT, then cos, then the fraction 11.4 over 18.2.",
+       "write": "\\theta=\\cos^{-1}\\!\\left(\\frac{11.4}{18.2}\\right)",
+       "mark": "circle",
+       "calc": "shift cos ( 11.4 ÷ 18.2 ) ="
+      },
+      {
+       "say": "That gives 51.2 degrees.",
+       "write": "\\theta=51.2^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\cos\\theta=\\frac{11.4}{18.2}",
+       "why": "CAH"
+      },
+      {
+       "tex": "\\theta=\\cos^{-1}(0.6264)",
+       "why": "inverse cosine"
+      },
+      {
+       "tex": "\\theta=51.2^\\circ",
+       "why": "1 d.p."
+      }
+     ],
+     "answer": "\\(51.2^\\circ\\)",
+     "label": "Try it yourself 3",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Which ratio uses the opposite and the hypotenuse?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Sine",
+      "Cosine",
+      "Tangent"
+     ],
+     "hint": "SOH.",
+     "solution": [
+      {
+       "tex": "\\sin\\theta=\\frac OH",
+       "why": "SOH"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A triangle has hypotenuse \\(20\\text{ cm}\\) and an angle of \\(25^\\circ\\). Find the opposite side to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 8.452365234813989,
+     "tol": 0.02,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Opp = H sin.",
+     "solution": [
+      {
+       "tex": "20\\sin25^\\circ=8.45",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A triangle has hypotenuse \\(9.5\\text{ cm}\\) and an angle of \\(52^\\circ\\). Find the adjacent side to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 5.848784015593754,
+     "tol": 0.02,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Adj = H cos.",
+     "solution": [
+      {
+       "tex": "9.5\\cos52^\\circ=5.85",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The opposite side is \\(6\\text{ cm}\\) and the angle is \\(40^\\circ\\). Find the hypotenuse to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 9.334342961162475,
+     "tol": 0.02,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "H = O / sin.",
+     "solution": [
+      {
+       "tex": "\\frac{6}{\\sin40^\\circ}=9.33",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A \\(6\\text{ m}\\) ramp rises \\(1.2\\text{ m}\\). Find the angle the ramp makes with the ground to 1 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 11.536959032815487,
+     "tol": 0.05,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Rise is the opposite; the ramp is the hypotenuse.",
+     "solution": [
+      {
+       "tex": "\\sin^{-1}\\frac{1.2}{6}=11.5",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A right-angled triangle has adjacent \\(7\\text{ cm}\\) and hypotenuse \\(10\\text{ cm}\\). Find the angle between them to 1 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 45.5729959991943,
+     "tol": 0.05,
+     "unit": "deg",
+     "accept": [],
+     "options": [],
+     "hint": "Cosine.",
+     "solution": [
+      {
+       "tex": "\\cos^{-1}0.7=45.6",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using the wrong ratio - write O, A, H on the diagram first.",
+    "Using shift-sin when finding a SIDE (shift is only for angles)."
+   ],
+   "tip": "Say 'SOH CAH TOA' aloud and tick the two sides you have."
+  },
+  {
+   "id": "15-6",
+   "title": "Exact trigonometric values",
+   "rule": {
+    "heading": "30, 45 and 60 degrees without a calculator",
+    "points": [
+     "For 30, 45 and 60 degrees, sine, cosine and tangent are exact numbers (with fractions and square roots). We need them on papers where calculators are not allowed.",
+     "They come from two special triangles: a right-angled triangle with two equal sides (sides 1, 1 and root 2), and half of an equilateral triangle (a triangle with 3 equal sides), which has sides 1, root 3 and 2.",
+     "If you forget a value, redraw the triangle and read the value off with SOH CAH TOA."
+    ],
+    "tex": [
+     "\\sin30^\\circ=\\tfrac12,\\ \\cos60^\\circ=\\tfrac12,\\ \\sin45^\\circ=\\cos45^\\circ=\\tfrac{\\sqrt2}{2},\\ \\tan45^\\circ=1"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Derive \\(\\sin45^\\circ,\\ \\cos45^\\circ,\\ \\tan45^\\circ\\) using a right triangle with two sides of \\(1\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 280 200' xmlns='http://www.w3.org/2000/svg'><polygon points='60,160 180,160 60,40' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='70,160 70,150 60,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='120.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>1</text><text x='52' y='105.0' font-size='14' text-anchor='end' fill='currentColor'>1</text><text x='130.0' y='94.0' font-size='14' text-anchor='start' fill='currentColor'>√2</text><text x='152' y='152' font-size='13' text-anchor='middle' fill='currentColor'>45°</text><text x='66' y='68' font-size='13' text-anchor='start' fill='currentColor'>45°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "For three special angles, 30, 45 and 60 degrees, the sine, cosine and tangent are exact numbers, such as one half or root 3 over 2. You need them when you are not allowed a calculator.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "We get them by drawing two special triangles and using SOH CAH TOA. If you ever forget a value, just redraw the triangle.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Start with a right-angled triangle with two equal short sides. Let both be 1. Because two sides are equal, the two angles at the base are equal too, so both are 45 degrees.",
+       "write": "1,\\ 1",
+       "mark": "underline"
+      },
+      {
+       "say": "I find the hypotenuse with Pythagoras: the square root of 1 squared plus 1 squared, which is the square root of 2.",
+       "write": "c=\\sqrt{1^2+1^2}=\\sqrt2",
+       "mark": "circle"
+      },
+      {
+       "say": "For a 45 degree angle, the opposite is 1, the adjacent is 1 and the hypotenuse is root 2. Sine is opposite over hypotenuse, and cosine is adjacent over hypotenuse, so both are 1 over root 2. Multiplying top and bottom by root 2 makes that root 2 over 2.",
+       "write": "\\sin45^\\circ=\\cos45^\\circ=\\frac1{\\sqrt2}=\\frac{\\sqrt2}2",
+       "mark": "box"
+      },
+      {
+       "say": "Tangent is opposite over adjacent, which is 1 over 1, so tan 45 is 1.",
+       "write": "\\tan45^\\circ=1",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "c=\\sqrt{1^2+1^2}=\\sqrt2",
+       "why": "Pythagoras"
+      },
+      {
+       "tex": "\\sin45^\\circ=\\frac1{\\sqrt2}=\\cos45^\\circ",
+       "why": "SOH, CAH"
+      },
+      {
+       "tex": "\\tan45^\\circ=\\frac11=1",
+       "why": "TOA"
+      }
+     ],
+     "answer": "\\(\\sin45^\\circ=\\cos45^\\circ=\\frac{\\sqrt2}{2}\\), \\(\\tan45^\\circ=1\\)",
+     "label": "The 45 degree triangle",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Derive \\(\\sin30^\\circ\\), \\(\\cos30^\\circ\\), \\(\\tan30^\\circ\\) and the 60 degree values from half an equilateral triangle of side \\(2\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 280 200' xmlns='http://www.w3.org/2000/svg'><polygon points='60,150 130,150 60,20' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='70,150 70,140 60,140' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='95.0' y='167' font-size='14' text-anchor='middle' fill='currentColor'>1</text><text x='52' y='90.0' font-size='14' text-anchor='end' fill='currentColor'>√3</text><text x='105.0' y='79.0' font-size='14' text-anchor='start' fill='currentColor'>2</text><text x='102' y='142' font-size='13' text-anchor='middle' fill='currentColor'>60°</text><text x='66' y='48' font-size='13' text-anchor='start' fill='currentColor'>30°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "An equilateral triangle has three equal sides and three 60 degree angles. I take one of side 2 and cut it in half down the middle. Now the base is 1 and the hypotenuse is 2.",
+       "write": "2,\\ 1",
+       "mark": "underline"
+      },
+      {
+       "say": "The height comes from Pythagoras. It is a short side, so I subtract: root of 2 squared minus 1 squared, which is root 3.",
+       "write": "h=\\sqrt{2^2-1^2}=\\sqrt3",
+       "mark": "circle"
+      },
+      {
+       "say": "The top angle is now 30 degrees. From there, the opposite is 1, the adjacent is root 3 and the hypotenuse is 2. So sin 30 is one half, cos 30 is root 3 over 2, and tan 30 is 1 over root 3.",
+       "write": "\\sin30^\\circ=\\frac12,\\ \\cos30^\\circ=\\frac{\\sqrt3}2,\\ \\tan30^\\circ=\\frac1{\\sqrt3}",
+       "mark": "box"
+      },
+      {
+       "say": "The angle at the base is 60 degrees. From there, the opposite is root 3 and the adjacent is 1. So sin 60 is root 3 over 2, cos 60 is one half, and tan 60 is root 3.",
+       "write": "\\sin60^\\circ=\\frac{\\sqrt3}2,\\ \\cos60^\\circ=\\frac12,\\ \\tan60^\\circ=\\sqrt3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "h=\\sqrt{2^2-1^2}=\\sqrt3",
+       "why": "Pythagoras"
+      },
+      {
+       "tex": "30^\\circ:\\ \\frac12,\\ \\frac{\\sqrt3}2,\\ \\frac1{\\sqrt3}",
+       "why": "sin, cos, tan"
+      },
+      {
+       "tex": "60^\\circ:\\ \\frac{\\sqrt3}2,\\ \\frac12,\\ \\sqrt3",
+       "why": "sin, cos, tan"
+      }
+     ],
+     "answer": "See the table of exact values",
+     "label": "The 30 / 60 degree triangle",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Without a calculator, find \\(x\\) when the hypotenuse is \\(12\\text{ cm}\\) and the angle is \\(30^\\circ\\) opposite \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='42' y='100.0' font-size='14' text-anchor='end' fill='currentColor'>x</text><text x='150.0' y='89.0' font-size='14' text-anchor='start' fill='currentColor'>12 cm</text><text x='202' y='152' font-size='13' text-anchor='middle' fill='currentColor'>30°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "x is opposite the 30 degree angle and I know the hypotenuse, so we use sine. We are not allowed a calculator, but I know sin 30 exactly: it is one half.",
+       "write": "\\sin30^\\circ=\\frac12",
+       "mark": "underline"
+      },
+      {
+       "say": "So one half equals x over 12.",
+       "write": "\\frac12=\\frac{x}{12}",
+       "mark": "circle"
+      },
+      {
+       "say": "I multiply both sides by 12, so x is one half of 12, which is 6 cm.",
+       "write": "x=\\frac12\\times12=6\\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sin30^\\circ=\\frac{x}{12}",
+       "why": "SOH"
+      },
+      {
+       "tex": "\\frac12=\\frac x{12}",
+       "why": "exact value"
+      },
+      {
+       "tex": "x=6\\text{ cm}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(6\\text{ cm}\\)",
+     "label": "Exact value question 1",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Without a calculator, find \\(x\\) (the hypotenuse) when the opposite is \\(18\\text{ cm}\\) and the angle is \\(45^\\circ\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='42' y='100.0' font-size='14' text-anchor='end' fill='currentColor'>18 cm</text><text x='150.0' y='89.0' font-size='14' text-anchor='start' fill='currentColor'>x</text><text x='202' y='152' font-size='13' text-anchor='middle' fill='currentColor'>45°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The opposite is 18 and the hypotenuse x is unknown. So we use sine again. I know that sin 45 is root 2 over 2.",
+       "write": "\\sin45^\\circ=\\frac{\\sqrt2}2",
+       "mark": "underline"
+      },
+      {
+       "say": "So root 2 over 2 equals 18 over x. I cross multiply: root 2 times x equals 2 times 18, which is 36.",
+       "write": "\\frac{\\sqrt2}{2}=\\frac{18}{x}\\Rightarrow\\sqrt2\\,x=36",
+       "mark": "circle"
+      },
+      {
+       "say": "So x is 36 over root 2. You can leave it like that, or rationalise it (remove the root from the bottom), which gives 18 root 2.",
+       "write": "x=\\frac{36}{\\sqrt2}=18\\sqrt2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sin45^\\circ=\\frac{18}{x}",
+       "why": "SOH"
+      },
+      {
+       "tex": "\\frac{\\sqrt2}2=\\frac{18}x\\Rightarrow x=\\frac{36}{\\sqrt2}",
+       "why": "cross multiply"
+      },
+      {
+       "tex": "x=18\\sqrt2\\ (\\approx25.5)",
+       "why": "rationalise"
+      }
+     ],
+     "answer": "\\(18\\sqrt2\\text{ cm}\\)",
+     "label": "Exact value question 2",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Write the exact value of \\(\\cos60^\\circ\\).",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "θ",
+       "30°",
+       "45°",
+       "60°"
+      ],
+      "rows": [
+       [
+        "sin θ",
+        "1/2",
+        "√2/2",
+        "√3/2"
+       ],
+       [
+        "cos θ",
+        "√3/2",
+        "√2/2",
+        "1/2"
+       ],
+       [
+        "tan θ",
+        "√3/3",
+        "1",
+        "√3"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 0.5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Half of an equilateral triangle.",
+     "solution": [
+      {
+       "tex": "\\cos60^\\circ=\\frac12",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Write the exact value of \\(\\tan45^\\circ\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Opposite = adjacent.",
+     "solution": [
+      {
+       "tex": "\\tan45^\\circ=1",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write the exact value of \\(\\tan60^\\circ\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "√3",
+      "sqrt3",
+      "sqrt(3)",
+      "root3",
+      "\\sqrt{3}"
+     ],
+     "options": [],
+     "hint": "Opposite root 3, adjacent 1.",
+     "solution": [
+      {
+       "tex": "\\tan60^\\circ=\\sqrt3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Without a calculator: a triangle has hypotenuse \\(20\\text{ cm}\\) and an angle \\(30^\\circ\\) opposite side \\(x\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "sin 30 = 1/2.",
+     "solution": [
+      {
+       "tex": "x=20\\times\\frac12=10",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Hypotenuse \\(x\\), opposite \\(6\\text{ cm}\\), angle \\(60^\\circ\\). Find \\(x\\) to 3 s.f. using \\(\\sin60^\\circ=\\frac{\\sqrt3}{2}\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 6.92820323027551,
+     "tol": 0.01,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "x = 6 / sin 60 = 12 / root 3 = 4 root 3.",
+     "solution": [
+      {
+       "tex": "\\sin60^\\circ=\\frac{6}{x}\\Rightarrow x=\\frac{12}{\\sqrt3}",
+       "why": "rearrange"
+      },
+      {
+       "tex": "x=4\\sqrt3=6.93",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the exact value of \\(\\sin30^\\circ+\\cos60^\\circ\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "1/2 + 1/2.",
+     "solution": [
+      {
+       "tex": "\\tfrac12+\\tfrac12=1",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Mixing up sin 30 (1/2) and cos 30 (root 3 over 2). Redraw the triangle - the side opposite 30 is the short side 1.",
+    "Leaving the answer with a root on the bottom is acceptable in most cases - but check the question."
+   ],
+   "tip": "Remember sin 30 = cos 60 = 1/2, and sin 45 = cos 45. Everything else you can rebuild from the triangles."
+  }
+ ],
+ "recap": [
+  "Scale: real length = drawing length x scale; divide to go back. Put both lengths in the same unit before you find a scale.",
+  "Bearings: the angle from north, measured clockwise, always written with three figures. The back bearing is the original plus or minus 180 degrees.",
+  "SOH CAH TOA: label the sides Opposite, Adjacent and Hypotenuse for your angle, then pick the ratio that uses the two sides you are dealing with.",
+  "To find an angle, use the inverse button (shift, then sin, cos or tan) on your calculator.",
+  "Exact values: sin 30 = 1/2, sin 45 = root 2 over 2, sin 60 = root 3 over 2, tan 45 = 1, tan 60 = root 3."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "A map has scale \\(1\\text{ cm}:5\\text{ km}\\). A lake is \\(3.4\\text{ cm}\\) across on the map. Find its real width.",
+   "visual": null,
+   "type": "num",
+   "answer": 17,
+   "tol": 0,
+   "unit": "km",
+   "accept": [],
+   "options": [],
+   "hint": "Multiply by 5.",
+   "solution": [
+    {
+     "tex": "3.4\\times5=17",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Write the bearing \\(63^\\circ\\) in three figures.",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "063",
+    "063°"
+   ],
+   "options": [],
+   "hint": "Three digits.",
+   "solution": [
+    {
+     "tex": "063",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "The bearing of \\(B\\) from \\(A\\) is \\(120^\\circ\\). Find the bearing of \\(A\\) from \\(B\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 300,
+   "tol": 0,
+   "unit": "deg",
+   "accept": [],
+   "options": [],
+   "hint": "Add 180.",
+   "solution": [
+    {
+     "tex": "120+180=300",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find \\(x\\): the opposite to \\(41^\\circ\\) is \\(x\\) and the hypotenuse is \\(14.6\\text{ cm}\\). Give your answer to 3 s.f.",
+   "visual": {
+    "kind": "svg",
+    "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='42' y='100.0' font-size='14' text-anchor='end' fill='currentColor'>x</text><text x='150.0' y='89.0' font-size='14' text-anchor='start' fill='currentColor'>14.6 cm</text><text x='202' y='152' font-size='13' text-anchor='middle' fill='currentColor'>41°</text></svg>"
+   },
+   "type": "num",
+   "answer": 9.578461823261406,
+   "tol": 0.02,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "Sine.",
+   "solution": [
+    {
+     "tex": "14.6\\sin41^\\circ=9.58",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the angle \\(\\theta\\) when the opposite is \\(9.2\\text{ cm}\\) and the adjacent is \\(13.7\\text{ cm}\\), to 1 d.p.",
+   "visual": null,
+   "type": "num",
+   "answer": 33.8826576561528,
+   "tol": 0.05,
+   "unit": "deg",
+   "accept": [],
+   "options": [],
+   "hint": "Inverse tan.",
+   "solution": [
+    {
+     "tex": "\\tan^{-1}\\frac{9.2}{13.7}=33.9",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A kite string is \\(40\\text{ m}\\) long and makes an angle of \\(55^\\circ\\) with the horizontal ground. How high is the kite (3 s.f.)? Assume the string is straight.",
+   "visual": null,
+   "type": "num",
+   "answer": 32.76608177155967,
+   "tol": 0.1,
+   "unit": "m",
+   "accept": [],
+   "options": [],
+   "hint": "Height is opposite; string is hypotenuse.",
+   "solution": [
+    {
+     "tex": "40\\sin55^\\circ=32.8",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Without a calculator, find \\(x\\): hypotenuse \\(10\\text{ cm}\\), angle \\(60^\\circ\\), \\(x\\) is the side adjacent to the \\(60^\\circ\\) angle.",
+   "visual": null,
+   "type": "num",
+   "answer": 5,
+   "tol": 0,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "cos 60 = 1/2.",
+   "solution": [
+    {
+     "tex": "x=10\\cos60^\\circ=5",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A ship sails \\(8\\text{ km}\\) due south and then \\(6\\text{ km}\\) due east. Find the bearing of its final position from the start, to the nearest degree.",
+   "visual": null,
+   "type": "num",
+   "answer": 143.13010235415598,
+   "tol": 1,
+   "unit": "deg",
+   "accept": [],
+   "options": [],
+   "hint": "Angle east of south is tan^-1(6/8) = 36.9; bearing is 180 minus that.",
+   "solution": [
+    {
+     "tex": "\\tan^{-1}\\frac68=36.9^\\circ",
+     "why": "angle from south"
+    },
+    {
+     "tex": "180-36.9=143.1^\\circ\\approx143^\\circ",
+     "why": "bearing"
+    }
+   ]
+  }
+ ]
+}

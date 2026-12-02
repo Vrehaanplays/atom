@@ -1,0 +1,1988 @@
+{
+ "id": 1,
+ "title": "Numbers Foundation",
+ "tagline": "know your numbers, then bend them to your will",
+ "intro": "In this chapter we meet the different kinds of numbers and the basic tools for working with them: factors, HCF and LCM (ways of breaking numbers into pieces), negative numbers, powers, the order of operations (BIDMAS) and rounding. Get these right and the rest of the course gets much easier.",
+ "sections": [
+  {
+   "id": "1-1",
+   "title": "Types of numbers",
+   "rule": {
+    "heading": "The number family",
+    "points": [
+     "Natural numbers are the counting numbers: 1, 2, 3 and so on. Zero is NOT a natural number.",
+     "Integers are whole numbers (no fractions or decimals): negative, zero or positive. An odd number can't be divided exactly by 2; an even number can.",
+     "A prime number is bigger than 1 and has exactly two factors (numbers that divide into it exactly): 1 and itself. 2 is the only even prime, and 1 is not prime.",
+     "Square numbers come from multiplying a whole number by itself: 0, 1, 4, 9, 16, 25 ... A rational number can be written as a fraction of whole numbers; an irrational number (like \\(\\pi\\) or \\(\\sqrt{5}\\)) cannot.",
+     "Symbols: = equals, \\(\\neq\\) not equal to, < less than, > greater than, \\(\\le\\) less than or equal to, \\(\\ge\\) greater than or equal to, \\(\\therefore\\) therefore, \\(\\sqrt{\\ }\\) the positive square root."
+    ],
+    "tex": [
+     "\\text{odd}\\times\\text{odd}=\\text{odd},\\quad \\text{even}\\times\\text{anything}=\\text{even}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "From the set \\(\\{-2,-1,0,1,2,3,4,5\\}\\), list (a) natural numbers, (b) odd numbers, (c) prime numbers.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The question gives us a set, which is just a list of numbers inside curly brackets. We have to pick out the numbers that fit each description.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The key idea: every type of number has a strict test. I'll check each number in the list against the test, one at a time.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Natural numbers are the counting numbers: 1, 2, 3 and so on. Zero and the negatives aren't used for counting, so they're out. That leaves one to five.",
+       "write": "\\text{Natural}: 1,2,3,4,5",
+       "mark": "underline"
+      },
+      {
+       "say": "An odd number can't be divided exactly by two, and negative numbers can be odd too. So the odd ones are minus one, one, three and five.",
+       "write": "\\text{Odd}: -1,1,3,5",
+       "mark": "circle"
+      },
+      {
+       "say": "A prime has exactly two factors, meaning only two numbers divide into it exactly: one and itself. Two, three and five pass. Four fails because two goes into it, and one has just one factor, itself.",
+       "write": "\\text{Prime}: 2,3,5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Natural}=\\{1,2,3,4,5\\}",
+       "why": "counting numbers: no zero, no negatives"
+      },
+      {
+       "tex": "\\text{Odd}=\\{-1,1,3,5\\}",
+       "why": "not divisible by 2"
+      },
+      {
+       "tex": "\\text{Prime}=\\{2,3,5\\}",
+       "why": "exactly two factors"
+      }
+     ],
+     "answer": "Natural: \\(1,2,3,4,5\\); odd: \\(-1,1,3,5\\); prime: \\(2,3,5\\)",
+     "label": "Easy question"
+    },
+    {
+     "level": "medium",
+     "question": "State whether each number is rational or irrational: \\(0.25\\), \\(\\pi\\), \\(\\sqrt{49}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Rational means we can write the number as a fraction with whole numbers on the top and bottom. 0.25 is a quarter, so it's rational.",
+       "write": "0.25=\\frac{1}{4}\\ \\Rightarrow\\ \\text{rational}",
+       "mark": "circle"
+      },
+      {
+       "say": "Pi is a decimal that goes on forever with no repeating pattern, so we can't write it as a fraction. That makes it irrational.",
+       "write": "\\pi\\ \\Rightarrow\\ \\text{irrational}",
+       "mark": "box"
+      },
+      {
+       "say": "The square root of 49 asks: what number times itself makes 49? That's 7, and 7 can be written as seven over one. So it's rational, even though the root sign looks scary.",
+       "write": "\\sqrt{49}=7=\\frac{7}{1}\\ \\Rightarrow\\ \\text{rational}",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "0.25=\\tfrac14",
+       "why": "a fraction, so rational"
+      },
+      {
+       "tex": "\\pi",
+       "why": "never ends or repeats, irrational"
+      },
+      {
+       "tex": "\\sqrt{49}=7=\\tfrac71",
+       "why": "rational"
+      }
+     ],
+     "answer": "Rational, irrational, rational",
+     "label": "Medium question"
+    },
+    {
+     "level": "exam",
+     "question": "From the set \\(\\{-10,-3,0,1,2,5,9,16,20,23\\}\\) list the (a) square numbers, (b) prime numbers, (c) numbers that are neither square nor prime.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Square numbers are a whole number times itself. Zero counts, because 0 times 0 is 0. Then 1 is 1 times 1, 9 is 3 times 3, and 16 is 4 times 4.",
+       "write": "\\text{Square}: 0,1,9,16",
+       "mark": "circle"
+      },
+      {
+       "say": "Primes must be positive and have exactly two factors. Two, five and twenty-three pass. Nine fails because three goes into it, and sixteen and twenty are even, so two goes into them.",
+       "write": "\\text{Prime}: 2,5,23",
+       "mark": "circle"
+      },
+      {
+       "say": "The last group is anything that is neither square nor prime. That leaves the negatives, minus ten and minus three, and also twenty.",
+       "write": "\\text{Neither}: -10,-3,20",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\{0,1,9,16\\}",
+       "why": "0x0, 1x1, 3x3, 4x4"
+      },
+      {
+       "tex": "\\{2,5,23\\}",
+       "why": "only two factors"
+      },
+      {
+       "tex": "\\{-10,-3,20\\}",
+       "why": "the rest"
+      }
+     ],
+     "answer": "(a) \\(\\{0,1,9,16\\}\\) (b) \\(\\{2,5,23\\}\\) (c) \\(\\{-10,-3,20\\}\\)",
+     "label": "Hard question"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "How many prime numbers are there from 1 to 20 inclusive?",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Write out 2, 3, 5, 7 and keep going. A prime has only two factors, so skip every even number after 2.",
+     "solution": [
+      {
+       "tex": "2,3,5,7,11,13,17,19",
+       "why": "the primes up to 20"
+      },
+      {
+       "tex": "8",
+       "why": "count them"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Which of these is an integer but not a natural number?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(5\\)",
+      "\\(0\\)",
+      "\\(\\frac12\\)",
+      "\\(\\sqrt{2}\\)"
+     ],
+     "hint": "Natural numbers start at 1. Which whole number sits just before 1?",
+     "solution": [
+      {
+       "tex": "0",
+       "why": "a whole number, but natural numbers start at 1"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "How many square numbers are in the set \\(\\{0,1,2,4,8,9,12,16,25,30\\}\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "A square number is a whole number times itself, like 3 × 3 = 9. Check each number in the set.",
+     "solution": [
+      {
+       "tex": "0,1,4,9,16,25",
+       "why": "a whole number times itself"
+      },
+      {
+       "tex": "6",
+       "why": "count"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which of these is irrational?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\sqrt{16}\\)",
+      "\\(0.\\dot{3}\\)",
+      "\\(\\sqrt{20}\\)",
+      "\\(\\frac{22}{7}\\)"
+     ],
+     "hint": "An irrational number can't be written as a fraction. Try writing each option as a fraction.",
+     "solution": [
+      {
+       "tex": "\\sqrt{16}=4,\\ 0.\\dot3=\\tfrac13,\\ \\tfrac{22}{7}",
+       "why": "all rational"
+      },
+      {
+       "tex": "\\sqrt{20}",
+       "why": "20 is not a square number, so irrational"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Write in symbols: 'the sum of -5 and -9 is less than 0'.",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\((-5)+(-9)<0\\)",
+      "\\((-5)-(-9)<0\\)",
+      "\\((-5)+(-9)>0\\)",
+      "\\(-5-9=0\\)"
+     ],
+     "hint": "'Sum' means add. 'Less than' uses the < sign.",
+     "solution": [
+      {
+       "tex": "(-5)+(-9)<0",
+       "why": "sum means add, 'less than 0' means < 0"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(a\\) is odd and \\(b\\) is even. Which must be even?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(a\\times b\\)",
+      "\\(a+b\\)",
+      "\\(a\\times a\\)",
+      "\\(a-b\\)"
+     ],
+     "hint": "Try real numbers: a = 3 (odd) and b = 2 (even). Work out each answer and see which one is even.",
+     "solution": [
+      {
+       "tex": "3\\times2=6,\\ 3+2=5,\\ 3\\times3=9,\\ 3-2=1",
+       "why": "only the product is even"
+      },
+      {
+       "tex": "a\\times b",
+       "why": "even x anything = even"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Zero is not a natural number, and 1 is not prime (it only has one factor).",
+    "2 is prime, and it's the only even prime.",
+    "Zero IS a square number, because 0 × 0 = 0."
+   ],
+   "tip": "Learn the primes up to 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29. Then you don't have to check each time."
+  },
+  {
+   "id": "1-2",
+   "title": "Factors, multiples and primes",
+   "rule": {
+    "heading": "Factors, multiples, HCF and LCM",
+    "points": [
+     "A multiple of a number is what you get by multiplying it by a whole number (multiples of 6: 6, 12, 18, 24, ...). A factor is a number that divides into it exactly (factors of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36).",
+     "A composite number has more than two factors. 1 is neither prime nor composite.",
+     "Prime factorisation means writing a number as a product (a multiplication) of primes only. Use a factor tree or keep dividing by primes, and write repeats as powers, like 2 × 2 × 2 = 2³.",
+     "HCF is the Highest Common Factor: the biggest number that divides into both. Write both numbers as prime factors, take the SMALLEST power of each prime they share, and multiply.",
+     "LCM is the Lowest Common Multiple: the smallest number that both numbers divide into. Write both as prime factors, take the BIGGEST power of every prime that appears, and multiply."
+    ],
+    "tex": [
+     "72 = 2^3\\times 3^2",
+     "\\text{HCF}\\to\\text{smallest powers},\\quad \\text{LCM}\\to\\text{biggest powers}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Express 72 as a product of its prime factors.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Every whole number bigger than 1 can be built by multiplying primes together. Writing a number this way is called prime factorisation.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A factor tree does it for us: split the number into two factors, then keep splitting any factor that isn't prime, until every end of the tree is a prime.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "I pick any pair that multiplies to 72, say 2 times 36. Two is prime, so that branch stops. 36 isn't prime, so it keeps going.",
+       "write": "72 = 2\\times 36",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I split 36 into 2 times 18. Another prime two, so that branch stops too.",
+       "write": "36 = 2\\times 18",
+       "mark": null
+      },
+      {
+       "say": "18 is 2 times 9, and 9 is 3 times 3. Now every number at the bottom of the tree is prime, so I stop.",
+       "write": "18 = 2\\times 9,\\quad 9=3\\times 3",
+       "mark": "circle"
+      },
+      {
+       "say": "I collect the primes from the ends: three twos and two threes. A power shows how many times a number repeats, so 2 times 2 times 2 is 2 cubed, and 3 times 3 is 3 squared.",
+       "write": "72 = 2\\times2\\times2\\times3\\times3 = 2^3\\times 3^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "72 = 2\\times 36 = 2\\times 2\\times 18",
+       "why": "split until all primes"
+      },
+      {
+       "tex": "= 2\\times2\\times2\\times3\\times3",
+       "why": "all prime"
+      },
+      {
+       "tex": "= 2^3\\times 3^2",
+       "why": "use powers"
+      }
+     ],
+     "answer": "\\(2^3\\times 3^2\\)",
+     "label": "Prime factorisation (factor tree)"
+    },
+    {
+     "level": "medium",
+     "question": "Find the HCF of 48 and 108.",
+     "visual": null,
+     "board": [
+      {
+       "say": "HCF means highest common factor: the biggest number that divides exactly into both. Step one: write each number as primes. 48 is 2 to the power 4, times 3.",
+       "write": "48 = 2^4\\times 3",
+       "mark": "underline"
+      },
+      {
+       "say": "108 is 2 squared times 3 cubed. I found both with a factor tree, just like the last example.",
+       "write": "108 = 2^2\\times 3^3",
+       "mark": "underline"
+      },
+      {
+       "say": "Step two: look at the primes that both numbers share, here 2 and 3. For each one I take the smaller power: 2 squared, and 3 to the power 1.",
+       "write": "2^2,\\ 3^1",
+       "mark": "circle"
+      },
+      {
+       "say": "Step three: multiply them. 2 squared is 4, and 4 times 3 is 12. So 12 is the biggest number that goes into both 48 and 108.",
+       "write": "\\text{HCF} = 4\\times 3 = 12",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "48=2^4\\times3,\\quad 108=2^2\\times3^3",
+       "why": "prime factors"
+      },
+      {
+       "tex": "2^2\\times 3^1",
+       "why": "smallest powers"
+      },
+      {
+       "tex": "4\\times3=12",
+       "why": "multiply"
+      }
+     ],
+     "answer": "HCF \\(=12\\)",
+     "label": "HCF by prime factorisation"
+    },
+    {
+     "level": "exam",
+     "question": "Find the HCF and the LCM of 84 and 60.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Same method. First write each number as primes. 84 is 2 squared times 3 times 7.",
+       "write": "84 = 2^2\\times3\\times7",
+       "mark": "underline"
+      },
+      {
+       "say": "And 60 is 2 squared times 3 times 5.",
+       "write": "60 = 2^2\\times3\\times5",
+       "mark": "underline"
+      },
+      {
+       "say": "For the HCF I only use primes found in BOTH numbers, with the smaller power. Seven and five appear in just one number, so they're out. That leaves 2 squared times 3, which is 12.",
+       "write": "\\text{HCF}=2^2\\times3=12",
+       "mark": "circle"
+      },
+      {
+       "say": "The LCM is the lowest common multiple: the smallest number that both 84 and 60 divide into. Now I use every prime from either number, with the bigger power. That includes seven and five: 4 times 3 times 5 times 7 is 420.",
+       "write": "\\text{LCM}=2^2\\times3\\times5\\times7=420",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "84=2^2\\times3\\times7,\\ 60=2^2\\times3\\times5",
+       "why": "prime factors"
+      },
+      {
+       "tex": "\\text{HCF}=2^2\\times3=12",
+       "why": "smallest powers, shared primes"
+      },
+      {
+       "tex": "\\text{LCM}=2^2\\times3\\times5\\times7=420",
+       "why": "biggest powers, all primes"
+      }
+     ],
+     "answer": "HCF \\(=12\\), LCM \\(=420\\)",
+     "label": "HCF and LCM together"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "How many factors does 36 have?",
+     "visual": null,
+     "type": "num",
+     "answer": 9,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Find pairs that multiply to 36: 1 × 36, 2 × 18, 3 × 12 ... List every number in those pairs, counting each number once.",
+     "solution": [
+      {
+       "tex": "1,2,3,4,6,9,12,18,36",
+       "why": "all factors"
+      },
+      {
+       "tex": "9",
+       "why": "count"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Express 24 as a product of prime factors (write e.g. 2^3*5).",
+     "visual": null,
+     "type": "text",
+     "answer": "",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "2^3*3",
+      "2^3x3",
+      "2^3×3",
+      "3*2^3",
+      "3×2^3"
+     ],
+     "options": [],
+     "hint": "Divide by 2 while you can, then try 3, then 5. Keep going until every number is prime.",
+     "solution": [
+      {
+       "tex": "24=2\\times12=2\\times2\\times6=2\\times2\\times2\\times3",
+       "why": "split"
+      },
+      {
+       "tex": "2^3\\times3",
+       "why": "powers"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the HCF of 12 and 18.",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Write each number as primes first: 12 = 2² × 3 and 18 = 2 × 3². For the HCF take the smaller power of each shared prime.",
+     "solution": [
+      {
+       "tex": "12=2^2\\times3,\\ 18=2\\times3^2",
+       "why": "prime factors"
+      },
+      {
+       "tex": "2\\times3=6",
+       "why": "smallest powers"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the LCM of 60 and 78.",
+     "visual": null,
+     "type": "num",
+     "answer": 780,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Write each as primes: 60 = 2² × 3 × 5 and 78 = 2 × 3 × 13. For the LCM take every prime, with its bigger power.",
+     "solution": [
+      {
+       "tex": "60=2^2\\times3\\times5,\\ 78=2\\times3\\times13",
+       "why": "prime factors"
+      },
+      {
+       "tex": "2^2\\times3\\times5\\times13=780",
+       "why": "biggest powers"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write 285 as a product of prime factors (e.g. 2*3*5).",
+     "visual": null,
+     "type": "text",
+     "answer": "",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "3*5*19",
+      "3x5x19",
+      "3×5×19",
+      "19*5*3",
+      "5*3*19"
+     ],
+     "options": [],
+     "hint": "285 ends in 5, so 5 divides into it. Divide by 5 first, then keep splitting.",
+     "solution": [
+      {
+       "tex": "285=5\\times57",
+       "why": "ends in 5"
+      },
+      {
+       "tex": "57=3\\times19",
+       "why": "both prime"
+      },
+      {
+       "tex": "285=3\\times5\\times19",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the HCF and LCM of 154 and 88. Write as HCF,LCM.",
+     "visual": null,
+     "type": "text",
+     "answer": "",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "22,616",
+      "hcf=22,lcm=616",
+      "22and616"
+     ],
+     "options": [],
+     "hint": "Primes first: 154 = 2 × 7 × 11 and 88 = 2³ × 11. HCF uses shared primes with the smaller power; LCM uses all the primes with the bigger power.",
+     "solution": [
+      {
+       "tex": "154=2\\times7\\times11,\\ 88=2^3\\times11",
+       "why": "prime factors"
+      },
+      {
+       "tex": "\\text{HCF}=2\\times11=22",
+       "why": "smallest powers"
+      },
+      {
+       "tex": "\\text{LCM}=2^3\\times7\\times11=616",
+       "why": "biggest powers"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "HCF: SMALLEST powers of the shared primes. LCM: BIGGEST powers of all the primes. Mixing these up is the classic slip.",
+    "For the HCF, ignore primes that appear in only one number. (Their power in the other number is 0, and anything to the power 0 is 1.)",
+    "1 is not a prime number."
+   ],
+   "tip": "Memory trick: the Lowest common multiple uses the biggest powers, and the Highest common factor uses the smallest powers. They swap!"
+  },
+  {
+   "id": "1-3",
+   "title": "Directed numbers",
+   "rule": {
+    "heading": "Positive and negative numbers",
+    "points": [
+     "A directed number is a number with a sign, positive or negative. On a number line, the further right a number is, the bigger it is.",
+     "Adding moves you right and subtracting moves you left. A negative number flips the direction.",
+     "Adding numbers with the same sign: add the sizes and keep the sign. Different signs: subtract the smaller size from the bigger, and keep the sign of the bigger one.",
+     "Multiplying or dividing: same signs give a plus, different signs give a minus."
+    ],
+    "tex": [
+     "(+)\\times(+)=+,\\ (-)\\times(-)=+,\\ (+)\\times(-)=-"
+    ],
+    "visual": {
+     "kind": "svg",
+     "svg": "<svg viewBox='0 0 440 60'><line x1='10' y1='25' x2='430' y2='25' stroke='currentColor' stroke-width='2'/><line x1='20' y1='19' x2='20' y2='31' stroke='currentColor'/><text x='20' y='50' font-size='13' text-anchor='middle' fill='currentColor'>-5</text><line x1='60' y1='19' x2='60' y2='31' stroke='currentColor'/><text x='60' y='50' font-size='13' text-anchor='middle' fill='currentColor'>-4</text><line x1='100' y1='19' x2='100' y2='31' stroke='currentColor'/><text x='100' y='50' font-size='13' text-anchor='middle' fill='currentColor'>-3</text><line x1='140' y1='19' x2='140' y2='31' stroke='currentColor'/><text x='140' y='50' font-size='13' text-anchor='middle' fill='currentColor'>-2</text><line x1='180' y1='19' x2='180' y2='31' stroke='currentColor'/><text x='180' y='50' font-size='13' text-anchor='middle' fill='currentColor'>-1</text><line x1='220' y1='19' x2='220' y2='31' stroke='currentColor'/><text x='220' y='50' font-size='13' text-anchor='middle' fill='currentColor'>0</text><line x1='260' y1='19' x2='260' y2='31' stroke='currentColor'/><text x='260' y='50' font-size='13' text-anchor='middle' fill='currentColor'>1</text><line x1='300' y1='19' x2='300' y2='31' stroke='currentColor'/><text x='300' y='50' font-size='13' text-anchor='middle' fill='currentColor'>2</text><line x1='340' y1='19' x2='340' y2='31' stroke='currentColor'/><text x='340' y='50' font-size='13' text-anchor='middle' fill='currentColor'>3</text><line x1='380' y1='19' x2='380' y2='31' stroke='currentColor'/><text x='380' y='50' font-size='13' text-anchor='middle' fill='currentColor'>4</text><line x1='420' y1='19' x2='420' y2='31' stroke='currentColor'/><text x='420' y='50' font-size='13' text-anchor='middle' fill='currentColor'>5</text></svg>"
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Work out (a) \\(1+(-5)\\)  (b) \\(-3+(-2)\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 440 60'><line x1='10' y1='25' x2='430' y2='25' stroke='currentColor' stroke-width='2'/><line x1='20' y1='19' x2='20' y2='31' stroke='currentColor'/><text x='20' y='50' font-size='13' text-anchor='middle' fill='currentColor'>-5</text><line x1='60' y1='19' x2='60' y2='31' stroke='currentColor'/><text x='60' y='50' font-size='13' text-anchor='middle' fill='currentColor'>-4</text><line x1='100' y1='19' x2='100' y2='31' stroke='currentColor'/><text x='100' y='50' font-size='13' text-anchor='middle' fill='currentColor'>-3</text><line x1='140' y1='19' x2='140' y2='31' stroke='currentColor'/><text x='140' y='50' font-size='13' text-anchor='middle' fill='currentColor'>-2</text><line x1='180' y1='19' x2='180' y2='31' stroke='currentColor'/><text x='180' y='50' font-size='13' text-anchor='middle' fill='currentColor'>-1</text><line x1='220' y1='19' x2='220' y2='31' stroke='currentColor'/><text x='220' y='50' font-size='13' text-anchor='middle' fill='currentColor'>0</text><line x1='260' y1='19' x2='260' y2='31' stroke='currentColor'/><text x='260' y='50' font-size='13' text-anchor='middle' fill='currentColor'>1</text><line x1='300' y1='19' x2='300' y2='31' stroke='currentColor'/><text x='300' y='50' font-size='13' text-anchor='middle' fill='currentColor'>2</text><line x1='340' y1='19' x2='340' y2='31' stroke='currentColor'/><text x='340' y='50' font-size='13' text-anchor='middle' fill='currentColor'>3</text><line x1='380' y1='19' x2='380' y2='31' stroke='currentColor'/><text x='380' y='50' font-size='13' text-anchor='middle' fill='currentColor'>4</text><line x1='420' y1='19' x2='420' y2='31' stroke='currentColor'/><text x='420' y='50' font-size='13' text-anchor='middle' fill='currentColor'>5</text><circle cx='260' cy='25' r='5' fill='currentColor'/><circle cx='60' cy='25' r='5' fill='currentColor'/></svg>"
+     },
+     "board": [
+      {
+       "say": "Directed numbers are numbers that can be positive or negative. Picture a number line: zero in the middle, positives to the right and negatives to the left.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Adding means walking right and subtracting means walking left. When a negative number is involved, the direction flips.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "I start at 1 on the number line. Adding a negative number is the same as subtracting, so plus minus five becomes just minus five. That's five steps left.",
+       "write": "1+(-5)=1-5",
+       "mark": "arrow"
+      },
+      {
+       "say": "Counting left from one: zero, minus one, minus two, minus three, minus four. I land on minus four.",
+       "write": "=-4",
+       "mark": "box"
+      },
+      {
+       "say": "Second one: plus a minus again becomes a minus, so this is minus three minus two. From minus three I walk two steps left and land on minus five.",
+       "write": "-3+(-2)=-3-2=-5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "1+(-5)=1-5",
+       "why": "+(-) becomes -"
+      },
+      {
+       "tex": "=-4",
+       "why": "answer (a)"
+      },
+      {
+       "tex": "-3+(-2)=-5",
+       "why": "same signs: add values, keep the sign"
+      }
+     ],
+     "answer": "(a) \\(-4\\) (b) \\(-5\\)",
+     "label": "Adding directed numbers"
+    },
+    {
+     "level": "medium",
+     "question": "Work out (a) \\(2-4\\)  (b) \\(-3-(-2)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Two minus four. Subtracting means walking left, so from two I go four steps left: one, zero, minus one, minus two.",
+       "write": "2-4=-2",
+       "mark": "box"
+      },
+      {
+       "say": "Now minus three, minus a negative two. Taking away a negative flips the direction, so the two minus signs together turn into a plus. It becomes minus three plus two.",
+       "write": "-3-(-2)=-3+2",
+       "mark": "circle"
+      },
+      {
+       "say": "Plus two means two steps right. From minus three I go to minus two, then minus one. The answer is minus one.",
+       "write": "=-1",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2-4=-2",
+       "why": "4 steps left"
+      },
+      {
+       "tex": "-3-(-2)=-3+2",
+       "why": "minus a minus = plus"
+      },
+      {
+       "tex": "=-1",
+       "why": "answer (b)"
+      }
+     ],
+     "answer": "(a) \\(-2\\) (b) \\(-1\\)",
+     "label": "Subtracting directed numbers"
+    },
+    {
+     "level": "exam",
+     "question": "On Monday the temperature was \\(-3^\\circ\\)C. By Wednesday it had dropped by \\(7^\\circ\\)C, then rose by \\(12^\\circ\\)C on Thursday. What was the temperature on Thursday?",
+     "visual": null,
+     "board": [
+      {
+       "say": "The temperature starts at minus three. 'Dropped by seven' means it went down, so we subtract seven.",
+       "write": "-3-7",
+       "mark": "underline"
+      },
+      {
+       "say": "From minus three I walk seven steps left, which takes me to minus ten.",
+       "write": "=-10",
+       "mark": "circle"
+      },
+      {
+       "say": "Then it rose by twelve, so we add twelve: twelve steps right from minus ten. That lands on two degrees.",
+       "write": "-10+12=2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "-3-7+12",
+       "why": "drop then rise"
+      },
+      {
+       "tex": "=-10+12",
+       "why": "left 7"
+      },
+      {
+       "tex": "=2",
+       "why": "right 12"
+      }
+     ],
+     "answer": "\\(2^\\circ\\)C",
+     "label": "Hard question"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\(5+(-8)\\)",
+     "visual": null,
+     "type": "num",
+     "answer": -3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "The signs are different, so think about the gap between 8 and 5. Then decide which number is bigger and what its sign is.",
+     "solution": [
+      {
+       "tex": "8-5=3",
+       "why": "subtract smaller from bigger"
+      },
+      {
+       "tex": "-3",
+       "why": "the 8 is negative, so keep -"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "\\((-4)\\times(-6)\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 24,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Both numbers are negative. Same signs when multiplying give a plus. First multiply 4 × 6.",
+     "solution": [
+      {
+       "tex": "4\\times6=24",
+       "why": "values"
+      },
+      {
+       "tex": "+24",
+       "why": "same signs give +"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(-6-(-9)\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Minus a negative turns into a plus, so rewrite the question as −6 + 9.",
+     "solution": [
+      {
+       "tex": "-6+9",
+       "why": "minus minus = plus"
+      },
+      {
+       "tex": "3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(-48\\div6\\)",
+     "visual": null,
+     "type": "num",
+     "answer": -8,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "First work out 48 ÷ 6. Then pick the sign: different signs when dividing give a minus.",
+     "solution": [
+      {
+       "tex": "48\\div6=8",
+       "why": "values"
+      },
+      {
+       "tex": "-8",
+       "why": "different signs give -"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write in ascending order: \\(7,-9,-2,0,-4\\) (e.g. -9,-4,...)",
+     "visual": null,
+     "type": "text",
+     "answer": "",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "-9,-4,-2,0,7"
+     ],
+     "options": [],
+     "hint": "Ascending means smallest to biggest. The more negative a number is, the smaller it is, so start with −9.",
+     "solution": [
+      {
+       "tex": "-9<-4<-2<0<7",
+       "why": "left to right on the number line"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "At 6 am the temperature was \\(-5^\\circ\\)C. It rose by \\(9^\\circ\\)C, then fell by \\(6^\\circ\\)C. What is the final temperature (degrees C)?",
+     "visual": null,
+     "type": "num",
+     "answer": -2,
+     "tol": 0,
+     "unit": "°C",
+     "accept": [],
+     "options": [],
+     "hint": "Work in order: start at −5, add 9, then subtract 6.",
+     "solution": [
+      {
+       "tex": "-5+9=4",
+       "why": "rise"
+      },
+      {
+       "tex": "4-6=-2",
+       "why": "fall"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Two minus signs together become a plus: \\(3-(-2)=5\\).",
+    "A negative number with a bigger digit is SMALLER: \\(-8<-2\\), because −8 is further left on the number line.",
+    "Adding numbers with the same sign: add the sizes and keep the sign. Don't subtract."
+   ],
+   "tip": "If the number line confuses you, use the sign rules instead. They're quicker in a no-calculator paper."
+  },
+  {
+   "id": "1-4",
+   "title": "Powers, roots and indices",
+   "rule": {
+    "heading": "Laws of indices",
+    "points": [
+     "In \\(a^n\\), a is the base and n is the power (also called the index): multiply a by itself n times. A square root undoes squaring; the calculator gives only the positive root.",
+     "Without a calculator: split the number into prime factors, then take pairs (for a square root) or triples (for a cube root).",
+     "Multiplying powers of the same base: add the powers. Dividing: subtract the powers. A power of a power: multiply the powers. Any number to the power 0 is 1.",
+     "A negative power means 'one over' (the reciprocal). A fractional power means a root, e.g. a power of one half is a square root."
+    ],
+    "tex": [
+     "a^m\\times a^n=a^{m+n},\\quad a^m\\div a^n=a^{m-n},\\quad (a^m)^n=a^{mn}",
+     "a^0=1,\\quad a^{-n}=\\frac{1}{a^n},\\quad a^{\\frac{m}{n}}=\\left(\\sqrt[n]{a}\\right)^m"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Simplify (a) \\(2^4\\times2^3\\)  (b) \\(5^7\\div5^2\\)  (c) \\((3^2)^4\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "In 2 to the power 4, the 2 is the base and the little 4 is the power, also called the index. It tells us how many 2s to multiply together.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "There are three rules for combining powers, and they only work when the bases are the same. Multiply: add the powers. Divide: subtract the powers. Power of a power: multiply the powers.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Same base, 2, and we're multiplying, so we add the powers: four plus three is seven. Four twos times three twos is seven twos.",
+       "write": "2^4\\times2^3=2^{4+3}=2^7",
+       "mark": "circle"
+      },
+      {
+       "say": "Same base, 5, and we're dividing, so we subtract the powers: seven minus two is five.",
+       "write": "5^7\\div5^2=5^{7-2}=5^5",
+       "mark": "circle"
+      },
+      {
+       "say": "This is a power of a power: 3 squared, all raised to the power 4. We multiply the powers: two times four is eight.",
+       "write": "(3^2)^4=3^{2\\times4}=3^8",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2^4\\times2^3=2^7",
+       "why": "add powers"
+      },
+      {
+       "tex": "5^7\\div5^2=5^5",
+       "why": "subtract powers"
+      },
+      {
+       "tex": "(3^2)^4=3^8",
+       "why": "multiply powers"
+      }
+     ],
+     "answer": "(a) \\(2^7\\) (b) \\(5^5\\) (c) \\(3^8\\)",
+     "label": "Laws of indices"
+    },
+    {
+     "level": "medium",
+     "question": "Without a calculator, find (a) \\(\\sqrt{225}\\)  (b) \\(\\sqrt[3]{216}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A square root asks: what number times itself gives this? Without a calculator, I split 225 into primes: 5 times 45, then 45 is 5 times 9, and 9 is 3 times 3.",
+       "write": "225=5\\times5\\times3\\times3",
+       "mark": "underline"
+      },
+      {
+       "say": "Now I group the primes into matching pairs. The root of 5 times 5 is 5, and the root of 3 times 3 is 3. Multiplying: 5 times 3 is 15.",
+       "write": "\\sqrt{5\\times5}\\times\\sqrt{3\\times3}=5\\times3=15",
+       "mark": "box"
+      },
+      {
+       "say": "A cube root asks: what number multiplied by itself three times gives this? So I need triples of the same prime. 216 splits into 2 times 2 times 2, times 3 times 3 times 3.",
+       "write": "216=2^3\\times3^3",
+       "mark": "underline"
+      },
+      {
+       "say": "One triple of twos gives a 2, and one triple of threes gives a 3. Multiply them: 2 times 3 is 6.",
+       "write": "\\sqrt[3]{216}=2\\times3=6",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "225=5^2\\times3^2",
+       "why": "prime factors"
+      },
+      {
+       "tex": "\\sqrt{225}=5\\times3=15",
+       "why": "pairs"
+      },
+      {
+       "tex": "216=2^3\\times3^3,\\ \\sqrt[3]{216}=6",
+       "why": "triples"
+      }
+     ],
+     "answer": "(a) 15 (b) 6",
+     "label": "Roots without a calculator",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Evaluate \\(16^{\\frac34}\\) without a calculator, and express \\(\\frac{1}{125}\\) as a power of 5.",
+     "visual": null,
+     "board": [
+      {
+       "say": "A fractional power like three quarters means a root and a power at once. The numbers get big if I root first, so I rewrite 16 as 2 to the power 4 and use the power-of-a-power rule.",
+       "write": "16^{\\frac34}=(2^4)^{\\frac34}",
+       "mark": "arrow"
+      },
+      {
+       "say": "I multiply the powers: 4 times three quarters. The fours cancel, leaving 3. So I have 2 cubed, which is 8.",
+       "write": "=2^{4\\times\\frac34}=2^3=8",
+       "mark": "box"
+      },
+      {
+       "say": "Now one over 125. I notice that 125 is 5 times 5 times 5, which is 5 cubed.",
+       "write": "\\frac{1}{125}=\\frac{1}{5^3}",
+       "mark": "underline"
+      },
+      {
+       "say": "A negative power means 'one over'. So one over 5 cubed can be written as 5 to the power minus 3.",
+       "write": "=5^{-3}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "16^{3/4}=(2^4)^{3/4}=2^3=8",
+       "why": "write 16 as 2^4"
+      },
+      {
+       "tex": "\\frac{1}{125}=\\frac{1}{5^3}=5^{-3}",
+       "why": "negative index"
+      }
+     ],
+     "answer": "\\(8\\) and \\(5^{-3}\\)",
+     "label": "Hard question",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\(3^4\\div3^2\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 9,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Same base, dividing: subtract the powers. Then work out the answer.",
+     "solution": [
+      {
+       "tex": "3^{4-2}=3^2",
+       "why": "subtract"
+      },
+      {
+       "tex": "9",
+       "why": "evaluate"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "\\(2^{-3}\\) as a decimal",
+     "visual": null,
+     "type": "num",
+     "answer": 0.125,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "A negative power means 'one over'. Write 2⁻³ as 1 over 2³, then turn it into a decimal.",
+     "solution": [
+      {
+       "tex": "2^{-3}=\\frac{1}{2^3}",
+       "why": "reciprocal"
+      },
+      {
+       "tex": "=\\frac18=0.125",
+       "why": "evaluate"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(\\sqrt[3]{512}\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Which whole number multiplied by itself three times gives 512? Try 8 × 8 × 8.",
+     "solution": [
+      {
+       "tex": "8^3=512",
+       "why": "cube"
+      },
+      {
+       "tex": "8",
+       "why": "cube root"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write 450 in prime factor index form (e.g. 2*3^2*5).",
+     "visual": null,
+     "type": "text",
+     "answer": "",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "2*3^2*5^2",
+      "2x3^2x5^2",
+      "2×3^2×5^2",
+      "3^2*2*5^2",
+      "5^2*3^2*2"
+     ],
+     "options": [],
+     "hint": "450 is even, so divide by 2 first. Then split 225 into primes, and write repeats as powers.",
+     "solution": [
+      {
+       "tex": "450=2\\times225",
+       "why": "even"
+      },
+      {
+       "tex": "225=3^2\\times5^2",
+       "why": "prime factors"
+      },
+      {
+       "tex": "450=2\\times3^2\\times5^2",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(81^{\\frac34}\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 27,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Write 81 as 3 to the power 4, then multiply the powers.",
+     "solution": [
+      {
+       "tex": "81=3^4",
+       "why": "base 3"
+      },
+      {
+       "tex": "(3^4)^{3/4}=3^3",
+       "why": "multiply powers"
+      },
+      {
+       "tex": "27",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Write \\(\\frac{1}{125}\\) as a power of 5.",
+     "visual": null,
+     "type": "text",
+     "answer": "",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "5^-3",
+      "5^(-3)",
+      "5^{-3}"
+     ],
+     "options": [],
+     "hint": "125 is 5 × 5 × 5. Write it as a power of 5, then use a negative power for 'one over'.",
+     "solution": [
+      {
+       "tex": "\\frac1{125}=\\frac1{5^3}",
+       "why": "125 = 5^3"
+      },
+      {
+       "tex": "5^{-3}",
+       "why": "negative index"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "\\(a^{-n}\\) is NOT negative: \\(2^{-3}=\\frac18\\), not \\(-8\\). The minus sign means 'one over'.",
+    "The laws of indices only work when the bases are the same.",
+    "\\(a^0=1\\) for any number a that isn't zero.",
+    "\\(\\sqrt{49}=7\\) only; the calculator never gives −7."
+   ],
+   "tip": "For a fractional power, the bottom number is the root and the top number is the power, e.g. \\(27^{2/3}=(\\sqrt[3]{27})^2=9\\). Do the root first so the numbers stay small."
+  },
+  {
+   "id": "1-5",
+   "title": "Order of operations",
+   "rule": {
+    "heading": "BIDMAS",
+    "points": [
+     "BIDMAS tells us the order to work in. Brackets first (innermost bracket outwards), then Indices (powers and roots), then Division and Multiplication (left to right), then Addition and Subtraction (left to right)."
+    ],
+    "tex": [
+     "B\\to I\\to DM\\to AS"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Evaluate (a) \\((4+7)\\times3\\)  (b) \\(2^3\\times\\sqrt{16}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "When a calculation has several operations, the order we do them in changes the answer. BIDMAS is a memory aid for the right order: Brackets, Indices, Division and Multiplication, Addition and Subtraction.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "An index is a power, like the 3 in 2 cubed. Roots count at the Indices level too.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Brackets come first, so I work out four plus seven inside the bracket to get eleven. Then I multiply by three: thirty-three.",
+       "write": "(4+7)\\times3=11\\times3=33",
+       "mark": "box"
+      },
+      {
+       "say": "There are no brackets, so indices come next. Two cubed is 2 times 2 times 2, which is eight, and the square root of sixteen is four. Now I multiply: thirty-two.",
+       "write": "2^3\\times\\sqrt{16}=8\\times4=32",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(4+7)\\times3=11\\times3=33",
+       "why": "brackets first"
+      },
+      {
+       "tex": "2^3\\times\\sqrt{16}=8\\times4=32",
+       "why": "indices first"
+      }
+     ],
+     "answer": "(a) 33 (b) 32",
+     "label": "Levels 1 and 2",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Evaluate \\(50\\div25+5\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "No brackets or indices here. Division comes before addition in BIDMAS, so I do fifty divided by twenty-five first. That's two.",
+       "write": "50\\div25=2",
+       "mark": "underline"
+      },
+      {
+       "say": "Then I add the five: two plus five is seven.",
+       "write": "2+5=7",
+       "mark": "box"
+      },
+      {
+       "say": "Let's see why the order matters. If I added first, I'd get fifty divided by thirty, which is about 1.67. A completely different answer, and the wrong one.",
+       "write": "50\\div(25+5)=1.67\\ \\text{(wrong)}",
+       "mark": "highlight"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "50\\div25+5",
+       "why": "start"
+      },
+      {
+       "tex": "=2+5",
+       "why": "divide first"
+      },
+      {
+       "tex": "=7",
+       "why": "answer"
+      }
+     ],
+     "answer": "7",
+     "label": "Level 3",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Evaluate \\(200\\times\\{100-[4\\times(2+8)]\\}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "There are brackets inside brackets. I always start with the innermost pair, the round one. Two plus eight is ten.",
+       "write": "200\\times\\{100-[4\\times10]\\}",
+       "mark": "circle"
+      },
+      {
+       "say": "Next, the square bracket: four times ten is forty.",
+       "write": "200\\times\\{100-40\\}",
+       "mark": "circle"
+      },
+      {
+       "say": "Then the curly bracket: one hundred minus forty is sixty.",
+       "write": "200\\times60",
+       "mark": "circle"
+      },
+      {
+       "say": "Now there are no brackets left, just one multiplication: two hundred times sixty is twelve thousand.",
+       "write": "=12000",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "200\\times\\{100-[4\\times(2+8)]\\}",
+       "why": "start"
+      },
+      {
+       "tex": "=200\\times\\{100-[4\\times10]\\}",
+       "why": "innermost"
+      },
+      {
+       "tex": "=200\\times\\{100-40\\}",
+       "why": "next bracket"
+      },
+      {
+       "tex": "=200\\times60=12000",
+       "why": "answer"
+      }
+     ],
+     "answer": "12000",
+     "label": "Nested brackets",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\((8+4)\\times2\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 24,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Brackets first: work out 8 + 4, then multiply.",
+     "solution": [
+      {
+       "tex": "12\\times2=24",
+       "why": "brackets then multiply"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "\\(3^2+\\sqrt{25}\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 14,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Indices first: what is 3² and what is √25? Then add.",
+     "solution": [
+      {
+       "tex": "9+5",
+       "why": "evaluate each"
+      },
+      {
+       "tex": "14",
+       "why": "add"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Insert one pair of brackets to make \\(5+3\\times6=48\\) true (write the left side, e.g. (1+2)*3).",
+     "visual": null,
+     "type": "text",
+     "answer": "",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(5+3)*6",
+      "(5+3)×6",
+      "(5+3)x6"
+     ],
+     "options": [],
+     "hint": "You need the addition to happen before the multiplying. Which two numbers should go in brackets to make 8 × 6?",
+     "solution": [
+      {
+       "tex": "(5+3)\\times6=8\\times6=48",
+       "why": "bracket the addition"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Evaluate \\(18-2\\times(3+1)^2\\div8\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 14,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Do the bracket first, then the power, then go left to right doing × and ÷, and finally the subtraction.",
+     "solution": [
+      {
+       "tex": "18-2\\times4^2\\div8",
+       "why": "bracket"
+      },
+      {
+       "tex": "=18-2\\times16\\div8=18-32\\div8",
+       "why": "index, then x"
+      },
+      {
+       "tex": "=18-4=14",
+       "why": "÷ then -"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Compare \\((20-4)\\times3\\) and \\(20-(4\\times3)\\).",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Equal (both 48)",
+      "First is 48, second is 8",
+      "First is 8, second is 48",
+      "Both are 8"
+     ],
+     "hint": "Work out each one separately, bracket first each time, then compare the two answers.",
+     "solution": [
+      {
+       "tex": "(20-4)\\times3=16\\times3=48",
+       "why": "first"
+      },
+      {
+       "tex": "20-(4\\times3)=20-12=8",
+       "why": "second"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Evaluate \\(200+[48\\div(12-8)+(3^2+\\sqrt{49})\\times2]-60\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 184,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Start with the innermost brackets: (12 − 8) and (3² + √49). Then carry on following BIDMAS.",
+     "solution": [
+      {
+       "tex": "200+[48\\div4+16\\times2]-60",
+       "why": "inner brackets"
+      },
+      {
+       "tex": "=200+[12+32]-60",
+       "why": "x and ÷"
+      },
+      {
+       "tex": "=200+44-60=184",
+       "why": "finish"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Don't just go left to right: 50 ÷ 25 + 5 is 7, not 1.67.",
+    "Multiplication and division share a level, and so do addition and subtraction. Within a level, go left to right.",
+    "With brackets inside brackets, always start from the innermost."
+   ],
+   "tip": "On the calculator, type the brackets exactly as written, or the order changes."
+  },
+  {
+   "id": "1-6",
+   "title": "Rounding and estimating",
+   "rule": {
+    "heading": "Round by looking at the next digit",
+    "points": [
+     "To round, look at the digit just after the one you're keeping. If it's 5 or more, round up. If it's 4 or less, leave the digit as it is.",
+     "Decimal places (d.p.) count the digits after the decimal point. To round to the nearest 10, 100 or 1000, look one place to the right of that.",
+     "Significant figures (s.f.) count from the first digit that isn't zero. Zeros in between, or after, non-zero digits count; zeros at the start don't.",
+     "To estimate, round every number to 1 significant figure first, then work it out."
+    ],
+    "tex": [
+     "\\frac{23.6}{6.3}\\approx\\frac{24}{6}=4"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Round (a) 3.185 to 2 d.p.  (b) 3.12974 to 3 d.p.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Rounding means swapping a number for a simpler one that's close to it. The question tells us how simple: how many decimal places, or how many significant figures.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The key idea: find the last digit you're keeping, then look at the very next digit. That next digit decides whether we round up or leave it alone.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Two decimal places means two digits after the point: 3.18. The next digit is a five, and five or more means round up. So the 8 becomes 9: 3.19.",
+       "write": "3.18\\underline{5}\\to3.19",
+       "mark": "circle"
+      },
+      {
+       "say": "Three decimal places keeps 3.129. The next digit is 7, so I round up. The 9 becomes 10, so I write 0 and carry 1 into the digit before it: 3.130.",
+       "write": "3.129\\underline{7}4\\to3.130",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3.185\\approx3.19\\ (2\\text{ d.p.})",
+       "why": "next digit 5, round up"
+      },
+      {
+       "tex": "3.12974\\approx3.130\\ (3\\text{ d.p.})",
+       "why": "next digit 7, round up and carry"
+      }
+     ],
+     "answer": "(a) 3.19 (b) 3.130",
+     "label": "Decimal places"
+    },
+    {
+     "level": "medium",
+     "question": "Round (a) 385 to the nearest 10  (b) 4512 to 3 s.f. and to 1 s.f.  (c) 0.004562 to 3 s.f.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Nearest ten means the tens digit is the last one I keep, the 8. The digit next to it is 5. Five or more, so the 8 goes up to 9, and the answer is 390.",
+       "write": "385\\to390",
+       "mark": "box"
+      },
+      {
+       "say": "Significant figures count from the first digit that isn't zero. For three s.f. I keep 4, 5, 1. The next digit is 2, so it stays. I put a zero in the last place to keep the size: 4510.",
+       "write": "4512\\to4510",
+       "mark": "box"
+      },
+      {
+       "say": "For one s.f. I keep just the 4. The next digit is 5, so the 4 rounds up to 5. Zeros fill the rest: 5000.",
+       "write": "4512\\to5000",
+       "mark": "box"
+      },
+      {
+       "say": "In 0.004562 the zeros at the start are only place holders, so they don't count. The first s.f. is the 4. I keep 4, 5, 6. The next digit is 2, so it stays: 0.00456.",
+       "write": "0.004562\\to0.00456",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "385\\approx390",
+       "why": "5 rounds up"
+      },
+      {
+       "tex": "4512\\approx4510\\ (3\\text{ s.f.}),\\ 5000\\ (1\\text{ s.f.})",
+       "why": "zeros hold the place"
+      },
+      {
+       "tex": "0.004562\\approx0.00456",
+       "why": "ignore leading zeros"
+      }
+     ],
+     "answer": "390; 4510 and 5000; 0.00456",
+     "label": "Nearest 10 and significant figures"
+    },
+    {
+     "level": "exam",
+     "question": "Round 320.29315 to 4 s.f., and estimate \\((2.98)^2\\times\\sqrt{63.94}\\) (no calculator).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Four s.f. means four digits, starting from the 3. The zero sits between non-zero digits, so it counts. The four digits are 3, 2, 0, 2, and the next digit is a 9.",
+       "write": "320.\\underline{2}9315",
+       "mark": "circle"
+      },
+      {
+       "say": "Nine is five or more, so the last kept digit, the 2, goes up to a 3. The answer is 320.3.",
+       "write": "320.3",
+       "mark": "box"
+      },
+      {
+       "say": "To estimate, I round each number to something easy. 2.98 is about 3, and 63.94 is about 64, which is a square number, so its root is easy.",
+       "write": "3^2\\times\\sqrt{64}",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now it's quick to work out: 3 squared is 9, the root of 64 is 8, and nine times eight is seventy-two.",
+       "write": "=9\\times8=72",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "320.29315\\approx320.3",
+       "why": "4 s.f., 9 rounds up"
+      },
+      {
+       "tex": "(2.98)^2\\times\\sqrt{63.94}\\approx3^2\\times\\sqrt{64}",
+       "why": "round to nice numbers"
+      },
+      {
+       "tex": "=9\\times8=72",
+       "why": "answer"
+      }
+     ],
+     "answer": "320.3; approximately 72",
+     "label": "Hard question"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Round 12.345 to 1 decimal place.",
+     "visual": null,
+     "type": "num",
+     "answer": 12.3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Keep one digit after the point. Look at the second digit after the point to decide whether to round up.",
+     "solution": [
+      {
+       "tex": "12.3\\underline{4}5",
+       "why": "next digit 4, keep"
+      },
+      {
+       "tex": "12.3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Round 0.009876 to 2 significant figures.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.0099,
+     "tol": 1e-05,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Count significant figures from the first digit that isn't zero. Keep two digits, then look at the next one.",
+     "solution": [
+      {
+       "tex": "0.0098\\underline{7}6",
+       "why": "next digit 7, round up"
+      },
+      {
+       "tex": "0.0099",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Estimate \\(49.8\\div9.9\\) by rounding to 1 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Round each number to 1 s.f. so you get easy numbers, then divide.",
+     "solution": [
+      {
+       "tex": "\\frac{50}{10}",
+       "why": "round"
+      },
+      {
+       "tex": "5",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Round 456 789 to 3 significant figures.",
+     "visual": null,
+     "type": "num",
+     "answer": 457000,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Keep the first three digits. Look at the 4th digit to decide, then fill the rest with zeros.",
+     "solution": [
+      {
+       "tex": "456\\,789",
+       "why": "4th digit is 7"
+      },
+      {
+       "tex": "457\\,000",
+       "why": "round up, fill with zeros"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Round 12 345 to the nearest 100.",
+     "visual": null,
+     "type": "num",
+     "answer": 12300,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "The hundreds digit is the last one you keep. Look at the tens digit next to it to decide.",
+     "solution": [
+      {
+       "tex": "123\\underline{4}5",
+       "why": "tens digit 4, keep"
+      },
+      {
+       "tex": "12\\,300",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Estimate \\(\\dfrac{19.6\\times4.1}{0.41}\\) using 1 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 200,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Round each number to 1 s.f. first: 19.6 becomes 20, and so on. Then work out the top, then divide.",
+     "solution": [
+      {
+       "tex": "\\frac{20\\times4}{0.4}",
+       "why": "round to 1 s.f."
+      },
+      {
+       "tex": "=\\frac{80}{0.4}=200",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Zeros at the start are NOT significant: 0.004562 starts counting at the 4.",
+    "Zeros inside a number count: 320.29315 to 4 s.f. is 320.3.",
+    "After rounding a big number, keep the place values with zeros: 457 000, not 457."
+   ],
+   "tip": "Estimating is a quick check on your answer. If your answer is miles away from the estimate, check your working."
+  }
+ ],
+ "recap": [
+  "Natural numbers are 1, 2, 3...; a prime has exactly two factors; 1 is not prime; 0 is a square number.",
+  "After prime factorisation, HCF takes the smallest powers of the shared primes and LCM takes the biggest powers of all the primes.",
+  "Multiplying or dividing: same signs give a plus, different signs give a minus. Minus a minus is a plus.",
+  "Add the powers to multiply, subtract to divide; a negative power means one over; a fractional power means a root.",
+  "BIDMAS: brackets from the inside out, then indices, then multiplication and division, then addition and subtraction.",
+  "Round by looking at the next digit (5 or more goes up). Zeros at the start are never significant. To estimate, round to 1 s.f."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "How many prime numbers are in the set \\(\\{1,2,9,11,15,17,21,23\\}\\)?",
+   "visual": null,
+   "type": "num",
+   "answer": 4,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Remember 1 is not prime. A prime has exactly two factors.",
+   "solution": [
+    {
+     "tex": "2,11,17,23",
+     "why": "primes"
+    },
+    {
+     "tex": "4",
+     "why": "count"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Find the HCF of 36 and 90.",
+   "visual": null,
+   "type": "num",
+   "answer": 18,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Write each as primes: 36 = 2² × 3² and 90 = 2 × 3² × 5. For the HCF take the smaller power of each shared prime.",
+   "solution": [
+    {
+     "tex": "36=2^2\\times3^2,\\ 90=2\\times3^2\\times5",
+     "why": "prime factors"
+    },
+    {
+     "tex": "2\\times3^2=18",
+     "why": "smallest powers"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the LCM of 12 and 20.",
+   "visual": null,
+   "type": "num",
+   "answer": 60,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "12 = 2² × 3 and 20 = 2² × 5. For the LCM take every prime, with its bigger power.",
+   "solution": [
+    {
+     "tex": "2^2\\times3\\times5=60",
+     "why": "biggest powers"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "\\(-7-(-3)+(-2)\\)",
+   "visual": null,
+   "type": "num",
+   "answer": -6,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Minus a minus is a plus, and plus a minus is a minus. Rewrite with single signs, then work from left to right.",
+   "solution": [
+    {
+     "tex": "-7+3-2",
+     "why": "signs"
+    },
+    {
+     "tex": "-6",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Evaluate \\(8^{\\frac23}\\times2^{-1}\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 2,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "For 8^(2/3): cube root first (that gives 2), then square it. And 2⁻¹ means one over 2.",
+   "solution": [
+    {
+     "tex": "8^{2/3}=4",
+     "why": "cube root then square"
+    },
+    {
+     "tex": "2^{-1}=\\frac12",
+     "why": "reciprocal"
+    },
+    {
+     "tex": "4\\times\\frac12=2",
+     "why": "multiply"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Evaluate \\(40-2\\times3^2+12\\div4\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 25,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Index first, then × and ÷ going left to right, then + and −.",
+   "solution": [
+    {
+     "tex": "40-2\\times9+3",
+     "why": "index and ÷"
+    },
+    {
+     "tex": "=40-18+3=25",
+     "why": "finish"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "On a mountain it is \\(-4^\\circ\\)C at night. By noon it has risen \\(11^\\circ\\)C and by evening fallen \\(8^\\circ\\)C. What is the evening temperature?",
+   "visual": null,
+   "type": "num",
+   "answer": -1,
+   "tol": 0,
+   "unit": "°C",
+   "accept": [],
+   "options": [],
+   "hint": "Start at −4, add 11, then subtract 8.",
+   "solution": [
+    {
+     "tex": "-4+11-8",
+     "why": "rise, fall"
+    },
+    {
+     "tex": "-1",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Round 0.0049852 to 2 significant figures, as a decimal.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.005,
+   "tol": 1e-06,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "The first s.f. is the 4. Keep two digits, then look at the next digit (a 9) to decide.",
+   "solution": [
+    {
+     "tex": "0.0049852",
+     "why": "4,9 are the 2 s.f."
+    },
+    {
+     "tex": "0.0050",
+     "why": "9 rounds up, 4 becomes 5"
+    }
+   ]
+  }
+ ]
+}

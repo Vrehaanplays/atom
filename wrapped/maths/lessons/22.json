@@ -1,0 +1,1306 @@
+{
+ "id": 22,
+ "title": "Introduction to Probability",
+ "tagline": "favourable over total, then add for or, multiply for and",
+ "intro": "Probability is a number between 0 and 1 that tells us how likely something is. In this chapter we learn the key words, calculate simple probabilities, compare experiments with theory, list outcomes with sample space diagrams and finally combine events using add and multiply rules.",
+ "sections": [
+  {
+   "id": "22-1",
+   "title": "Probability basics: outcomes, events and the 0 to 1 scale",
+   "rule": {
+    "heading": "Key terms and the probability formula",
+    "points": [
+     "Trial: one attempt (e.g. one spin). Outcome: one possible result of a trial (e.g. 'red').",
+     "Sample space: the set of ALL possible outcomes. Event: the outcome or group of outcomes we are interested in.",
+     "Probability is always between 0 and 1. 0 = impossible, 1 = certain, 0.5 = even chance. It can never be negative or bigger than 1.",
+     "For equally likely outcomes: probability = number of favourable outcomes divided by total number of outcomes."
+    ],
+    "tex": [
+     "0 \\le P(A) \\le 1",
+     "P(A) = \\frac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}"
+    ],
+    "visual": {
+     "kind": "svg",
+     "svg": "<svg viewBox='0 0 300 230'><text x='150' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Fair spinner</text><path d='M150,120 L150.0,42.0 A78,78 0 0 1 228.0,120.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='184.2' y='89.8' font-size='11' text-anchor='middle' fill='currentColor'>Red</text><path d='M150,120 L228.0,120.0 A78,78 0 0 1 150.0,198.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='184.2' y='158.2' font-size='11' text-anchor='middle' fill='currentColor'>Blue</text><path d='M150,120 L150.0,198.0 A78,78 0 0 1 72.0,120.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='115.8' y='158.2' font-size='11' text-anchor='middle' fill='currentColor'>Yellow</text><path d='M150,120 L72.0,120.0 A78,78 0 0 1 150.0,42.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='115.8' y='89.8' font-size='11' text-anchor='middle' fill='currentColor'>Green</text></svg>"
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A bag contains cards labelled A, B, C, D, E. One card is chosen at random. Identify (a) one trial, (b) the sample space, (c) the event 'choosing a vowel'.",
+     "visual": null,
+     "board": [
+      {
+       "say": "A trial is just one action. Here the action is 'pick one card from the bag'.",
+       "write": "trial: pick one card",
+       "mark": "underline"
+      },
+      {
+       "say": "The sample space is the list of every possible result. Any of the five cards could come out.",
+       "write": "S = {A, B, C, D, E}",
+       "mark": "box"
+      },
+      {
+       "say": "An event is the result we care about. A vowel is a letter like A or E. Checking the bag, only A and E are vowels.",
+       "write": "event: {A, E}",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Trial: choosing one card}",
+       "why": "one action"
+      },
+      {
+       "tex": "S=\\{A,B,C,D,E\\}",
+       "why": "all possible outcomes"
+      },
+      {
+       "tex": "\\text{Vowel event} = \\{A,E\\}",
+       "why": "outcomes we want"
+      }
+     ],
+     "answer": "Trial: picking one card. Sample space \\(\\{A,B,C,D,E\\}\\). Event: \\(\\{A, E\\}\\).",
+     "label": "Worked Example 1"
+    },
+    {
+     "level": "warm-up",
+     "question": "Which of these could be probabilities? \\(0.3,\\ -0.1,\\ 1,\\ 1.2,\\ \\tfrac{3}{4}\\)",
+     "visual": null,
+     "board": [
+      {
+       "say": "Remember the rule: a probability must sit between 0 and 1, including 0 and 1. Let me test each number.",
+       "write": "0 to 1 only",
+       "mark": "underline"
+      },
+      {
+       "say": "0.3 is between 0 and 1, so yes. Minus 0.1 is negative, so no.",
+       "write": "0.3 yes, -0.1 no",
+       "mark": "circle"
+      },
+      {
+       "say": "1 means certain, so yes. 1.2 is bigger than 1, so no. Three quarters is 0.75, so yes.",
+       "write": "1 yes, 1.2 no, 3/4 yes",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "0.3,\\ 1,\\ \\tfrac34",
+       "why": "all lie between 0 and 1"
+      }
+     ],
+     "answer": "\\(0.3,\\ 1,\\ \\tfrac{3}{4}\\)",
+     "label": "Worked Example 2"
+    },
+    {
+     "level": "medium",
+     "question": "A box contains 3 red pens, 4 blue pens and 2 black pens. One pen is chosen at random. Find the probability of choosing a blue pen.",
+     "visual": null,
+     "board": [
+      {
+       "say": "First count the favourable outcomes, which means the outcomes we want. There are 4 blue pens.",
+       "write": "favourable = 4",
+       "mark": "circle"
+      },
+      {
+       "say": "Now the total number of outcomes: 3 plus 4 plus 2 pens is 9.",
+       "write": "total = 3 + 4 + 2 = 9",
+       "mark": "underline"
+      },
+      {
+       "say": "Probability is favourable over total, so four ninths.",
+       "write": "P(blue) = 4/9",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "P(\\text{blue}) = \\frac{\\text{blue pens}}{\\text{all pens}}",
+       "why": "formula"
+      },
+      {
+       "tex": "=\\frac{4}{3+4+2}=\\frac49",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(\\tfrac{4}{9}\\)",
+     "label": "Worked Example 3"
+    },
+    {
+     "level": "medium",
+     "question": "A jar has 4 orange sweets, 5 lemon sweets and 5 grape sweets. One sweet is chosen at random. Find (a) P(lemon), (b) P(not orange).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Total sweets: 4 plus 5 plus 5 is 14. That is the bottom of every fraction.",
+       "write": "total = 14",
+       "mark": "underline"
+      },
+      {
+       "say": "There are 5 lemon, so P(lemon) is five fourteenths.",
+       "write": "P(lemon) = 5/14",
+       "mark": "box"
+      },
+      {
+       "say": "'Not orange' means lemon OR grape, so 5 plus 5 is 10 favourable sweets. Ten fourteenths, which simplifies to five sevenths.",
+       "write": "P(not orange) = 10/14 = 5/7",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "P(\\text{lemon})=\\tfrac{5}{14}",
+       "why": "5 lemon out of 14"
+      },
+      {
+       "tex": "P(\\text{not orange})=\\tfrac{10}{14}=\\tfrac57",
+       "why": "lemon + grape = 10"
+      }
+     ],
+     "answer": "(a) \\(\\tfrac{5}{14}\\) (b) \\(\\tfrac{5}{7}\\)",
+     "label": "Medium question"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Which of these can NOT be a probability?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "hint": "Must be between 0 and 1.",
+     "solution": [
+      {
+       "tex": "1.1 > 1",
+       "why": "probabilities are never greater than 1"
+      }
+     ],
+     "options": [
+      "0.9",
+      "\\(\\tfrac45\\)",
+      "1.1",
+      "0"
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A bag has 6 red, 3 green and 1 yellow counter. One is chosen at random. Find P(red) as a decimal.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.6,
+     "hint": "Total is 10.",
+     "solution": [
+      {
+       "tex": "\\tfrac{6}{6+3+1}=\\tfrac{6}{10}",
+       "why": "favourable over total"
+      },
+      {
+       "tex": "0.6",
+       "why": "answer"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "Using the same bag, find P(not green) as a decimal.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.7,
+     "hint": "Count the counters that are not green.",
+     "solution": [
+      {
+       "tex": "1-\\tfrac{3}{10}=0.7",
+       "why": "or count 6+1 = 7 counters"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "A letter is chosen at random from the word MATHEMATICS. Find P(vowel) as a decimal to 3 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.364,
+     "hint": "MATHEMATICS has 11 letters.",
+     "solution": [
+      {
+       "tex": "\\text{11 letters; vowels A, E, A, I = 4}",
+       "why": "count the vowels carefully"
+      },
+      {
+       "tex": "\\tfrac{4}{11}=0.364",
+       "why": "answer"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Cards numbered 1 to 12 are in a hat. One card is chosen at random. Find P(prime number) as a decimal to 3 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.417,
+     "hint": "Is 1 a prime?",
+     "solution": [
+      {
+       "tex": "\\text{primes: } 2,3,5,7,11 \\ (\\text{5 of them})",
+       "why": "1 is not prime"
+      },
+      {
+       "tex": "\\tfrac{5}{12}=0.417",
+       "why": "answer"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Giving a probability bigger than 1 or negative. Check your answer is between 0 and 1.",
+    "Forgetting to add up all the items to get the total (the bottom number).",
+    "Counting 1 as a prime number. It is not."
+   ],
+   "tip": "Write 'favourable / total' first, then fill in both numbers separately."
+  },
+  {
+   "id": "22-2",
+   "title": "Experimental probability, relative frequency and theoretical probability",
+   "rule": {
+    "heading": "Experimental vs theoretical",
+    "points": [
+     "Experimental probability (relative frequency) comes from real results of an experiment.",
+     "Theoretical probability comes from reasoning about equally likely outcomes, before doing any experiment.",
+     "Expected number of times = relative frequency x number of trials. This is a prediction, not a guarantee.",
+     "The two values are usually close but not equal, because results are random."
+    ],
+    "tex": [
+     "\\text{relative frequency} = \\frac{\\text{number of times event occurs}}{\\text{total number of trials}}",
+     "\\text{expected occurrence} = \\text{relative frequency} \\times \\text{number of trials}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A basketball player attempts 80 free throws and scores 52. Find the relative frequency of scoring.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Relative frequency is another name for experimental probability: how often it actually happened divided by the number of attempts.",
+       "write": "RF = times ÷ trials",
+       "mark": "underline"
+      },
+      {
+       "say": "The player scored 52 times out of 80 attempts.",
+       "write": "52/80",
+       "mark": "circle"
+      },
+      {
+       "say": "Dividing, 52 over 80 is 0.65.",
+       "write": "= 0.65",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{52}{80}=0.65",
+       "why": "scored / attempts"
+      }
+     ],
+     "answer": "\\(0.65\\)",
+     "label": "Worked Example 4"
+    },
+    {
+     "level": "warm-up",
+     "question": "A goalkeeper saves penalties with relative frequency 0.72. Estimate how many penalties they save out of 50 attempts.",
+     "visual": null,
+     "board": [
+      {
+       "say": "If we know how often something happens, we can predict future attempts. We multiply the relative frequency by the number of trials.",
+       "write": "expected = RF × trials",
+       "mark": "underline"
+      },
+      {
+       "say": "0.72 times 50.",
+       "write": "0.72 × 50 = 36",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "0.72\\times 50 = 36",
+       "why": "relative frequency x trials"
+      }
+     ],
+     "answer": "About 36 penalties",
+     "label": "Worked Example 5"
+    },
+    {
+     "level": "medium",
+     "question": "A fair spinner has 4 equal colours. It is spun 40 times and lands on red 13 times. Find (a) the theoretical probability of red, (b) the experimental probability of red.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 230'><text x='150' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Fair spinner</text><path d='M150,120 L150.0,42.0 A78,78 0 0 1 228.0,120.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='184.2' y='89.8' font-size='11' text-anchor='middle' fill='currentColor'>Red</text><path d='M150,120 L228.0,120.0 A78,78 0 0 1 150.0,198.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='184.2' y='158.2' font-size='11' text-anchor='middle' fill='currentColor'>Blue</text><path d='M150,120 L150.0,198.0 A78,78 0 0 1 72.0,120.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='115.8' y='158.2' font-size='11' text-anchor='middle' fill='currentColor'>Yellow</text><path d='M150,120 L72.0,120.0 A78,78 0 0 1 150.0,42.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='115.8' y='89.8' font-size='11' text-anchor='middle' fill='currentColor'>Green</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Theoretical means from reasoning only. Four equal sections and only one is red, so one quarter.",
+       "write": "P(red) = 1/4",
+       "mark": "box"
+      },
+      {
+       "say": "Experimental means from the actual results. Red came up 13 times in 40 spins.",
+       "write": "13/40",
+       "mark": "circle"
+      },
+      {
+       "say": "Notice 1/4 is 10/40 and we got 13/40. Close but different, because the spinner is random.",
+       "write": "1/4 ≠ 13/40 exactly",
+       "mark": "underline"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{theoretical} = \\tfrac14",
+       "why": "one red section of four equal"
+      },
+      {
+       "tex": "\\text{experimental} = \\tfrac{13}{40}",
+       "why": "13 reds in 40 spins"
+      }
+     ],
+     "answer": "(a) \\(\\tfrac{1}{4}\\) (b) \\(\\tfrac{13}{40}\\)",
+     "label": "Worked Example 6"
+    },
+    {
+     "level": "exam",
+     "question": "A spinner with 5 equal sections (2 red) is spun 120 times and lands on red 54 times. (a) Find the theoretical probability of red. (b) Find the relative frequency. (c) Estimate the number of reds in 300 spins. (d) Are the experimental results close to the theoretical probability?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 230'><text x='150' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Spinner with 5 equal sections</text><path d='M150,120 L150.0,42.0 A78,78 0 0 1 224.2,95.9 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='178.4' y='84.9' font-size='11' text-anchor='middle' fill='currentColor'>Red</text><path d='M150,120 L224.2,95.9 A78,78 0 0 1 195.8,183.1 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='196.0' y='138.9' font-size='11' text-anchor='middle' fill='currentColor'>Red</text><path d='M150,120 L195.8,183.1 A78,78 0 0 1 104.2,183.1 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='150.0' y='172.4' font-size='11' text-anchor='middle' fill='currentColor'>Blue</text><path d='M150,120 L104.2,183.1 A78,78 0 0 1 75.8,95.9 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='104.0' y='138.9' font-size='11' text-anchor='middle' fill='currentColor'>Green</text><path d='M150,120 L75.8,95.9 A78,78 0 0 1 150.0,42.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='121.6' y='84.9' font-size='11' text-anchor='middle' fill='currentColor'>Green</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Part a: two of the five equal sections are red, so two fifths, which is 0.4.",
+       "write": "2/5 = 0.4",
+       "mark": "box"
+      },
+      {
+       "say": "Part b: relative frequency is 54 out of 120, which is 0.45.",
+       "write": "54/120 = 0.45",
+       "mark": "box"
+      },
+      {
+       "say": "Part c: expected number is relative frequency times trials: 0.45 times 300.",
+       "write": "0.45 × 300 = 135",
+       "mark": "box"
+      },
+      {
+       "say": "Part d: compare 0.45 with 0.4. They are reasonably close, so yes. Always quote both numbers.",
+       "write": "0.45 vs 0.40: reasonably close",
+       "mark": "underline"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "P(\\text{red})=\\tfrac25=0.4",
+       "why": "theoretical"
+      },
+      {
+       "tex": "RF=\\tfrac{54}{120}=0.45",
+       "why": "experimental"
+      },
+      {
+       "tex": "0.45\\times300=135",
+       "why": "expected reds"
+      },
+      {
+       "tex": "0.45 \\approx 0.4",
+       "why": "reasonably close"
+      }
+     ],
+     "answer": "(a) 0.4 (b) 0.45 (c) 135 (d) Yes, 0.45 is close to 0.40."
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A dice is rolled 50 times and lands on 6 seven times. Find the relative frequency of a 6.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.14,
+     "hint": "Times it happened over total rolls.",
+     "solution": [
+      {
+       "tex": "\\tfrac{7}{50}=0.14",
+       "why": "times / trials"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "A spinner has 8 equal sections, 3 of them blue. Find the theoretical probability of blue as a decimal.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 230'><text x='150' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Spinner with 8 equal sections</text><path d='M150,120 L150.0,42.0 A78,78 0 0 1 205.2,64.8 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='168.5' y='79.3' font-size='11' text-anchor='middle' fill='currentColor'>B</text><path d='M150,120 L205.2,64.8 A78,78 0 0 1 228.0,120.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='194.7' y='105.5' font-size='11' text-anchor='middle' fill='currentColor'>B</text><path d='M150,120 L228.0,120.0 A78,78 0 0 1 205.2,175.2 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='194.7' y='142.5' font-size='11' text-anchor='middle' fill='currentColor'>B</text><path d='M150,120 L205.2,175.2 A78,78 0 0 1 150.0,198.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='168.5' y='168.7' font-size='11' text-anchor='middle' fill='currentColor'>R</text><path d='M150,120 L150.0,198.0 A78,78 0 0 1 94.8,175.2 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='131.5' y='168.7' font-size='11' text-anchor='middle' fill='currentColor'>R</text><path d='M150,120 L94.8,175.2 A78,78 0 0 1 72.0,120.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='105.3' y='142.5' font-size='11' text-anchor='middle' fill='currentColor'>G</text><path d='M150,120 L72.0,120.0 A78,78 0 0 1 94.8,64.8 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='105.3' y='105.5' font-size='11' text-anchor='middle' fill='currentColor'>G</text><path d='M150,120 L94.8,64.8 A78,78 0 0 1 150.0,42.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='131.5' y='79.3' font-size='11' text-anchor='middle' fill='currentColor'>G</text></svg>"
+     },
+     "type": "num",
+     "answer": 0.375,
+     "hint": "Reasoning only, no experiment.",
+     "solution": [
+      {
+       "tex": "\\tfrac38=0.375",
+       "why": "favourable / total"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "A coin is flipped 100 times and gives 46 heads. (a) Find the relative frequency of heads. Enter it as a decimal.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.46,
+     "hint": "46 out of 100.",
+     "solution": [
+      {
+       "tex": "\\tfrac{46}{100}=0.46",
+       "why": "answer"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Using the relative frequency 0.46, estimate the number of heads in 500 flips.",
+     "visual": null,
+     "type": "num",
+     "answer": 230,
+     "hint": "Multiply by the number of trials.",
+     "solution": [
+      {
+       "tex": "0.46\\times500=230",
+       "why": "RF x trials"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Which of these is a theoretical probability?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "hint": "No trials were run.",
+     "solution": [
+      {
+       "tex": "\\text{based on reasoning about equal outcomes}",
+       "why": "no experiment needed"
+      }
+     ],
+     "options": [
+      "A drawing pin lands point up 37 times in 100 drops, so 0.37",
+      "A fair coin has two equal sides so P(heads) = 0.5",
+      "It rained on 12 of the last 30 days"
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Amy says: 'The theoretical probability of red is 0.25, but my experiment gave 0.31, so the spinner must be unfair.' Is she right? Give a reason.",
+     "visual": null,
+     "type": "self",
+     "answer": "",
+     "hint": "Is a small difference surprising?",
+     "solution": [
+      {
+       "tex": "\\text{No, results from random experiments vary}",
+       "why": "they will rarely match exactly"
+      },
+      {
+       "tex": "\\text{0.31 is reasonably close to 0.25; more trials would likely get closer}",
+       "why": "give both values"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Mixing up theoretical (reasoning) and experimental (real results).",
+    "Expecting the experiment to match the theory exactly.",
+    "Forgetting that expected value is a prediction, not a promise."
+   ],
+   "tip": "Say 'relative frequency' whenever the question gives you results from trials."
+  },
+  {
+   "id": "22-3",
+   "title": "Sample space diagrams",
+   "rule": {
+    "heading": "Sample space diagram",
+    "points": [
+     "A sample space diagram lists ALL possible outcomes from two combined actions, usually as a table.",
+     "Count the total number of cells. Count the cells that match your event. Probability = matching / total.",
+     "Don't forget 'greater than 4' does NOT include 4."
+    ],
+    "tex": [],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Spinner / Card",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "rows": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      [
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "3",
+       "4",
+       "5",
+       "6",
+       "7"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A cafe menu has drinks (tea, juice, water) and snacks (sandwich, muffin). Construct a sample space diagram of all possible choices of one drink and one snack.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "",
+       "Tea",
+       "Juice",
+       "Water"
+      ],
+      "rows": [
+       [
+        "Sandwich",
+        "Tea+Sandwich",
+        "Juice+Sandwich",
+        "Water+Sandwich"
+       ],
+       [
+        "Muffin",
+        "Tea+Muffin",
+        "Juice+Muffin",
+        "Water+Muffin"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "A sample space diagram is a table listing every pairing. I write the drinks across the top and the snacks down the side.",
+       "write": "drinks across, snacks down",
+       "mark": "underline"
+      },
+      {
+       "say": "Top row of choices: sandwich with each drink.",
+       "write": "Tea+S, Juice+S, Water+S",
+       "mark": null
+      },
+      {
+       "say": "Second row: muffin with each drink. That makes 3 times 2, six combinations.",
+       "write": "6 outcomes",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3 \\text{ drinks} \\times 2 \\text{ snacks} = 6",
+       "why": "number of outcomes"
+      }
+     ],
+     "answer": "Six combinations in a 2 by 3 table.",
+     "label": "Worked Example 7"
+    },
+    {
+     "level": "medium",
+     "question": "A spinner (numbers 1, 2, 3) is spun once and a card (1, 2, 3, 4) is chosen. Score = spinner number + card number. (a) Complete a sample space diagram. Find the probability that the score is (b) 5, (c) greater than 4, (d) even.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Spinner / Card",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "rows": [
+       [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Spinner numbers go down the side, card numbers across the top, and each cell is the sum.",
+       "write": "1+1 = 2",
+       "mark": "underline"
+      },
+      {
+       "say": "Row 1: 2, 3, 4, 5. Row 2: 3, 4, 5, 6. Row 3: 4, 5, 6, 7. Three rows by four columns is 12 equally likely outcomes.",
+       "write": "12 outcomes",
+       "mark": "box"
+      },
+      {
+       "say": "(b) I circle every 5. There are three of them, so three twelfths, which is one quarter.",
+       "write": "P(5) = 3/12 = 1/4",
+       "mark": "circle"
+      },
+      {
+       "say": "(c) Greater than 4 means 5, 6 or 7, not 4 itself. Looking at the table the scores are 5, 5, 5, 6, 6 and 7, so six scores. Six twelfths is one half.",
+       "write": "P(>4) = 6/12 = 1/2",
+       "mark": "circle"
+      },
+      {
+       "say": "(d) The even scores are 2, 4, 4, 4, 6 and 6, which is six cells. So one half.",
+       "write": "P(even) = 6/12 = 1/2",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{12 equally likely outcomes}",
+       "why": "3 rows x 4 columns"
+      },
+      {
+       "tex": "P(5)=\\tfrac{3}{12}=\\tfrac14",
+       "why": "three 5s"
+      },
+      {
+       "tex": "P(>4)=\\tfrac{6}{12}=\\tfrac12",
+       "why": "scores 5,5,5,6,6,7"
+      },
+      {
+       "tex": "P(\\text{even})=\\tfrac{6}{12}=\\tfrac12",
+       "why": "even scores: 2,4,4,4,6,6"
+      }
+     ],
+     "answer": "(b) \\(\\tfrac14\\) (c) \\(\\tfrac12\\) (d) \\(\\tfrac12\\)",
+     "label": "Worked Example 8"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A coin (H, T) is flipped and a dice (1 to 6) is rolled. How many outcomes are in the sample space?",
+     "visual": null,
+     "type": "num",
+     "answer": 12,
+     "hint": "Multiply the number of choices.",
+     "solution": [
+      {
+       "tex": "2\\times6=12",
+       "why": "rows x columns"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "Spinner A (1, 2, 3) and spinner B (1, 2, 3, 4) are spun; score = A + B. Using the sample space diagram, find P(score = 4). Enter as a decimal.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.25,
+     "hint": "Make a 3 x 4 table of sums.",
+     "solution": [
+      {
+       "tex": "\\text{4 appears 3 times out of 12}",
+       "why": "(1,3),(2,2),(3,1)"
+      },
+      {
+       "tex": "\\tfrac{3}{12}=0.25",
+       "why": "answer"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Same spinners. Find P(score greater than 5) as a decimal.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.25,
+     "hint": "Not including 5.",
+     "solution": [
+      {
+       "tex": "\\text{6 appears twice, 7 once}",
+       "why": "6, 6, 7"
+      },
+      {
+       "tex": "\\tfrac{3}{12}=0.25",
+       "why": "answer"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Same spinners. Find P(odd score) as a decimal.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.5,
+     "hint": "Odd cells in the table.",
+     "solution": [
+      {
+       "tex": "\\text{6 odd scores out of 12}",
+       "why": "3,5,3,5,5,7"
+      },
+      {
+       "tex": "\\tfrac{6}{12}=0.5",
+       "why": "answer"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Two fair dice are rolled and the scores are added. Find the probability that the total is 7. Give as a decimal to 3 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.167,
+     "hint": "6 x 6 grid.",
+     "solution": [
+      {
+       "tex": "36 \\text{ outcomes}",
+       "why": "6 x 6"
+      },
+      {
+       "tex": "\\text{totals of 7: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1)} = 6",
+       "why": "count"
+      },
+      {
+       "tex": "\\tfrac{6}{36}=0.167",
+       "why": "answer"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Two fair dice are rolled. Find the probability that both show the same number, as a decimal to 3 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.167,
+     "hint": "Look at the diagonal.",
+     "solution": [
+      {
+       "tex": "\\text{6 matching pairs out of 36}",
+       "why": "diagonal of the grid"
+      },
+      {
+       "tex": "\\tfrac{6}{36}=0.167",
+       "why": "answer"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Missing combinations. Use a table so every pairing appears exactly once.",
+    "Including 4 when the question says 'greater than 4'.",
+    "Forgetting that the denominator is the total number of cells."
+   ],
+   "tip": "Shade or circle the cells that match the event so you do not miscount."
+  },
+  {
+   "id": "22-4",
+   "title": "Combined events: mutually exclusive and independent",
+   "rule": {
+    "heading": "Combining probabilities",
+    "points": [
+     "Mutually exclusive: cannot happen at the same time (e.g. red OR blue on one spin). Use OR: add the probabilities.",
+     "Independent: one event does not affect the other (e.g. a spin and a card pick). Use AND: multiply the probabilities.",
+     "Dependent: the first event changes the second (e.g. picking counters without replacement).",
+     "Mutually exclusive events are NOT independent: if one happens, the other cannot.",
+     "Neither: multiply the 'not' probabilities. At least one: 1 minus P(none). Exactly one: add the two 'only' cases."
+    ],
+    "tex": [
+     "P(A\\text{ or }B) = P(A)+P(B)\\ \\ (\\text{mutually exclusive})",
+     "P(A\\text{ and }B) = P(A)\\times P(B)\\ \\ (\\text{independent})",
+     "P(\\text{not }A) = 1-P(A)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A bag has 4 red, 5 blue and 3 yellow counters. One counter is chosen. Find P(red or blue).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A counter cannot be red and blue at the same time, so the events are mutually exclusive. For 'or' we add.",
+       "write": "mutually exclusive: add",
+       "mark": "underline"
+      },
+      {
+       "say": "Total counters: 4 plus 5 plus 3 is 12. P(red) is 4 over 12.",
+       "write": "P(red) = 4/12",
+       "mark": "circle"
+      },
+      {
+       "say": "P(blue) is 5 over 12. Add them: 9 over 12, which simplifies to 3 over 4.",
+       "write": "4/12 + 5/12 = 9/12 = 3/4",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "P(R)=\\tfrac{4}{12},\\ P(B)=\\tfrac{5}{12}",
+       "why": "counts over total"
+      },
+      {
+       "tex": "P(R\\text{ or }B)=\\tfrac{4}{12}+\\tfrac{5}{12}=\\tfrac{9}{12}=\\tfrac34",
+       "why": "add"
+      }
+     ],
+     "answer": "\\(\\tfrac{3}{4}\\)",
+     "label": "Worked Example 9"
+    },
+    {
+     "level": "medium",
+     "question": "A student completes homework with probability \\(\\tfrac35\\) and brings a textbook with probability \\(\\tfrac23\\). The events are independent. Find P(both).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Independent means one doesn't change the other. For 'and' we multiply.",
+       "write": "independent: multiply",
+       "mark": "underline"
+      },
+      {
+       "say": "Three fifths times two thirds is six fifteenths.",
+       "write": "3/5 × 2/3 = 6/15",
+       "mark": null
+      },
+      {
+       "say": "Simplify by dividing by 3: two fifths.",
+       "write": "= 2/5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "P(A\\text{ and }B)=\\tfrac35\\times\\tfrac23=\\tfrac{6}{15}=\\tfrac25",
+       "why": "multiply"
+      }
+     ],
+     "answer": "\\(\\tfrac{2}{5}\\)",
+     "label": "Worked Example 10"
+    },
+    {
+     "level": "medium",
+     "question": "A plant flowers with probability 0.7. A garden light switches on with probability 0.6. They are independent. Find P(plant does not flower AND light does not switch on).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Not flowering is the opposite of flowering, so 1 minus 0.7 is 0.3.",
+       "write": "1 - 0.7 = 0.3",
+       "mark": "circle"
+      },
+      {
+       "say": "Not switching on: 1 minus 0.6 is 0.4.",
+       "write": "1 - 0.6 = 0.4",
+       "mark": "circle"
+      },
+      {
+       "say": "Independent and 'both', so multiply: 0.3 times 0.4.",
+       "write": "0.3 × 0.4 = 0.12",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "P(\\text{not flower})=0.3,\\ P(\\text{not on})=0.4",
+       "why": "1 minus each probability"
+      },
+      {
+       "tex": "0.3\\times0.4=0.12",
+       "why": "multiply"
+      }
+     ],
+     "answer": "\\(0.12\\)",
+     "label": "Worked Example 11 (neither)"
+    },
+    {
+     "level": "exam",
+     "question": "A student passes English with probability 0.8 and Mathematics with probability 0.75 (independent). Find P(passes at least one).",
+     "visual": null,
+     "board": [
+      {
+       "say": "'At least one' means one or both. The only way to miss is to fail both. So I find P(fail both) and subtract it from 1.",
+       "write": "at least one = 1 - P(none)",
+       "mark": "underline"
+      },
+      {
+       "say": "Fail English is 0.2. Fail Maths is 0.25.",
+       "write": "0.2, 0.25",
+       "mark": "circle"
+      },
+      {
+       "say": "Fail both: 0.2 times 0.25 is 0.05.",
+       "write": "0.2 × 0.25 = 0.05",
+       "mark": null
+      },
+      {
+       "say": "So at least one: 1 minus 0.05 is 0.95.",
+       "write": "1 - 0.05 = 0.95",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "P(\\text{fail both})=0.2\\times0.25=0.05",
+       "why": "independent"
+      },
+      {
+       "tex": "P(\\text{at least one})=1-0.05=0.95",
+       "why": "complement"
+      }
+     ],
+     "answer": "\\(0.95\\)",
+     "label": "Worked Example 12 (at least one)"
+    },
+    {
+     "level": "exam",
+     "question": "A phone app sends a reminder with probability 0.6 and a smartwatch with probability 0.7 (independent). Find P(exactly one reminder is received).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Exactly one means app only OR watch only, but not both. Two separate cases, then add.",
+       "write": "two cases, add",
+       "mark": "underline"
+      },
+      {
+       "say": "App only: app sends (0.6) and watch does not (0.3): 0.18.",
+       "write": "0.6 × 0.3 = 0.18",
+       "mark": "circle"
+      },
+      {
+       "say": "Watch only: app does not send (0.4) and watch sends (0.7): 0.28.",
+       "write": "0.4 × 0.7 = 0.28",
+       "mark": "circle"
+      },
+      {
+       "say": "Add the two cases: 0.18 plus 0.28.",
+       "write": "0.18 + 0.28 = 0.46",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "P(\\text{app only})=0.6\\times0.3=0.18",
+       "why": "app yes, watch no"
+      },
+      {
+       "tex": "P(\\text{watch only})=0.4\\times0.7=0.28",
+       "why": "app no, watch yes"
+      },
+      {
+       "tex": "0.18+0.28=0.46",
+       "why": "add the cases"
+      }
+     ],
+     "answer": "\\(0.46\\)",
+     "label": "Worked Example 13 (exactly one)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A dice is rolled. Event A: an even number. Event B: the number 5. Are A and B mutually exclusive?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "hint": "Can both happen at once?",
+     "solution": [
+      {
+       "tex": "\\text{5 is not even, so both cannot happen}",
+       "why": "mutually exclusive"
+      }
+     ],
+     "options": [
+      "Yes",
+      "No"
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A bag has 5 red, 3 blue and 2 green counters. Find P(red or green) as a decimal.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.7,
+     "hint": "Total is 10.",
+     "solution": [
+      {
+       "tex": "\\tfrac{5}{10}+\\tfrac{2}{10}=0.7",
+       "why": "mutually exclusive: add"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "P(rain) = 0.3 and P(bus late) = 0.2, independent. Find P(rain and bus late).",
+     "visual": null,
+     "type": "num",
+     "answer": 0.06,
+     "hint": "Independent: multiply.",
+     "solution": [
+      {
+       "tex": "0.3\\times0.2=0.06",
+       "why": "multiply"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Same events. Find P(no rain and bus on time).",
+     "visual": null,
+     "type": "num",
+     "answer": 0.56,
+     "hint": "1 - 0.3 and 1 - 0.2.",
+     "solution": [
+      {
+       "tex": "0.7\\times0.8=0.56",
+       "why": "use the 'not' probabilities"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Same events. Find P(at least one of: rain, bus late).",
+     "visual": null,
+     "type": "num",
+     "answer": 0.44,
+     "hint": "1 minus P(neither).",
+     "solution": [
+      {
+       "tex": "1-0.56=0.44",
+       "why": "1 minus P(neither)"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Same events. Find P(exactly one of: rain, bus late).",
+     "visual": null,
+     "type": "num",
+     "answer": 0.38,
+     "hint": "Two cases.",
+     "solution": [
+      {
+       "tex": "0.3\\times0.8=0.24",
+       "why": "rain only"
+      },
+      {
+       "tex": "0.7\\times0.2=0.14",
+       "why": "late only"
+      },
+      {
+       "tex": "0.24+0.14=0.38",
+       "why": "add"
+      }
+     ],
+     "tol": 0.001,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Adding when you should multiply. OR (exclusive) adds; AND (independent) multiplies.",
+    "Forgetting to use 1 minus P for 'does not happen'.",
+    "For 'at least one', trying to add many cases. Use 1 minus P(none).",
+    "Thinking 'exactly one' is the same as 'at least one': it excludes 'both'."
+   ],
+   "tip": "Ask yourself: 'or' (add) or 'and' (multiply)? Then check whether the events can overlap."
+  }
+ ],
+ "recap": [
+  "Probability is between 0 (impossible) and 1 (certain): favourable outcomes divided by total outcomes.",
+  "Relative frequency = times it happened / number of trials. Expected = relative frequency x number of trials.",
+  "Theoretical probability comes from reasoning; experimental from results. They are close but rarely equal.",
+  "A sample space diagram lists every outcome of two actions so you can count matches.",
+  "Mutually exclusive: OR means add. Independent: AND means multiply. At least one = 1 - P(none)."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "A bag has 4 red and 6 blue counters. One is chosen at random. Find P(blue) as a decimal.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.6,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\tfrac{6}{10}=0.6",
+     "why": "favourable over total"
+    }
+   ],
+   "tol": 0.001,
+   "unit": ""
+  },
+  {
+   "level": "warm-up",
+   "q": "A coin is flipped 100 times and lands on heads 46 times. Find the relative frequency of heads.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.46,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\tfrac{46}{100}",
+     "why": "times / trials"
+    }
+   ],
+   "tol": 0.001,
+   "unit": ""
+  },
+  {
+   "level": "medium",
+   "q": "The relative frequency of a faulty bulb is 0.04. How many faulty bulbs would you expect in 1500 bulbs?",
+   "visual": null,
+   "type": "num",
+   "answer": 60,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "0.04\\times1500=60",
+     "why": "RF x trials"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "medium",
+   "q": "Two spinners (1, 2, 3) and (1, 2, 3, 4) are spun and the scores added. Find P(total at least 6) as a decimal.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.25,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\text{6, 6, 7: 3 of 12}",
+     "why": "sample space"
+    },
+    {
+     "tex": "0.25",
+     "why": "answer"
+    }
+   ],
+   "tol": 0.001,
+   "unit": ""
+  },
+  {
+   "level": "medium",
+   "q": "A card is red with probability 0.4 and a coin shows heads with probability 0.5 (independent). Find P(red and heads).",
+   "visual": null,
+   "type": "num",
+   "answer": 0.2,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "0.4\\times0.5=0.2",
+     "why": "multiply"
+    }
+   ],
+   "tol": 0.001,
+   "unit": ""
+  },
+  {
+   "level": "exam",
+   "q": "Two independent events have probabilities 0.9 and 0.8. Find P(at least one happens).",
+   "visual": null,
+   "type": "num",
+   "answer": 0.98,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "1-(0.1\\times0.2)=1-0.02=0.98",
+     "why": "1 minus P(neither)"
+    }
+   ],
+   "tol": 0.001,
+   "unit": ""
+  },
+  {
+   "level": "exam",
+   "q": "Two independent events have probabilities 0.9 and 0.8. Find P(exactly one happens).",
+   "visual": null,
+   "type": "num",
+   "answer": 0.26,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "0.9\\times0.2=0.18",
+     "why": "first only"
+    },
+    {
+     "tex": "0.1\\times0.8=0.08",
+     "why": "second only"
+    },
+    {
+     "tex": "0.18+0.08=0.26",
+     "why": "add"
+    }
+   ],
+   "tol": 0.001,
+   "unit": ""
+  }
+ ]
+}

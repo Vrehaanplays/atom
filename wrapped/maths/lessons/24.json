@@ -1,0 +1,2353 @@
+{
+ "id": 24,
+ "title": "Ratio, Rate and Proportion",
+ "tagline": "find one part, find the constant, then scale",
+ "intro": "Ratio is the idea behind scales, speed and proportion, so this chapter builds from simple ratios up to direct and inverse proportion. The big trick is the same every time: find the 'one part' or the constant k first, then everything else is easy.",
+ "sections": [
+  {
+   "id": "24-1",
+   "title": "Writing and simplifying ratios",
+   "rule": {
+    "heading": "A ratio compares quantities - and order matters",
+    "points": [
+     "A ratio compares two or more quantities of the same kind, e.g. apples : oranges = 3 : 4.",
+     "Order matters: 12 boys to 18 girls is 12 : 18, but girls to boys is 18 : 12.",
+     "Simplify by dividing every part by the highest common factor (HCF), just like fractions.",
+     "Put both quantities in the same units before you write the ratio."
+    ],
+    "tex": [
+     "a : b = \\frac{a}{h} : \\frac{b}{h} \\quad (h = \\text{HCF})"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A school canteen sells 24 sandwiches and 36 burgers. Write the ratio of (a) sandwiches to burgers, (b) burgers to sandwiches, and simplify (a).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Order matters, so I write down exactly what the question asks for. Sandwiches first: 24 to 36.",
+       "write": "24 : 36",
+       "mark": "underline"
+      },
+      {
+       "say": "Burgers to sandwiches flips it: 36 to 24. A different order means a different ratio.",
+       "write": "36 : 24",
+       "mark": "underline"
+      },
+      {
+       "say": "Now simplify 24 to 36. The highest common factor is 12.",
+       "write": "HCF = 12",
+       "mark": "circle"
+      },
+      {
+       "say": "Divide both by 12: 24 over 12 is 2, 36 over 12 is 3.",
+       "write": "24 \\div 12 : 36 \\div 12",
+       "mark": null
+      },
+      {
+       "say": "So for every 2 sandwiches there are 3 burgers.",
+       "write": "2 : 3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{sandwiches : burgers} = 24 : 36",
+       "why": "in the order asked"
+      },
+      {
+       "tex": "\\text{burgers : sandwiches} = 36 : 24",
+       "why": "flip the order"
+      },
+      {
+       "tex": "24 : 36 = 2 : 3",
+       "why": "divide both by the HCF, 12"
+      }
+     ],
+     "answer": "(a) \\(24:36 = 2:3\\) (b) \\(36:24 = 3:2\\)",
+     "label": "Question Type 1: write and simplify"
+    },
+    {
+     "level": "medium",
+     "question": "A library has 45 fiction books and 60 non-fiction books. Write the ratio of fiction to non-fiction in its simplest form.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Write the raw ratio first: 45 to 60.",
+       "write": "45 : 60",
+       "mark": "underline"
+      },
+      {
+       "say": "What's the highest number that goes into both? 15 does: 15 times 3 is 45, 15 times 4 is 60.",
+       "write": "HCF = 15",
+       "mark": "circle"
+      },
+      {
+       "say": "Divide both by 15 and I get 3 to 4.",
+       "write": "3 : 4",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "45 : 60",
+       "why": "raw ratio"
+      },
+      {
+       "tex": "45 \\div 15 : 60 \\div 15",
+       "why": "divide by HCF 15"
+      },
+      {
+       "tex": "3 : 4",
+       "why": "simplest form"
+      }
+     ],
+     "answer": "\\(3:4\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Write the ratio \\(1.5\\text{ m} : 60\\text{ cm}\\) in its simplest form.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Two different units - I can't compare metres to centimetres directly. Convert 1.5 m into 150 cm.",
+       "write": "1.5\\text{ m} = 150\\text{ cm}",
+       "mark": "circle"
+      },
+      {
+       "say": "Now it's 150 to 60, no units needed.",
+       "write": "150 : 60",
+       "mark": "underline"
+      },
+      {
+       "say": "HCF is 30. 150 over 30 is 5 and 60 over 30 is 2.",
+       "write": "5 : 2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "1.5\\text{ m} = 150\\text{ cm}",
+       "why": "same units first"
+      },
+      {
+       "tex": "150 : 60",
+       "why": ""
+      },
+      {
+       "tex": "150 \\div 30 : 60 \\div 30 = 5 : 2",
+       "why": "divide by 30"
+      }
+     ],
+     "answer": "\\(5:2\\)",
+     "label": "Question Type 2: mixed units"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A garden has 28 rose plants and 42 sunflower plants. Write the ratio roses : sunflowers in its simplest form (write it like 2:3).",
+     "visual": null,
+     "type": "text",
+     "answer": "2:3",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "2:3"
+     ],
+     "options": [],
+     "hint": "The HCF of 28 and 42 is 14.",
+     "solution": [
+      {
+       "tex": "28 : 42 = 2 : 3",
+       "why": "divide by 14"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A class has 12 boys and 18 girls. Write the ratio girls : boys in its simplest form (like 3:2).",
+     "visual": null,
+     "type": "text",
+     "answer": "3:2",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "3:2"
+     ],
+     "options": [],
+     "hint": "Girls come first, then divide by 6.",
+     "solution": [
+      {
+       "tex": "18 : 12 = 3 : 2",
+       "why": "divide by 6"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write \\(2.4\\text{ kg} : 800\\text{ g}\\) in its simplest form (like 3:1).",
+     "visual": null,
+     "type": "text",
+     "answer": "3:1",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "3:1"
+     ],
+     "options": [],
+     "hint": "Convert kg to g first.",
+     "solution": [
+      {
+       "tex": "2400 : 800",
+       "why": "same units"
+      },
+      {
+       "tex": "= 3 : 1",
+       "why": "divide by 800"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify \\(\\frac34 : \\frac58\\) (like 6:5).",
+     "visual": null,
+     "type": "text",
+     "answer": "6:5",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "6:5"
+     ],
+     "options": [],
+     "hint": "Multiply both parts by 8 to clear the fractions.",
+     "solution": [
+      {
+       "tex": "\\tfrac34 \\times 8 : \\tfrac58 \\times 8 = 6 : 5",
+       "why": "multiply by 8"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A drink is made from 250 ml of concentrate and 1.5 litres of water. Write the ratio concentrate : water as \\(1:n\\) (like 1:4).",
+     "visual": null,
+     "type": "text",
+     "answer": "1:6",
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "1:6"
+     ],
+     "options": [],
+     "hint": "1.5 litres is 1500 ml. Divide both by 250.",
+     "solution": [
+      {
+       "tex": "250 : 1500",
+       "why": "same units"
+      },
+      {
+       "tex": "= 1 : 6",
+       "why": "divide by 250"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Writing the ratio in the wrong order - read 'A to B' carefully.",
+    "Simplifying with different units still attached (e.g. 1.5 m : 60 cm is NOT 1.5 : 60).",
+    "Dividing one part but not the other."
+   ],
+   "tip": "Check your answer by multiplying back up. If 2:3 doesn't give you 24:36 again, you divided wrongly."
+  },
+  {
+   "id": "24-2",
+   "title": "Sharing in a ratio",
+   "rule": {
+    "heading": "Sharing in a ratio: find one part",
+    "points": [
+     "Add the ratio numbers to get the total number of parts.",
+     "Divide the total amount by the number of parts to get the value of ONE part.",
+     "Multiply by each person's number of parts.",
+     "Check: the shares add back up to the total."
+    ],
+    "tex": [
+     "\\text{one part} = \\frac{\\text{total}}{\\text{sum of ratio parts}}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A prize fund of $350 is shared between Ali and Ben in the ratio \\(2:5\\). How much does each person receive?",
+     "visual": null,
+     "board": [
+      {
+       "say": "Step one: count the total number of parts. 2 plus 5 is 7 portions.",
+       "write": "2 + 5 = 7",
+       "mark": "circle"
+      },
+      {
+       "say": "The $350 is split into 7 portions, so one portion is 350 divided by 7... that's $50.",
+       "write": "350 \\div 7 = 50",
+       "mark": "box"
+      },
+      {
+       "say": "Ali gets 2 portions: 50 times 2 is $100.",
+       "write": "2 \\times 50 = 100",
+       "mark": null
+      },
+      {
+       "say": "Ben gets 5 portions: 50 times 5 is $250.",
+       "write": "5 \\times 50 = 250",
+       "mark": null
+      },
+      {
+       "say": "Quick check - 100 plus 250 is 350.",
+       "write": "100 + 250 = 350",
+       "mark": "underline"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2 + 5 = 7 \\text{ parts}",
+       "why": "total parts"
+      },
+      {
+       "tex": "350 \\div 7 = 50",
+       "why": "value of one part"
+      },
+      {
+       "tex": "\\text{Ali} = 2 \\times 50 = 100,\\ \\text{Ben} = 5 \\times 50 = 250",
+       "why": "multiply"
+      }
+     ],
+     "answer": "Ali $100, Ben $250",
+     "label": "Question Type 1: two shares"
+    },
+    {
+     "level": "medium",
+     "question": "Ana, Bo and Cy share $540 in the ratio \\(2:3:4\\). How much does Cy get?",
+     "visual": null,
+     "board": [
+      {
+       "say": "Same routine with three people. Total parts: 2 + 3 + 4 = 9.",
+       "write": "2 + 3 + 4 = 9",
+       "mark": "circle"
+      },
+      {
+       "say": "One part is 540 divided by 9, which is 60.",
+       "write": "540 \\div 9 = 60",
+       "mark": "box"
+      },
+      {
+       "say": "Cy has 4 parts, so 4 times 60.",
+       "write": "4 \\times 60 = 240",
+       "mark": "box"
+      },
+      {
+       "say": "I'll quickly check the others too: Ana 120, Bo 180, Cy 240 - that adds to 540.",
+       "write": "120 + 180 + 240 = 540",
+       "mark": "underline"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2 + 3 + 4 = 9",
+       "why": "total parts"
+      },
+      {
+       "tex": "540 \\div 9 = 60",
+       "why": "one part"
+      },
+      {
+       "tex": "\\text{Cy} = 4 \\times 60 = 240",
+       "why": "4 parts"
+      }
+     ],
+     "answer": "$240",
+     "label": "Question Type 2: three shares"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "$240 is shared in the ratio \\(3:5\\). How much is the larger share?",
+     "visual": null,
+     "type": "num",
+     "answer": 150,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "8 parts. 240 / 8 = 30.",
+     "solution": [
+      {
+       "tex": "240 \\div 8 = 30",
+       "why": "one part"
+      },
+      {
+       "tex": "5 \\times 30 = 150",
+       "why": "larger share"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Share 500 in the ratio \\(3:7\\). What is the smaller share?",
+     "visual": null,
+     "type": "num",
+     "answer": 150,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "10 parts, one part = 50.",
+     "solution": [
+      {
+       "tex": "500 \\div 10 = 50",
+       "why": "one part"
+      },
+      {
+       "tex": "3 \\times 50 = 150",
+       "why": "smaller share"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "60 sweets are shared in the ratio \\(1:2:3\\). How many sweets are in the largest share?",
+     "visual": null,
+     "type": "num",
+     "answer": 30,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "6 parts in total.",
+     "solution": [
+      {
+       "tex": "60 \\div 6 = 10",
+       "why": "one part"
+      },
+      {
+       "tex": "3 \\times 10 = 30",
+       "why": "largest share"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A class of 36 students has girls and boys in the ratio \\(4:5\\). How many boys are there?",
+     "visual": null,
+     "type": "num",
+     "answer": 20,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "9 parts, one part = 4 students.",
+     "solution": [
+      {
+       "tex": "36 \\div 9 = 4",
+       "why": "one part"
+      },
+      {
+       "tex": "5 \\times 4 = 20",
+       "why": "boys"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Red and blue beads are in the ratio \\(3:5\\). There are 12 more blue beads than red beads. How many blue beads are there?",
+     "visual": null,
+     "type": "num",
+     "answer": 30,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "The difference is 2 parts, and that equals 12 beads.",
+     "solution": [
+      {
+       "tex": "5 - 3 = 2 \\text{ parts} = 12",
+       "why": "difference in parts"
+      },
+      {
+       "tex": "1 \\text{ part} = 6",
+       "why": "divide by 2"
+      },
+      {
+       "tex": "5 \\times 6 = 30",
+       "why": "blue beads"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Dividing the total by one ratio number instead of the SUM of the numbers.",
+    "Giving the answer as parts instead of an actual amount.",
+    "Not checking that the shares add up to the total."
+   ],
+   "tip": "'Difference' questions: find the difference in parts, match it to the real difference, and you get one part straight away."
+  },
+  {
+   "id": "24-3",
+   "title": "Equivalent ratios",
+   "rule": {
+    "heading": "Equivalent ratios: do the same to both sides",
+    "points": [
+     "Equivalent ratios show the same comparison with different numbers, like equivalent fractions.",
+     "Find what one known quantity was multiplied (or divided) by.",
+     "Do exactly the same to the other quantity."
+    ],
+    "tex": [
+     "4 : 7 = 20 : 35 \\quad (\\times 5)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A recipe uses flour and sugar in the ratio \\(4:7\\). If 20 cups of flour are used, how much sugar is needed?",
+     "visual": null,
+     "board": [
+      {
+       "say": "Write the ratio, and underneath it what I actually have: 4 to 7 becomes 20 to something.",
+       "write": "4 : 7 \\;\\to\\; 20 : ?",
+       "mark": "underline"
+      },
+      {
+       "say": "What did I do to get from 4 to 20? I multiplied by 5.",
+       "write": "4 \\times 5 = 20",
+       "mark": "circle"
+      },
+      {
+       "say": "Whatever I do to flour I must do to sugar. So 7 times 5...",
+       "write": "7 \\times 5 = 35",
+       "mark": "box"
+      },
+      {
+       "say": "So I need 35 cups of sugar.",
+       "write": "35 \\text{ cups}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4 : 7 = 20 : ?",
+       "why": "set it out"
+      },
+      {
+       "tex": "\\times 5",
+       "why": "20 / 4 = 5"
+      },
+      {
+       "tex": "7 \\times 5 = 35",
+       "why": "same multiplier"
+      }
+     ],
+     "answer": "\\(35\\) cups of sugar",
+     "label": "Question Type 1: scale up"
+    },
+    {
+     "level": "medium",
+     "question": "White and blue paint are mixed in the ratio \\(3:8\\). If 24 litres of blue paint are used, how many litres of white paint are needed?",
+     "visual": null,
+     "board": [
+      {
+       "say": "Careful which is which. White is 3, blue is 8. I know the blue: 24 litres.",
+       "write": "W : B = 3 : 8",
+       "mark": "underline"
+      },
+      {
+       "say": "From 8 up to 24 - that's times 3.",
+       "write": "8 \\times 3 = 24",
+       "mark": "circle"
+      },
+      {
+       "say": "So the white is 3 times 3, which is 9 litres.",
+       "write": "3 \\times 3 = 9",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3 : 8 = ? : 24",
+       "why": "blue is the second quantity"
+      },
+      {
+       "tex": "\\times 3",
+       "why": "8 to 24"
+      },
+      {
+       "tex": "3 \\times 3 = 9",
+       "why": "white paint"
+      }
+     ],
+     "answer": "\\(9\\) litres"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Boys and girls are in the ratio \\(3:4\\). There are 12 boys. How many girls are there?",
+     "visual": null,
+     "type": "num",
+     "answer": 16,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "3 x 4 = 12, so multiply 4 by 4.",
+     "solution": [
+      {
+       "tex": "12 \\div 3 = 4",
+       "why": "multiplier"
+      },
+      {
+       "tex": "4 \\times 4 = 16",
+       "why": "girls"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Red and yellow tiles are in the ratio \\(5:3\\). There are 45 red tiles. How many yellow tiles are there?",
+     "visual": null,
+     "type": "num",
+     "answer": 27,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Multiplier is 9.",
+     "solution": [
+      {
+       "tex": "45 \\div 5 = 9",
+       "why": "multiplier"
+      },
+      {
+       "tex": "3 \\times 9 = 27",
+       "why": "yellow"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Butter and flour are in the ratio \\(2:5\\). A baker uses 350 g of flour. How much butter does she use?",
+     "visual": null,
+     "type": "num",
+     "answer": 140,
+     "tol": 0,
+     "unit": "g",
+     "accept": [],
+     "options": [],
+     "hint": "Multiplier is 350 / 5 = 70.",
+     "solution": [
+      {
+       "tex": "350 \\div 5 = 70",
+       "why": "multiplier"
+      },
+      {
+       "tex": "2 \\times 70 = 140",
+       "why": "butter"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Cement and sand are mixed in the ratio \\(2:7\\). How much cement is needed for 56 kg of sand?",
+     "visual": null,
+     "type": "num",
+     "answer": 16,
+     "tol": 0,
+     "unit": "kg",
+     "accept": [],
+     "options": [],
+     "hint": "Multiplier is 8.",
+     "solution": [
+      {
+       "tex": "56 \\div 7 = 8",
+       "why": "multiplier"
+      },
+      {
+       "tex": "2 \\times 8 = 16",
+       "why": "cement"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "White and blue paint are mixed in the ratio \\(3:8\\). How many litres of blue paint are needed with 7.5 litres of white paint?",
+     "visual": null,
+     "type": "num",
+     "answer": 20,
+     "tol": 0,
+     "unit": "litres",
+     "accept": [],
+     "options": [],
+     "hint": "Multiplier is 7.5 / 3 = 2.5.",
+     "solution": [
+      {
+       "tex": "7.5 \\div 3 = 2.5",
+       "why": "multiplier"
+      },
+      {
+       "tex": "8 \\times 2.5 = 20",
+       "why": "blue"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Matching the wrong quantity to the wrong part of the ratio - label which is which.",
+    "Adding instead of multiplying (4 to 20 is 'times 5', not 'plus 16')."
+   ],
+   "tip": "Write the ratio on one line and your known value underneath, lined up. It stops the mix-ups."
+  },
+  {
+   "id": "24-4",
+   "title": "Scale drawings and maps",
+   "rule": {
+    "heading": "Scale: 1 : n means 1 unit on the drawing is n units for real",
+    "points": [
+     "Scale 1 : n - 1 unit on the drawing represents n units in real life.",
+     "Scale n : 1 - n units on the drawing represent 1 unit in real life (an enlargement).",
+     "Convert units at the end: 100 cm = 1 m, 1000 m = 1 km, 100 000 cm = 1 km.",
+     "Areas scale by the square of the length scale."
+    ],
+    "tex": [
+     "\\text{actual} = \\text{map} \\times n \\qquad \\text{map} = \\frac{\\text{actual}}{n}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A map has scale \\(1:100\\,000\\). Two towns are 4 cm apart on the map. What is the actual distance in km?",
+     "visual": null,
+     "board": [
+      {
+       "say": "Scale 1 to 100 000: every centimetre on the map is 100 000 cm in real life.",
+       "write": "1 : 100\\,000",
+       "mark": "underline"
+      },
+      {
+       "say": "So 4 cm on the map is 4 times 100 000, which is 400 000 cm.",
+       "write": "4 \\times 100\\,000 = 400\\,000 \\text{ cm}",
+       "mark": "box"
+      },
+      {
+       "say": "Nobody measures distances in centimetres, so convert. 100 cm in a metre: 4000 m.",
+       "write": "= 4000 \\text{ m}",
+       "mark": null
+      },
+      {
+       "say": "And 1000 m in a km: 4 km.",
+       "write": "= 4 \\text{ km}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4 \\times 100\\,000 = 400\\,000 \\text{ cm}",
+       "why": "actual distance in cm"
+      },
+      {
+       "tex": "400\\,000 \\div 100 = 4000 \\text{ m}",
+       "why": "cm to m"
+      },
+      {
+       "tex": "4000 \\div 1000 = 4 \\text{ km}",
+       "why": "m to km"
+      }
+     ],
+     "answer": "\\(4\\text{ km}\\)",
+     "label": "Question Type 1: map to real"
+    },
+    {
+     "level": "medium",
+     "question": "A model car is made to scale \\(1:20\\). The real car is 4.8 m long. Find the length of the model.",
+     "visual": null,
+     "board": [
+      {
+       "say": "First, convert the real car to centimetres: 4.8 m is 480 cm.",
+       "write": "4.8 \\text{ m} = 480 \\text{ cm}",
+       "mark": "circle"
+      },
+      {
+       "say": "Scale 1 to 20 means the real car is 20 times bigger than the model. So going from real back to model, I divide by 20.",
+       "write": "\\text{model} = \\text{real} \\div 20",
+       "mark": "underline"
+      },
+      {
+       "say": "480 divided by 20...",
+       "write": "480 \\div 20",
+       "mark": null
+      },
+      {
+       "say": "24 centimetres. The model car is 24 cm long.",
+       "write": "= 24 \\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4.8 \\text{ m} = 480 \\text{ cm}",
+       "why": "same unit"
+      },
+      {
+       "tex": "\\text{model} = 480 \\div 20",
+       "why": "real to model: divide by n"
+      },
+      {
+       "tex": "= 24 \\text{ cm}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(24\\text{ cm}\\)",
+     "label": "Question Type 2: real to model"
+    },
+    {
+     "level": "medium",
+     "question": "A blueprint uses scale \\(1:50\\). A wall measures 8 cm on the drawing. Find the actual length in metres.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Blueprint to real: multiply by 50. 8 times 50.",
+       "write": "8 \\times 50 = 400 \\text{ cm}",
+       "mark": "box"
+      },
+      {
+       "say": "Convert to metres: 400 divided by 100 is 4.",
+       "write": "= 4 \\text{ m}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "8 \\times 50 = 400 \\text{ cm}",
+       "why": "drawing to real"
+      },
+      {
+       "tex": "= 4 \\text{ m}",
+       "why": "cm to m"
+      }
+     ],
+     "answer": "\\(4\\text{ m}\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A map has scale \\(1:50\\,000\\). A path is 3.2 cm long on the map. How long is it in real life, in km?",
+     "visual": null,
+     "type": "num",
+     "answer": 1.6,
+     "tol": 0,
+     "unit": "km",
+     "accept": [],
+     "options": [],
+     "hint": "3.2 x 50 000 cm, then convert.",
+     "solution": [
+      {
+       "tex": "3.2 \\times 50\\,000 = 160\\,000 \\text{ cm}",
+       "why": ""
+      },
+      {
+       "tex": "= 1.6 \\text{ km}",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A model boat is made to scale \\(1:25\\). The real boat is 6 m long. Find the model length in cm.",
+     "visual": null,
+     "type": "num",
+     "answer": 24,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "6 m = 600 cm. Divide by 25.",
+     "solution": [
+      {
+       "tex": "600 \\div 25 = 24",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Two villages are 15 km apart. How far apart are they on a map with scale \\(1:200\\,000\\)? Give your answer in cm.",
+     "visual": null,
+     "type": "num",
+     "answer": 7.5,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "15 km = 1 500 000 cm. Divide by 200 000.",
+     "solution": [
+      {
+       "tex": "15 \\text{ km} = 1\\,500\\,000 \\text{ cm}",
+       "why": ""
+      },
+      {
+       "tex": "1\\,500\\,000 \\div 200\\,000 = 7.5",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A scale drawing of an insect is made to scale \\(5:1\\). The drawing is 15 mm long. How long is the actual insect, in mm?",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "mm",
+     "accept": [],
+     "options": [],
+     "hint": "Drawing is bigger. Divide by 5.",
+     "solution": [
+      {
+       "tex": "15 \\div 5 = 3",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A model of a building is made to scale \\(1:200\\). The real roof has area \\(4800\\text{ m}^2\\). Find the area of the roof on the model, in \\(\\text{cm}^2\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 1200,
+     "tol": 0,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "Area scale factor = 200 squared = 40 000. Then convert m² to cm² (x 10 000).",
+     "solution": [
+      {
+       "tex": "4800 \\div 200^2 = 4800 \\div 40\\,000 = 0.12 \\text{ m}^2",
+       "why": "area scale factor is n squared"
+      },
+      {
+       "tex": "0.12 \\times 10\\,000 = 1200 \\text{ cm}^2",
+       "why": "m² to cm²"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Multiplying when you should divide (map to real: multiply; real to map: divide).",
+    "Forgetting to convert units at the end - an answer of 400 000 cm will lose marks.",
+    "For areas, using n instead of n squared."
+   ],
+   "tip": "Always start by converting to centimetres, work out the answer, and only then convert to m or km."
+  },
+  {
+   "id": "24-5",
+   "title": "Rates and speed",
+   "rule": {
+    "heading": "A rate compares two different quantities",
+    "points": [
+     "A rate compares two different units: km per hour, litres per minute, pages per day, dollars per hour.",
+     "Speed is the distance travelled per unit time.",
+     "Rate = amount ÷ time, so divide the first quantity by the second."
+    ],
+    "tex": [
+     "\\text{speed} = \\frac{\\text{distance}}{\\text{time}} \\qquad \\text{distance} = \\text{speed} \\times \\text{time} \\qquad \\text{time} = \\frac{\\text{distance}}{\\text{speed}}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A car travels 180 km in 3 hours. Find its speed.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Speed is distance per unit time, so distance divided by time.",
+       "write": "\\text{speed} = \\dfrac{d}{t}",
+       "mark": "underline"
+      },
+      {
+       "say": "180 divided by 3 is 60.",
+       "write": "\\dfrac{180}{3} = 60",
+       "mark": "box"
+      },
+      {
+       "say": "Kilometres per hour - 60 km/h.",
+       "write": "60 \\text{ km/h}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{speed} = \\tfrac{180}{3}",
+       "why": "distance / time"
+      },
+      {
+       "tex": "= 60 \\text{ km/h}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(60\\text{ km/h}\\)",
+     "label": "Question Type 1: find the rate"
+    },
+    {
+     "level": "warm-up",
+     "question": "A factory produces 720 bottles in 6 hours. Find the production rate in bottles per hour.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Same idea: amount divided by time. 720 divided by 6.",
+       "write": "720 \\div 6",
+       "mark": "underline"
+      },
+      {
+       "say": "120 bottles every hour.",
+       "write": "= 120",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "720 \\div 6 = 120",
+       "why": "bottles per hour"
+      }
+     ],
+     "answer": "\\(120\\) bottles per hour"
+    },
+    {
+     "level": "medium",
+     "question": "A water tap delivers 54 litres in 9 minutes. Find the rate in litres per minute.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Litres per minute - litres on top, minutes below. 54 over 9.",
+       "write": "54 \\div 9",
+       "mark": "underline"
+      },
+      {
+       "say": "That's 6 litres every minute.",
+       "write": "= 6",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "54 \\div 9 = 6",
+       "why": "litres per minute"
+      }
+     ],
+     "answer": "\\(6\\) litres per minute"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A train travels 150 km in 2.5 hours. Find its speed in km/h.",
+     "visual": null,
+     "type": "num",
+     "answer": 60,
+     "tol": 0,
+     "unit": "km/h",
+     "accept": [],
+     "options": [],
+     "hint": "Distance / time.",
+     "solution": [
+      {
+       "tex": "150 \\div 2.5 = 60",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A printer prints 24 pages per minute. How many pages does it print in 5 minutes?",
+     "visual": null,
+     "type": "num",
+     "answer": 120,
+     "tol": 0,
+     "unit": "pages",
+     "accept": [],
+     "options": [],
+     "hint": "Rate x time.",
+     "solution": [
+      {
+       "tex": "24 \\times 5 = 120",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A cyclist travels at 12 km/h for 45 minutes. How far does she go, in km?",
+     "visual": null,
+     "type": "num",
+     "answer": 9,
+     "tol": 0,
+     "unit": "km",
+     "accept": [],
+     "options": [],
+     "hint": "45 minutes = 0.75 hours.",
+     "solution": [
+      {
+       "tex": "45 \\text{ min} = 0.75 \\text{ h}",
+       "why": ""
+      },
+      {
+       "tex": "12 \\times 0.75 = 9",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Convert 90 km/h into m/s.",
+     "visual": null,
+     "type": "num",
+     "answer": 25,
+     "tol": 0,
+     "unit": "m/s",
+     "accept": [],
+     "options": [],
+     "hint": "x 1000 for metres, / 3600 for seconds.",
+     "solution": [
+      {
+       "tex": "90 \\times 1000 \\div 3600 = 25",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A car travels 60 km in 1 hour, then 40 km in 2 hours. Find its average speed for the whole journey, to 1 decimal place.",
+     "visual": null,
+     "type": "num",
+     "answer": 33.3,
+     "tol": 0.05,
+     "unit": "km/h",
+     "accept": [],
+     "options": [],
+     "hint": "Average speed = total distance / total time.",
+     "solution": [
+      {
+       "tex": "\\tfrac{60 + 40}{1 + 2} = \\tfrac{100}{3}",
+       "why": "total distance / total time"
+      },
+      {
+       "tex": "\\approx 33.3",
+       "why": ""
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Dividing the wrong way round (time over distance).",
+    "Using 45 minutes as 0.45 hours - it is 0.75 hours.",
+    "Averaging the speeds instead of using total distance / total time."
+   ],
+   "tip": "Triangle trick for D, S, T: cover what you want and the other two tell you whether to multiply or divide."
+  },
+  {
+   "id": "24-6",
+   "title": "Direct proportion",
+   "rule": {
+    "heading": "Direct proportion: y = kx",
+    "points": [
+     "y is directly proportional to x (y ∝ x) when multiplying x by a number multiplies y by the same number.",
+     "Equation: \\(y = kx\\), with k the constant of proportionality.",
+     "Rearranged, \\(y/x = k\\): the ratio y : x never changes.",
+     "Method: (1) write y = kx, (2) substitute a pair to find k, (3) use the equation."
+    ],
+    "tex": [
+     "y \\propto x \\;\\Rightarrow\\; y = kx \\qquad k = \\frac{y}{x}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "\\(y\\) is directly proportional to \\(x\\). When \\(x = 4\\), \\(y = 20\\). Find the equation connecting \\(x\\) and \\(y\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       30
+      ],
+      "fns": [
+       "5*x"
+      ],
+      "points": [
+       [
+        4,
+        20,
+        "(4, 20)"
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Direct proportion means that when one quantity doubles, so does the other. It always starts with y equals k times x, where k is a fixed number called the constant.",
+       "write": "y = kx",
+       "mark": "box"
+      },
+      {
+       "say": "Substitute the pair I'm given: y is 20, x is 4.",
+       "write": "20 = k \\times 4",
+       "mark": "underline"
+      },
+      {
+       "say": "k is 20 divided by 4, which is 5.",
+       "write": "k = 5",
+       "mark": "circle"
+      },
+      {
+       "say": "Put k back in: y equals 5x.",
+       "write": "y = 5x",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = kx",
+       "why": "direct proportion"
+      },
+      {
+       "tex": "20 = 4k \\Rightarrow k = 5",
+       "why": "substitute x = 4, y = 20"
+      },
+      {
+       "tex": "y = 5x",
+       "why": "equation"
+      }
+     ],
+     "answer": "\\(y = 5x\\)",
+     "label": "Question Type 1: find the equation"
+    },
+    {
+     "level": "medium",
+     "question": "A bakery uses flour and sugar in direct proportion. 4 kg of flour needs 1 kg of sugar. How much sugar is needed for 14 kg of flour?",
+     "visual": null,
+     "board": [
+      {
+       "say": "I can do this with an equation. Let y be the flour and x be the sugar. y equals kx.",
+       "write": "y = kx",
+       "mark": "underline"
+      },
+      {
+       "say": "When y is 4, x is 1, so k is 4. The equation is y equals 4x.",
+       "write": "4 = k(1) \\Rightarrow k = 4",
+       "mark": "circle"
+      },
+      {
+       "say": "But the question gives me 14 kg of FLOUR - that's y. So 14 equals 4x.",
+       "write": "14 = 4x",
+       "mark": "underline"
+      },
+      {
+       "say": "x is 14 divided by 4, which is 3.5. So 3.5 kg of sugar.",
+       "write": "x = 3.5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = kx,\\ 4 = k \\times 1 \\Rightarrow k = 4",
+       "why": "flour is y, sugar is x"
+      },
+      {
+       "tex": "y = 4x",
+       "why": ""
+      },
+      {
+       "tex": "14 = 4x \\Rightarrow x = 3.5",
+       "why": "flour 14 is y"
+      }
+     ],
+     "answer": "\\(3.5\\) kg of sugar",
+     "label": "Question Type 2: a word problem"
+    },
+    {
+     "level": "medium",
+     "question": "\\(y\\) is directly proportional to \\(x\\). When \\(x = 8\\), \\(y = 56\\). Find (a) \\(k\\), (b) the equation, (c) \\(y\\) when \\(x = 12\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "y equals kx, so 56 equals k times 8.",
+       "write": "56 = 8k",
+       "mark": "underline"
+      },
+      {
+       "say": "(a) k is 56 divided by 8 - that's 7.",
+       "write": "k = 7",
+       "mark": "box"
+      },
+      {
+       "say": "(b) So the equation is y equals 7x.",
+       "write": "y = 7x",
+       "mark": "box"
+      },
+      {
+       "say": "(c) x is 12: 7 times 12 is 84.",
+       "write": "y = 7 \\times 12 = 84",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "56 = 8k \\Rightarrow k = 7",
+       "why": "(a)"
+      },
+      {
+       "tex": "y = 7x",
+       "why": "(b)"
+      },
+      {
+       "tex": "y = 7(12) = 84",
+       "why": "(c)"
+      }
+     ],
+     "answer": "(a) \\(7\\) (b) \\(y = 7x\\) (c) \\(84\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\(y\\) is directly proportional to \\(x\\). When \\(x = 3\\), \\(y = 12\\). Find \\(y\\) when \\(x = 10\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 40,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "k = 12/3 = 4.",
+     "solution": [
+      {
+       "tex": "12 = 3k \\Rightarrow k = 4",
+       "why": ""
+      },
+      {
+       "tex": "y = 4 \\times 10 = 40",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "\\(y\\) is directly proportional to \\(x\\). When \\(x = 6\\), \\(y = 21\\). Find \\(k\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 3.5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "k = y / x.",
+     "solution": [
+      {
+       "tex": "k = 21 \\div 6 = 3.5",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "5 pens cost $3.50. Assuming the cost is directly proportional to the number of pens, find the cost of 12 pens.",
+     "visual": null,
+     "type": "num",
+     "answer": 8.4,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Cost per pen = 3.5/5 = 0.7.",
+     "solution": [
+      {
+       "tex": "C = kn,\\ 3.5 = 5k \\Rightarrow k = 0.7",
+       "why": ""
+      },
+      {
+       "tex": "C = 0.7 \\times 12 = 8.4",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(y\\) is directly proportional to \\(x\\). When \\(x = 9\\), \\(y = 15\\). Find \\(x\\) when \\(y = 25\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 15,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "k = 15/9 = 5/3.",
+     "solution": [
+      {
+       "tex": "15 = 9k \\Rightarrow k = \\tfrac53",
+       "why": ""
+      },
+      {
+       "tex": "25 = \\tfrac53 x \\Rightarrow x = 15",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A car uses 6 litres of fuel for every 100 km. Fuel used is directly proportional to distance. How many litres does it use for 450 km?",
+     "visual": null,
+     "type": "num",
+     "answer": 27,
+     "tol": 0,
+     "unit": "litres",
+     "accept": [],
+     "options": [],
+     "hint": "k = 6/100 = 0.06.",
+     "solution": [
+      {
+       "tex": "F = 0.06d",
+       "why": "k = 6/100"
+      },
+      {
+       "tex": "F = 0.06 \\times 450 = 27",
+       "why": ""
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Substituting the pair into the wrong letters. Decide which quantity is y first.",
+    "Stopping after finding k - you still have to use the equation to answer the question.",
+    "Writing y = k/x for direct proportion (that's inverse)."
+   ],
+   "tip": "Direct proportion graph is a straight line through the origin. If the line doesn't pass through (0, 0), it isn't direct proportion."
+  },
+  {
+   "id": "24-7",
+   "title": "Inverse proportion",
+   "rule": {
+    "heading": "Inverse proportion: y = k/x",
+    "points": [
+     "y is inversely proportional to x (y ∝ 1/x) when multiplying x by a number divides y by that number.",
+     "Equation: \\(y = \\dfrac{k}{x}\\), so \\(xy = k\\): the product never changes.",
+     "Typical clues: more workers, less time; more pumps, less time; faster speed, less time."
+    ],
+    "tex": [
+     "y \\propto \\frac1x \\;\\Rightarrow\\; y = \\frac{k}{x} \\qquad xy = k"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "\\(y\\) is inversely proportional to \\(x\\). When \\(x = 4\\), \\(y = 15\\). Find (a) the equation, (b) \\(y\\) when \\(x = 10\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0.5,
+       12
+      ],
+      "y": [
+       0,
+       20
+      ],
+      "fns": [
+       "60/x"
+      ],
+      "points": [
+       [
+        4,
+        15,
+        "(4, 15)"
+       ],
+       [
+        10,
+        6,
+        "(10, 6)"
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Inverse proportion means that when one quantity goes up, the other goes down in the same proportion. The equation is y equals k over x, where k is a fixed number.",
+       "write": "y = \\dfrac{k}{x}",
+       "mark": "box"
+      },
+      {
+       "say": "Substitute x = 4 and y = 15: 15 equals k over 4. Multiply across: k is 60.",
+       "write": "15 = \\dfrac{k}{4} \\Rightarrow k = 60",
+       "mark": "circle"
+      },
+      {
+       "say": "(a) So y equals 60 over x.",
+       "write": "y = \\dfrac{60}{x}",
+       "mark": "box"
+      },
+      {
+       "say": "(b) Now x is 10: 60 divided by 10 is 6.",
+       "write": "y = \\dfrac{60}{10} = 6",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = \\tfrac{k}{x}",
+       "why": ""
+      },
+      {
+       "tex": "15 = \\tfrac{k}{4} \\Rightarrow k = 60",
+       "why": ""
+      },
+      {
+       "tex": "y = \\tfrac{60}{x}",
+       "why": "(a)"
+      },
+      {
+       "tex": "y = \\tfrac{60}{10} = 6",
+       "why": "(b)"
+      }
+     ],
+     "answer": "(a) \\(y = \\tfrac{60}{x}\\) (b) \\(6\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Six workers can paint a school hall in 15 days. How many days would 10 workers take?",
+     "visual": null,
+     "board": [
+      {
+       "say": "More workers means fewer days - that's inverse proportion. Let x be the workers and y the days.",
+       "write": "y = \\dfrac{k}{x}",
+       "mark": "underline"
+      },
+      {
+       "say": "When x is 6, y is 15, so k is 6 times 15, which is 90.",
+       "write": "k = 6 \\times 15 = 90",
+       "mark": "circle"
+      },
+      {
+       "say": "The equation is y equals 90 over x. For 10 workers: 90 divided by 10.",
+       "write": "y = \\dfrac{90}{10} = 9",
+       "mark": "box"
+      },
+      {
+       "say": "9 days. Makes sense: more workers, quicker job.",
+       "write": "9 \\text{ days}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "k = xy = 6 \\times 15 = 90",
+       "why": "constant"
+      },
+      {
+       "tex": "y = \\tfrac{90}{x}",
+       "why": ""
+      },
+      {
+       "tex": "y = \\tfrac{90}{10} = 9",
+       "why": "10 workers"
+      }
+     ],
+     "answer": "\\(9\\) days",
+     "label": "Question Type 2: workers and days"
+    },
+    {
+     "level": "medium",
+     "question": "A tank is filled by 8 identical pumps in 12 hours. How long would 6 identical pumps take?",
+     "visual": null,
+     "board": [
+      {
+       "say": "Clearly inverse: fewer pumps means longer. So the constant is pumps times hours: 8 times 12 is 96.",
+       "write": "k = 8 \\times 12 = 96",
+       "mark": "circle"
+      },
+      {
+       "say": "With 6 pumps: 96 equals 6 times h, so h is 16.",
+       "write": "6h = 96",
+       "mark": "underline"
+      },
+      {
+       "say": "16 hours - longer than 12, as expected.",
+       "write": "h = 16",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "k = 8 \\times 12 = 96",
+       "why": ""
+      },
+      {
+       "tex": "h = \\tfrac{96}{6} = 16",
+       "why": ""
+      }
+     ],
+     "answer": "\\(16\\) hours"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\(y\\) is inversely proportional to \\(x\\). When \\(x = 5\\), \\(y = 8\\). Find \\(y\\) when \\(x = 10\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "k = xy = 40.",
+     "solution": [
+      {
+       "tex": "k = 5 \\times 8 = 40",
+       "why": ""
+      },
+      {
+       "tex": "y = \\tfrac{40}{10} = 4",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "\\(y = \\dfrac{k}{x}\\) and \\(y = 30\\) when \\(x = 2\\). Find \\(y\\) when \\(x = 12\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "k = 60.",
+     "solution": [
+      {
+       "tex": "k = 2 \\times 30 = 60",
+       "why": ""
+      },
+      {
+       "tex": "y = 60 \\div 12 = 5",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "4 painters take 9 days to paint a house. How many days would 6 painters take?",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "days",
+     "accept": [],
+     "options": [],
+     "hint": "k = 4 x 9 = 36.",
+     "solution": [
+      {
+       "tex": "k = 36",
+       "why": ""
+      },
+      {
+       "tex": "36 \\div 6 = 6",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "12 taps fill a bath in 20 minutes. How many minutes would 15 taps take?",
+     "visual": null,
+     "type": "num",
+     "answer": 16,
+     "tol": 0,
+     "unit": "minutes",
+     "accept": [],
+     "options": [],
+     "hint": "k = 240.",
+     "solution": [
+      {
+       "tex": "k = 12 \\times 20 = 240",
+       "why": ""
+      },
+      {
+       "tex": "240 \\div 15 = 16",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(y\\) is inversely proportional to \\(x\\). When \\(x = 10\\), \\(y = 6\\). Find \\(x\\) when \\(y = 4\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 15,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "k = 60. Then x = 60/4.",
+     "solution": [
+      {
+       "tex": "k = 60",
+       "why": ""
+      },
+      {
+       "tex": "4 = \\tfrac{60}{x} \\Rightarrow x = 15",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A journey at 80 km/h takes 3 hours. Time is inversely proportional to speed. How many hours would it take at 60 km/h?",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "unit": "hours",
+     "accept": [],
+     "options": [],
+     "hint": "k = 80 x 3 = 240.",
+     "solution": [
+      {
+       "tex": "k = 240",
+       "why": ""
+      },
+      {
+       "tex": "t = 240 \\div 60 = 4",
+       "why": ""
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using y = kx when the situation is 'more of one, less of the other'.",
+    "Dividing instead of multiplying to find k (for inverse, k = x × y).",
+    "Not sense-checking: more workers must give fewer days."
+   ],
+   "tip": "Quick test: if the answer goes the wrong direction (more workers, more days), you've mixed up direct and inverse."
+  },
+  {
+   "id": "24-8",
+   "title": "Recognising proportional relationships",
+   "rule": {
+    "heading": "Spot it: y/x constant or xy constant",
+    "points": [
+     "Direct: \\(y/x\\) is always the same value. Inverse: \\(xy\\) is always the same value.",
+     "Powers work the same way: \\(y \\propto x^2\\) means \\(y = kx^2\\); \\(y \\propto 1/x^2\\) means \\(y = k/x^2\\).",
+     "Follow the question: whatever x is replaced by (x², x³, √x), put that in the equation.",
+     "Find the equation first with the pair you are given, then fill in the table."
+    ],
+    "tex": [
+     "\\text{direct: } \\frac{y}{x} = k \\qquad \\text{inverse: } xy = k",
+     "y = kx^2 \\qquad y = \\frac{k}{x^2}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Does the table show direct proportion?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "x",
+       "2",
+       "4",
+       "6",
+       "8"
+      ],
+      "rows": [
+       [
+        "y",
+        "10",
+        "20",
+        "30",
+        "40"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "For direct proportion, y divided by x must always be the same. 10 divided by 2 is 5.",
+       "write": "\\tfrac{10}{2} = 5",
+       "mark": "underline"
+      },
+      {
+       "say": "20 over 4 is 5. 30 over 6 is 5. 40 over 8 is 5.",
+       "write": "\\tfrac{20}{4} = \\tfrac{30}{6} = \\tfrac{40}{8} = 5",
+       "mark": null
+      },
+      {
+       "say": "Always 5 - so yes, it is direct proportion.",
+       "write": "y = 5x",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\tfrac{y}{x} = 5 \\text{ every time}",
+       "why": "constant ratio"
+      },
+      {
+       "tex": "\\text{Direct proportion, } y = 5x",
+       "why": ""
+      }
+     ],
+     "answer": "Yes: \\(y/x = 5\\) always",
+     "label": "Question Type 1: direct?"
+    },
+    {
+     "level": "medium",
+     "question": "Does the table show inverse proportion?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "x",
+       "2",
+       "4",
+       "5",
+       "6"
+      ],
+      "rows": [
+       [
+        "y",
+        "30",
+        "15",
+        "12",
+        "10"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Inverse means the PRODUCT xy is constant. 2 times 30 is 60.",
+       "write": "2 \\times 30 = 60",
+       "mark": "underline"
+      },
+      {
+       "say": "4 times 15 is 60. 5 times 12 is 60. 6 times 10 is 60.",
+       "write": "4 \\times 15 = 5 \\times 12 = 6 \\times 10 = 60",
+       "mark": null
+      },
+      {
+       "say": "Always 60 - so yes, inverse proportion.",
+       "write": "xy = 60",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "xy = 60 \\text{ every time}",
+       "why": "constant product"
+      },
+      {
+       "tex": "\\text{Inverse proportion, } y = \\tfrac{60}{x}",
+       "why": ""
+      }
+     ],
+     "answer": "Yes: \\(xy = 60\\) always",
+     "label": "Question Type 2: inverse?"
+    },
+    {
+     "level": "medium",
+     "question": "\\(y\\) is directly proportional to \\(x\\). Complete the table.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "x",
+       "2",
+       "5",
+       "8",
+       "12"
+      ],
+      "rows": [
+       [
+        "y",
+        "14",
+        "?",
+        "?",
+        "?"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Equation first. y equals kx, and I have one full pair: x = 2, y = 14.",
+       "write": "14 = k \\times 2",
+       "mark": "circle"
+      },
+      {
+       "say": "k is 7, so y equals 7x.",
+       "write": "y = 7x",
+       "mark": "box"
+      },
+      {
+       "say": "Now substitute each x. 7 times 5 is 35.",
+       "write": "7(5) = 35",
+       "mark": null
+      },
+      {
+       "say": "7 times 8 is 56.",
+       "write": "7(8) = 56",
+       "mark": null
+      },
+      {
+       "say": "7 times 12 is 84.",
+       "write": "7(12) = 84",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "14 = 2k \\Rightarrow k = 7",
+       "why": ""
+      },
+      {
+       "tex": "y = 7x",
+       "why": ""
+      },
+      {
+       "tex": "y = 35,\\ 56,\\ 84",
+       "why": "substitute x = 5, 8, 12"
+      }
+     ],
+     "answer": "\\(35,\\ 56,\\ 84\\)"
+    },
+    {
+     "level": "exam",
+     "question": "\\(y\\) is inversely proportional to \\(x^2\\). Complete the table.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "x",
+       "2",
+       "4",
+       "5",
+       "10"
+      ],
+      "rows": [
+       [
+        "y",
+        "45",
+        "?",
+        "?",
+        "?"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Follow what the question says: the variable is x squared, so y equals k over x squared.",
+       "write": "y = \\dfrac{k}{x^2}",
+       "mark": "underline"
+      },
+      {
+       "say": "Use the pair x = 2, y = 45: 45 equals k over 2 squared, which is k over 4. So k is 180.",
+       "write": "45 = \\dfrac{k}{4} \\Rightarrow k = 180",
+       "mark": "circle"
+      },
+      {
+       "say": "Now y equals 180 over x squared. x = 4: 180 over 16 is 11.25.",
+       "write": "\\dfrac{180}{16} = 11.25",
+       "mark": null
+      },
+      {
+       "say": "x = 5: 180 over 25 is 7.2. And x = 10: 180 over 100 is 1.8.",
+       "write": "\\dfrac{180}{25} = 7.2,\\ \\dfrac{180}{100} = 1.8",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = \\tfrac{k}{x^2},\\ 45 = \\tfrac{k}{4} \\Rightarrow k = 180",
+       "why": ""
+      },
+      {
+       "tex": "y = \\tfrac{180}{x^2}",
+       "why": ""
+      },
+      {
+       "tex": "y = 11.25,\\ 7.2,\\ 1.8",
+       "why": ""
+      }
+     ],
+     "answer": "\\(11.25,\\ 7.2,\\ 1.8\\)",
+     "label": "Question Type 3: powers of x"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Which relationship does this table show?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "x",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "rows": [
+       [
+        "y",
+        "3",
+        "6",
+        "9",
+        "12"
+       ]
+      ]
+     },
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Direct proportion",
+      "Inverse proportion",
+      "Neither"
+     ],
+     "hint": "Check y / x.",
+     "solution": [
+      {
+       "tex": "\\tfrac{3}{1} = \\tfrac{6}{2} = \\tfrac{9}{3} = \\tfrac{12}{4} = 3",
+       "why": "constant y/x"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Which relationship does this table show?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "x",
+       "2",
+       "3",
+       "6"
+      ],
+      "rows": [
+       [
+        "y",
+        "18",
+        "12",
+        "6"
+       ]
+      ]
+     },
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Direct proportion",
+      "Inverse proportion",
+      "Neither"
+     ],
+     "hint": "Check x × y.",
+     "solution": [
+      {
+       "tex": "2 \\times 18 = 3 \\times 12 = 6 \\times 6 = 36",
+       "why": "constant product"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(y\\) is directly proportional to \\(x^2\\). When \\(x = 4\\), \\(y = 96\\). Find \\(y\\) when \\(x = 7\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 294,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "96 = k × 16.",
+     "solution": [
+      {
+       "tex": "96 = 16k \\Rightarrow k = 6",
+       "why": ""
+      },
+      {
+       "tex": "y = 6x^2 = 6 \\times 49 = 294",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(y\\) is directly proportional to \\(x^3\\). When \\(x = 2\\), \\(y = 40\\). Find \\(y\\) when \\(x = 3\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 135,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "2 cubed is 8.",
+     "solution": [
+      {
+       "tex": "40 = 8k \\Rightarrow k = 5",
+       "why": ""
+      },
+      {
+       "tex": "y = 5 \\times 27 = 135",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(y\\) is inversely proportional to \\(x^2\\). When \\(x = 3\\), \\(y = 4\\). Find \\(y\\) when \\(x = 6\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "k = 4 x 9 = 36.",
+     "solution": [
+      {
+       "tex": "4 = \\tfrac{k}{9} \\Rightarrow k = 36",
+       "why": ""
+      },
+      {
+       "tex": "y = \\tfrac{36}{36} = 1",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(y\\) is directly proportional to \\(\\sqrt{x}\\). When \\(x = 4\\), \\(y = 10\\). Find \\(y\\) when \\(x = 25\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 25,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "y = k√x.",
+     "solution": [
+      {
+       "tex": "10 = k\\sqrt4 \\Rightarrow k = 5",
+       "why": ""
+      },
+      {
+       "tex": "y = 5\\sqrt{25} = 25",
+       "why": ""
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using x when the question says x² (or x³): 'follow whatever the question shows you'.",
+    "Using y/x to test an inverse table (use xy).",
+    "Forgetting to square before multiplying by k: \\(6x^2\\) at x = 7 is 6 × 49, not (6 × 7)²."
+   ],
+   "tip": "Find k first, every time. Once you have the equation, tables and word problems are just substitution."
+  }
+ ],
+ "recap": [
+  "Simplify a ratio by dividing by the HCF; same units first.",
+  "Sharing: total parts, then one part, then each share.",
+  "Scale 1 : n - map to real multiply by n, real to map divide by n; areas use n squared.",
+  "Direct y = kx (y/x constant); inverse y = k/x (xy constant).",
+  "With powers, put x², x³ or √x into the equation, find k, then substitute."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Simplify the ratio \\(36 : 48\\) (like 3:4).",
+   "visual": null,
+   "type": "text",
+   "answer": "3:4",
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "3:4"
+   ],
+   "options": [],
+   "hint": "HCF is 12.",
+   "solution": [
+    {
+     "tex": "36 : 48 = 3 : 4",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Share $420 in the ratio \\(3:4\\). What is the larger share?",
+   "visual": null,
+   "type": "num",
+   "answer": 240,
+   "tol": 0,
+   "unit": "$",
+   "accept": [],
+   "options": [],
+   "hint": "7 parts, 60 each.",
+   "solution": [
+    {
+     "tex": "420 \\div 7 = 60",
+     "why": ""
+    },
+    {
+     "tex": "4 \\times 60 = 240",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "A map has scale \\(1:25\\,000\\). A lake is 6.4 cm long on the map. What is the real length in km?",
+   "visual": null,
+   "type": "num",
+   "answer": 1.6,
+   "tol": 0,
+   "unit": "km",
+   "accept": [],
+   "options": [],
+   "hint": "6.4 x 25 000 cm.",
+   "solution": [
+    {
+     "tex": "6.4 \\times 25\\,000 = 160\\,000 \\text{ cm}",
+     "why": ""
+    },
+    {
+     "tex": "= 1.6 \\text{ km}",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "A runner travels 5400 m in 30 minutes. Find her speed in km/h.",
+   "visual": null,
+   "type": "num",
+   "answer": 10.8,
+   "tol": 0,
+   "unit": "km/h",
+   "accept": [],
+   "options": [],
+   "hint": "5.4 km in 0.5 h.",
+   "solution": [
+    {
+     "tex": "5.4 \\div 0.5 = 10.8",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "\\(y\\) is directly proportional to \\(x\\). When \\(x = 6\\), \\(y = 15\\). Find \\(y\\) when \\(x = 14\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 35,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "k = 2.5.",
+   "solution": [
+    {
+     "tex": "k = 15/6 = 2.5",
+     "why": ""
+    },
+    {
+     "tex": "y = 2.5 \\times 14 = 35",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "\\(y\\) is inversely proportional to \\(x\\). When \\(x = 8\\), \\(y = 5\\). Find \\(x\\) when \\(y = 20\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 2,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "k = 40.",
+   "solution": [
+    {
+     "tex": "k = 40",
+     "why": ""
+    },
+    {
+     "tex": "20 = \\tfrac{40}{x} \\Rightarrow x = 2",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "\\(y\\) is directly proportional to \\(x^2\\). When \\(x = 5\\), \\(y = 75\\). Find \\(y\\) when \\(x = 8\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 192,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "k = 75/25 = 3.",
+   "solution": [
+    {
+     "tex": "75 = 25k \\Rightarrow k = 3",
+     "why": ""
+    },
+    {
+     "tex": "y = 3 \\times 64 = 192",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Red, white and blue flags are in the ratio \\(2:3:5\\). There are 15 more blue flags than red flags. How many flags are there altogether?",
+   "visual": null,
+   "type": "num",
+   "answer": 50,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Blue - red = 3 parts = 15.",
+   "solution": [
+    {
+     "tex": "5 - 2 = 3 \\text{ parts} = 15 \\Rightarrow 1 \\text{ part} = 5",
+     "why": ""
+    },
+    {
+     "tex": "10 \\times 5 = 50",
+     "why": "total parts x 5"
+    }
+   ]
+  }
+ ]
+}

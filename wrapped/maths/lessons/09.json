@@ -1,0 +1,3907 @@
+{
+ "id": 9,
+ "title": "Curve Graphs",
+ "tagline": "parabolas, reciprocals, cubics and exponentials: plot, sketch, solve",
+ "intro": "In this chapter we move from straight lines to curves: U-shaped quadratics, two-branch reciprocals, S-shaped cubics, and exponentials that grow fast. First we plot each one from a table of values. Then we learn to sketch them from a few key facts, and finally we use the graphs to solve equations.",
+ "sections": [
+  {
+   "id": "9-1",
+   "title": "Quadratic graphs: tables, parabolas and key features",
+   "rule": {
+    "heading": "The parabola",
+    "points": [
+     "A quadratic has x² as its highest power. Its graph is a smooth U-shaped curve called a parabola.",
+     "Make a table of values: put each x into the equation to get y, then plot the pairs (x, y).",
+     "If the number in front of x² is positive (a > 0), the curve is a smiley face with a lowest point. If it is negative (a < 0), it is a frown with a highest point.",
+     "The axis of symmetry is the vertical mirror line through the middle. The turning point is the lowest or highest point of the curve."
+    ],
+    "tex": [
+     "y = ax^2 + bx + c"
+    ],
+    "visual": {
+     "kind": "plot",
+     "x": [
+      -4,
+      4
+     ],
+     "y": [
+      -2,
+      10
+     ],
+     "fns": [
+      "x*x"
+     ],
+     "points": [
+      [
+       0,
+       0,
+       "turning point (0,0)"
+      ]
+     ],
+     "segments": [
+      [
+       [
+        0,
+        -2
+       ],
+       [
+        0,
+        10
+       ]
+      ]
+     ],
+     "grid": true
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Complete a table of values for \\(y = x^2\\) for \\(x = -3\\) to \\(3\\) and plot the graph.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -4,
+       4
+      ],
+      "y": [
+       -2,
+       10
+      ],
+      "fns": [
+       "x*x"
+      ],
+      "points": [
+       [
+        -3,
+        9,
+        ""
+       ],
+       [
+        -2,
+        4,
+        ""
+       ],
+       [
+        -1,
+        1,
+        ""
+       ],
+       [
+        0,
+        0,
+        ""
+       ],
+       [
+        1,
+        1,
+        ""
+       ],
+       [
+        2,
+        4,
+        ""
+       ],
+       [
+        3,
+        9,
+        ""
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "A quadratic graph shows an equation with an x² term, which means x times x. We find points by putting x-values into the equation to get y-values, then plot them as (x, y). The shape is a smooth U called a parabola.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A table of values lists some x numbers and the y number each one gives. For y = x², I square each x. Squaring means multiplying a number by itself. For x = -3, (-3) times (-3) is positive 9, because two negatives make a positive.",
+       "write": "y = (-3)^2 = 9",
+       "mark": "underline"
+      },
+      {
+       "say": "x = -2 gives 4, x = -1 gives 1, and x = 0 gives 0. Then the numbers repeat going up: 1, 4, 9. Squares are never negative, so the whole list is symmetrical.",
+       "write": "9,\\ 4,\\ 1,\\ 0,\\ 1,\\ 4,\\ 9",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I plot each pair as a point, like (-3, 9), where the first number is x and the second is y. Then I join them with one smooth curve, not with straight ruler lines.",
+       "write": "(-3,9),(-2,4),(-1,1),(0,0),(1,1),(2,4),(3,9)",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = x^2",
+       "why": "equation"
+      },
+      {
+       "tex": "9,\\ 4,\\ 1,\\ 0,\\ 1,\\ 4,\\ 9",
+       "why": "y-values for x = -3 ... 3"
+      },
+      {
+       "tex": "\\text{smooth U-shaped curve}",
+       "why": "a parabola"
+      }
+     ],
+     "answer": "Parabola through \\((-3,9), (-2,4), (-1,1), (0,0), (1,1), (2,4), (3,9)\\).",
+     "label": "Plotting from a table",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Plot \\(y = x^2 - 2\\) for \\(-2 \\le x \\le 2\\). State the axis of symmetry and the turning point.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       3
+      ],
+      "y": [
+       -3,
+       5
+      ],
+      "fns": [
+       "x*x - 2"
+      ],
+      "points": [
+       [
+        0,
+        -2,
+        "(0,-2)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         0,
+         -3
+        ],
+        [
+         0,
+         5
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "This equation is y = x² - 2. I put each x in as before, then take away 2. For x = -2, (-2) squared is 4, and 4 - 2 is 2. It is the same shape as y = x², but moved down 2.",
+       "write": "y = (-2)^2 - 2 = 2",
+       "mark": "underline"
+      },
+      {
+       "say": "The y-values are 2, -1, -2, -1, 2. Look at the pattern: it reads the same from both ends. That is called symmetry. The middle value, -2, is the lowest.",
+       "write": "2,\\ -1,\\ -2,\\ -1,\\ 2",
+       "mark": "circle"
+      },
+      {
+       "say": "The curve is a mirror image on both sides of the y-axis. The mirror line is called the axis of symmetry, and here it is x = 0.",
+       "write": "x = 0",
+       "mark": "box"
+      },
+      {
+       "say": "The turning point is the lowest point of the curve, where it stops going down and starts going up. Here it is (0, -2).",
+       "write": "(0,-2)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2,\\ -1,\\ -2,\\ -1,\\ 2",
+       "why": "table of values"
+      },
+      {
+       "tex": "x = 0",
+       "why": "axis of symmetry"
+      },
+      {
+       "tex": "(0,-2)",
+       "why": "turning point (minimum)"
+      }
+     ],
+     "answer": "Axis of symmetry \\(x = 0\\); turning point \\((0,-2)\\)."
+    },
+    {
+     "level": "exam",
+     "question": "Plot \\(y = x^2 + 4x + 1\\) for \\(-4 \\le x \\le 0\\). Find the axis of symmetry and the turning point.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -5,
+       1
+      ],
+      "y": [
+       -4,
+       3
+      ],
+      "fns": [
+       "x*x + 4*x + 1"
+      ],
+      "points": [
+       [
+        -4,
+        1,
+        ""
+       ],
+       [
+        -3,
+        -2,
+        ""
+       ],
+       [
+        -2,
+        -3,
+        "(-2,-3)"
+       ],
+       [
+        -1,
+        -2,
+        ""
+       ],
+       [
+        0,
+        1,
+        ""
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -2,
+         -4
+        ],
+        [
+         -2,
+         3
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "This one has an x term as well, but the method is the same: put each x in. For x = -4, (-4) squared is 16, 4 times -4 is -16, so 16 - 16 + 1 is 1.",
+       "write": "y = (-4)^2 + 4(-4) + 1 = 1",
+       "mark": "underline"
+      },
+      {
+       "say": "I do the same for each x. -3 gives -2, -2 gives -3, -1 gives -2, and 0 gives 1. So the list is 1, -2, -3, -2, 1.",
+       "write": "1,\\ -2,\\ -3,\\ -2,\\ 1",
+       "mark": "circle"
+      },
+      {
+       "say": "The y-values match on both sides of x = -2: 1 and 1, then -2 and -2. So the mirror line, the axis of symmetry, is x = -2.",
+       "write": "x = -2",
+       "mark": "box"
+      },
+      {
+       "say": "The lowest point is the turning point. It is at x = -2, where y = -3. So the turning point is (-2, -3).",
+       "write": "(-2,-3)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = 1,\\ -2,\\ -3,\\ -2,\\ 1",
+       "why": "table of values"
+      },
+      {
+       "tex": "x = -2",
+       "why": "axis of symmetry (middle)"
+      },
+      {
+       "tex": "(-2,-3)",
+       "why": "turning point"
+      }
+     ],
+     "answer": "Axis of symmetry \\(x = -2\\); turning point \\((-2,-3)\\)."
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find \\(y\\) when \\(x = -3\\) for \\(y = x^2 + 1\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Square first: negative times negative is positive.",
+     "solution": [
+      {
+       "tex": "(-3)^2 + 1",
+       "why": "substitute"
+      },
+      {
+       "tex": "9 + 1 = 10",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "What shape is the graph of \\(y = -3x^2\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "U-shaped (smiley)",
+      "\\(\\cap\\)-shaped (frown)",
+      "A straight line",
+      "Two separate branches"
+     ],
+     "hint": "Look at the sign of the x-squared coefficient.",
+     "solution": [
+      {
+       "tex": "a = -3 < 0",
+       "why": "so it opens downwards (frown)"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find \\(y\\) when \\(x = 3\\) for \\(y = x^2 - 4x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "3 squared is 9; 4 times 3 is 12.",
+     "solution": [
+      {
+       "tex": "9 - 12",
+       "why": "substitute"
+      },
+      {
+       "tex": "-3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A parabola passes through the points \\((1, 0)\\) and \\((5, 0)\\). What is its axis of symmetry? Write it as \\(x = \\dots\\)",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "x=3"
+     ],
+     "options": [],
+     "hint": "The axis is halfway between two points at the same height.",
+     "solution": [
+      {
+       "tex": "x = \\frac{1+5}{2}",
+       "why": "halfway between two points at the same height"
+      },
+      {
+       "tex": "x = 3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The graph of \\(y = x^2 - 2x - 3\\) is shown. Write down the coordinates of the turning point.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       5
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "fns": [
+       "x*x - 2*x - 3"
+      ],
+      "points": [
+       [
+        -1,
+        0,
+        "(-1,0)"
+       ],
+       [
+        3,
+        0,
+        "(3,0)"
+       ],
+       [
+        0,
+        -3,
+        "(0,-3)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(1,-4)",
+      "1,-4",
+      "x=1,y=-4"
+     ],
+     "options": [],
+     "hint": "Use the symmetry: the lowest point is halfway between the x-intercepts.",
+     "solution": [
+      {
+       "tex": "x = 1 \\text{ (middle of } -1 \\text{ and } 3)",
+       "why": "axis of symmetry"
+      },
+      {
+       "tex": "y = 1 - 2 - 3 = -4",
+       "why": "substitute"
+      },
+      {
+       "tex": "(1,-4)",
+       "why": "turning point"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Square carefully: \\((-3)^2 = 9\\), not -9. Use brackets in your calculator.",
+    "Join the points with a smooth curve, never with straight lines, and never with a flat bottom.",
+    "The turning point is a coordinate pair (x, y), not just one number."
+   ],
+   "tip": "Positive coefficient: smiley face. Negative: the inverse of a smiley face."
+  },
+  {
+   "id": "9-2",
+   "title": "Sketching quadratics without a table (intercepts and turning point)",
+   "rule": {
+    "heading": "Sketch from key features",
+    "points": [
+     "1. Shape: look at the sign of a, the number in front of x².",
+     "2. y-intercept (where the curve crosses the y-axis): put x = 0.",
+     "3. x-intercepts (where it crosses the x-axis): put y = 0 and solve.",
+     "4. Turning point: the x-coordinate is -b over 2a. Then put that x into the equation to get y.",
+     "5. Plot these points and draw a smooth curve."
+    ],
+    "tex": [
+     "x_{\\text{turning point}} = -\\frac{b}{2a}"
+    ]
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Sketch \\(y = x^2 - 4\\) without a table.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -4,
+       4
+      ],
+      "y": [
+       -6,
+       4
+      ],
+      "fns": [
+       "x*x - 4"
+      ],
+      "points": [
+       [
+        0,
+        -4,
+        "(0,-4)"
+       ],
+       [
+        2,
+        0,
+        "(2,0)"
+       ],
+       [
+        -2,
+        0,
+        "(-2,0)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "We don't always need a full table to draw a graph. If we find a few key facts, such as where it crosses each axis and its turning point, we can sketch the curve.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Sketching means drawing the graph's rough shape from a few key facts, without a table. I look at the number in front of x². Here it is 1, which is positive, so the curve is a smiley face.",
+       "write": "a = 1 > 0",
+       "mark": "underline"
+      },
+      {
+       "say": "Next, the y-intercept, which is where the curve crosses the y-axis. On that axis x is 0. So I put x = 0 in: 0 squared minus 4 is -4. The point is (0, -4).",
+       "write": "(0,-4)",
+       "mark": "circle"
+      },
+      {
+       "say": "Next, the x-intercepts, where the curve crosses the x-axis. There y is 0, so I solve 0 = x² - 4. That gives x² = 4, so x is 2 or -2.",
+       "write": "0 = x^2 - 4 \\Rightarrow x = \\pm 2",
+       "mark": "circle"
+      },
+      {
+       "say": "I plot (0, -4), (2, 0) and (-2, 0), and draw a smooth U through them. The lowest point is the turning point, and here it is (0, -4).",
+       "write": "(-2,0),\\ (2,0),\\ (0,-4)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "a > 0",
+       "why": "smiley shape"
+      },
+      {
+       "tex": "(0,-4)",
+       "why": "y-intercept"
+      },
+      {
+       "tex": "(-2,0),\\ (2,0)",
+       "why": "x-intercepts"
+      },
+      {
+       "tex": "x = 0,\\ \\text{turning point } (0,-4)",
+       "why": "axis and turning point"
+      }
+     ],
+     "answer": "U-shape through \\((-2,0), (2,0)\\) with minimum at \\((0,-4)\\).",
+     "label": "Sketching a quadratic",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Find the turning point of \\(y = x^2 - 6x + 5\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       7
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "fns": [
+       "x*x - 6*x + 5"
+      ],
+      "points": [
+       [
+        3,
+        -4,
+        "(3,-4)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "The turning point is the lowest or highest point of the curve. In y = ax² + bx + c, a is the number in front of x², b is the number in front of x, and c is the number alone. Here a = 1, b = -6 and c = 5.",
+       "write": "a = 1,\\ b = -6,\\ c = 5",
+       "mark": "underline"
+      },
+      {
+       "say": "There is a formula for the x-coordinate of the turning point: x = minus b over 2a. Minus b is minus -6, which is 6. 2a is 2. So x = 6 over 2, which is 3.",
+       "write": "x = -\\frac{-6}{2(1)} = 3",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I need the y-coordinate. I put x = 3 into the original equation: 9 - 18 + 5. 9 - 18 is -9, and -9 + 5 is -4. So y = -4.",
+       "write": "y = 3^2 - 6(3) + 5 = -4",
+       "mark": "circle"
+      },
+      {
+       "say": "Together, the turning point is (3, -4).",
+       "write": "(3,-4)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x = -\\frac{b}{2a} = -\\frac{-6}{2} = 3",
+       "why": "x-coordinate"
+      },
+      {
+       "tex": "y = 9 - 18 + 5 = -4",
+       "why": "substitute x = 3"
+      },
+      {
+       "tex": "(3,-4)",
+       "why": "turning point"
+      }
+     ],
+     "answer": "\\((3, -4)\\)",
+     "label": "Turning point formula",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Sketch \\(y = -x^2 + 2x + 3\\) without a table.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       5
+      ],
+      "y": [
+       -3,
+       6
+      ],
+      "fns": [
+       "-x*x + 2*x + 3"
+      ],
+      "points": [
+       [
+        0,
+        3,
+        "(0,3)"
+       ],
+       [
+        3,
+        0,
+        "(3,0)"
+       ],
+       [
+        -1,
+        0,
+        "(-1,0)"
+       ],
+       [
+        1,
+        4,
+        "(1,4)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Here the number in front of x² is -1, which is negative. A negative means the curve is a frown, an upside-down U, and the turning point is the highest point.",
+       "write": "a = -1 < 0",
+       "mark": "underline"
+      },
+      {
+       "say": "The y-intercept is where x = 0. So y = 0 + 0 + 3, which is 3. The point is (0, 3).",
+       "write": "(0,3)",
+       "mark": "circle"
+      },
+      {
+       "say": "For the x-intercepts, I put y = 0. It is easier to factorise if the x² is positive, so I multiply every term by -1. Then 0 = x² - 2x - 3. I need two numbers that multiply to -3 and add to -2: those are -3 and 1.",
+       "write": "x^2 - 2x - 3 = 0 \\Rightarrow (x-3)(x+1) = 0",
+       "mark": "circle"
+      },
+      {
+       "say": "So I get (x - 3)(x + 1) = 0, which means x = 3 or x = -1. The curve crosses the x-axis at (3, 0) and (-1, 0).",
+       "write": "(3,0),\\ (-1,0)",
+       "mark": "box"
+      },
+      {
+       "say": "For the turning point: a = -1 and b = 2. x is minus b over 2a, so -2 over -2, which is 1. Put x = 1 into the equation: -1 + 2 + 3 = 4. The turning point is (1, 4).",
+       "write": "x = -\\frac{2}{2(-1)} = 1,\\ y = 4 \\Rightarrow (1,4)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "a = -1",
+       "why": "frown, maximum"
+      },
+      {
+       "tex": "(0,3)",
+       "why": "y-intercept"
+      },
+      {
+       "tex": "(-1,0),\\ (3,0)",
+       "why": "x-intercepts"
+      },
+      {
+       "tex": "(1,4)",
+       "why": "turning point"
+      }
+     ],
+     "answer": "Inverted parabola through \\((-1,0), (3,0), (0,3)\\) with maximum \\((1,4)\\)."
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "What shape is the graph of \\(y = 2x^2 - 5\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "U-shape (minimum)",
+      "\\(\\cap\\)-shape (maximum)",
+      "Straight line",
+      "S-shape"
+     ],
+     "hint": "Sign of a.",
+     "solution": [
+      {
+       "tex": "a = 2 > 0",
+       "why": "smiley, minimum"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "What is the y-intercept of \\(y = x^2 + 3x - 10\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": -10,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Put x = 0.",
+     "solution": [
+      {
+       "tex": "x = 0 \\Rightarrow y = -10",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the x-intercepts of \\(y = x^2 - 9\\). Give your answer as \\(x = \\dots, x = \\dots\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "x=3,x=-3",
+      "x=-3,x=3",
+      "3,-3",
+      "-3,3",
+      "x=±3",
+      "±3"
+     ],
+     "options": [],
+     "hint": "Don't forget the negative root.",
+     "solution": [
+      {
+       "tex": "x^2 = 9",
+       "why": "put y = 0"
+      },
+      {
+       "tex": "x = 3 \\text{ or } x = -3",
+       "why": "square root"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the x-coordinate of the turning point of \\(y = x^2 - 8x + 3\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "a = 1, b = -8.",
+     "solution": [
+      {
+       "tex": "x = -\\frac{-8}{2(1)}",
+       "why": "use -b/2a"
+      },
+      {
+       "tex": "x = 4",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the coordinates of the turning point of \\(y = x^2 - 8x + 3\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(4,-13)",
+      "4,-13",
+      "x=4,y=-13"
+     ],
+     "options": [],
+     "hint": "Substitute x = 4 into the equation.",
+     "solution": [
+      {
+       "tex": "x = 4",
+       "why": "from -b/2a"
+      },
+      {
+       "tex": "y = 16 - 32 + 3 = -13",
+       "why": "substitute"
+      },
+      {
+       "tex": "(4,-13)",
+       "why": "turning point"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Sketch \\(y = -x^2 + 4x - 3\\) showing the intercepts and the turning point. State the coordinates of the turning point.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       5
+      ],
+      "y": [
+       -5,
+       3
+      ],
+      "fns": [
+       "-x*x + 4*x - 3"
+      ],
+      "points": [
+       [
+        0,
+        -3,
+        "(0,-3)"
+       ],
+       [
+        1,
+        0,
+        "(1,0)"
+       ],
+       [
+        3,
+        0,
+        "(3,0)"
+       ],
+       [
+        2,
+        1,
+        "(2,1)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "type": "self",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Shape, y-intercept, x-intercepts, then -b/2a.",
+     "solution": [
+      {
+       "tex": "a = -1",
+       "why": "frown"
+      },
+      {
+       "tex": "(0,-3)",
+       "why": "y-intercept"
+      },
+      {
+       "tex": "x^2 - 4x + 3 = 0 \\Rightarrow x = 1,\\ 3",
+       "why": "x-intercepts: (1,0) and (3,0)"
+      },
+      {
+       "tex": "x = 2,\\ y = -4 + 8 - 3 = 1",
+       "why": "turning point (2, 1)"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "The turning point formula is \\(-b/2a\\): watch the sign of b.",
+    "Substitute x into the ORIGINAL equation to get y (not into the formula).",
+    "Quadratics may have 0, 1 or 2 x-intercepts, don't force two."
+   ],
+   "tip": "Show the four pieces of information in a neat list first, then plot. It earns method marks even if your drawing is rough."
+  },
+  {
+   "id": "9-3",
+   "title": "Sketching with completing the square",
+   "rule": {
+    "heading": "Read the turning point straight off",
+    "points": [
+     "Complete the square to write y = a(x - h)² + k.",
+     "The turning point is (h, k), and the axis of symmetry is the line x = h.",
+     "If a > 0 the turning point is a minimum (lowest point). If a < 0 it is a maximum (highest point).",
+     "(x - 3)² gives h = 3, but (x + 3)² gives h = -3. The sign flips."
+    ],
+    "tex": [
+     "y = a(x-h)^2 + k \\;\\Rightarrow\\; \\text{turning point } (h,k)"
+    ]
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Sketch \\(y = x^2 - 4x + 5\\) using completing the square.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -2,
+       6
+      ],
+      "y": [
+       -1,
+       8
+      ],
+      "fns": [
+       "(x - 2)*(x - 2) + 1"
+      ],
+      "points": [
+       [
+        2,
+        1,
+        "(2,1)"
+       ],
+       [
+        0,
+        5,
+        "(0,5)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Completing the square rewrites a quadratic in a form where the turning point can be read straight off. We then use it to sketch the graph.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Completing the square rewrites the quadratic so that the turning point is easy to read. Half of the number in front of x, here -4, is -2. So I write (x - 2) squared, then take away 4 (that is -2 squared), and keep the 5.",
+       "write": "(x-2)^2 - 4 + 5",
+       "mark": "underline"
+      },
+      {
+       "say": "-4 + 5 is 1. So y = (x - 2)² + 1. In this form, (x - 2) tells me the x-coordinate is 2, and + 1 is the y-coordinate. The turning point is (2, 1).",
+       "write": "y = (x-2)^2 + 1",
+       "mark": "box"
+      },
+      {
+       "say": "The number in front of x² is positive, so it is a smiley face. For the y-intercept, I put x = 0 and get y = 5. The point is (0, 5).",
+       "write": "(0,5)",
+       "mark": "circle"
+      },
+      {
+       "say": "Now, does it cross the x-axis? The lowest the curve goes is y = 1, which is above the axis. A smiley curve that never goes below 1 never reaches 0. So there are no x-intercepts.",
+       "write": "\\text{no } x\\text{-intercepts}",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = (x-2)^2 - 4 + 5",
+       "why": "complete the square"
+      },
+      {
+       "tex": "y = (x-2)^2 + 1",
+       "why": "turning point (2, 1)"
+      },
+      {
+       "tex": "(0,5)",
+       "why": "y-intercept"
+      },
+      {
+       "tex": "\\text{minimum } y = 1 > 0",
+       "why": "so it never touches the x-axis"
+      }
+     ],
+     "answer": "Turning point \\((2,1)\\), y-intercept \\((0,5)\\), no \\(x\\)-intercepts.",
+     "label": "Sketch using completing the square",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "The quadratic function is \\(y = x^2 - 4x + 3\\). (a) Find the axis of symmetry. (b) Find the turning point. (c) Is it a maximum or minimum?",
+     "visual": null,
+     "board": [
+      {
+       "say": "The axis of symmetry is the vertical mirror line through the turning point. So it is the x-coordinate of the turning point, and I can use the formula minus b over 2a. Minus b is 4, 2a is 2, so x = 2.",
+       "write": "x = -\\frac{-4}{2(1)} = 2",
+       "mark": "circle"
+      },
+      {
+       "say": "The axis of symmetry is x = 2. For the y-coordinate, I put x = 2 into the equation: 4 - 8 + 3, which is -1.",
+       "write": "y = 4 - 8 + 3 = -1",
+       "mark": "circle"
+      },
+      {
+       "say": "The turning point is (2, -1). The number in front of x² is positive, so the curve is a smiley face and the turning point is the lowest point, which is called a minimum.",
+       "write": "(2,-1),\\ \\text{minimum}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x = -\\frac{b}{2a} = 2",
+       "why": "axis of symmetry"
+      },
+      {
+       "tex": "y = 2^2 - 4(2) + 3 = -1",
+       "why": "substitute"
+      },
+      {
+       "tex": "(2,-1),\\ a > 0 \\Rightarrow \\text{minimum}",
+       "why": "turning point and nature"
+      }
+     ],
+     "answer": "Axis \\(x = 2\\); turning point \\((2,-1)\\), a minimum."
+    },
+    {
+     "level": "exam",
+     "question": "For \\(y = x^2 - 8x + 7\\): (a) write it in the form \\(y = (x-h)^2 + k\\); (b) state the turning point and axis of symmetry; (c) find the intercepts and sketch.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       9
+      ],
+      "y": [
+       -10,
+       10
+      ],
+      "fns": [
+       "(x - 4)*(x - 4) - 9"
+      ],
+      "points": [
+       [
+        4,
+        -9,
+        "(4,-9)"
+       ],
+       [
+        0,
+        7,
+        "(0,7)"
+       ],
+       [
+        1,
+        0,
+        "(1,0)"
+       ],
+       [
+        7,
+        0,
+        "(7,0)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         4,
+         -10
+        ],
+        [
+         4,
+         10
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "I complete the square. Half of -8 is -4, so I write (x - 4) squared. Then I subtract 4 squared, which is 16, and keep the 7. That gives (x - 4)² - 16 + 7.",
+       "write": "(x-4)^2 - 16 + 7",
+       "mark": "underline"
+      },
+      {
+       "say": "-16 + 7 is -9. So y = (x - 4)² - 9. The turning point is (4, -9) and the axis of symmetry is x = 4.",
+       "write": "y = (x-4)^2 - 9",
+       "mark": "box"
+      },
+      {
+       "say": "For the y-intercept, I put x = 0 and get 7. For the x-intercepts, I put y = 0 and factorise: x² - 8x + 7 needs two numbers that multiply to 7 and add to -8, which are -1 and -7. So (x - 1)(x - 7) = 0.",
+       "write": "(0,7);\\ (x-1)(x-7)=0",
+       "mark": "circle"
+      },
+      {
+       "say": "So x = 1 or x = 7, and the x-intercepts are (1, 0) and (7, 0). I plot the turning point and these points, and draw a smooth smiley curve.",
+       "write": "(1,0),\\ (7,0)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = (x-4)^2 - 9",
+       "why": "complete the square"
+      },
+      {
+       "tex": "(4,-9),\\ x = 4",
+       "why": "turning point, axis"
+      },
+      {
+       "tex": "(0,7),\\ (1,0),\\ (7,0)",
+       "why": "intercepts"
+      }
+     ],
+     "answer": "\\(y=(x-4)^2-9\\); turning point \\((4,-9)\\); intercepts \\((0,7), (1,0), (7,0)\\)."
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "What is the axis of symmetry of \\(y = (x - 3)^2 + 2\\)? Give the value of \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "The axis is x = h.",
+     "solution": [
+      {
+       "tex": "h = 3",
+       "why": "from (x - h)^2"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Write down the turning point of \\(y = (x + 1)^2 - 5\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "(-1,-5)",
+      "-1,-5",
+      "x=-1,y=-5"
+     ],
+     "options": [],
+     "hint": "(x + 1) means h = -1.",
+     "solution": [
+      {
+       "tex": "(x - (-1))^2 - 5",
+       "why": "so h = -1"
+      },
+      {
+       "tex": "(-1,-5)",
+       "why": "turning point"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write \\(x^2 - 8x + 7\\) in the form \\((x - 4)^2 + k\\). Find \\(k\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -9,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Half of -8 is -4; subtract 16.",
+     "solution": [
+      {
+       "tex": "(x-4)^2 - 16 + 7",
+       "why": "complete the square"
+      },
+      {
+       "tex": "k = -9",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "What is the maximum value of \\(y = -(x - 1)^2 + 4\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "The square is 0 at its smallest.",
+     "solution": [
+      {
+       "tex": "(x-1)^2 \\ge 0",
+       "why": "a square is never negative"
+      },
+      {
+       "tex": "y \\le 4",
+       "why": "maximum 4 when x = 1"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The graph of \\(y = x^2 - 4x + 3\\) has a turning point. Which description is correct?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Maximum at \\((2, -1)\\)",
+      "Minimum at \\((2, -1)\\)",
+      "Minimum at \\((-2, -1)\\)",
+      "Maximum at \\((2, 1)\\)"
+     ],
+     "hint": "Complete the square first.",
+     "solution": [
+      {
+       "tex": "(2,-1),\\ a>0",
+       "why": "minimum at (2, -1)"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Sketch \\(y = x^2 + 6x + 5\\) after completing the square. State the turning point, the y-intercept and the x-intercepts.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -7,
+       1
+      ],
+      "y": [
+       -5,
+       8
+      ],
+      "fns": [
+       "x*x + 6*x + 5"
+      ],
+      "points": [
+       [
+        -3,
+        -4,
+        "(-3,-4)"
+       ],
+       [
+        0,
+        5,
+        "(0,5)"
+       ],
+       [
+        -1,
+        0,
+        "(-1,0)"
+       ],
+       [
+        -5,
+        0,
+        "(-5,0)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "type": "self",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Half of 6 is 3.",
+     "solution": [
+      {
+       "tex": "y = (x+3)^2 - 4",
+       "why": "complete the square"
+      },
+      {
+       "tex": "(-3,-4)",
+       "why": "turning point"
+      },
+      {
+       "tex": "(0,5)",
+       "why": "y-intercept"
+      },
+      {
+       "tex": "(x+1)(x+5) = 0 \\Rightarrow (-1,0),\\ (-5,0)",
+       "why": "x-intercepts"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "\\((x + 3)^2\\) means \\(h = -3\\): the turning point has the OPPOSITE sign inside the bracket.",
+    "k is the y-coordinate: don't mix it up with h.",
+    "Check the minimum y: if it is positive (and a > 0) there are no x-intercepts."
+   ],
+   "tip": "Completing the square gives the turning point in one go, and a positive-minimum means no x-intercepts."
+  },
+  {
+   "id": "9-4",
+   "title": "Solving quadratic equations using graphs",
+   "rule": {
+    "heading": "Read solutions off the curve",
+    "points": [
+     "To solve f(x) = 0, read where the curve crosses the x-axis (the x-intercepts).",
+     "To solve f(x) = k, draw the horizontal line y = k and read the x-values where it meets the curve.",
+     "If your equation is not the same as the graph's equation, rearrange it so that one side matches the graph. The other side then tells you which line to draw."
+    ],
+    "tex": [
+     "x^2 + 4x = 0 \\;\\Rightarrow\\; x^2 + 4x - 4 = -4 \\;\\Rightarrow\\; \\text{draw } y = -4"
+    ]
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The graph of \\(y = x^2 - 2x - 1\\) is given. Use it to solve \\(x^2 - 2x - 1 = 0\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -2,
+       4
+      ],
+      "y": [
+       -3,
+       4
+      ],
+      "fns": [
+       "x*x - 2*x - 1"
+      ],
+      "points": [
+       [
+        -0.414,
+        0,
+        "x ≈ -0.4"
+       ],
+       [
+        2.414,
+        0,
+        "x ≈ 2.4"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "We can use a drawn graph to solve an equation, without doing algebra. The trick is to work out which horizontal line to draw. Where the line meets the curve, we read off the x-values.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "We can use a graph that is already drawn to solve an equation. The x-axis is the line where y = 0. So the solutions of x² - 2x - 1 = 0 are the places where the curve meets the x-axis.",
+       "write": "y = 0 \\Rightarrow x\\text{-intercepts}",
+       "mark": "underline"
+      },
+      {
+       "say": "I read the graph where the curve crosses the x-axis. It crosses at about x = -0.4 and x = 2.4. Those are the two solutions.",
+       "write": "x = -0.4,\\ x = 2.4",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = 0",
+       "why": "the x-axis"
+      },
+      {
+       "tex": "x \\approx -0.4 \\text{ or } 2.4",
+       "why": "x-intercepts read from the graph"
+      }
+     ],
+     "answer": "\\(x \\approx -0.4\\) or \\(x \\approx 2.4\\)",
+     "label": "Solve when y = 0",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "The graph of \\(y = x^2 - x\\) is given. Use it to solve \\(x^2 - x = \\tfrac34\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -2,
+       3
+      ],
+      "y": [
+       -1,
+       4
+      ],
+      "fns": [
+       "x*x - x"
+      ],
+      "points": [
+       [
+        -0.5,
+        0.75,
+        "(-0.5, 0.75)"
+       ],
+       [
+        1.5,
+        0.75,
+        "(1.5, 0.75)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -2,
+         0.75
+        ],
+        [
+         3,
+         0.75
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "This time the equation does not equal 0. The graph is y = x² - x, and we want to know where x² - x equals three quarters. That means we want the x-values where y is three quarters.",
+       "write": "x^2 - x = \\tfrac34",
+       "mark": "underline"
+      },
+      {
+       "say": "So I draw a horizontal line at y = 3/4, which is 0.75, across the graph. Where the line meets the curve, y is exactly 3/4.",
+       "write": "y = \\tfrac34",
+       "mark": "circle"
+      },
+      {
+       "say": "I read down from the meeting points to the x-axis. They are x = -0.5 and x = 1.5. Those are the solutions.",
+       "write": "x = -0.5,\\ x = 1.5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = \\tfrac34",
+       "why": "draw the horizontal line"
+      },
+      {
+       "tex": "x = -0.5 \\text{ or } 1.5",
+       "why": "x-coordinates of intersections"
+      }
+     ],
+     "answer": "\\(x = -0.5\\) or \\(x = 1.5\\)",
+     "label": "Solve when y = k"
+    },
+    {
+     "level": "exam",
+     "question": "The graph of \\(y = x^2 + 4x - 4\\) is given. Use it to solve \\(x^2 + 4x = 0\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -7,
+       3
+      ],
+      "y": [
+       -9,
+       8
+      ],
+      "fns": [
+       "x*x + 4*x - 4"
+      ],
+      "points": [
+       [
+        -4,
+        -4,
+        "(-4,-4)"
+       ],
+       [
+        0,
+        -4,
+        "(0,-4)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -7,
+         -4
+        ],
+        [
+         3,
+         -4
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "The graph is y = x² + 4x - 4, but my equation is x² + 4x = 0. They don't match, because the graph has a -4 on the end. So first I rearrange my equation to look like the graph.",
+       "write": "x^2 + 4x = 0",
+       "mark": "underline"
+      },
+      {
+       "say": "I subtract 4 from both sides. That gives x² + 4x - 4 = -4. Now the left side is exactly the graph's equation.",
+       "write": "x^2 + 4x - 4 = -4",
+       "mark": "circle"
+      },
+      {
+       "say": "The left side is y, so the equation says y = -4. I draw the horizontal line y = -4 across the graph.",
+       "write": "y = -4",
+       "mark": "arrow"
+      },
+      {
+       "say": "The line meets the curve at x = -4 and at x = 0. I read these off the x-axis. They are the solutions.",
+       "write": "x = -4,\\ x = 0",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x^2 + 4x - 4 = 0 - 4",
+       "why": "subtract 4 from both sides"
+      },
+      {
+       "tex": "y = -4",
+       "why": "line to draw"
+      },
+      {
+       "tex": "x = -4 \\text{ or } 0",
+       "why": "intersections"
+      }
+     ],
+     "answer": "\\(x = -4\\) or \\(x = 0\\)",
+     "label": "Rearranging first"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "The graph of \\(y = x^2 - 6x + 9\\) touches the x-axis at only one point, \\((3, 0)\\). Solve \\(x^2 - 6x + 9 = 0\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       7
+      ],
+      "y": [
+       -2,
+       10
+      ],
+      "fns": [
+       "x*x - 6*x + 9"
+      ],
+      "points": [
+       [
+        3,
+        0,
+        "(3,0)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Read the x-intercept.",
+     "solution": [
+      {
+       "tex": "\\text{one } x\\text{-intercept at } 3",
+       "why": "the curve only touches the axis"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Using the graph of \\(y = x^2 - 6x + 9\\), solve \\(x^2 - 6x + 9 = 4\\). Give the smaller solution.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       7
+      ],
+      "y": [
+       -2,
+       10
+      ],
+      "fns": [
+       "x*x - 6*x + 9"
+      ],
+      "points": [
+       [
+        1,
+        4,
+        "(1,4)"
+       ],
+       [
+        5,
+        4,
+        "(5,4)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -1,
+         4
+        ],
+        [
+         7,
+         4
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Draw the line y = 4.",
+     "solution": [
+      {
+       "tex": "y = 4",
+       "why": "draw the line"
+      },
+      {
+       "tex": "x = 1 \\text{ or } 5",
+       "why": "intersections"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Using the graph of \\(y = x^2 - 6x + 9\\), solve \\(x^2 - 6x = 0\\). Which line must you draw?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(y = 0\\)",
+      "\\(y = -9\\)",
+      "\\(y = 6\\)",
+      "\\(y = 9\\)"
+     ],
+     "hint": "Make the left side match the graph's equation.",
+     "solution": [
+      {
+       "tex": "x^2 - 6x + 9 = 9",
+       "why": "add 9 to both sides"
+      },
+      {
+       "tex": "y = 9",
+       "why": "the line to draw; x = 0 or 6"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Using the graph of \\(y = x^2 - 4\\), solve \\(x^2 - 4 = 1\\). Give the positive solution to 2 d.p.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -4,
+       4
+      ],
+      "y": [
+       -5,
+       8
+      ],
+      "fns": [
+       "x*x - 4"
+      ],
+      "points": [
+       [
+        2.236,
+        1,
+        "(2.24, 1)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -4,
+         1
+        ],
+        [
+         4,
+         1
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 2.24,
+     "tol": 0.02,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Draw y = 1.",
+     "solution": [
+      {
+       "tex": "x^2 = 5",
+       "why": "y = 1 line"
+      },
+      {
+       "tex": "x = \\pm\\sqrt5 = \\pm 2.24",
+       "why": "intersections"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The graph of \\(y = x^2 - 2x - 3\\) is drawn. Use it to solve \\(x^2 - 2x = 5\\). Give the larger solution to 2 d.p.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       5
+      ],
+      "y": [
+       -6,
+       8
+      ],
+      "fns": [
+       "x*x - 2*x - 3"
+      ],
+      "points": [
+       [
+        3.449,
+        2,
+        ""
+       ],
+       [
+        -1.449,
+        2,
+        ""
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -3,
+         2
+        ],
+        [
+         5,
+         2
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 3.45,
+     "tol": 0.05,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Subtract 3 from both sides.",
+     "solution": [
+      {
+       "tex": "x^2 - 2x - 3 = 2",
+       "why": "subtract 3 from both sides: 5 - 3 = 2"
+      },
+      {
+       "tex": "y = 2",
+       "why": "line to draw"
+      },
+      {
+       "tex": "x = 1 \\pm \\sqrt6 = 3.45 \\text{ or } -1.45",
+       "why": "intersections"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Solving \\(= k\\) means the line \\(y = k\\), not the x-axis (unless k = 0).",
+    "If the equation doesn't match the graph, rearrange it before choosing the line.",
+    "Give BOTH x-values; read the x-coordinates, not the y."
+   ],
+   "tip": "Say it out loud: 'solve = k, draw y = k'. Read the x-values of every intersection."
+  },
+  {
+   "id": "9-5",
+   "title": "Reciprocal graphs",
+   "rule": {
+    "heading": "y = a/x: two branches and asymptotes",
+    "points": [
+     "x can never be 0, because we can't divide by 0. So the graph has two separate branches.",
+     "An asymptote is a line the curve gets closer and closer to, but never touches.",
+     "For y = a over x + q: the vertical asymptote is x = 0, and the horizontal asymptote is y = q.",
+     "If a > 0, the branches are top right and bottom left (before any shift). If a < 0, they are top left and bottom right.",
+     "To sketch: shape, asymptotes, x-intercept (put y = 0), and then draw the branches without touching the asymptotes."
+    ],
+    "tex": [
+     "y = \\frac{a}{x} + q"
+    ],
+    "visual": {
+     "kind": "plot",
+     "x": [
+      -6,
+      6
+     ],
+     "y": [
+      -6,
+      6
+     ],
+     "fns": [
+      "4/x"
+     ],
+     "points": [],
+     "segments": [
+      [
+       [
+        -6,
+        0
+       ],
+       [
+        6,
+        0
+       ]
+      ],
+      [
+       [
+        0,
+        -6
+       ],
+       [
+        0,
+        6
+       ]
+      ]
+     ],
+     "grid": true
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Complete a table for \\(y = \\dfrac{4}{x}\\) for \\(x = -4, -2, -1, 1, 2, 4\\) and plot it.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -5,
+       5
+      ],
+      "y": [
+       -5,
+       5
+      ],
+      "fns": [
+       "4/x"
+      ],
+      "points": [
+       [
+        -4,
+        -1,
+        ""
+       ],
+       [
+        -2,
+        -2,
+        ""
+       ],
+       [
+        -1,
+        -4,
+        ""
+       ],
+       [
+        1,
+        4,
+        ""
+       ],
+       [
+        2,
+        2,
+        ""
+       ],
+       [
+        4,
+        1,
+        ""
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -5,
+         0
+        ],
+        [
+         5,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         -5
+        ],
+        [
+         0,
+         5
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "A reciprocal graph comes from an equation with x on the bottom of a fraction, like y = 4 over x. Its shape is quite different from a straight line or a U: it has two separate branches.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A reciprocal graph is one where x is on the bottom of a fraction, like y = 4 over x. I want to fill in a table. Notice that x = 0 is missing, because you can't divide by 0.",
+       "write": "x \\ne 0",
+       "mark": "underline"
+      },
+      {
+       "say": "For the negative x-values, 4 divided by -4 is -1, 4 divided by -2 is -2, and 4 divided by -1 is -4. A positive divided by a negative gives a negative.",
+       "write": "-1,\\ -2,\\ -4",
+       "mark": "circle"
+      },
+      {
+       "say": "For the positive x-values, 4 over 1 is 4, 4 over 2 is 2, and 4 over 4 is 1.",
+       "write": "4,\\ 2,\\ 1",
+       "mark": "circle"
+      },
+      {
+       "say": "I plot the points. The graph has two separate curves, called branches, one on the top right and one on the bottom left. They are mirror images of each other and never join up.",
+       "write": "\\text{quadrants 1 and 3}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x = -4,-2,-1,1,2,4",
+       "why": "no x = 0"
+      },
+      {
+       "tex": "y = -1,-2,-4,4,2,1",
+       "why": "y = 4/x"
+      },
+      {
+       "tex": "\\text{two symmetrical branches}",
+       "why": "quadrants 1 and 3"
+      }
+     ],
+     "answer": "Two branches in quadrants 1 and 3.",
+     "label": "Reciprocal table",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Sketch \\(y = \\dfrac{2}{x} + 1\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -4,
+       6
+      ],
+      "fns": [
+       "2/x + 1"
+      ],
+      "points": [
+       [
+        -2,
+        0,
+        "(-2,0)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -6,
+         1
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         -4
+        ],
+        [
+         0,
+         6
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "The graph is y = 2 over x, plus 1. I start with the shape. The number on top, 2, is positive, so the branches sit top right and bottom left of the centre, before we shift anything.",
+       "write": "a = 2 > 0",
+       "mark": "underline"
+      },
+      {
+       "say": "Next, asymptotes. An asymptote is a line the curve gets closer and closer to, but never touches. One is always x = 0, because x can never be 0. The + 1 lifts the other one up to y = 1.",
+       "write": "x = 0,\\quad y = 1",
+       "mark": "circle"
+      },
+      {
+       "say": "Now the x-intercept, where y = 0. I solve 0 = 2 over x + 1. So 2 over x = -1, which means x = -2. The curve crosses the x-axis at (-2, 0).",
+       "write": "0 = \\tfrac2x + 1 \\Rightarrow x = -2",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I draw two branches. They get very close to the asymptotes but never touch them, and one branch passes through (-2, 0).",
+       "write": "(-2,0)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "a > 0",
+       "why": "branches top-right and bottom-left of the asymptote crossing"
+      },
+      {
+       "tex": "x = 0,\\ y = 1",
+       "why": "asymptotes"
+      },
+      {
+       "tex": "0 = \\tfrac2x + 1 \\Rightarrow x = -2",
+       "why": "x-intercept (-2, 0)"
+      }
+     ],
+     "answer": "Asymptotes \\(x = 0, y = 1\\); x-intercept \\((-2, 0)\\).",
+     "label": "Sketching reciprocal graphs"
+    },
+    {
+     "level": "exam",
+     "question": "Sketch \\(y = -\\dfrac{3}{x} - 2\\) and state the asymptotes and x-intercept.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -7,
+       4
+      ],
+      "fns": [
+       "-3/x - 2"
+      ],
+      "points": [
+       [
+        -1.5,
+        0,
+        "(-1.5,0)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -6,
+         -2
+        ],
+        [
+         6,
+         -2
+        ]
+       ],
+       [
+        [
+         0,
+         -7
+        ],
+        [
+         0,
+         4
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Here the number on top is -3, which is negative. So the branches swap: they are on the top left and bottom right of the centre, instead of top right and bottom left.",
+       "write": "a = -3 < 0",
+       "mark": "underline"
+      },
+      {
+       "say": "The vertical asymptote is x = 0 again. The number added on the end is -2, so the horizontal asymptote is y = -2.",
+       "write": "x = 0,\\quad y = -2",
+       "mark": "circle"
+      },
+      {
+       "say": "For the x-intercept, I put y = 0. So 0 = -3 over x - 2. I add 2 to both sides to get 2 = -3 over x, and then x = -3 over 2, which is -1.5.",
+       "write": "x = -\\tfrac32",
+       "mark": "circle"
+      },
+      {
+       "say": "I draw the two branches in the swapped arrangement, getting close to the asymptotes but never touching them. One branch passes through (-1.5, 0).",
+       "write": "(-1.5,0)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x = 0,\\ y = -2",
+       "why": "asymptotes"
+      },
+      {
+       "tex": "0 = -\\tfrac3x - 2 \\Rightarrow x = -\\tfrac32",
+       "why": "x-intercept"
+      },
+      {
+       "tex": "a < 0",
+       "why": "quadrant 2 / 4 arrangement"
+      }
+     ],
+     "answer": "Asymptotes \\(x = 0\\), \\(y = -2\\); x-intercept \\((-1.5, 0)\\)."
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find \\(y\\) when \\(x = 3\\) for \\(y = \\dfrac{6}{x}\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Divide 6 by 3.",
+     "solution": [
+      {
+       "tex": "6 \\div 3 = 2",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "In which quadrants does \\(y = -\\dfrac{5}{x}\\) lie?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "1 and 3",
+      "2 and 4",
+      "1 and 2",
+      "3 and 4"
+     ],
+     "hint": "Put x = 1: y is negative.",
+     "solution": [
+      {
+       "tex": "a < 0",
+       "why": "quadrants 2 and 4"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "What is the horizontal asymptote of \\(y = \\dfrac{3}{x} + 7\\)? Give the value of \\(y\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "It is the constant term.",
+     "solution": [
+      {
+       "tex": "y = q = 7",
+       "why": "constant added"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the x-intercept of \\(y = \\dfrac{2}{x} - 4\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 0.5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Move 4 across, then invert.",
+     "solution": [
+      {
+       "tex": "0 = \\tfrac2x - 4",
+       "why": "set y = 0"
+      },
+      {
+       "tex": "\\tfrac2x = 4 \\Rightarrow x = \\tfrac12",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Sketch \\(y = -\\dfrac{2}{x} + 4\\). State the asymptotes and the x-intercept.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -4,
+       9
+      ],
+      "fns": [
+       "-2/x + 4"
+      ],
+      "points": [
+       [
+        0.5,
+        0,
+        "(0.5,0)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -6,
+         4
+        ],
+        [
+         6,
+         4
+        ]
+       ],
+       [
+        [
+         0,
+         -4
+        ],
+        [
+         0,
+         9
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "type": "self",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Asymptotes first, then the x-intercept.",
+     "solution": [
+      {
+       "tex": "a < 0",
+       "why": "quadrants 2 and 4 shape"
+      },
+      {
+       "tex": "x = 0,\\ y = 4",
+       "why": "asymptotes"
+      },
+      {
+       "tex": "0 = -\\tfrac2x + 4 \\Rightarrow x = \\tfrac12",
+       "why": "x-intercept (0.5, 0)"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "The vertical asymptote is ALWAYS x = 0 for y = a/x + q.",
+    "The curve must never touch the asymptotes: don't let it curl onto the axes.",
+    "If a is negative, the branches swap to the other pair of quadrants."
+   ],
+   "tip": "Don't memorise quadrants: put x = 1 into the equation. Is y above or below the horizontal asymptote? That tells you which side the right-hand branch is on."
+  },
+  {
+   "id": "9-6",
+   "title": "Simultaneous equations: linear and non-linear",
+   "rule": {
+    "heading": "Intersections give the solutions",
+    "points": [
+     "On a graph: draw both, and the coordinates of the points where they meet are the simultaneous solutions.",
+     "To find x when y has a certain value on a curve, draw the horizontal line y = k.",
+     "With algebra: make the two right-hand sides equal, rearrange to a quadratic equal to 0, factorise or use the quadratic formula, then find y for each x."
+    ],
+    "tex": [
+     "y = x^2 \\text{ and } y = x + 2 \\Rightarrow (-1,1),\\ (2,4)"
+    ],
+    "visual": {
+     "kind": "plot",
+     "x": [
+      -3,
+      4
+     ],
+     "y": [
+      -2,
+      8
+     ],
+     "fns": [
+      "x*x",
+      "x + 2"
+     ],
+     "points": [
+      [
+       -1,
+       1,
+       "(-1,1)"
+      ],
+      [
+       2,
+       4,
+       "(2,4)"
+      ]
+     ],
+     "segments": [],
+     "grid": true
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The graphs of \\(y = x^2\\) and \\(y = x + 2\\) are drawn. Find the simultaneous solutions.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       4
+      ],
+      "y": [
+       -2,
+       8
+      ],
+      "fns": [
+       "x*x",
+       "x + 2"
+      ],
+      "points": [
+       [
+        -1,
+        1,
+        "(-1,1)"
+       ],
+       [
+        2,
+        4,
+        "(2,4)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Simultaneous equations are two equations that we solve together. We can solve a line and a curve together by drawing them and finding where they meet, or by using algebra.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Simultaneous solutions are the x and y that work in both equations. On a graph, they are where the two graphs meet. So I look for the points where the curve and the line cross.",
+       "write": "\\text{intersections}",
+       "mark": "underline"
+      },
+      {
+       "say": "They cross at two places: (-1, 1) and (2, 4). I read the x and y of each crossing point.",
+       "write": "(-1,1),\\ (2,4)",
+       "mark": "circle"
+      },
+      {
+       "say": "So the solutions are x = -1 with y = 1, and x = 2 with y = 4. There are two pairs, and I always give both x and y for each one.",
+       "write": "x=-1,y=1;\\ x=2,y=4",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{read intersections}",
+       "why": "coordinates are the solutions"
+      },
+      {
+       "tex": "x=-1,y=1 \\ \\text{ and }\\ x=2,y=4",
+       "why": "two solutions"
+      }
+     ],
+     "answer": "\\(x = -1, y = 1\\) and \\(x = 2, y = 4\\).",
+     "label": "From a graph",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "The graph of \\(y = \\dfrac{6}{x}\\) (for \\(x > 0\\)) is given. Use it to find \\(x\\) when \\(\\dfrac{6}{x} = 4\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       10
+      ],
+      "fns": [
+       "6/x"
+      ],
+      "points": [
+       [
+        1.5,
+        4,
+        "(1.5, 4)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         0,
+         4
+        ],
+        [
+         6,
+         4
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "The graph is y = 6 over x. I want the x where 6 over x equals 4, which means the x where y is 4. So I draw a horizontal line at y = 4.",
+       "write": "y = 4",
+       "mark": "underline"
+      },
+      {
+       "say": "Where that line meets the curve, I read straight down to the x-axis. It lands on x = 1.5. So x = 1.5.",
+       "write": "x = 1.5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = 4",
+       "why": "draw the line"
+      },
+      {
+       "tex": "x = 1.5",
+       "why": "read the intersection"
+      }
+     ],
+     "answer": "\\(x = 1.5\\)",
+     "label": "Curve and a horizontal line"
+    },
+    {
+     "level": "exam",
+     "question": "Solve algebraically: \\(y = x^2 + x\\) and \\(y = 4x - 1\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Now we have no graph, so we use algebra. Both equations say y equals something. So the two somethings must be equal to each other. I set x² + x equal to 4x - 1.",
+       "write": "x^2 + x = 4x - 1",
+       "mark": "underline"
+      },
+      {
+       "say": "I want one side to be 0, so I subtract 4x from both sides and add 1 to both sides. That gives x² - 3x + 1 = 0.",
+       "write": "x^2 - 3x + 1 = 0",
+       "mark": "circle"
+      },
+      {
+       "say": "I can't find two numbers that multiply to 1 and add to -3, so it does not factorise. I use the quadratic formula instead, with a = 1, b = -3 and c = 1. Under the root, 9 - 4 is 5.",
+       "write": "x = \\frac{3 \\pm \\sqrt{9-4}}{2} = \\frac{3 \\pm \\sqrt5}{2}",
+       "mark": "circle"
+      },
+      {
+       "say": "The two x-values are 2.62 and 0.382. Now I need a y for each one. I use the simpler equation, y = 4x - 1, which is the straight line.",
+       "write": "x = 2.62,\\ y = 9.47;\\quad x = 0.382,\\ y = 0.528",
+       "mark": "box",
+       "calc": "4 × ( 3 + √ 5 ) ÷ 2 − 1 ="
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x^2 + x = 4x - 1 \\Rightarrow x^2 - 3x + 1 = 0",
+       "why": "substitute and rearrange"
+      },
+      {
+       "tex": "x = \\frac{3 \\pm \\sqrt5}{2} = 2.62 \\text{ or } 0.382",
+       "why": "quadratic formula"
+      },
+      {
+       "tex": "y = 4x - 1 = 9.47 \\text{ or } 0.528",
+       "why": "substitute into the linear equation"
+      }
+     ],
+     "answer": "\\(x = 2.62, y = 9.47\\) and \\(x = 0.382, y = 0.528\\)",
+     "label": "Algebraic substitution",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "The graphs of \\(y = x^2\\) and \\(y = 3x - 2\\) meet at \\((1, 1)\\) and \\((2, 4)\\). What is the y-value of the intersection with the larger x?",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       4
+      ],
+      "y": [
+       -3,
+       8
+      ],
+      "fns": [
+       "x*x",
+       "3*x - 2"
+      ],
+      "points": [
+       [
+        1,
+        1,
+        "(1,1)"
+       ],
+       [
+        2,
+        4,
+        "(2,4)"
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Read off the coordinates.",
+     "solution": [
+      {
+       "tex": "(2,4)",
+       "why": "larger x"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(y = x^2 - 4\\) and \\(y = 2x - 1\\). Which pair of solutions is correct?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\((3, 2)\\) and \\((-1, -2)\\)",
+      "\\((3, 5)\\) and \\((1, 1)\\)",
+      "\\((3, 5)\\) and \\((-1, -3)\\)",
+      "\\((-3, 5)\\) and \\((1, -3)\\)"
+     ],
+     "hint": "Equate the right-hand sides.",
+     "solution": [
+      {
+       "tex": "x^2 - 4 = 2x - 1 \\Rightarrow x^2 - 2x - 3 = 0",
+       "why": "equate"
+      },
+      {
+       "tex": "(x-3)(x+1) = 0 \\Rightarrow x = 3, -1",
+       "why": "factorise"
+      },
+      {
+       "tex": "y = 2x - 1 = 5, -3",
+       "why": "back-substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "On the graph of \\(y = \\dfrac{6}{x}\\), find \\(x\\) when \\(y = 3\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Draw y = 3 or solve algebraically.",
+     "solution": [
+      {
+       "tex": "\\tfrac6x = 3 \\Rightarrow x = 2",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve \\(y = x^2\\) and \\(y = x + 6\\). Give the positive value of \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Equate and factorise.",
+     "solution": [
+      {
+       "tex": "x^2 - x - 6 = 0",
+       "why": "equate"
+      },
+      {
+       "tex": "(x-3)(x+2) = 0",
+       "why": "factorise"
+      },
+      {
+       "tex": "x = 3 \\text{ or } -2",
+       "why": "solutions"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve \\(y = x^2 + 2x\\) and \\(y = x + 3\\). Give the larger value of \\(x\\) to 2 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 1.3,
+     "tol": 0.01,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Use the quadratic formula: a = 1, b = 1, c = -3.",
+     "solution": [
+      {
+       "tex": "x^2 + x - 3 = 0",
+       "why": "equate"
+      },
+      {
+       "tex": "x = \\frac{-1 \\pm \\sqrt{13}}{2}",
+       "why": "quadratic formula"
+      },
+      {
+       "tex": "x = 1.30 \\text{ or } -2.30",
+       "why": "answers"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "A pair of solutions means BOTH x and y for each intersection.",
+    "Use the linear equation (simpler one) to find y; using the curve can give extra, wrong pairs.",
+    "Don't forget to bring everything to one side before the quadratic formula."
+   ],
+   "tip": "Substitute, rearrange to = 0, factorise or use the formula, then back-substitute for y."
+  },
+  {
+   "id": "9-7",
+   "title": "Cubic and combination graphs",
+   "rule": {
+    "heading": "Cubic graphs",
+    "points": [
+     "A cubic has an x³ term. Its curve is smooth with no corners, and y = x³ passes through the origin (0, 0).",
+     "With a positive x³, the curve rises from bottom left to top right. With a negative x³, it falls from top left to bottom right.",
+     "Combination graphs mix cubic, quadratic or reciprocal terms, and can have two turning points.",
+     "Plot with a table of values, and take great care with the arithmetic.",
+     "To solve f(x) = k, draw y = k and read the x-values."
+    ],
+    "tex": [
+     "y = x^3,\\qquad y = -x^3"
+    ],
+    "visual": {
+     "kind": "plot",
+     "x": [
+      -3,
+      3
+     ],
+     "y": [
+      -10,
+      10
+     ],
+     "fns": [
+      "x*x*x",
+      "-x*x*x"
+     ],
+     "points": [],
+     "segments": [],
+     "grid": true
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Plot \\(y = 2x^3\\) for \\(-2 \\le x \\le 2\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       3
+      ],
+      "y": [
+       -18,
+       18
+      ],
+      "fns": [
+       "2*x*x*x"
+      ],
+      "points": [
+       [
+        -2,
+        -16,
+        ""
+       ],
+       [
+        -1,
+        -2,
+        ""
+       ],
+       [
+        0,
+        0,
+        ""
+       ],
+       [
+        1,
+        2,
+        ""
+       ],
+       [
+        2,
+        16,
+        ""
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "A cubic graph comes from an equation with an x³ term, which means x times x times x. We can find points by a table of values, as before, and then join them with a smooth curve.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A cubic graph has an x³ term, which means x times x times x. For y = 2x³, I cube each x and then double it. For x = -2, (-2) cubed is -8, because -2 times -2 is 4, and 4 times -2 is -8. Doubling gives -16.",
+       "write": "y = 2(-2)^3 = 2(-8) = -16",
+       "mark": "underline"
+      },
+      {
+       "say": "x = -1 gives 2 times -1, which is -2. x = 0 gives 0. x = 1 gives 2. x = 2 gives 2 times 8, which is 16.",
+       "write": "-16,\\ -2,\\ 0,\\ 2,\\ 16",
+       "mark": "circle"
+      },
+      {
+       "say": "I plot these points and join them with a smooth S-shaped curve, which rises from the bottom left to the top right.",
+       "write": "\\text{smooth S-curve}",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = 2x^3",
+       "why": "equation"
+      },
+      {
+       "tex": "-16,\\ -2,\\ 0,\\ 2,\\ 16",
+       "why": "y-values"
+      },
+      {
+       "tex": "\\text{smooth S-curve through the origin}",
+       "why": "cubic shape"
+      }
+     ],
+     "answer": "S-shaped curve through \\((-2,-16), (-1,-2), (0,0), (1,2), (2,16)\\).",
+     "label": "Plotting a simple cubic",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Plot \\(y = x^3 - 2x^2 + 1\\) for \\(-2 \\le x \\le 3\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       4
+      ],
+      "y": [
+       -16,
+       12
+      ],
+      "fns": [
+       "x*x*x - 2*x*x + 1"
+      ],
+      "points": [
+       [
+        -2,
+        -15,
+        ""
+       ],
+       [
+        -1,
+        -2,
+        ""
+       ],
+       [
+        0,
+        1,
+        ""
+       ],
+       [
+        1,
+        0,
+        ""
+       ],
+       [
+        2,
+        1,
+        ""
+       ],
+       [
+        3,
+        10,
+        ""
+       ]
+      ],
+      "segments": [],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "This is a mix of a cubic and a quadratic, but the method is the same. I put each x into the equation carefully. For x = -2, I get -8 minus 2 times 4, plus 1. That is -8 - 8 + 1, which is -15.",
+       "write": "y = (-2)^3 - 2(-2)^2 + 1 = -15",
+       "mark": "underline"
+      },
+      {
+       "say": "For x = -1: -1 minus 2 times 1, plus 1 is -2. For x = 0, y is 1. For x = 1: 1 - 2 + 1 is 0.",
+       "write": "-2,\\ 1,\\ 0",
+       "mark": "circle"
+      },
+      {
+       "say": "For x = 2: 8 - 2 times 4, plus 1 is 1. For x = 3: 27 - 2 times 9, plus 1 is 10.",
+       "write": "1,\\ 10",
+       "mark": "circle"
+      },
+      {
+       "say": "I plot the points and join them with a smooth curve. It has two turning points, one is a hump near the y-axis and one is a dip near x = 1.3.",
+       "write": "-15,-2,1,0,1,10",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = -15,\\ -2,\\ 1,\\ 0,\\ 1,\\ 10",
+       "why": "table for x = -2,-1,0,1,2,3"
+      },
+      {
+       "tex": "\\text{two turning points}",
+       "why": "combination of cubic and quadratic"
+      }
+     ],
+     "answer": "Smooth curve with two turning points through \\((-2,-15), (-1,-2), (0,1), (1,0), (2,1), (3,10)\\).",
+     "label": "Combination graph"
+    },
+    {
+     "level": "exam",
+     "question": "The graph of \\(y = x^3 - 3x\\) is given. Use it to solve \\(x^3 - 3x = 2\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       3
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "fns": [
+       "x*x*x - 3*x"
+      ],
+      "points": [
+       [
+        -1,
+        2,
+        "(-1,2)"
+       ],
+       [
+        2,
+        2,
+        "(2,2)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -3,
+         2
+        ],
+        [
+         3,
+         2
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "The graph is already drawn. The equation says x³ - 3x equals 2, and the left side is exactly the graph's y. So I want the x-values where y is 2. I draw the horizontal line y = 2.",
+       "write": "y = 2",
+       "mark": "underline"
+      },
+      {
+       "say": "The line meets the curve at x = -1 and x = 2. At x = -1 the line just touches the top of the hump, and I read both values off the x-axis.",
+       "write": "x = -1,\\ x = 2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = 2",
+       "why": "draw the line"
+      },
+      {
+       "tex": "x = -1 \\text{ or } x = 2",
+       "why": "x-coordinates of the intersections"
+      }
+     ],
+     "answer": "\\(x = -1\\) or \\(x = 2\\)",
+     "label": "Solving with a cubic graph"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find \\(y\\) when \\(x = -3\\) for \\(y = x^3\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -27,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "(-3) x (-3) x (-3).",
+     "solution": [
+      {
+       "tex": "(-3)^3 = -27",
+       "why": "negative cubed is negative"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Which statement describes the graph of \\(y = -x^3\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Rises from bottom-left to top-right",
+      "Is U-shaped",
+      "Falls from top-left to bottom-right",
+      "Has two branches"
+     ],
+     "hint": "Put x = 1: y is negative; x = -1: y is positive.",
+     "solution": [
+      {
+       "tex": "a < 0",
+       "why": "falls from top-left to bottom-right"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find \\(y\\) when \\(x = -2\\) for \\(y = x^3 - x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": -6,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Minus a negative is plus.",
+     "solution": [
+      {
+       "tex": "(-2)^3 - (-2) = -8 + 2",
+       "why": "substitute"
+      },
+      {
+       "tex": "-6",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find \\(y\\) when \\(x = 3\\) for \\(y = x^3 - \\dfrac1x + 2\\), correct to 2 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 28.67,
+     "tol": 0.01,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "1/3 = 0.333...",
+     "solution": [
+      {
+       "tex": "27 - \\tfrac13 + 2",
+       "why": "substitute"
+      },
+      {
+       "tex": "28.67",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The graph of \\(y = x^3 - 3x\\) is given. Use it to solve \\(x^3 - 3x = -2\\). Give the smaller solution.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       3
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "fns": [
+       "x*x*x - 3*x"
+      ],
+      "points": [
+       [
+        -2,
+        -2,
+        "(-2,-2)"
+       ],
+       [
+        1,
+        -2,
+        "(1,-2)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -3,
+         -2
+        ],
+        [
+         3,
+         -2
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "type": "num",
+     "answer": -2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Draw y = -2.",
+     "solution": [
+      {
+       "tex": "y = -2",
+       "why": "draw the line"
+      },
+      {
+       "tex": "x = -2 \\text{ or } x = 1",
+       "why": "intersections (touching at 1)"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Cubing a negative gives a negative: \\((-2)^3 = -8\\).",
+    "Be careful with minus signs in combination graphs; one slip ruins the curve.",
+    "Cubic graphs are smooth: no sharp corners, no straight sections."
+   ],
+   "tip": "Use your calculator's table mode or work each value on a separate line, then check the pattern looks smooth."
+  },
+  {
+   "id": "9-8",
+   "title": "Exponential graphs",
+   "rule": {
+    "heading": "y = a^x",
+    "points": [
+     "In y = a to the power x, the base a is a positive number (not 1), and x is the power.",
+     "It always passes through (0, 1), because any number to the power 0 is 1.",
+     "It never touches the x-axis. The x-axis, y = 0, is a horizontal asymptote, because a to the power x is always positive.",
+     "If a > 1 the curve rises. Negative powers give small positive values, for example 3 to the -2 is 1/9."
+    ],
+    "tex": [
+     "y = a^x,\\quad a^0 = 1,\\quad a^{-n} = \\frac{1}{a^n}"
+    ],
+    "visual": {
+     "kind": "plot",
+     "x": [
+      -3,
+      4
+     ],
+     "y": [
+      -1,
+      12
+     ],
+     "fns": [
+      "pow(2,x)",
+      "pow(3,x)"
+     ],
+     "points": [
+      [
+       0,
+       1,
+       "(0,1)"
+      ]
+     ],
+     "segments": [
+      [
+       [
+        -3,
+        0
+       ],
+       [
+        4,
+        0
+       ]
+      ]
+     ],
+     "grid": true
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Plot \\(y = 3^x\\) for \\(-2 \\le x \\le 2\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       3
+      ],
+      "y": [
+       -1,
+       10
+      ],
+      "fns": [
+       "pow(3,x)"
+      ],
+      "points": [
+       [
+        -2,
+        0.111,
+        ""
+       ],
+       [
+        -1,
+        0.333,
+        ""
+       ],
+       [
+        0,
+        1,
+        "(0,1)"
+       ],
+       [
+        1,
+        3,
+        ""
+       ],
+       [
+        2,
+        9,
+        ""
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -3,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "An exponential graph comes from an equation where x is the power, like y = 3 to the power x. The shape curves upwards or downwards very quickly. We build it with a table of values.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "An exponential graph has x in the power, like 3 to the power x. A negative power means 1 over the positive power. So 3 to the minus 2 is 1 over 3 squared, which is 1 over 9.",
+       "write": "3^{-2} = \\tfrac{1}{3^2} = \\tfrac19",
+       "mark": "underline"
+      },
+      {
+       "say": "3 to the minus 1 is one third. Any number to the power 0 is 1. Then 3 to the 1 is 3 and 3 squared is 9. So the table is 1/9, 1/3, 1, 3, 9.",
+       "write": "\\tfrac19,\\ \\tfrac13,\\ 1,\\ 3,\\ 9",
+       "mark": "circle"
+      },
+      {
+       "say": "I plot the points. The curve stays above the x-axis and grows faster and faster as x increases. This kind of growth is called exponential growth.",
+       "write": "\\text{passes through } (0,1)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3^{-2} = \\tfrac19,\\ 3^{-1} = \\tfrac13",
+       "why": "negative indices"
+      },
+      {
+       "tex": "y = \\tfrac19,\\ \\tfrac13,\\ 1,\\ 3,\\ 9",
+       "why": "table"
+      },
+      {
+       "tex": "\\text{curve rises steeply, passes } (0,1)",
+       "why": "exponential shape"
+      }
+     ],
+     "answer": "Increasing curve through \\((0,1)\\) and above the x-axis.",
+     "label": "Plotting an exponential",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Plot \\(y = 2^x\\) for \\(-1 \\le x \\le 3\\) and use the graph to solve \\(2^x = 5\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -2,
+       4
+      ],
+      "y": [
+       -1,
+       10
+      ],
+      "fns": [
+       "pow(2,x)"
+      ],
+      "points": [
+       [
+        2.32,
+        5,
+        "(2.32, 5)"
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -2,
+         5
+        ],
+        [
+         4,
+         5
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "Now for the table for 2 to the power x. 2 to the minus 1 is a half. Then 2 to the 0 is 1, 2 to the 1 is 2, 2 squared is 4 and 2 cubed is 8.",
+       "write": "\\tfrac12,\\ 1,\\ 2,\\ 4,\\ 8",
+       "mark": "underline"
+      },
+      {
+       "say": "We want to solve 2 to the power x equals 5. The left side is the graph's y, so I draw the horizontal line y = 5.",
+       "write": "y = 5",
+       "mark": "circle"
+      },
+      {
+       "say": "The line meets the curve just after x = 2. I read down to the x-axis and get about 2.32.",
+       "write": "x \\approx 2.32",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = \\tfrac12,\\ 1,\\ 2,\\ 4,\\ 8",
+       "why": "table"
+      },
+      {
+       "tex": "y = 5",
+       "why": "line to draw"
+      },
+      {
+       "tex": "x \\approx 2.32",
+       "why": "intersection"
+      }
+     ],
+     "answer": "\\(x \\approx 2.32\\)",
+     "label": "Solving with an exponential graph"
+    },
+    {
+     "level": "exam",
+     "question": "Plot \\(y = \\left(\\tfrac12\\right)^x\\) for \\(-2 \\le x \\le 2\\). What happens as \\(x\\) increases?",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -3,
+       3
+      ],
+      "y": [
+       -1,
+       10
+      ],
+      "fns": [
+       "pow(0.5,x)"
+      ],
+      "points": [
+       [
+        -2,
+        4,
+        ""
+       ],
+       [
+        -1,
+        2,
+        ""
+       ],
+       [
+        0,
+        1,
+        "(0,1)"
+       ],
+       [
+        1,
+        0.5,
+        ""
+       ],
+       [
+        2,
+        0.25,
+        ""
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -3,
+         0
+        ],
+        [
+         3,
+         0
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "This base is a half, which is between 0 and 1. I put in each x. (1/2) to the minus 2 means 1 over (1/2) squared, which is 1 over 1/4, which is 4. For minus 1, it is 2.",
+       "write": "(\\tfrac12)^{-2} = 4,\\ (\\tfrac12)^{-1} = 2",
+       "mark": "underline"
+      },
+      {
+       "say": "For 0, the answer is 1. For 1, it is 1/2. For 2, it is 1/4.",
+       "write": "1,\\ \\tfrac12,\\ \\tfrac14",
+       "mark": "circle"
+      },
+      {
+       "say": "The numbers get smaller as x increases, so the curve goes DOWN from left to right. It still passes through (0, 1), and it never touches the x-axis.",
+       "write": "\\text{decreasing curve}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = 4,\\ 2,\\ 1,\\ \\tfrac12,\\ \\tfrac14",
+       "why": "table for x = -2,...,2"
+      },
+      {
+       "tex": "\\text{decreasing, through } (0,1)",
+       "why": "decay"
+      },
+      {
+       "tex": "y = 0 \\text{ asymptote}",
+       "why": "never touches the x-axis"
+      }
+     ],
+     "answer": "Decreasing curve through \\((0,1)\\), approaching \\(y = 0\\).",
+     "label": "Exponential decay"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "What is the y-intercept of \\(y = 5^x\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Put x = 0.",
+     "solution": [
+      {
+       "tex": "5^0 = 1",
+       "why": "any base to the power 0 is 1"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find \\(y\\) when \\(x = -3\\) for \\(y = 2^x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 0.125,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "1 over 2 cubed.",
+     "solution": [
+      {
+       "tex": "2^{-3} = \\tfrac{1}{8}",
+       "why": "negative index"
+      },
+      {
+       "tex": "0.125",
+       "why": "decimal"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "What is the equation of the horizontal asymptote of \\(y = 3^x\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(y = 0\\)",
+      "\\(y = 1\\)",
+      "\\(x = 0\\)",
+      "\\(y = 3\\)"
+     ],
+     "hint": "It never touches the x-axis.",
+     "solution": [
+      {
+       "tex": "3^x > 0 \\text{ always}",
+       "why": "so the graph never reaches y = 0"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Use the graph of \\(y = 2^x\\) to estimate \\(x\\) when \\(2^x = 6\\), to 1 d.p.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       4
+      ],
+      "y": [
+       -1,
+       12
+      ],
+      "fns": [
+       "pow(2,x)"
+      ],
+      "points": [
+       [
+        2.585,
+        6,
+        ""
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -1,
+         6
+        ],
+        [
+         4,
+         6
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 2.6,
+     "tol": 0.1,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "The answer is a little over 2.5 because 2^2.5 is about 5.66.",
+     "solution": [
+      {
+       "tex": "y = 6",
+       "why": "draw the line"
+      },
+      {
+       "tex": "x \\approx 2.58",
+       "why": "intersection (\\log_2 6)"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Use the graph of \\(y = 3^x\\) to estimate the solution of \\(3^x = 20\\), to 1 d.p.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       -1,
+       4
+      ],
+      "y": [
+       -1,
+       30
+      ],
+      "fns": [
+       "pow(3,x)"
+      ],
+      "points": [
+       [
+        2.727,
+        20,
+        ""
+       ]
+      ],
+      "segments": [
+       [
+        [
+         -1,
+         20
+        ],
+        [
+         4,
+         20
+        ]
+       ]
+      ],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 2.7,
+     "tol": 0.1,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "3^2 = 9 and 3^3 = 27, so x is between 2 and 3.",
+     "solution": [
+      {
+       "tex": "y = 20",
+       "why": "draw the line"
+      },
+      {
+       "tex": "x \\approx 2.73",
+       "why": "intersection"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "\\(a^0 = 1\\), not 0: the graph crosses the y-axis at 1.",
+    "The curve never touches the x-axis; don't let it cross or reach it.",
+    "Negative indices give small POSITIVE numbers (fractions), not negative numbers."
+   ],
+   "tip": "If the base is bigger than 1 the graph rises; between 0 and 1 it falls. Either way it passes through (0, 1)."
+  }
+ ],
+ "recap": [
+  "Quadratic graphs are U-shaped curves called parabolas: a smiley face if a > 0, a frown if a < 0. They have an axis of symmetry and one turning point.",
+  "To sketch without a table: find the shape, the y-intercept (x = 0), the x-intercepts (y = 0), and the turning point (x = -b over 2a, then put it into the equation).",
+  "Completing the square gives y = a(x - h)² + k, so the turning point is (h, k).",
+  "To solve f(x) = k from a graph, draw the line y = k and read the x-values where it meets the curve. Rearrange first if needed.",
+  "Reciprocal graphs y = a over x + q have two branches, and asymptotes x = 0 and y = q. The curve never touches them.",
+  "Cubics are smooth S-shaped curves. Exponentials y = a to the power x pass through (0, 1) and never touch the x-axis."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Find \\(y\\) when \\(x = -2\\) for \\(y = x^2 - 3x\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 10,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Minus times minus is plus.",
+   "solution": [
+    {
+     "tex": "4 + 6",
+     "why": "(-2)^2 - 3(-2)"
+    },
+    {
+     "tex": "10",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the turning point of \\(y = x^2 - 6x + 5\\). Give your answer as \\((x, y)\\).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "(3,-4)",
+    "3,-4"
+   ],
+   "options": [],
+   "hint": "x = -b/2a.",
+   "solution": [
+    {
+     "tex": "x = 3",
+     "why": "-b/2a"
+    },
+    {
+     "tex": "y = 9 - 18 + 5 = -4",
+     "why": "substitute"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Write \\(x^2 + 6x + 5\\) in the form \\((x+p)^2 + q\\) and give the y-coordinate of the turning point of its graph.",
+   "visual": null,
+   "type": "num",
+   "answer": -4,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Half of 6 is 3.",
+   "solution": [
+    {
+     "tex": "(x+3)^2 - 4",
+     "why": "complete the square"
+    },
+    {
+     "tex": "(-3,-4)",
+     "why": "turning point"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "The graph of \\(y = x^2 - 2x - 1\\) crosses the x-axis at about \\(x = -0.4\\) and \\(x = 2.4\\). Using this graph, which line do you draw to solve \\(x^2 - 2x = 4\\)?",
+   "visual": null,
+   "type": "mcq",
+   "answer": 2,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [
+    "\\(y = 0\\)",
+    "\\(y = 4\\)",
+    "\\(y = 3\\)",
+    "\\(y = 5\\)"
+   ],
+   "hint": "Make the left side match the graph, subtracting 1 from both sides.",
+   "solution": [
+    {
+     "tex": "x^2 - 2x - 1 = 3",
+     "why": "subtract 1 from both sides: 4 - 1 = 3"
+    },
+    {
+     "tex": "y = 3",
+     "why": "line to draw"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "What are the asymptotes of \\(y = \\dfrac{5}{x} - 3\\)? Give the horizontal asymptote as \\(y = \\dots\\).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "y=-3"
+   ],
+   "options": [],
+   "hint": "The constant term gives the horizontal asymptote.",
+   "solution": [
+    {
+     "tex": "x = 0,\\ y = -3",
+     "why": "vertical and horizontal"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Solve \\(y = x^2 - 4\\) and \\(y = 2x - 1\\) algebraically. Find the sum of the two y-values.",
+   "visual": null,
+   "type": "num",
+   "answer": 2,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Equate the right-hand sides.",
+   "solution": [
+    {
+     "tex": "x^2 - 2x - 3 = 0 \\Rightarrow x = 3, -1",
+     "why": "equate, factorise"
+    },
+    {
+     "tex": "y = 5 \\text{ and } -3",
+     "why": "back-substitute"
+    },
+    {
+     "tex": "5 + (-3) = 2",
+     "why": "sum"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "The graph of \\(y = x^3 - 3x\\) is given. Use it to solve \\(x^3 - 3x = 2\\). Give the larger solution.",
+   "visual": {
+    "kind": "plot",
+    "x": [
+     -3,
+     3
+    ],
+    "y": [
+     -6,
+     6
+    ],
+    "fns": [
+     "x*x*x - 3*x"
+    ],
+    "points": [
+     [
+      -1,
+      2,
+      "(-1,2)"
+     ],
+     [
+      2,
+      2,
+      "(2,2)"
+     ]
+    ],
+    "segments": [
+     [
+      [
+       -3,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "grid": true
+   },
+   "type": "num",
+   "answer": 2,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Draw y = 2.",
+   "solution": [
+    {
+     "tex": "y = 2",
+     "why": "draw the line"
+    },
+    {
+     "tex": "x = -1 \\text{ or } 2",
+     "why": "intersections"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Use the graph of \\(y = 2^x\\) to solve \\(2^x = 5\\), to 2 d.p.",
+   "visual": {
+    "kind": "plot",
+    "x": [
+     -1,
+     4
+    ],
+    "y": [
+     -1,
+     10
+    ],
+    "fns": [
+     "pow(2,x)"
+    ],
+    "points": [
+     [
+      2.32,
+      5,
+      "(2.32, 5)"
+     ]
+    ],
+    "segments": [
+     [
+      [
+       -1,
+       5
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    ],
+    "grid": true
+   },
+   "type": "num",
+   "answer": 2.32,
+   "tol": 0.05,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Draw the line y = 5.",
+   "solution": [
+    {
+     "tex": "y = 5",
+     "why": "draw the line"
+    },
+    {
+     "tex": "x \\approx 2.32",
+     "why": "intersection"
+    }
+   ]
+  }
+ ]
+}

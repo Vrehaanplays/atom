@@ -1,0 +1,2208 @@
+{
+ "id": 27,
+ "title": "Money and Finance",
+ "tagline": "earn it, tax it, borrow it, grow it",
+ "intro": "This last chapter is the maths you'll use in real life: salaries and tax, loans and savings, and buying and selling. Almost every question is a percentage in disguise, so convert it to a decimal and use a multiplier.",
+ "sections": [
+  {
+   "id": "27-1",
+   "title": "Earning money: salary, piecework and commission",
+   "rule": {
+    "heading": "Three ways to earn: salary, piecework, commission",
+    "points": [
+     "Salary: a fixed amount per period. Annual salary = monthly salary × 12.",
+     "Piecework: paid for each item made. Earnings = number of items × pay per item.",
+     "Commission: a percentage of sales. Commission = sales × percentage (as a decimal).",
+     "Often total pay = basic (fixed) pay + commission."
+    ],
+    "tex": [
+     "\\text{commission} = \\text{sales} \\times \\frac{\\text{rate}}{100}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A graphic designer earns SGD 3200 per month. How much does she earn in one year?",
+     "visual": null,
+     "board": [
+      {
+       "say": "A salary is a fixed amount every month, and a year has 12 months. So I just multiply.",
+       "write": "3200 \\times 12",
+       "mark": "underline"
+      },
+      {
+       "say": "That gives 38 400 Singapore dollars.",
+       "write": "= 38\\,400",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3200 \\times 12",
+       "why": "12 months in a year"
+      },
+      {
+       "tex": "= 38\\,400",
+       "why": "annual salary"
+      }
+     ],
+     "answer": "SGD \\(38\\,400\\)",
+     "label": "Question Type 1: salary"
+    },
+    {
+     "level": "warm-up",
+     "question": "A worker is paid €1.80 for every bracelet produced. One week he produces 275 bracelets. Find his earnings.",
+     "visual": null,
+     "board": [
+      {
+       "say": "That's piecework: pay per item times the number of items.",
+       "write": "275 \\times 1.8",
+       "mark": "underline"
+      },
+      {
+       "say": "275 times 1.8 is 495 euros.",
+       "write": "= \\text{€}495",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "275 \\times 1.80",
+       "why": "items × price per item"
+      },
+      {
+       "tex": "= 495",
+       "why": ""
+      }
+     ],
+     "answer": "€495",
+     "label": "Question Type 2: piecework",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "A property agent receives a commission of 3.5%. She sells a property worth $480 000. Find her commission.",
+     "visual": null,
+     "board": [
+      {
+       "say": "For commission I take the percentage of the total value. 3.5% as a decimal is 0.035.",
+       "write": "3.5\\% = 0.035",
+       "mark": "circle"
+      },
+      {
+       "say": "Multiply by the sale value: 0.035 times 480 000.",
+       "write": "0.035 \\times 480\\,000",
+       "mark": "underline"
+      },
+      {
+       "say": "That's $16 800.",
+       "write": "= 16\\,800",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3.5\\% = 0.035",
+       "why": "percentage to decimal"
+      },
+      {
+       "tex": "0.035 \\times 480\\,000 = 16\\,800",
+       "why": ""
+      }
+     ],
+     "answer": "$16 800",
+     "label": "Question Type 3: commission",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "A salesperson earns a monthly salary of RM2200 plus a commission of 5% of her sales. In June she sells RM18 000 worth of products. Find her total earnings for June.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Two parts: the fixed salary AND the commission. First, the commission: 5% is 0.05.",
+       "write": "0.05 \\times 18\\,000",
+       "mark": "underline"
+      },
+      {
+       "say": "That's RM900.",
+       "write": "= 900",
+       "mark": "box"
+      },
+      {
+       "say": "Then add the base salary: 2200 plus 900.",
+       "write": "2200 + 900",
+       "mark": "underline"
+      },
+      {
+       "say": "RM3100 in total.",
+       "write": "= 3100",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{commission} = 0.05 \\times 18\\,000 = 900",
+       "why": ""
+      },
+      {
+       "tex": "\\text{total} = 2200 + 900 = 3100",
+       "why": "basic + commission"
+      }
+     ],
+     "answer": "RM3100",
+     "label": "Basic pay + commission"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A teacher earns $2450 per month. How much does she earn in a year?",
+     "visual": null,
+     "type": "num",
+     "answer": 29400,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "x 12.",
+     "solution": [
+      {
+       "tex": "2450 \\times 12 = 29\\,400",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A tailor is paid £2.40 for each shirt. He makes 150 shirts. Find his earnings.",
+     "visual": null,
+     "type": "num",
+     "answer": 360,
+     "tol": 0,
+     "unit": "£",
+     "accept": [],
+     "options": [],
+     "hint": "Items x pay per item.",
+     "solution": [
+      {
+       "tex": "150 \\times 2.40 = 360",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "An estate agent earns 4% commission on a house sale of $85 000. Find her commission.",
+     "visual": null,
+     "type": "num",
+     "answer": 3400,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "4% = 0.04.",
+     "solution": [
+      {
+       "tex": "0.04 \\times 85\\,000 = 3400",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A salesman has a basic salary of $1800 per month plus 6% commission on sales. He sells $25 000 of goods. Find his total pay.",
+     "visual": null,
+     "type": "num",
+     "answer": 3300,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Commission = 0.06 x 25 000.",
+     "solution": [
+      {
+       "tex": "0.06 \\times 25\\,000 = 1500",
+       "why": "commission"
+      },
+      {
+       "tex": "1800 + 1500 = 3300",
+       "why": "total"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Mia is paid $12.50 per hour for a 38-hour week. Overtime is paid at 1.5 times the normal rate. One week she works 6 hours of overtime. Find her total pay.",
+     "visual": null,
+     "type": "num",
+     "answer": 587.5,
+     "tol": 0.01,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Normal pay + overtime pay (1.5 x 12.50 per hour).",
+     "solution": [
+      {
+       "tex": "12.5 \\times 38 = 475",
+       "why": "normal pay"
+      },
+      {
+       "tex": "1.5 \\times 12.5 \\times 6 = 112.5",
+       "why": "overtime"
+      },
+      {
+       "tex": "475 + 112.5 = 587.5",
+       "why": "total"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A seller earns a basic salary of $2000 and 2.5% commission. One month her total pay is $2600. Find her sales for the month.",
+     "visual": null,
+     "type": "num",
+     "answer": 24000,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Commission = 2600 - 2000.",
+     "solution": [
+      {
+       "tex": "2600 - 2000 = 600",
+       "why": "commission"
+      },
+      {
+       "tex": "600 \\div 0.025 = 24\\,000",
+       "why": "sales"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using 3.5 instead of 0.035 for 3.5% (it's a percentage - divide by 100).",
+    "Forgetting to add the basic salary to the commission.",
+    "Treating piecework like salary - there's no fixed amount."
+   ],
+   "tip": "Always convert the percentage to a decimal first: 5% = 0.05, 3.5% = 0.035."
+  },
+  {
+   "id": "27-2",
+   "title": "Gross and net earnings, tax tables",
+   "rule": {
+    "heading": "Net = gross - deductions",
+    "points": [
+     "Gross earnings: money earned before deductions. Net earnings: money you actually receive.",
+     "Deductions: income tax, retirement contributions, insurance, ...",
+     "Tax tables are marginal: each slice of income is taxed at its own rate. Work out the tax slice by slice, then add up.",
+     "Only the part of your income inside a band is taxed at that band's rate."
+    ],
+    "tex": [
+     "\\text{net} = \\text{gross} - \\text{deductions}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A worker's gross salary is $5200 per month. Deductions: income tax $250, retirement fund $350, insurance $120. Find the net salary.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Net equals gross minus the deductions. First I add the deductions together: 250 + 350 + 120.",
+       "write": "250 + 350 + 120 = 720",
+       "mark": "underline"
+      },
+      {
+       "say": "Now take that away from the gross pay.",
+       "write": "5200 - 720",
+       "mark": "circle"
+      },
+      {
+       "say": "The worker takes home $4480.",
+       "write": "= 4480",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{deductions} = 250 + 350 + 120 = 720",
+       "why": ""
+      },
+      {
+       "tex": "\\text{net} = 5200 - 720 = 4480",
+       "why": ""
+      }
+     ],
+     "answer": "$4480",
+     "label": "Question Type 1: net salary"
+    },
+    {
+     "level": "medium",
+     "question": "A worker earns £6500 a month. Use the tax table to find the tax paid.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Monthly income",
+       "Tax rate"
+      ],
+      "rows": [
+       [
+        "First £3000",
+        "0%"
+       ],
+       [
+        "Next £2000",
+        "5%"
+       ],
+       [
+        "Above £5000",
+        "10%"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "The table is in slices. The first £3000 is taxed at 0%, so I ignore it: 6500 minus 3000 leaves 3500.",
+       "write": "6500 - 3000 = 3500",
+       "mark": "circle"
+      },
+      {
+       "say": "The next £2000 is taxed at 5%. 2000 times 0.05 is 100.",
+       "write": "2000 \\times 0.05 = 100",
+       "mark": "underline"
+      },
+      {
+       "say": "What's left? 3500 minus 2000 is 1500, and that's taxed at 10%: 150.",
+       "write": "1500 \\times 0.10 = 150",
+       "mark": "underline"
+      },
+      {
+       "say": "Add the slices: 100 + 150 = £250 tax.",
+       "write": "100 + 150 = 250",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "0\\% \\text{ on first } 3000",
+       "why": "no tax"
+      },
+      {
+       "tex": "2000 \\times 0.05 = 100",
+       "why": "next 2000 at 5%"
+      },
+      {
+       "tex": "(6500 - 5000) \\times 0.10 = 150",
+       "why": "remaining 1500 at 10%"
+      },
+      {
+       "tex": "100 + 150 = 250",
+       "why": "total tax"
+      }
+     ],
+     "answer": "£250",
+     "label": "Question Type 2: tax table"
+    },
+    {
+     "level": "medium",
+     "question": "A worker earns £7500 a month. Use this tax table to find the tax paid.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Monthly income",
+       "Tax rate"
+      ],
+      "rows": [
+       [
+        "First £3000",
+        "3%"
+       ],
+       [
+        "Next £2000",
+        "7%"
+       ],
+       [
+        "Above £5000",
+        "12%"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Slice one: the first 3000 at 3%. 3000 times 0.03 is 90.",
+       "write": "3000 \\times 0.03 = 90",
+       "mark": "underline"
+      },
+      {
+       "say": "Slice two: the next 2000 at 7%: 2000 times 0.07 is 140.",
+       "write": "2000 \\times 0.07 = 140",
+       "mark": "underline"
+      },
+      {
+       "say": "Used so far: 3000 + 2000 = 5000. The rest is 7500 minus 5000, which is 2500, taxed at 12%: 300.",
+       "write": "2500 \\times 0.12 = 300",
+       "mark": "underline"
+      },
+      {
+       "say": "Total: 90 + 140 + 300 = £530.",
+       "write": "= 530",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3000 \\times 0.03 = 90",
+       "why": ""
+      },
+      {
+       "tex": "2000 \\times 0.07 = 140",
+       "why": ""
+      },
+      {
+       "tex": "2500 \\times 0.12 = 300",
+       "why": ""
+      },
+      {
+       "tex": "90 + 140 + 300 = 530",
+       "why": ""
+      }
+     ],
+     "answer": "£530",
+     "label": "Question Type 2: every band used"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Gross pay is $3800. Deductions are tax $420, pension $310 and insurance $95. Find the net pay.",
+     "visual": null,
+     "type": "num",
+     "answer": 2975,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Add the deductions first.",
+     "solution": [
+      {
+       "tex": "420 + 310 + 95 = 825",
+       "why": ""
+      },
+      {
+       "tex": "3800 - 825 = 2975",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Using the first tax table (0% on the first £3000, 5% on the next £2000, 10% above £5000), find the tax on £5000.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Monthly income",
+       "Tax rate"
+      ],
+      "rows": [
+       [
+        "First £3000",
+        "0%"
+       ],
+       [
+        "Next £2000",
+        "5%"
+       ],
+       [
+        "Above £5000",
+        "10%"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 100,
+     "tol": 0,
+     "unit": "£",
+     "accept": [],
+     "options": [],
+     "hint": "Only the second band is taxed.",
+     "solution": [
+      {
+       "tex": "2000 \\times 0.05 = 100",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Using the same table, find the tax on £6000.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Monthly income",
+       "Tax rate"
+      ],
+      "rows": [
+       [
+        "First £3000",
+        "0%"
+       ],
+       [
+        "Next £2000",
+        "5%"
+       ],
+       [
+        "Above £5000",
+        "10%"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 200,
+     "tol": 0,
+     "unit": "£",
+     "accept": [],
+     "options": [],
+     "hint": "Bands 2 and 3.",
+     "solution": [
+      {
+       "tex": "2000 \\times 0.05 = 100",
+       "why": ""
+      },
+      {
+       "tex": "1000 \\times 0.10 = 100",
+       "why": ""
+      },
+      {
+       "tex": "100 + 100 = 200",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Using the same table, find the net income after tax for someone earning £6000.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Monthly income",
+       "Tax rate"
+      ],
+      "rows": [
+       [
+        "First £3000",
+        "0%"
+       ],
+       [
+        "Next £2000",
+        "5%"
+       ],
+       [
+        "Above £5000",
+        "10%"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 5800,
+     "tol": 0,
+     "unit": "£",
+     "accept": [],
+     "options": [],
+     "hint": "Gross - tax.",
+     "solution": [
+      {
+       "tex": "6000 - 200 = 5800",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Tax rates: 0% on the first £1000, 8% on the next £3000, 20% on anything above £4000. Find the net income of a person earning £6500.",
+     "visual": null,
+     "type": "num",
+     "answer": 5760,
+     "tol": 0,
+     "unit": "£",
+     "accept": [],
+     "options": [],
+     "hint": "Tax = 3000 x 0.08 + 2500 x 0.20.",
+     "solution": [
+      {
+       "tex": "3000 \\times 0.08 = 240",
+       "why": ""
+      },
+      {
+       "tex": "(6500 - 4000) \\times 0.20 = 500",
+       "why": ""
+      },
+      {
+       "tex": "6500 - 740 = 5760",
+       "why": "net"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Taxing the WHOLE income at the top rate. Only the part inside each band is taxed at that rate.",
+    "Forgetting to subtract the earlier bands before finding the remaining amount.",
+    "Giving the tax when the question asks for the net pay (or the other way round)."
+   ],
+   "tip": "Draw the bands as a number line: 0 - 3000 - 5000 - 6500. Each stretch gets its own rate."
+  },
+  {
+   "id": "27-3",
+   "title": "Simple interest",
+   "rule": {
+    "heading": "Simple interest: I = PRT/100",
+    "points": [
+     "Principal (P): the original amount. Interest (I): the extra money earned (investing) or paid (borrowing).",
+     "Rate (R): the percentage per year. Time (T): the number of years.",
+     "Simple interest is the same every year because it is only charged on the principal.",
+     "Total repayment (or final amount) = principal + interest."
+    ],
+    "tex": [
+     "I = \\frac{P \\times R \\times T}{100}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Aisha invests RM8000 at 4% simple interest for 3 years. Find the interest earned.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Write the formula first: I equals P times R times T over 100.",
+       "write": "I = \\dfrac{PRT}{100}",
+       "mark": "underline"
+      },
+      {
+       "say": "P is 8000, R is 4, T is 3. I type it into the calculator.",
+       "write": "\\dfrac{8000 \\times 4 \\times 3}{100}",
+       "mark": null,
+       "calc": "8000 × 4 × 3 ÷ 100 ="
+      },
+      {
+       "say": "RM960 of interest.",
+       "write": "= 960",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "I = \\tfrac{PRT}{100}",
+       "why": ""
+      },
+      {
+       "tex": "I = \\tfrac{8000 \\times 4 \\times 3}{100}",
+       "why": "substitute"
+      },
+      {
+       "tex": "= 960",
+       "why": ""
+      }
+     ],
+     "answer": "RM960",
+     "label": "Question Type 1: find the interest",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "A student borrows $12 000 at 6% simple interest for 2 years. Find (a) the interest paid, (b) the total repayment.",
+     "visual": null,
+     "board": [
+      {
+       "say": "(a) Same formula: 12 000 times 6 times 2, over 100.",
+       "write": "\\dfrac{12\\,000 \\times 6 \\times 2}{100}",
+       "mark": "underline",
+       "calc": "12000 × 6 × 2 ÷ 100 ="
+      },
+      {
+       "say": "$1440 interest.",
+       "write": "= 1440",
+       "mark": "box"
+      },
+      {
+       "say": "(b) Total repayment is what you borrowed PLUS the interest.",
+       "write": "12\\,000 + 1440",
+       "mark": "circle"
+      },
+      {
+       "say": "$13 440.",
+       "write": "= 13\\,440",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "I = \\tfrac{12\\,000 \\times 6 \\times 2}{100} = 1440",
+       "why": "(a)"
+      },
+      {
+       "tex": "12\\,000 + 1440 = 13\\,440",
+       "why": "(b) principal + interest"
+      }
+     ],
+     "answer": "(a) $1440 (b) $13 440",
+     "label": "Question Type 2: borrowing",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "A businessman invests £15 000 at 5% simple interest for 4 years. Find (a) the interest earned, (b) the final amount.",
+     "visual": null,
+     "board": [
+      {
+       "say": "(a) 15 000 times 5 times 4 over 100.",
+       "write": "\\dfrac{15\\,000 \\times 5 \\times 4}{100}",
+       "mark": "underline",
+       "calc": "15000 × 5 × 4 ÷ 100 ="
+      },
+      {
+       "say": "£3000.",
+       "write": "= 3000",
+       "mark": "box"
+      },
+      {
+       "say": "(b) If he withdraws it all: the original 15 000 plus 3000.",
+       "write": "15\\,000 + 3000",
+       "mark": "circle"
+      },
+      {
+       "say": "£18 000.",
+       "write": "= 18\\,000",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "I = 3000",
+       "why": "(a)"
+      },
+      {
+       "tex": "15\\,000 + 3000 = 18\\,000",
+       "why": "(b)"
+      }
+     ],
+     "answer": "(a) £3000 (b) £18 000",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the simple interest on $5000 at 3% for 2 years.",
+     "visual": null,
+     "type": "num",
+     "answer": 300,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "I = PRT/100.",
+     "solution": [
+      {
+       "tex": "\\tfrac{5000 \\times 3 \\times 2}{100} = 300",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the simple interest on $2500 at 4% for 3 years.",
+     "visual": null,
+     "type": "num",
+     "answer": 300,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "I = PRT/100.",
+     "solution": [
+      {
+       "tex": "\\tfrac{2500 \\times 4 \\times 3}{100} = 300",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "$3000 earns $480 simple interest in 4 years. Find the annual rate of interest (as a percentage).",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "unit": "%",
+     "accept": [],
+     "options": [],
+     "hint": "Rearrange: R = 100I / (PT).",
+     "solution": [
+      {
+       "tex": "R = \\tfrac{100 \\times 480}{3000 \\times 4} = 4",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "$6000 is invested at 5% simple interest and earns $900. For how many years was it invested?",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "years",
+     "accept": [],
+     "options": [],
+     "hint": "T = 100I / (PR).",
+     "solution": [
+      {
+       "tex": "T = \\tfrac{100 \\times 900}{6000 \\times 5} = 3",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Priya borrows $20 000 at 7.5% simple interest for 4 years. How much must she repay in total?",
+     "visual": null,
+     "type": "num",
+     "answer": 26000,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Interest first, then add the principal.",
+     "solution": [
+      {
+       "tex": "I = \\tfrac{20\\,000 \\times 7.5 \\times 4}{100} = 6000",
+       "why": ""
+      },
+      {
+       "tex": "20\\,000 + 6000 = 26\\,000",
+       "why": ""
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting to divide by 100.",
+    "Giving only the interest when the question asks for the total repayment (or vice versa).",
+    "Using months for T - T must be in years."
+   ],
+   "tip": "Interest is the extra. Final amount = P + I. Read the last line of the question twice."
+  },
+  {
+   "id": "27-4",
+   "title": "Hire purchase",
+   "rule": {
+    "heading": "Hire purchase: buy now, pay later",
+    "points": [
+     "Hire purchase (HP) means paying a deposit and then regular instalments.",
+     "HP price = deposit + (instalment × number of payments).",
+     "Extra paid = HP price - cash price. This is the cost of credit (interest)."
+    ],
+    "tex": [
+     "\\text{HP price} = \\text{deposit} + (\\text{instalment} \\times n)",
+     "\\text{extra} = \\text{HP price} - \\text{cash price}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A motorcycle costs ₨95 000 cash. Hire purchase terms: deposit ₨20 000, then ₨3400 per month for 24 months. Find (a) the hire purchase price, (b) the extra amount paid.",
+     "visual": null,
+     "board": [
+      {
+       "say": "(a) The HP price adds the deposit to ALL the monthly payments: 20 000 plus 3400 times 24.",
+       "write": "20\\,000 + (3400 \\times 24)",
+       "mark": "underline",
+       "calc": "20000 + 3400 × 24 ="
+      },
+      {
+       "say": "3400 times 24 is 81 600, plus 20 000 gives 101 600.",
+       "write": "= 101\\,600",
+       "mark": "box"
+      },
+      {
+       "say": "(b) Compare with the cash price: 101 600 minus 95 000.",
+       "write": "101\\,600 - 95\\,000",
+       "mark": "circle"
+      },
+      {
+       "say": "The extra 6600 is basically the interest paid to the lender.",
+       "write": "= 6600",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{HP} = 20\\,000 + (3400 \\times 24)",
+       "why": "(a)"
+      },
+      {
+       "tex": "= 101\\,600",
+       "why": ""
+      },
+      {
+       "tex": "101\\,600 - 95\\,000 = 6600",
+       "why": "(b) extra paid"
+      }
+     ],
+     "answer": "(a) ₨101 600 (b) ₨6600",
+     "label": "Question Type 1: HP price and extra",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "A car costs $38 000 cash. Hire purchase: deposit $3000, then $650 per month for 60 months. Find the hire purchase price and the extra amount paid.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Deposit plus the monthly payments: 3000 plus 650 times 60.",
+       "write": "3000 + 650 \\times 60",
+       "mark": "underline",
+       "calc": "3000 + 650 × 60 ="
+      },
+      {
+       "say": "650 times 60 is 39 000, so the HP price is $42 000.",
+       "write": "= 42\\,000",
+       "mark": "box"
+      },
+      {
+       "say": "The car only costs 38 000 cash, so over 5 years I pay 4000 more.",
+       "write": "42\\,000 - 38\\,000 = 4000",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3000 + 650 \\times 60 = 42\\,000",
+       "why": "HP price"
+      },
+      {
+       "tex": "42\\,000 - 38\\,000 = 4000",
+       "why": "extra"
+      }
+     ],
+     "answer": "HP price $42 000; extra $4000",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A laptop costs $1200 cash. On hire purchase you pay a $200 deposit and 12 payments of $95. Find the hire purchase price.",
+     "visual": null,
+     "type": "num",
+     "answer": 1340,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Deposit + 12 x 95.",
+     "solution": [
+      {
+       "tex": "200 + 12 \\times 95 = 1340",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "For the same laptop, find the extra amount paid on hire purchase.",
+     "visual": null,
+     "type": "num",
+     "answer": 140,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "HP price - cash price.",
+     "solution": [
+      {
+       "tex": "1340 - 1200 = 140",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A sofa costs £900 cash. The hire purchase deposit is 15% of the cash price, followed by 24 payments of £38. Find the extra amount paid compared with the cash price.",
+     "visual": null,
+     "type": "num",
+     "answer": 147,
+     "tol": 0,
+     "unit": "£",
+     "accept": [],
+     "options": [],
+     "hint": "Deposit = 0.15 x 900.",
+     "solution": [
+      {
+       "tex": "0.15 \\times 900 = 135",
+       "why": "deposit"
+      },
+      {
+       "tex": "135 + 24 \\times 38 = 1047",
+       "why": "HP price"
+      },
+      {
+       "tex": "1047 - 900 = 147",
+       "why": "extra"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A TV costs $800 cash. Hire purchase: $100 deposit then 12 equal monthly payments, with a hire purchase price of $1000. Find each monthly payment.",
+     "visual": null,
+     "type": "num",
+     "answer": 75,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Take the deposit off the HP price first.",
+     "solution": [
+      {
+       "tex": "1000 - 100 = 900",
+       "why": "left to pay in instalments"
+      },
+      {
+       "tex": "900 \\div 12 = 75",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A car costs $38 000 cash but $42 000 on hire purchase. Find the extra cost as a percentage of the cash price, to 1 decimal place.",
+     "visual": null,
+     "type": "num",
+     "answer": 10.5,
+     "tol": 0.05,
+     "unit": "%",
+     "accept": [],
+     "options": [],
+     "hint": "Extra = 4000. Percentage = 4000/38 000 x 100.",
+     "solution": [
+      {
+       "tex": "\\tfrac{4000}{38\\,000} \\times 100 = 10.526\\ldots",
+       "why": ""
+      },
+      {
+       "tex": "\\approx 10.5",
+       "why": ""
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Counting only the monthly payments and forgetting the deposit.",
+    "Giving the HP price when the question asks for the 'extra' paid.",
+    "Multiplying by the wrong number of months (60 months = 5 years)."
+   ],
+   "tip": "HP is always dearer than cash - if your extra comes out negative, you've subtracted the wrong way."
+  },
+  {
+   "id": "27-5",
+   "title": "Compound interest",
+   "rule": {
+    "heading": "Compound interest: interest on the interest",
+    "points": [
+     "Simple interest is paid only on the principal. Compound interest is paid on the principal PLUS the interest already earned.",
+     "Year by year: 1000 at 10% gives 1100, then 1210, then 1331.",
+     "Formula: final amount = P(1 + R/100)ⁿ where n is the number of years.",
+     "Compound interest earned = final amount - principal."
+    ],
+    "tex": [
+     "A = P\\left(1 + \\frac{R}{100}\\right)^n"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "$1000 is invested at 10% per year compound interest. Find the value after 1, 2 and 3 years, year by year.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Year 1: 10% of 1000 is 100, so the new total is 1100.",
+       "write": "1000 + 100 = 1100",
+       "mark": "underline"
+      },
+      {
+       "say": "Year 2: now the interest is on 1100, not 1000. 10% of 1100 is 110. Total 1210.",
+       "write": "1100 + 110 = 1210",
+       "mark": "circle"
+      },
+      {
+       "say": "Year 3: 10% of 1210 is 121. Total 1331.",
+       "write": "1210 + 121 = 1331",
+       "mark": "box"
+      },
+      {
+       "say": "The interest is growing each year - 100, 110, 121.",
+       "write": "100,\\ 110,\\ 121",
+       "mark": "highlight"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "1000 \\times 1.1 = 1100",
+       "why": "year 1"
+      },
+      {
+       "tex": "1100 \\times 1.1 = 1210",
+       "why": "year 2"
+      },
+      {
+       "tex": "1210 \\times 1.1 = 1331",
+       "why": "year 3"
+      }
+     ],
+     "answer": "$1100, $1210, $1331",
+     "label": "Question Type 1: year by year"
+    },
+    {
+     "level": "medium",
+     "question": "$5000 is invested at 6% compound interest per year for 3 years. Find the final amount.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Use the formula. 6% as a decimal means 1 plus 0.06, so the multiplier is 1.06.",
+       "write": "A = P(1 + \\tfrac{R}{100})^n",
+       "mark": "underline"
+      },
+      {
+       "say": "P is 5000, and n is 3 years.",
+       "write": "5000 \\times 1.06^3",
+       "mark": "circle",
+       "calc": "5000 × 1.06 ^ 3 ="
+      },
+      {
+       "say": "My calculator says 5955.08.",
+       "write": "= 5955.08",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A = 5000\\left(1 + \\tfrac{6}{100}\\right)^3",
+       "why": ""
+      },
+      {
+       "tex": "= 5000 \\times 1.06^3",
+       "why": ""
+      },
+      {
+       "tex": "= 5955.08",
+       "why": "to the nearest cent"
+      }
+     ],
+     "answer": "$5955.08",
+     "label": "Question Type 2: the formula",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "$7000 is invested at 8% compound interest per year for 2 years. Find the final amount.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Same formula: capital times 1.08 to the power of 2.",
+       "write": "7000 \\times 1.08^2",
+       "mark": "underline",
+       "calc": "7000 × 1.08 ^ 2 ="
+      },
+      {
+       "say": "7000 times 1.1664 is 8164.80 to the nearest cent.",
+       "write": "= 8164.80",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "7000 \\times 1.08^2",
+       "why": ""
+      },
+      {
+       "tex": "= 8164.80",
+       "why": ""
+      }
+     ],
+     "answer": "$8164.80",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "$2000 is invested at 5% compound interest for 2 years. Find the final amount.",
+     "visual": null,
+     "type": "num",
+     "answer": 2205,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "2000 x 1.05².",
+     "solution": [
+      {
+       "tex": "2000 \\times 1.05^2 = 2205",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the compound interest earned on $10 000 at 4% per year for 2 years.",
+     "visual": null,
+     "type": "num",
+     "answer": 816,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Final amount first, then subtract the principal.",
+     "solution": [
+      {
+       "tex": "10\\,000 \\times 1.04^2 = 10\\,816",
+       "why": ""
+      },
+      {
+       "tex": "10\\,816 - 10\\,000 = 816",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "$4000 is invested at 3% compound interest for 3 years. Find the final amount, to the nearest cent.",
+     "visual": null,
+     "type": "num",
+     "answer": 4370.91,
+     "tol": 0.01,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "4000 x 1.03³.",
+     "solution": [
+      {
+       "tex": "4000 \\times 1.03^3 = 4370.908\\ldots \\approx 4370.91",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "$5000 at 6% for 3 years: how much MORE interest is earned with compound interest (final amount $5955.08) than with simple interest?",
+     "visual": null,
+     "type": "num",
+     "answer": 55.08,
+     "tol": 0.01,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Simple interest = 5000 x 6 x 3 / 100 = 900.",
+     "solution": [
+      {
+       "tex": "\\text{simple: } 5000 + 900 = 5900",
+       "why": ""
+      },
+      {
+       "tex": "5955.08 - 5900 = 55.08",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "$8000 invested at 5% compound interest per year grows to $9261. For how many years was it invested?",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "years",
+     "accept": [],
+     "options": [],
+     "hint": "Try n = 1, 2, 3 with 8000 x 1.05ⁿ.",
+     "solution": [
+      {
+       "tex": "8000 \\times 1.05 = 8400",
+       "why": "n = 1"
+      },
+      {
+       "tex": "8400 \\times 1.05 = 8820",
+       "why": "n = 2"
+      },
+      {
+       "tex": "8820 \\times 1.05 = 9261",
+       "why": "n = 3"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using the simple interest formula, or multiplying by 6 instead of 1.06.",
+    "Writing 1 + 6/100 as 1.6 - it's 1.06.",
+    "Forgetting to subtract the principal when asked for the interest earned."
+   ],
+   "tip": "The multiplier is 1 + rate as a decimal. 6% → 1.06, 12% → 1.12, 2.5% → 1.025."
+  },
+  {
+   "id": "27-6",
+   "title": "Exponential growth and decay",
+   "rule": {
+    "heading": "Same idea as compound interest: a repeated percentage change",
+    "points": [
+     "Growth: a quantity increases by the same percentage each period: y = a(1 + r)ⁿ.",
+     "Decay: it decreases by the same percentage each period: y = a(1 - r)ⁿ.",
+     "a = initial quantity, r = rate as a decimal, n = number of periods.",
+     "Works for populations, depreciation of cars/laptops, bacteria, investments..."
+    ],
+    "tex": [
+     "y = a(1 + r)^n \\;(\\text{growth}) \\qquad y = a(1 - r)^n \\;(\\text{decay})"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A country has a population of 12 000. It grows by 4% each year. Calculate the population after 5 years.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Growth by 4% a year means the multiplier is 1 plus 0.04, so 1.04.",
+       "write": "1 + 0.04 = 1.04",
+       "mark": "circle"
+      },
+      {
+       "say": "Five years, so 1.04 to the power of 5.",
+       "write": "12\\,000 \\times 1.04^5",
+       "mark": "underline",
+       "calc": "12000 × 1.04 ^ 5 ="
+      },
+      {
+       "say": "14 599.83 - about 14 600 people.",
+       "write": "\\approx 14\\,600",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = 12\\,000(1 + 0.04)^5",
+       "why": ""
+      },
+      {
+       "tex": "= 14\\,599.83\\ldots",
+       "why": ""
+      },
+      {
+       "tex": "\\approx 14\\,600",
+       "why": "population (nearest hundred)"
+      }
+     ],
+     "answer": "\\(\\approx 14\\,600\\)",
+     "label": "Question Type 1: growth",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "A laptop costs $4800. It depreciates by 15% every year. Find its value after 3 years.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Depreciation is decay, so the multiplier is 1 MINUS 0.15, which is 0.85.",
+       "write": "1 - 0.15 = 0.85",
+       "mark": "circle"
+      },
+      {
+       "say": "Three years: 4800 times 0.85 cubed.",
+       "write": "4800 \\times 0.85^3",
+       "mark": "underline",
+       "calc": "4800 × 0.85 ^ 3 ="
+      },
+      {
+       "say": "$2947.80.",
+       "write": "= 2947.80",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y = 4800(1 - 0.15)^3",
+       "why": ""
+      },
+      {
+       "tex": "= 4800 \\times 0.85^3",
+       "why": ""
+      },
+      {
+       "tex": "= 2947.80",
+       "why": ""
+      }
+     ],
+     "answer": "$2947.80",
+     "label": "Question Type 2: decay",
+     "calculator": true
+    },
+    {
+     "level": "warm-up",
+     "question": "An investment of $10 000 increases in value by 5% each year. Calculate its value after 3 years.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Increase by 5%: multiplier 1.05, for 3 years.",
+       "write": "10\\,000 \\times 1.05^3",
+       "mark": "underline",
+       "calc": "10000 × 1.05 ^ 3 ="
+      },
+      {
+       "say": "11 576.25.",
+       "write": "= 11\\,576.25",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "10\\,000 \\times 1.05^3",
+       "why": ""
+      },
+      {
+       "tex": "= 11\\,576.25",
+       "why": ""
+      }
+     ],
+     "answer": "$11 576.25",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A town of 50 000 people grows by 3% a year. How many people after 2 years?",
+     "visual": null,
+     "type": "num",
+     "answer": 53045,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "50 000 x 1.03².",
+     "solution": [
+      {
+       "tex": "50\\,000 \\times 1.03^2 = 53\\,045",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A car worth $5000 loses 20% of its value each year. Find its value after 2 years.",
+     "visual": null,
+     "type": "num",
+     "answer": 3200,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Multiplier 0.8.",
+     "solution": [
+      {
+       "tex": "5000 \\times 0.8^2 = 3200",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A car costs $20 000 and depreciates by 12% each year. Find its value after 3 years, to the nearest cent.",
+     "visual": null,
+     "type": "num",
+     "answer": 13629.44,
+     "tol": 0.01,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Multiplier 0.88.",
+     "solution": [
+      {
+       "tex": "20\\,000 \\times 0.88^3 = 13\\,629.44",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A colony of 200 bacteria grows by 10% every hour. How many bacteria are there after 6 hours (to the nearest whole number)?",
+     "visual": null,
+     "type": "num",
+     "answer": 354,
+     "tol": 0.5,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "200 x 1.1⁶.",
+     "solution": [
+      {
+       "tex": "200 \\times 1.1^6 = 354.31\\ldots",
+       "why": ""
+      },
+      {
+       "tex": "\\approx 354",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The value of a house grows by 3% a year. After 2 years it is worth $21 218. Find its original value.",
+     "visual": null,
+     "type": "num",
+     "answer": 20000,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Divide by the growth multiplier twice (or by 1.03²).",
+     "solution": [
+      {
+       "tex": "21\\,218 \\div 1.03^2",
+       "why": "reverse the process"
+      },
+      {
+       "tex": "= 21\\,218 \\div 1.0609 = 20\\,000",
+       "why": ""
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using the decay multiplier for growth (or vice versa): growth = 1 + r, decay = 1 - r.",
+    "Using the percentage instead of the decimal (4 instead of 0.04).",
+    "Rounding too early in the middle of the calculation."
+   ],
+   "tip": "Reverse percentage: divide by the multiplier. If something grew to 21 218 with multiplier 1.0609, the start was 21 218 ÷ 1.0609."
+  },
+  {
+   "id": "27-7",
+   "title": "Buying and selling: profit and loss",
+   "rule": {
+    "heading": "Profit and loss as a percentage of the cost",
+    "points": [
+     "Cost price (CP): what the seller paid. Selling price (SP): what the item is sold for.",
+     "Profit = SP - CP (when SP is bigger). Loss = CP - SP (when SP is smaller).",
+     "Percentage profit = profit ÷ cost × 100%. Percentage loss = loss ÷ cost × 100%.",
+     "Always divide by the COST PRICE (the original)."
+    ],
+    "tex": [
+     "\\%\\text{ profit} = \\frac{\\text{profit}}{\\text{cost price}} \\times 100\\%"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A bicycle shop buys a bicycle for RM850 and sells it for RM1020. Find the percentage profit.",
+     "visual": null,
+     "board": [
+      {
+       "say": "First the profit, which is the selling price minus the cost: 1020 minus 850.",
+       "write": "1020 - 850 = 170",
+       "mark": "underline"
+      },
+      {
+       "say": "Now percentage profit: profit over the COST price, times 100%.",
+       "write": "\\dfrac{170}{850} \\times 100\\%",
+       "mark": "circle",
+       "calc": "170 ÷ 850 × 100 ="
+      },
+      {
+       "say": "20%.",
+       "write": "= 20\\%",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{profit} = 1020 - 850 = 170",
+       "why": ""
+      },
+      {
+       "tex": "\\tfrac{170}{850} \\times 100\\% = 20\\%",
+       "why": "divide by the cost price"
+      }
+     ],
+     "answer": "\\(20\\%\\)",
+     "label": "Question Type 1: percentage profit",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "A phone was bought for $1199 and later sold for $850. Find the percentage loss.",
+     "visual": null,
+     "board": [
+      {
+       "say": "It was sold for less than it was bought, so there's a loss: 1199 minus 850.",
+       "write": "1199 - 850 = 349",
+       "mark": "underline"
+      },
+      {
+       "say": "Percentage loss is loss over the cost price, 1199, times 100.",
+       "write": "\\dfrac{349}{1199} \\times 100\\%",
+       "mark": "circle",
+       "calc": "349 ÷ 1199 × 100 ="
+      },
+      {
+       "say": "29.1% to 1 decimal place.",
+       "write": "\\approx 29.1\\%",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{loss} = 1199 - 850 = 349",
+       "why": ""
+      },
+      {
+       "tex": "\\tfrac{349}{1199} \\times 100\\% = 29.1\\%",
+       "why": "to 1 d.p."
+      }
+     ],
+     "answer": "\\(29.1\\%\\)",
+     "label": "Question Type 2: percentage loss",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A shop buys a pen for $40 and sells it for $52. Find the percentage profit.",
+     "visual": null,
+     "type": "num",
+     "answer": 30,
+     "tol": 0,
+     "unit": "%",
+     "accept": [],
+     "options": [],
+     "hint": "Profit 12.",
+     "solution": [
+      {
+       "tex": "\\tfrac{12}{40} \\times 100 = 30",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A bag bought for $250 is sold for $200. Find the percentage loss.",
+     "visual": null,
+     "type": "num",
+     "answer": 20,
+     "tol": 0,
+     "unit": "%",
+     "accept": [],
+     "options": [],
+     "hint": "Loss 50.",
+     "solution": [
+      {
+       "tex": "\\tfrac{50}{250} \\times 100 = 20",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A shop buys a coat for $60 and sells it at a profit of 35%. Find the selling price.",
+     "visual": null,
+     "type": "num",
+     "answer": 81,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "35% of 60, then add.",
+     "solution": [
+      {
+       "tex": "0.35 \\times 60 = 21",
+       "why": "profit"
+      },
+      {
+       "tex": "60 + 21 = 81",
+       "why": "selling price"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A bike bought for $480 is sold at a loss of 15%. Find the selling price.",
+     "visual": null,
+     "type": "num",
+     "answer": 408,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Multiply by 0.85.",
+     "solution": [
+      {
+       "tex": "480 \\times 0.85 = 408",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A trader sells a lamp for $69, making a profit of 15% on the cost price. Find the cost price.",
+     "visual": null,
+     "type": "num",
+     "answer": 60,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "SP = 115% of CP, so CP = 69 ÷ 1.15.",
+     "solution": [
+      {
+       "tex": "69 = 1.15 \\times CP",
+       "why": "reverse percentage"
+      },
+      {
+       "tex": "CP = 69 \\div 1.15 = 60",
+       "why": ""
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Dividing by the selling price instead of the cost price.",
+    "Calling it profit when SP is smaller than CP.",
+    "Reverse percentage: don't take 15% OFF the selling price - divide by 1.15."
+   ],
+   "tip": "'Percentage' questions here always compare with the original cost."
+  },
+  {
+   "id": "27-8",
+   "title": "Markup and discount",
+   "rule": {
+    "heading": "Markup adds to the cost; discount takes away from the price",
+    "points": [
+     "Markup: an increase added to the cost price. Selling price = cost price + markup.",
+     "Discount: a reduction from the original price. Sale price = original price - discount.",
+     "Markup = cost × markup%. Discount = original × discount%.",
+     "Shortcut: multiply by 1 + r for a markup and by 1 - r for a discount."
+    ],
+    "tex": [
+     "\\text{SP} = \\text{CP}(1 + \\text{markup}) \\qquad \\text{sale} = \\text{price}(1 - \\text{discount})"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A shop buys a watch for $180 and applies a 40% markup. Find the selling price.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The markup is 40% of the cost: 180 times 0.4 is 72.",
+       "write": "180 \\times 0.4 = 72",
+       "mark": "underline"
+      },
+      {
+       "say": "That's what the seller adds ON TOP of the cost price. 180 plus 72.",
+       "write": "180 + 72",
+       "mark": "circle"
+      },
+      {
+       "say": "The watch sells for $252.",
+       "write": "= 252",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{markup} = 0.4 \\times 180 = 72",
+       "why": ""
+      },
+      {
+       "tex": "\\text{SP} = 180 + 72 = 252",
+       "why": ""
+      }
+     ],
+     "answer": "$252",
+     "label": "Question Type 1: markup"
+    },
+    {
+     "level": "warm-up",
+     "question": "A shop buys a water bottle for $15 and applies a 50% markup. Find the selling price.",
+     "visual": null,
+     "board": [
+      {
+       "say": "50% of 15 is 7.5.",
+       "write": "0.5 \\times 15 = 7.5",
+       "mark": "underline"
+      },
+      {
+       "say": "Add it on: 15 plus 7.5 is $22.50.",
+       "write": "15 + 7.5 = 22.5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "0.5 \\times 15 = 7.5",
+       "why": ""
+      },
+      {
+       "tex": "15 + 7.5 = 22.5",
+       "why": ""
+      }
+     ],
+     "answer": "$22.50"
+    },
+    {
+     "level": "medium",
+     "question": "A jacket costs $180. It is sold with a 25% discount. Find the sale price.",
+     "visual": null,
+     "board": [
+      {
+       "say": "A discount is the opposite of markup. First, the amount taken off: 180 times 0.25 is $45.",
+       "write": "180 \\times 0.25 = 45",
+       "mark": "underline"
+      },
+      {
+       "say": "Take it away from the original: 180 minus 45.",
+       "write": "180 - 45",
+       "mark": "circle"
+      },
+      {
+       "say": "$135.",
+       "write": "= 135",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{discount} = 0.25 \\times 180 = 45",
+       "why": ""
+      },
+      {
+       "tex": "\\text{sale price} = 180 - 45 = 135",
+       "why": ""
+      }
+     ],
+     "answer": "$135",
+     "label": "Question Type 2: discount"
+    },
+    {
+     "level": "warm-up",
+     "question": "A cup of coffee costs $4. It is sold with a 10% discount. Find the discount and the sale price.",
+     "visual": null,
+     "board": [
+      {
+       "say": "10% of 4 is 0.4 - that's the discount.",
+       "write": "0.1 \\times 4 = 0.4",
+       "mark": "underline"
+      },
+      {
+       "say": "Sale price: 4 minus 0.4 is $3.60.",
+       "write": "4 - 0.4 = 3.6",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "0.1 \\times 4 = 0.4",
+       "why": ""
+      },
+      {
+       "tex": "4 - 0.4 = 3.6",
+       "why": ""
+      }
+     ],
+     "answer": "discount $0.40, sale price $3.60"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A shop buys a toy for $24 and adds a 25% markup. Find the selling price.",
+     "visual": null,
+     "type": "num",
+     "answer": 30,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Markup is 6.",
+     "solution": [
+      {
+       "tex": "0.25 \\times 24 = 6",
+       "why": ""
+      },
+      {
+       "tex": "24 + 6 = 30",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A bag costs $80. It is sold with a 15% discount. Find the sale price.",
+     "visual": null,
+     "type": "num",
+     "answer": 68,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Discount is 12.",
+     "solution": [
+      {
+       "tex": "0.15 \\times 80 = 12",
+       "why": ""
+      },
+      {
+       "tex": "80 - 12 = 68",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A shop buys a bag for $40 and adds a 60% markup. In a sale, the marked price is reduced by 10%. Find the sale price.",
+     "visual": null,
+     "type": "num",
+     "answer": 57.6,
+     "tol": 0.01,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "Markup first, then discount: 40 x 1.6 x 0.9.",
+     "solution": [
+      {
+       "tex": "40 \\times 1.6 = 64",
+       "why": "after markup"
+      },
+      {
+       "tex": "64 \\times 0.9 = 57.6",
+       "why": "after discount"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A coat priced at $120 is reduced to $90. Find the percentage discount.",
+     "visual": null,
+     "type": "num",
+     "answer": 25,
+     "tol": 0,
+     "unit": "%",
+     "accept": [],
+     "options": [],
+     "hint": "Discount 30. Divide by the ORIGINAL price.",
+     "solution": [
+      {
+       "tex": "120 - 90 = 30",
+       "why": ""
+      },
+      {
+       "tex": "\\tfrac{30}{120} \\times 100 = 25",
+       "why": ""
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "After a 25% discount a jacket costs $135. Find its original price.",
+     "visual": null,
+     "type": "num",
+     "answer": 180,
+     "tol": 0,
+     "unit": "$",
+     "accept": [],
+     "options": [],
+     "hint": "135 is 75% of the original price.",
+     "solution": [
+      {
+       "tex": "135 = 0.75 \\times \\text{original}",
+       "why": "reverse percentage"
+      },
+      {
+       "tex": "\\text{original} = 135 \\div 0.75 = 180",
+       "why": ""
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Taking the discount from the wrong price (it's from the original).",
+    "Stopping at the markup or discount amount instead of the selling/sale price.",
+    "Reverse problems: 25% off means 75% remains - divide by 0.75."
+   ],
+   "tip": "A markup is added to the COST; a discount comes off the SELLING (marked) price."
+  }
+ ],
+ "recap": [
+  "Salary, piecework, commission: use pay per period, items × price, and sales × rate (decimal).",
+  "Net = gross - deductions; tax tables are charged band by band.",
+  "Simple interest I = PRT/100; hire purchase = deposit + instalments.",
+  "Compound interest and growth: A = P(1 + r)ⁿ; decay uses (1 - r)ⁿ.",
+  "Profit and loss use the cost price; markup is added to cost, discount is taken off price."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "A clerk earns $2750 per month. Find her annual salary.",
+   "visual": null,
+   "type": "num",
+   "answer": 33000,
+   "tol": 0,
+   "unit": "$",
+   "accept": [],
+   "options": [],
+   "hint": "x 12.",
+   "solution": [
+    {
+     "tex": "2750 \\times 12 = 33\\,000",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "An agent earns 4.5% commission on sales of $60 000. Find her commission.",
+   "visual": null,
+   "type": "num",
+   "answer": 2700,
+   "tol": 0,
+   "unit": "$",
+   "accept": [],
+   "options": [],
+   "hint": "4.5% = 0.045.",
+   "solution": [
+    {
+     "tex": "0.045 \\times 60\\,000 = 2700",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Gross pay is $4600 and deductions are 15% of gross. Find the net pay.",
+   "visual": null,
+   "type": "num",
+   "answer": 3910,
+   "tol": 0,
+   "unit": "$",
+   "accept": [],
+   "options": [],
+   "hint": "85% remains.",
+   "solution": [
+    {
+     "tex": "4600 \\times 0.85 = 3910",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the simple interest on £7500 at 3.2% per year for 5 years.",
+   "visual": null,
+   "type": "num",
+   "answer": 1200,
+   "tol": 0,
+   "unit": "£",
+   "accept": [],
+   "options": [],
+   "hint": "I = PRT/100.",
+   "solution": [
+    {
+     "tex": "\\tfrac{7500 \\times 3.2 \\times 5}{100} = 1200",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "A TV costs £650 cash. On hire purchase you pay a deposit of £90 and 12 payments of £52.50. Find the hire purchase price.",
+   "visual": null,
+   "type": "num",
+   "answer": 720,
+   "tol": 0,
+   "unit": "£",
+   "accept": [],
+   "options": [],
+   "hint": "Deposit + 12 x 52.50.",
+   "solution": [
+    {
+     "tex": "12 \\times 52.5 = 630",
+     "why": ""
+    },
+    {
+     "tex": "90 + 630 = 720",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "£15 000 is invested at 2.5% compound interest per year for 4 years. Find the final amount, to the nearest penny.",
+   "visual": null,
+   "type": "num",
+   "answer": 16557.19,
+   "tol": 0.01,
+   "unit": "£",
+   "accept": [],
+   "options": [],
+   "hint": "15 000 x 1.025⁴.",
+   "solution": [
+    {
+     "tex": "15\\,000 \\times 1.025^4 = 16\\,557.19",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A car worth $18 000 depreciates by 15% each year. Find its value after 3 years, to the nearest cent.",
+   "visual": null,
+   "type": "num",
+   "answer": 11054.25,
+   "tol": 0.01,
+   "unit": "$",
+   "accept": [],
+   "options": [],
+   "hint": "18 000 x 0.85³.",
+   "solution": [
+    {
+     "tex": "18\\,000 \\times 0.85^3 = 11\\,054.25",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A shop sells a table for $75, making a profit of 25% on the cost price. Find the cost price.",
+   "visual": null,
+   "type": "num",
+   "answer": 60,
+   "tol": 0,
+   "unit": "$",
+   "accept": [],
+   "options": [],
+   "hint": "SP = 1.25 x CP.",
+   "solution": [
+    {
+     "tex": "75 \\div 1.25 = 60",
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

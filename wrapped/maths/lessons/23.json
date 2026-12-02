@@ -1,0 +1,1157 @@
+{
+ "id": 23,
+ "title": "Tree Diagram and Conditional Probability",
+ "tagline": "multiply along the branches, add between the paths",
+ "intro": "In this chapter we upgrade the sample space table into a tree diagram, so we can handle several stages at once. Then we'll connect probability with Venn diagrams, and finish with conditional probability - what happens when the second pick depends on the first.",
+ "sections": [
+  {
+   "id": "23-1",
+   "title": "Tree diagrams and probabilities on branches",
+   "rule": {
+    "heading": "Tree diagrams: multiply along, add between",
+    "points": [
+     "A tree diagram lists every outcome of a multi-stage experiment: one column of branches per stage.",
+     "Write the probability on every branch. The branches leaving any one point always add up to 1.",
+     "AND (a path): multiply the probabilities along the branches.",
+     "OR (several paths that all work): work out each path, then add them.",
+     "Shortcut: 'at least one' = 1 - P(none)."
+    ],
+    "tex": [
+     "P(A \\text{ then } B) = P(A) \\times P(B) \\quad (\\text{independent})",
+     "P(\\text{at least one}) = 1 - P(\\text{none})"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A school survey finds that \\(60\\%\\) of students travel by bus and \\(40\\%\\) by car. Afterwards, \\(70\\%\\) of students buy breakfast and \\(30\\%\\) do not. Write the probabilities on the tree, then find the probability that a student travels by bus <b>and</b> buys breakfast.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 375 116'><circle cx='30.0' cy='58.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='58.0' x2='155.0' y2='34.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='42.0' text-anchor='middle' font-size='11' fill='currentColor'>0.6</text><circle cx='155.0' cy='34.0' r='2' fill='currentColor'/><text x='160.0' y='28.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Bus</text><line x1='155.0' y1='34.0' x2='280.0' y2='22.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='24.0' text-anchor='middle' font-size='11' fill='currentColor'>0.7</text><text x='285.0' y='26.0' text-anchor='start' font-size='12' fill='currentColor'>Breakfast</text><line x1='155.0' y1='34.0' x2='280.0' y2='46.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='53.0' text-anchor='middle' font-size='11' fill='currentColor'>0.3</text><text x='285.0' y='50.0' text-anchor='start' font-size='12' fill='currentColor'>No breakfast</text><line x1='30.0' y1='58.0' x2='155.0' y2='82.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='83.0' text-anchor='middle' font-size='11' fill='currentColor'>0.4</text><circle cx='155.0' cy='82.0' r='2' fill='currentColor'/><text x='160.0' y='76.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Car</text><line x1='155.0' y1='82.0' x2='280.0' y2='70.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='72.0' text-anchor='middle' font-size='11' fill='currentColor'>0.7</text><text x='285.0' y='74.0' text-anchor='start' font-size='12' fill='currentColor'>Breakfast</text><line x1='155.0' y1='82.0' x2='280.0' y2='94.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='101.0' text-anchor='middle' font-size='11' fill='currentColor'>0.3</text><text x='285.0' y='98.0' text-anchor='start' font-size='12' fill='currentColor'>No breakfast</text></svg>"
+     },
+     "board": [
+      {
+       "say": "First, the percentages become decimals: 60% is 0.6 on the bus branch, 40% is 0.4 on the car branch.",
+       "write": "Bus = 0.6, Car = 0.4",
+       "mark": "underline"
+      },
+      {
+       "say": "Then the second stage. Breakfast is 0.7 and no breakfast is 0.3 - and notice this is the same after bus AND after car.",
+       "write": "Breakfast = 0.7, No breakfast = 0.3",
+       "mark": "underline"
+      },
+      {
+       "say": "The branches leaving one point cover every possibility, so they must total 1. Check each pair of branches adds up to 1. 0.6 + 0.4 is 1, 0.7 + 0.3 is 1. Good.",
+       "write": "0.6 + 0.4 = 1 \\quad 0.7 + 0.3 = 1",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I highlight the path: bus, then breakfast. 'And' means multiply along the path.",
+       "write": "0.6 \\times 0.7",
+       "mark": "highlight"
+      },
+      {
+       "say": "0.6 times 0.7... 0.42. So 42% of students take the bus and buy breakfast.",
+       "write": "= 0.42",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "P(\\text{Bus}) = 0.6,\\ P(\\text{Breakfast}) = 0.7",
+       "why": "read the two branches on the path"
+      },
+      {
+       "tex": "P(\\text{Bus and Breakfast}) = 0.6 \\times 0.7",
+       "why": "AND means multiply along the path"
+      },
+      {
+       "tex": "= 0.42",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(0.42\\)",
+     "label": "Question Type 1: one path"
+    },
+    {
+     "level": "medium",
+     "question": "Using the same tree, find the probability that a student buys breakfast.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 375 116'><circle cx='30.0' cy='58.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='58.0' x2='155.0' y2='34.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='42.0' text-anchor='middle' font-size='11' fill='currentColor'>0.6</text><circle cx='155.0' cy='34.0' r='2' fill='currentColor'/><text x='160.0' y='28.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Bus</text><line x1='155.0' y1='34.0' x2='280.0' y2='22.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='24.0' text-anchor='middle' font-size='11' fill='currentColor'>0.7</text><text x='285.0' y='26.0' text-anchor='start' font-size='12' fill='currentColor'>Breakfast</text><line x1='155.0' y1='34.0' x2='280.0' y2='46.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='53.0' text-anchor='middle' font-size='11' fill='currentColor'>0.3</text><text x='285.0' y='50.0' text-anchor='start' font-size='12' fill='currentColor'>No breakfast</text><line x1='30.0' y1='58.0' x2='155.0' y2='82.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='83.0' text-anchor='middle' font-size='11' fill='currentColor'>0.4</text><circle cx='155.0' cy='82.0' r='2' fill='currentColor'/><text x='160.0' y='76.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Car</text><line x1='155.0' y1='82.0' x2='280.0' y2='70.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='72.0' text-anchor='middle' font-size='11' fill='currentColor'>0.7</text><text x='285.0' y='74.0' text-anchor='start' font-size='12' fill='currentColor'>Breakfast</text><line x1='155.0' y1='82.0' x2='280.0' y2='94.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='101.0' text-anchor='middle' font-size='11' fill='currentColor'>0.3</text><text x='285.0' y='98.0' text-anchor='start' font-size='12' fill='currentColor'>No breakfast</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Buying breakfast happens on TWO paths: bus-then-breakfast, or car-then-breakfast. So I highlight both.",
+       "write": "Paths: Bus-B and Car-B",
+       "mark": "highlight"
+      },
+      {
+       "say": "First path, multiply along it: 0.6 times 0.7 is 0.42.",
+       "write": "0.6 \\times 0.7 = 0.42",
+       "mark": null
+      },
+      {
+       "say": "Second path: 0.4 times 0.7 is 0.28.",
+       "write": "0.4 \\times 0.7 = 0.28",
+       "mark": null
+      },
+      {
+       "say": "Different paths means OR, so I ADD them. 0.42 plus 0.28...",
+       "write": "0.42 + 0.28",
+       "mark": "underline"
+      },
+      {
+       "say": "0.7 - exactly the value we were given at the start. That's a lovely check.",
+       "write": "= 0.7",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "P(\\text{Bus, B}) = 0.6 \\times 0.7 = 0.42",
+       "why": "path 1"
+      },
+      {
+       "tex": "P(\\text{Car, B}) = 0.4 \\times 0.7 = 0.28",
+       "why": "path 2"
+      },
+      {
+       "tex": "P(B) = 0.42 + 0.28 = 0.7",
+       "why": "add the favourable paths"
+      }
+     ],
+     "answer": "\\(0.7\\)",
+     "label": "Question Type 2: several favourable paths"
+    },
+    {
+     "level": "exam",
+     "question": "A family has three children. Each child is equally likely to be a boy or a girl. Draw a tree diagram and find the probability that (a) all three are girls, (b) at least one is a girl, (c) exactly two are girls.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 410 196'><circle cx='30.0' cy='98.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='98.0' x2='125.0' y2='54.0' stroke='currentColor' stroke-width='1.3'/><text x='73.5' y='72.0' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><circle cx='125.0' cy='54.0' r='2' fill='currentColor'/><text x='130.0' y='48.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Boy</text><line x1='125.0' y1='54.0' x2='220.0' y2='32.0' stroke='currentColor' stroke-width='1.3'/><text x='168.5' y='39.0' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><circle cx='220.0' cy='32.0' r='2' fill='currentColor'/><text x='225.0' y='26.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Boy</text><line x1='220.0' y1='32.0' x2='315.0' y2='21.0' stroke='currentColor' stroke-width='1.3'/><text x='263.5' y='22.5' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><text x='320.0' y='25.0' text-anchor='start' font-size='12' fill='currentColor'>Boy</text><line x1='220.0' y1='32.0' x2='315.0' y2='43.0' stroke='currentColor' stroke-width='1.3'/><text x='263.5' y='50.5' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><text x='320.0' y='47.0' text-anchor='start' font-size='12' fill='currentColor'>Girl</text><line x1='125.0' y1='54.0' x2='220.0' y2='76.0' stroke='currentColor' stroke-width='1.3'/><text x='168.5' y='78.0' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><circle cx='220.0' cy='76.0' r='2' fill='currentColor'/><text x='225.0' y='70.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Girl</text><line x1='220.0' y1='76.0' x2='315.0' y2='65.0' stroke='currentColor' stroke-width='1.3'/><text x='263.5' y='66.5' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><text x='320.0' y='69.0' text-anchor='start' font-size='12' fill='currentColor'>Boy</text><line x1='220.0' y1='76.0' x2='315.0' y2='87.0' stroke='currentColor' stroke-width='1.3'/><text x='263.5' y='94.5' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><text x='320.0' y='91.0' text-anchor='start' font-size='12' fill='currentColor'>Girl</text><line x1='30.0' y1='98.0' x2='125.0' y2='142.0' stroke='currentColor' stroke-width='1.3'/><text x='73.5' y='133.0' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><circle cx='125.0' cy='142.0' r='2' fill='currentColor'/><text x='130.0' y='136.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Girl</text><line x1='125.0' y1='142.0' x2='220.0' y2='120.0' stroke='currentColor' stroke-width='1.3'/><text x='168.5' y='127.0' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><circle cx='220.0' cy='120.0' r='2' fill='currentColor'/><text x='225.0' y='114.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Boy</text><line x1='220.0' y1='120.0' x2='315.0' y2='109.0' stroke='currentColor' stroke-width='1.3'/><text x='263.5' y='110.5' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><text x='320.0' y='113.0' text-anchor='start' font-size='12' fill='currentColor'>Boy</text><line x1='220.0' y1='120.0' x2='315.0' y2='131.0' stroke='currentColor' stroke-width='1.3'/><text x='263.5' y='138.5' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><text x='320.0' y='135.0' text-anchor='start' font-size='12' fill='currentColor'>Girl</text><line x1='125.0' y1='142.0' x2='220.0' y2='164.0' stroke='currentColor' stroke-width='1.3'/><text x='168.5' y='166.0' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><circle cx='220.0' cy='164.0' r='2' fill='currentColor'/><text x='225.0' y='158.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Girl</text><line x1='220.0' y1='164.0' x2='315.0' y2='153.0' stroke='currentColor' stroke-width='1.3'/><text x='263.5' y='154.5' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><text x='320.0' y='157.0' text-anchor='start' font-size='12' fill='currentColor'>Boy</text><line x1='220.0' y1='164.0' x2='315.0' y2='175.0' stroke='currentColor' stroke-width='1.3'/><text x='263.5' y='182.5' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><text x='320.0' y='179.0' text-anchor='start' font-size='12' fill='currentColor'>Girl</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Three children means three stages. Each stage is boy or girl with probability 1/2 on every branch.",
+       "write": "3 stages, each 1/2",
+       "mark": "underline"
+      },
+      {
+       "say": "(a) All girls is just one path: girl, girl, girl. Multiply along it.",
+       "write": "\\tfrac12 \\times \\tfrac12 \\times \\tfrac12 = \\tfrac18",
+       "mark": "box"
+      },
+      {
+       "say": "(b) At least one girl has loads of paths, so let me use the complement - that means working out the chance of the opposite and taking it from 1. The only path that fails is all boys.",
+       "write": "P(\\text{all boys}) = \\tfrac18",
+       "mark": "circle"
+      },
+      {
+       "say": "So at least one girl is 1 minus 1/8...",
+       "write": "1 - \\tfrac18 = \\tfrac78",
+       "mark": "box"
+      },
+      {
+       "say": "(c) Exactly two girls - I need to find the paths: BGG, GBG and GGB. That's three paths.",
+       "write": "BGG,\\ GBG,\\ GGB",
+       "mark": "highlight"
+      },
+      {
+       "say": "Each path is 1/8, and I add three of them, so 3 times 1/8.",
+       "write": "3 \\times \\tfrac18 = \\tfrac38",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{(a) } P(GGG) = (\\tfrac12)^3 = \\tfrac18",
+       "why": "one path, multiply"
+      },
+      {
+       "tex": "\\text{(b) } 1 - P(BBB) = 1 - \\tfrac18 = \\tfrac78",
+       "why": "complement is quicker"
+      },
+      {
+       "tex": "\\text{(c) } 3 \\times \\tfrac18 = \\tfrac38",
+       "why": "three paths: BGG, GBG, GGB"
+      }
+     ],
+     "answer": "(a) \\(\\tfrac18\\) (b) \\(\\tfrac78\\) (c) \\(\\tfrac38\\)",
+     "label": "Question Type 3: complement and counting paths"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A fair coin is tossed twice. Find the probability of two heads.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 325 116'><circle cx='30.0' cy='58.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='58.0' x2='130.0' y2='34.0' stroke='currentColor' stroke-width='1.3'/><text x='76.0' y='42.0' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><circle cx='130.0' cy='34.0' r='2' fill='currentColor'/><text x='135.0' y='28.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>H</text><line x1='130.0' y1='34.0' x2='230.0' y2='22.0' stroke='currentColor' stroke-width='1.3'/><text x='176.0' y='24.0' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><text x='235.0' y='26.0' text-anchor='start' font-size='12' fill='currentColor'>H</text><line x1='130.0' y1='34.0' x2='230.0' y2='46.0' stroke='currentColor' stroke-width='1.3'/><text x='176.0' y='53.0' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><text x='235.0' y='50.0' text-anchor='start' font-size='12' fill='currentColor'>T</text><line x1='30.0' y1='58.0' x2='130.0' y2='82.0' stroke='currentColor' stroke-width='1.3'/><text x='76.0' y='83.0' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><circle cx='130.0' cy='82.0' r='2' fill='currentColor'/><text x='135.0' y='76.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>T</text><line x1='130.0' y1='82.0' x2='230.0' y2='70.0' stroke='currentColor' stroke-width='1.3'/><text x='176.0' y='72.0' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><text x='235.0' y='74.0' text-anchor='start' font-size='12' fill='currentColor'>H</text><line x1='130.0' y1='82.0' x2='230.0' y2='94.0' stroke='currentColor' stroke-width='1.3'/><text x='176.0' y='101.0' text-anchor='middle' font-size='11' fill='currentColor'>1/2</text><text x='235.0' y='98.0' text-anchor='start' font-size='12' fill='currentColor'>T</text></svg>"
+     },
+     "type": "num",
+     "answer": 0.25,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Two stages, each 1/2. Multiply along the path HH. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "\\tfrac12 \\times \\tfrac12",
+       "why": "multiply along HH"
+      },
+      {
+       "tex": "= \\tfrac14 = 0.25",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A spinner lands on red with probability \\(0.3\\). It is spun twice. Find the probability it lands on red both times.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.09,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Multiply 0.3 by 0.3. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "0.3 \\times 0.3",
+       "why": "independent spins"
+      },
+      {
+       "tex": "= 0.09",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A factory machine makes items that are good with probability \\(0.9\\) and faulty with probability \\(0.1\\). Two items are made independently. Find the probability that exactly one item is faulty.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 375 116'><circle cx='30.0' cy='58.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='58.0' x2='155.0' y2='34.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='42.0' text-anchor='middle' font-size='11' fill='currentColor'>0.9</text><circle cx='155.0' cy='34.0' r='2' fill='currentColor'/><text x='160.0' y='28.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Good</text><line x1='155.0' y1='34.0' x2='280.0' y2='22.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='24.0' text-anchor='middle' font-size='11' fill='currentColor'>0.9</text><text x='285.0' y='26.0' text-anchor='start' font-size='12' fill='currentColor'>Good</text><line x1='155.0' y1='34.0' x2='280.0' y2='46.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='53.0' text-anchor='middle' font-size='11' fill='currentColor'>0.1</text><text x='285.0' y='50.0' text-anchor='start' font-size='12' fill='currentColor'>Faulty</text><line x1='30.0' y1='58.0' x2='155.0' y2='82.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='83.0' text-anchor='middle' font-size='11' fill='currentColor'>0.1</text><circle cx='155.0' cy='82.0' r='2' fill='currentColor'/><text x='160.0' y='76.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Faulty</text><line x1='155.0' y1='82.0' x2='280.0' y2='70.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='72.0' text-anchor='middle' font-size='11' fill='currentColor'>0.9</text><text x='285.0' y='74.0' text-anchor='start' font-size='12' fill='currentColor'>Good</text><line x1='155.0' y1='82.0' x2='280.0' y2='94.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='101.0' text-anchor='middle' font-size='11' fill='currentColor'>0.1</text><text x='285.0' y='98.0' text-anchor='start' font-size='12' fill='currentColor'>Faulty</text></svg>"
+     },
+     "type": "num",
+     "answer": 0.18,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Two paths: good then faulty, faulty then good. Multiply each, then add. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "P(G,F) = 0.9 \\times 0.1 = 0.09",
+       "why": "path 1"
+      },
+      {
+       "tex": "P(F,G) = 0.1 \\times 0.9 = 0.09",
+       "why": "path 2"
+      },
+      {
+       "tex": "0.09 + 0.09 = 0.18",
+       "why": "add"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "For the same machine, find the probability that at least one of the two items is faulty.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 375 116'><circle cx='30.0' cy='58.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='58.0' x2='155.0' y2='34.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='42.0' text-anchor='middle' font-size='11' fill='currentColor'>0.9</text><circle cx='155.0' cy='34.0' r='2' fill='currentColor'/><text x='160.0' y='28.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Good</text><line x1='155.0' y1='34.0' x2='280.0' y2='22.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='24.0' text-anchor='middle' font-size='11' fill='currentColor'>0.9</text><text x='285.0' y='26.0' text-anchor='start' font-size='12' fill='currentColor'>Good</text><line x1='155.0' y1='34.0' x2='280.0' y2='46.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='53.0' text-anchor='middle' font-size='11' fill='currentColor'>0.1</text><text x='285.0' y='50.0' text-anchor='start' font-size='12' fill='currentColor'>Faulty</text><line x1='30.0' y1='58.0' x2='155.0' y2='82.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='83.0' text-anchor='middle' font-size='11' fill='currentColor'>0.1</text><circle cx='155.0' cy='82.0' r='2' fill='currentColor'/><text x='160.0' y='76.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Faulty</text><line x1='155.0' y1='82.0' x2='280.0' y2='70.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='72.0' text-anchor='middle' font-size='11' fill='currentColor'>0.9</text><text x='285.0' y='74.0' text-anchor='start' font-size='12' fill='currentColor'>Good</text><line x1='155.0' y1='82.0' x2='280.0' y2='94.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='101.0' text-anchor='middle' font-size='11' fill='currentColor'>0.1</text><text x='285.0' y='98.0' text-anchor='start' font-size='12' fill='currentColor'>Faulty</text></svg>"
+     },
+     "type": "num",
+     "answer": 0.19,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Use the complement: 1 - P(both good). (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "P(\\text{both good}) = 0.9 \\times 0.9 = 0.81",
+       "why": "no faulty items"
+      },
+      {
+       "tex": "1 - 0.81 = 0.19",
+       "why": "at least one faulty"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The probability of rain on Saturday is \\(0.3\\) and on Sunday is \\(0.4\\), independently. Find the probability that it rains on exactly one of the two days.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.46,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Rain-then-dry plus dry-then-rain. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "0.3 \\times 0.6 = 0.18",
+       "why": "rain Sat, dry Sun"
+      },
+      {
+       "tex": "0.7 \\times 0.4 = 0.28",
+       "why": "dry Sat, rain Sun"
+      },
+      {
+       "tex": "0.18 + 0.28 = 0.46",
+       "why": "add"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A basketball player scores each free throw with probability \\(0.8\\). She takes three free throws. Find the probability that she scores exactly two.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.384,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Three paths (SSM, SMS, MSS). Each has 0.8 x 0.8 x 0.2. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "0.8 \\times 0.8 \\times 0.2 = 0.128",
+       "why": "one path"
+      },
+      {
+       "tex": "3 \\times 0.128 = 0.384",
+       "why": "three such paths"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The same player takes three free throws. Find the probability that she scores at least once.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.992,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Complement: she misses all three. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "P(\\text{all miss}) = 0.2^3 = 0.008",
+       "why": "no scores"
+      },
+      {
+       "tex": "1 - 0.008 = 0.992",
+       "why": "at least one"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Adding along a path instead of multiplying (AND = multiply, OR = add).",
+    "Forgetting that the branches from one point must add to 1 - always check.",
+    "For 'exactly one' or 'exactly two', missing a path. List them: BGG, GBG, GGB."
+   ],
+   "tip": "If you see 'at least one', your first thought should be 1 minus 'none'. It turns a messy list of paths into one multiplication."
+  },
+  {
+   "id": "23-2",
+   "title": "Probability and Venn diagrams",
+   "rule": {
+    "heading": "Venn diagrams: fill in the middle first",
+    "points": [
+     "Complement \\((A \\cup B)'\\): neither A nor B (outside both circles).",
+     "Union \\(A \\cup B\\): A or B (or both).",
+     "Intersection \\(A \\cap B\\): A and B (the overlap).",
+     "Always fill the overlap first, then subtract it from each circle, then work out the outside from the total."
+    ],
+    "tex": [
+     "P(A) = \\frac{n(A)}{n(\\xi)}",
+     "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "In a group of 50 students, 28 play football (F), 20 play badminton (B) and 8 play both. Label the Venn diagram, then find (a) P(only football), (b) P(F), (c) P(F and B), (d) P(F or B), (e) P(neither).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 170'><rect x='10.0' y='10.0' width='280.0' height='150.0' stroke='currentColor' stroke-width='1.5' fill='none'/><circle cx='115.0' cy='85.0' r='52' stroke='currentColor' stroke-width='1.5' fill='none'/><circle cx='185.0' cy='85.0' r='52' stroke='currentColor' stroke-width='1.5' fill='none'/><text x='70.0' y='82.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>20</text><text x='150.0' y='82.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>8</text><text x='230.0' y='82.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>12</text><text x='30.0' y='150.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>10</text><text x='80.0' y='38.0' text-anchor='middle' font-size='14' fill='currentColor'>F</text><text x='220.0' y='38.0' text-anchor='middle' font-size='14' fill='currentColor'>B</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The first number I always write is the overlap - 8 play both, so 8 goes in the middle.",
+       "write": "Middle = 8",
+       "mark": "circle"
+      },
+      {
+       "say": "28 play football, but 8 of those are already in the middle. So football only is 28 minus 8, which is 20.",
+       "write": "28 - 8 = 20",
+       "mark": null
+      },
+      {
+       "say": "Badminton: 20 minus 8 is 12.",
+       "write": "20 - 8 = 12",
+       "mark": null
+      },
+      {
+       "say": "Tempting to stop - but the total is 50 and 20 + 8 + 12 is only 40. So 10 students are outside both circles.",
+       "write": "50 - 40 = 10",
+       "mark": "box"
+      },
+      {
+       "say": "(a) Only football: 20 out of 50. That's 2/5.",
+       "write": "\\tfrac{20}{50} = \\tfrac25",
+       "mark": null
+      },
+      {
+       "say": "(b) P(F) includes the overlap, so 20 + 8 = 28 out of 50 - that's 14/25.",
+       "write": "\\tfrac{28}{50} = \\tfrac{14}{25}",
+       "mark": null
+      },
+      {
+       "say": "(c) F and B is just the middle: 8/50, which is 4/25.",
+       "write": "\\tfrac{8}{50} = \\tfrac{4}{25}",
+       "mark": null
+      },
+      {
+       "say": "(d) F or B is everything inside the circles: 20 + 8 + 12 = 40, so 4/5.",
+       "write": "\\tfrac{40}{50} = \\tfrac45",
+       "mark": null
+      },
+      {
+       "say": "(e) Neither is the 10 outside: 10/50, which is 1/5.",
+       "write": "\\tfrac{10}{50} = \\tfrac15",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Middle} = 8,\\ F \\text{ only} = 20,\\ B \\text{ only} = 12,\\ \\text{outside} = 10",
+       "why": "fill in the diagram"
+      },
+      {
+       "tex": "\\text{(a) } \\tfrac{20}{50} = \\tfrac25",
+       "why": "only F"
+      },
+      {
+       "tex": "\\text{(b) } \\tfrac{28}{50} = \\tfrac{14}{25}",
+       "why": "all of F"
+      },
+      {
+       "tex": "\\text{(c) } \\tfrac{8}{50} = \\tfrac{4}{25}",
+       "why": "overlap"
+      },
+      {
+       "tex": "\\text{(d) } \\tfrac{40}{50} = \\tfrac45",
+       "why": "both circles together"
+      },
+      {
+       "tex": "\\text{(e) } \\tfrac{10}{50} = \\tfrac15",
+       "why": "outside"
+      }
+     ],
+     "answer": "(a) \\(\\tfrac25\\) (b) \\(\\tfrac{14}{25}\\) (c) \\(\\tfrac{4}{25}\\) (d) \\(\\tfrac45\\) (e) \\(\\tfrac15\\)",
+     "label": "Football and badminton"
+    },
+    {
+     "level": "medium",
+     "question": "Of 80 students, 45 study French, 30 study German and 12 study both. Find (a) P(F), (b) P(G), (c) P(F \\(\\cap\\) G), (d) P(F \\(\\cup\\) G), (e) P(neither).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 170'><rect x='10.0' y='10.0' width='280.0' height='150.0' stroke='currentColor' stroke-width='1.5' fill='none'/><circle cx='115.0' cy='85.0' r='52' stroke='currentColor' stroke-width='1.5' fill='none'/><circle cx='185.0' cy='85.0' r='52' stroke='currentColor' stroke-width='1.5' fill='none'/><text x='70.0' y='82.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>33</text><text x='150.0' y='82.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>12</text><text x='230.0' y='82.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>18</text><text x='30.0' y='150.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>17</text><text x='80.0' y='38.0' text-anchor='middle' font-size='14' fill='currentColor'>F</text><text x='220.0' y='38.0' text-anchor='middle' font-size='14' fill='currentColor'>G</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Same routine. Both subjects first: 12 in the middle.",
+       "write": "Middle = 12",
+       "mark": "circle"
+      },
+      {
+       "say": "French only: 45 minus 12 is 33. German only: 30 minus 12 is 18.",
+       "write": "33 \\;|\\; 12 \\;|\\; 18",
+       "mark": null
+      },
+      {
+       "say": "Outside: 80 minus 33 minus 12 minus 18 leaves 17.",
+       "write": "80 - 63 = 17",
+       "mark": "box"
+      },
+      {
+       "say": "(a) All of French is 45 over 80: 9/16. (b) German is 30 over 80: 3/8.",
+       "write": "\\tfrac{45}{80} = \\tfrac9{16},\\ \\tfrac{30}{80} = \\tfrac38",
+       "mark": null
+      },
+      {
+       "say": "(c) Both: 12/80 is 3/20. (d) Union: 33 + 12 + 18 is 63, so 63/80.",
+       "write": "\\tfrac{12}{80} = \\tfrac3{20},\\ \\tfrac{63}{80}",
+       "mark": null
+      },
+      {
+       "say": "(e) Neither is 17 over 80.",
+       "write": "\\tfrac{17}{80}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "33,\\ 12,\\ 18,\\ 17",
+       "why": "labels on the diagram"
+      },
+      {
+       "tex": "P(F) = \\tfrac{45}{80} = \\tfrac{9}{16}",
+       "why": ""
+      },
+      {
+       "tex": "P(G) = \\tfrac{30}{80} = \\tfrac38",
+       "why": ""
+      },
+      {
+       "tex": "P(F \\cap G) = \\tfrac{12}{80} = \\tfrac{3}{20}",
+       "why": ""
+      },
+      {
+       "tex": "P(F \\cup G) = \\tfrac{63}{80}",
+       "why": ""
+      },
+      {
+       "tex": "P(\\text{neither}) = \\tfrac{17}{80}",
+       "why": ""
+      }
+     ],
+     "answer": "(a) \\(\\tfrac9{16}\\) (b) \\(\\tfrac38\\) (c) \\(\\tfrac3{20}\\) (d) \\(\\tfrac{63}{80}\\) (e) \\(\\tfrac{17}{80}\\)",
+     "label": "French and German"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "In a class of 40, 18 like tea, 15 like coffee and 6 like both. Find the probability that a student likes neither.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 170'><rect x='10.0' y='10.0' width='280.0' height='150.0' stroke='currentColor' stroke-width='1.5' fill='none'/><circle cx='115.0' cy='85.0' r='52' stroke='currentColor' stroke-width='1.5' fill='none'/><circle cx='185.0' cy='85.0' r='52' stroke='currentColor' stroke-width='1.5' fill='none'/><text x='70.0' y='82.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>12</text><text x='150.0' y='82.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>6</text><text x='230.0' y='82.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>9</text><text x='30.0' y='150.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>13</text><text x='80.0' y='38.0' text-anchor='middle' font-size='14' fill='currentColor'>Tea</text><text x='220.0' y='38.0' text-anchor='middle' font-size='14' fill='currentColor'>Coffee</text></svg>"
+     },
+     "type": "num",
+     "answer": 0.325,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Tea only = 12, both = 6, coffee only = 9. Subtract from 40. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "12 + 6 + 9 = 27",
+       "why": "inside the circles"
+      },
+      {
+       "tex": "40 - 27 = 13,\\quad \\tfrac{13}{40} = 0.325",
+       "why": "outside"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Using the same class, find the probability that a student likes tea only.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.3,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Tea only = 18 - 6. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "18 - 6 = 12",
+       "why": "tea only"
+      },
+      {
+       "tex": "\\tfrac{12}{40} = 0.3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Of 60 people, 32 own a dog, 28 own a cat and 12 own both. Find the probability that a person owns a dog or a cat (or both).",
+     "visual": null,
+     "type": "num",
+     "answer": 0.8,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Dog only 20, both 12, cat only 16. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "20 + 12 + 16 = 48",
+       "why": "inside the circles"
+      },
+      {
+       "tex": "\\tfrac{48}{60} = 0.8",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "For the same 60 people, find the probability that a person owns exactly one type of pet.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.6,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Add the two 'only' regions. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "20 + 16 = 36",
+       "why": "dog only + cat only"
+      },
+      {
+       "tex": "\\tfrac{36}{60} = 0.6",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(P(A) = 0.5\\), \\(P(B) = 0.4\\) and \\(P(\\text{neither}) = 0.2\\). Find \\(P(A \\cap B)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 0.1,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "P(A or B) = 1 - 0.2. Then use P(A) + P(B) - P(A and B) = P(A or B). (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "P(A \\cup B) = 1 - 0.2 = 0.8",
+       "why": "complement"
+      },
+      {
+       "tex": "0.5 + 0.4 - P(A \\cap B) = 0.8",
+       "why": "add-minus formula"
+      },
+      {
+       "tex": "P(A \\cap B) = 0.1",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "On a Venn diagram, which probability means 'neither A nor B'?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(P(A \\cap B)\\)",
+      "\\(P(A \\cup B)\\)",
+      "\\(P((A \\cup B)')\\)",
+      "\\(P(A')\\)"
+     ],
+     "hint": "Neither = everything outside both circles.",
+     "solution": [
+      {
+       "tex": "(A \\cup B)'",
+       "why": "the complement of the union"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting to subtract the overlap, so 'football only' comes out as 28 instead of 20.",
+    "Dividing by the wrong total - the denominator is the whole group (the universal set), not just the circles.",
+    "Counting the overlap twice in a union: use 20 + 8 + 12, not 28 + 20."
+   ],
+   "tip": "Add up all your Venn diagram numbers and check they equal the total. If not, something is wrong before you even start the probability."
+  },
+  {
+   "id": "23-3",
+   "title": "Conditional probability (without replacement)",
+   "rule": {
+    "heading": "Without replacement: the second stage changes",
+    "points": [
+     "Conditional probability is the probability of an event given that another event has already happened.",
+     "'Without replacement' means the items are not put back, so the numbers change.",
+     "After the first pick the denominator drops by 1. The numerator drops by 1 only if you picked that same colour.",
+     "Then it's the same tree rules: multiply along, add between."
+    ],
+    "tex": [
+     "P(A \\text{ then } B) = P(A) \\times P(B \\mid A)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A bag has 5 red counters and 3 blue counters. Two counters are chosen without replacement. Draw a tree diagram and find the probability that both counters are red.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 375 116'><circle cx='30.0' cy='58.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='58.0' x2='155.0' y2='34.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='42.0' text-anchor='middle' font-size='11' fill='currentColor'>5/8</text><circle cx='155.0' cy='34.0' r='2' fill='currentColor'/><text x='160.0' y='28.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Red</text><line x1='155.0' y1='34.0' x2='280.0' y2='22.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='24.0' text-anchor='middle' font-size='11' fill='currentColor'>4/7</text><text x='285.0' y='26.0' text-anchor='start' font-size='12' fill='currentColor'>Red</text><line x1='155.0' y1='34.0' x2='280.0' y2='46.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='53.0' text-anchor='middle' font-size='11' fill='currentColor'>3/7</text><text x='285.0' y='50.0' text-anchor='start' font-size='12' fill='currentColor'>Blue</text><line x1='30.0' y1='58.0' x2='155.0' y2='82.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='83.0' text-anchor='middle' font-size='11' fill='currentColor'>3/8</text><circle cx='155.0' cy='82.0' r='2' fill='currentColor'/><text x='160.0' y='76.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Blue</text><line x1='155.0' y1='82.0' x2='280.0' y2='70.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='72.0' text-anchor='middle' font-size='11' fill='currentColor'>5/7</text><text x='285.0' y='74.0' text-anchor='start' font-size='12' fill='currentColor'>Red</text><line x1='155.0' y1='82.0' x2='280.0' y2='94.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='101.0' text-anchor='middle' font-size='11' fill='currentColor'>2/7</text><text x='285.0' y='98.0' text-anchor='start' font-size='12' fill='currentColor'>Blue</text></svg>"
+     },
+     "board": [
+      {
+       "say": "First pick is easy: 5 red out of 8, and 3 blue out of 8.",
+       "write": "R = 5/8, B = 3/8",
+       "mark": "underline"
+      },
+      {
+       "say": "Without replacement means a counter is not put back after it is picked. Now suppose I took a red. There are only 7 counters left, and only 4 reds. So red is 4/7, blue still 3/7.",
+       "write": "After R: 4/7 and 3/7",
+       "mark": "circle"
+      },
+      {
+       "say": "If I took a blue first: still 7 counters, but now 5 reds and 2 blues. So 5/7 and 2/7.",
+       "write": "After B: 5/7 and 2/7",
+       "mark": "circle"
+      },
+      {
+       "say": "Notice the denominators changed, and I have to be flexible with the numerators.",
+       "write": "denominator 8 -> 7",
+       "mark": "underline"
+      },
+      {
+       "say": "Both red: red, then red. Multiply along: 5/8 times 4/7 is 20/56...",
+       "write": "\\tfrac58 \\times \\tfrac47 = \\tfrac{20}{56}",
+       "mark": "highlight"
+      },
+      {
+       "say": "...which simplifies to 5/14.",
+       "write": "= \\tfrac{5}{14}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "P(R_1) = \\tfrac58",
+       "why": "8 counters, 5 red"
+      },
+      {
+       "tex": "P(R_2 \\mid R_1) = \\tfrac47",
+       "why": "7 left, 4 red"
+      },
+      {
+       "tex": "\\tfrac58 \\times \\tfrac47 = \\tfrac{20}{56} = \\tfrac{5}{14}",
+       "why": "multiply along the path"
+      }
+     ],
+     "answer": "\\(\\tfrac{5}{14}\\)",
+     "label": "Two counters"
+    },
+    {
+     "level": "medium",
+     "question": "A box contains 4 green flags, 3 yellow flags and 2 red flags. Two flags are chosen without replacement. Find (a) P(first green, second yellow), (b) P(one green and one yellow).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 345 200'><circle cx='30.0' cy='100.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='100.0' x2='140.0' y2='40.0' stroke='currentColor' stroke-width='1.3'/><text x='81.0' y='66.0' text-anchor='middle' font-size='11' fill='currentColor'>4/9</text><circle cx='140.0' cy='40.0' r='2' fill='currentColor'/><text x='145.0' y='34.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Green</text><line x1='140.0' y1='40.0' x2='250.0' y2='20.0' stroke='currentColor' stroke-width='1.3'/><text x='191.0' y='26.0' text-anchor='middle' font-size='11' fill='currentColor'>3/8</text><text x='255.0' y='24.0' text-anchor='start' font-size='12' fill='currentColor'>Green</text><line x1='140.0' y1='40.0' x2='250.0' y2='40.0' stroke='currentColor' stroke-width='1.3'/><text x='191.0' y='36.0' text-anchor='middle' font-size='11' fill='currentColor'>3/8</text><text x='255.0' y='44.0' text-anchor='start' font-size='12' fill='currentColor'>Yellow</text><line x1='140.0' y1='40.0' x2='250.0' y2='60.0' stroke='currentColor' stroke-width='1.3'/><text x='191.0' y='63.0' text-anchor='middle' font-size='11' fill='currentColor'>2/8</text><text x='255.0' y='64.0' text-anchor='start' font-size='12' fill='currentColor'>Red</text><line x1='30.0' y1='100.0' x2='140.0' y2='100.0' stroke='currentColor' stroke-width='1.3'/><text x='81.0' y='96.0' text-anchor='middle' font-size='11' fill='currentColor'>3/9</text><circle cx='140.0' cy='100.0' r='2' fill='currentColor'/><text x='145.0' y='94.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Yellow</text><line x1='140.0' y1='100.0' x2='250.0' y2='80.0' stroke='currentColor' stroke-width='1.3'/><text x='191.0' y='86.0' text-anchor='middle' font-size='11' fill='currentColor'>4/8</text><text x='255.0' y='84.0' text-anchor='start' font-size='12' fill='currentColor'>Green</text><line x1='140.0' y1='100.0' x2='250.0' y2='100.0' stroke='currentColor' stroke-width='1.3'/><text x='191.0' y='96.0' text-anchor='middle' font-size='11' fill='currentColor'>2/8</text><text x='255.0' y='104.0' text-anchor='start' font-size='12' fill='currentColor'>Yellow</text><line x1='140.0' y1='100.0' x2='250.0' y2='120.0' stroke='currentColor' stroke-width='1.3'/><text x='191.0' y='123.0' text-anchor='middle' font-size='11' fill='currentColor'>2/8</text><text x='255.0' y='124.0' text-anchor='start' font-size='12' fill='currentColor'>Red</text><line x1='30.0' y1='100.0' x2='140.0' y2='160.0' stroke='currentColor' stroke-width='1.3'/><text x='81.0' y='143.0' text-anchor='middle' font-size='11' fill='currentColor'>2/9</text><circle cx='140.0' cy='160.0' r='2' fill='currentColor'/><text x='145.0' y='154.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Red</text><line x1='140.0' y1='160.0' x2='250.0' y2='140.0' stroke='currentColor' stroke-width='1.3'/><text x='191.0' y='146.0' text-anchor='middle' font-size='11' fill='currentColor'>4/8</text><text x='255.0' y='144.0' text-anchor='start' font-size='12' fill='currentColor'>Green</text><line x1='140.0' y1='160.0' x2='250.0' y2='160.0' stroke='currentColor' stroke-width='1.3'/><text x='191.0' y='156.0' text-anchor='middle' font-size='11' fill='currentColor'>3/8</text><text x='255.0' y='164.0' text-anchor='start' font-size='12' fill='currentColor'>Yellow</text><line x1='140.0' y1='160.0' x2='250.0' y2='180.0' stroke='currentColor' stroke-width='1.3'/><text x='191.0' y='183.0' text-anchor='middle' font-size='11' fill='currentColor'>1/8</text><text x='255.0' y='184.0' text-anchor='start' font-size='12' fill='currentColor'>Red</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Nine flags in total, so the first stage is 4/9, 3/9, 2/9.",
+       "write": "G 4/9, Y 3/9, R 2/9",
+       "mark": "underline"
+      },
+      {
+       "say": "Now the second stage has 8 flags. Whichever colour I took first loses one from its own numerator - the others stay the same.",
+       "write": "denominator 8",
+       "mark": "circle"
+      },
+      {
+       "say": "(a) Green then yellow: 4/9 times 3/8 - that's 12/72, which is 1/6.",
+       "write": "\\tfrac49 \\times \\tfrac38 = \\tfrac16",
+       "mark": "box"
+      },
+      {
+       "say": "(b) One of each can happen two ways: green-yellow or yellow-green. Two paths, so I add.",
+       "write": "GY + YG",
+       "mark": "highlight"
+      },
+      {
+       "say": "Yellow then green is 3/9 times 4/8, which is also 1/6. Add them: 1/6 plus 1/6 is 1/3.",
+       "write": "\\tfrac16 + \\tfrac16 = \\tfrac13",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{(a) } \\tfrac49 \\times \\tfrac38 = \\tfrac{12}{72} = \\tfrac16",
+       "why": "green, then yellow"
+      },
+      {
+       "tex": "P(Y,G) = \\tfrac39 \\times \\tfrac48 = \\tfrac16",
+       "why": "yellow, then green"
+      },
+      {
+       "tex": "\\text{(b) } \\tfrac16 + \\tfrac16 = \\tfrac13",
+       "why": "add the two paths"
+      }
+     ],
+     "answer": "(a) \\(\\tfrac16\\) (b) \\(\\tfrac13\\)",
+     "label": "Three colours"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A bag has 5 red and 3 blue counters. Two are taken without replacement. Find the probability that both are blue.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 375 116'><circle cx='30.0' cy='58.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='58.0' x2='155.0' y2='34.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='42.0' text-anchor='middle' font-size='11' fill='currentColor'>5/8</text><circle cx='155.0' cy='34.0' r='2' fill='currentColor'/><text x='160.0' y='28.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Red</text><line x1='155.0' y1='34.0' x2='280.0' y2='22.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='24.0' text-anchor='middle' font-size='11' fill='currentColor'>4/7</text><text x='285.0' y='26.0' text-anchor='start' font-size='12' fill='currentColor'>Red</text><line x1='155.0' y1='34.0' x2='280.0' y2='46.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='53.0' text-anchor='middle' font-size='11' fill='currentColor'>3/7</text><text x='285.0' y='50.0' text-anchor='start' font-size='12' fill='currentColor'>Blue</text><line x1='30.0' y1='58.0' x2='155.0' y2='82.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='83.0' text-anchor='middle' font-size='11' fill='currentColor'>3/8</text><circle cx='155.0' cy='82.0' r='2' fill='currentColor'/><text x='160.0' y='76.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Blue</text><line x1='155.0' y1='82.0' x2='280.0' y2='70.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='72.0' text-anchor='middle' font-size='11' fill='currentColor'>5/7</text><text x='285.0' y='74.0' text-anchor='start' font-size='12' fill='currentColor'>Red</text><line x1='155.0' y1='82.0' x2='280.0' y2='94.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='101.0' text-anchor='middle' font-size='11' fill='currentColor'>2/7</text><text x='285.0' y='98.0' text-anchor='start' font-size='12' fill='currentColor'>Blue</text></svg>"
+     },
+     "type": "num",
+     "answer": 0.107143,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "3/8 times 2/7. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "\\tfrac38 \\times \\tfrac27 = \\tfrac{6}{56}",
+       "why": "multiply"
+      },
+      {
+       "tex": "= \\tfrac{3}{28} \\approx 0.107",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A bag contains 6 black and 4 white balls. Two are chosen without replacement. Find the probability that both are white.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 375 116'><circle cx='30.0' cy='58.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='58.0' x2='155.0' y2='34.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='42.0' text-anchor='middle' font-size='11' fill='currentColor'>6/10</text><circle cx='155.0' cy='34.0' r='2' fill='currentColor'/><text x='160.0' y='28.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Black</text><line x1='155.0' y1='34.0' x2='280.0' y2='22.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='24.0' text-anchor='middle' font-size='11' fill='currentColor'>5/9</text><text x='285.0' y='26.0' text-anchor='start' font-size='12' fill='currentColor'>Black</text><line x1='155.0' y1='34.0' x2='280.0' y2='46.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='53.0' text-anchor='middle' font-size='11' fill='currentColor'>4/9</text><text x='285.0' y='50.0' text-anchor='start' font-size='12' fill='currentColor'>White</text><line x1='30.0' y1='58.0' x2='155.0' y2='82.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='83.0' text-anchor='middle' font-size='11' fill='currentColor'>4/10</text><circle cx='155.0' cy='82.0' r='2' fill='currentColor'/><text x='160.0' y='76.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>White</text><line x1='155.0' y1='82.0' x2='280.0' y2='70.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='72.0' text-anchor='middle' font-size='11' fill='currentColor'>6/9</text><text x='285.0' y='74.0' text-anchor='start' font-size='12' fill='currentColor'>Black</text><line x1='155.0' y1='82.0' x2='280.0' y2='94.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='101.0' text-anchor='middle' font-size='11' fill='currentColor'>3/9</text><text x='285.0' y='98.0' text-anchor='start' font-size='12' fill='currentColor'>White</text></svg>"
+     },
+     "type": "num",
+     "answer": 0.133333,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "4/10 times 3/9. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "\\tfrac4{10} \\times \\tfrac39 = \\tfrac{12}{90}",
+       "why": "multiply"
+      },
+      {
+       "tex": "= \\tfrac{2}{15}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "For the same bag (6 black, 4 white), find the probability that both balls are black.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 375 116'><circle cx='30.0' cy='58.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='58.0' x2='155.0' y2='34.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='42.0' text-anchor='middle' font-size='11' fill='currentColor'>6/10</text><circle cx='155.0' cy='34.0' r='2' fill='currentColor'/><text x='160.0' y='28.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Black</text><line x1='155.0' y1='34.0' x2='280.0' y2='22.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='24.0' text-anchor='middle' font-size='11' fill='currentColor'>5/9</text><text x='285.0' y='26.0' text-anchor='start' font-size='12' fill='currentColor'>Black</text><line x1='155.0' y1='34.0' x2='280.0' y2='46.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='53.0' text-anchor='middle' font-size='11' fill='currentColor'>4/9</text><text x='285.0' y='50.0' text-anchor='start' font-size='12' fill='currentColor'>White</text><line x1='30.0' y1='58.0' x2='155.0' y2='82.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='83.0' text-anchor='middle' font-size='11' fill='currentColor'>4/10</text><circle cx='155.0' cy='82.0' r='2' fill='currentColor'/><text x='160.0' y='76.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>White</text><line x1='155.0' y1='82.0' x2='280.0' y2='70.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='72.0' text-anchor='middle' font-size='11' fill='currentColor'>6/9</text><text x='285.0' y='74.0' text-anchor='start' font-size='12' fill='currentColor'>Black</text><line x1='155.0' y1='82.0' x2='280.0' y2='94.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='101.0' text-anchor='middle' font-size='11' fill='currentColor'>3/9</text><text x='285.0' y='98.0' text-anchor='start' font-size='12' fill='currentColor'>White</text></svg>"
+     },
+     "type": "num",
+     "answer": 0.333333,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "6/10 times 5/9. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "\\tfrac6{10} \\times \\tfrac59 = \\tfrac{30}{90}",
+       "why": "multiply"
+      },
+      {
+       "tex": "= \\tfrac13",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "For the same bag, find the probability that one ball is white and one is black.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 375 116'><circle cx='30.0' cy='58.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='58.0' x2='155.0' y2='34.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='42.0' text-anchor='middle' font-size='11' fill='currentColor'>6/10</text><circle cx='155.0' cy='34.0' r='2' fill='currentColor'/><text x='160.0' y='28.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Black</text><line x1='155.0' y1='34.0' x2='280.0' y2='22.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='24.0' text-anchor='middle' font-size='11' fill='currentColor'>5/9</text><text x='285.0' y='26.0' text-anchor='start' font-size='12' fill='currentColor'>Black</text><line x1='155.0' y1='34.0' x2='280.0' y2='46.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='53.0' text-anchor='middle' font-size='11' fill='currentColor'>4/9</text><text x='285.0' y='50.0' text-anchor='start' font-size='12' fill='currentColor'>White</text><line x1='30.0' y1='58.0' x2='155.0' y2='82.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='83.0' text-anchor='middle' font-size='11' fill='currentColor'>4/10</text><circle cx='155.0' cy='82.0' r='2' fill='currentColor'/><text x='160.0' y='76.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>White</text><line x1='155.0' y1='82.0' x2='280.0' y2='70.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='72.0' text-anchor='middle' font-size='11' fill='currentColor'>6/9</text><text x='285.0' y='74.0' text-anchor='start' font-size='12' fill='currentColor'>Black</text><line x1='155.0' y1='82.0' x2='280.0' y2='94.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='101.0' text-anchor='middle' font-size='11' fill='currentColor'>3/9</text><text x='285.0' y='98.0' text-anchor='start' font-size='12' fill='currentColor'>White</text></svg>"
+     },
+     "type": "num",
+     "answer": 0.533333,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Two paths: black-white and white-black. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "\\tfrac6{10} \\times \\tfrac49 = \\tfrac{24}{90}",
+       "why": "black, white"
+      },
+      {
+       "tex": "\\tfrac4{10} \\times \\tfrac69 = \\tfrac{24}{90}",
+       "why": "white, black"
+      },
+      {
+       "tex": "\\tfrac{48}{90} = \\tfrac{8}{15}",
+       "why": "add"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "For the same bag, find the probability that at least one ball is black.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 375 116'><circle cx='30.0' cy='58.0' r='2.5' fill='currentColor'/><line x1='30.0' y1='58.0' x2='155.0' y2='34.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='42.0' text-anchor='middle' font-size='11' fill='currentColor'>6/10</text><circle cx='155.0' cy='34.0' r='2' fill='currentColor'/><text x='160.0' y='28.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>Black</text><line x1='155.0' y1='34.0' x2='280.0' y2='22.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='24.0' text-anchor='middle' font-size='11' fill='currentColor'>5/9</text><text x='285.0' y='26.0' text-anchor='start' font-size='12' fill='currentColor'>Black</text><line x1='155.0' y1='34.0' x2='280.0' y2='46.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='53.0' text-anchor='middle' font-size='11' fill='currentColor'>4/9</text><text x='285.0' y='50.0' text-anchor='start' font-size='12' fill='currentColor'>White</text><line x1='30.0' y1='58.0' x2='155.0' y2='82.0' stroke='currentColor' stroke-width='1.3'/><text x='88.5' y='83.0' text-anchor='middle' font-size='11' fill='currentColor'>4/10</text><circle cx='155.0' cy='82.0' r='2' fill='currentColor'/><text x='160.0' y='76.0' text-anchor='start' font-size='12' fill='currentColor' font-weight='bold'>White</text><line x1='155.0' y1='82.0' x2='280.0' y2='70.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='72.0' text-anchor='middle' font-size='11' fill='currentColor'>6/9</text><text x='285.0' y='74.0' text-anchor='start' font-size='12' fill='currentColor'>Black</text><line x1='155.0' y1='82.0' x2='280.0' y2='94.0' stroke='currentColor' stroke-width='1.3'/><text x='213.5' y='101.0' text-anchor='middle' font-size='11' fill='currentColor'>3/9</text><text x='285.0' y='98.0' text-anchor='start' font-size='12' fill='currentColor'>White</text></svg>"
+     },
+     "type": "num",
+     "answer": 0.866667,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Complement: both white. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "P(\\text{both white}) = \\tfrac{2}{15}",
+       "why": "from before"
+      },
+      {
+       "tex": "1 - \\tfrac2{15} = \\tfrac{13}{15}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A bag has 4 red and 6 blue counters. Two are chosen without replacement. Find the probability that they are the same colour.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.466667,
+     "tol": 0.001,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Red-red plus blue-blue. (A fraction like 3/8 is fine too.)",
+     "solution": [
+      {
+       "tex": "\\tfrac4{10} \\times \\tfrac39 = \\tfrac{12}{90}",
+       "why": "both red"
+      },
+      {
+       "tex": "\\tfrac6{10} \\times \\tfrac59 = \\tfrac{30}{90}",
+       "why": "both blue"
+      },
+      {
+       "tex": "\\tfrac{42}{90} = \\tfrac{7}{15}",
+       "why": "add"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Leaving the second-stage probabilities the same as the first (that's 'with replacement').",
+    "Reducing the denominator but forgetting to reduce the numerator of the colour you just took.",
+    "Not checking that the branches from each point add to 1."
+   ],
+   "tip": "The keyword is 'without replacement'. The moment you see it, redraw the second stage with one fewer item."
+  }
+ ],
+ "recap": [
+  "Tree diagram: multiply along a path (AND), add the paths that work (OR).",
+  "Branches from one point add up to 1; 'at least one' = 1 - P(none).",
+  "Venn probabilities: fill the overlap first, then the circles, then the outside; divide by the total.",
+  "Without replacement the denominator falls by 1 and the numerator of the colour taken falls by 1."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "A fair coin is tossed three times. Find the probability of getting exactly one head.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.375,
+   "tol": 0.001,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Three paths, each 1/8. (A fraction like 3/8 is fine too.)",
+   "solution": [
+    {
+     "tex": "3 \\times \\tfrac18 = \\tfrac38",
+     "why": "HTT, THT, TTH"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "A bag contains 3 red and 2 green counters. One is taken, replaced, then another is taken. Find the probability that both are green.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.16,
+   "tol": 0.001,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Replacement, so the probabilities stay 2/5. (A fraction like 3/8 is fine too.)",
+   "solution": [
+    {
+     "tex": "\\tfrac25 \\times \\tfrac25 = \\tfrac{4}{25} = 0.16",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Probability that a train is late is \\(0.2\\) on each of two days, independently. Find the probability it is late on at least one day.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.36,
+   "tol": 0.001,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "1 - P(on time both days). (A fraction like 3/8 is fine too.)",
+   "solution": [
+    {
+     "tex": "1 - 0.8 \\times 0.8 = 1 - 0.64",
+     "why": "complement"
+    },
+    {
+     "tex": "= 0.36",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "In a group of 30 people, 17 swim, 12 cycle and 5 do both. Find the probability a person does neither.",
+   "visual": {
+    "kind": "svg",
+    "svg": "<svg viewBox='0 0 300 170'><rect x='10.0' y='10.0' width='280.0' height='150.0' stroke='currentColor' stroke-width='1.5' fill='none'/><circle cx='115.0' cy='85.0' r='52' stroke='currentColor' stroke-width='1.5' fill='none'/><circle cx='185.0' cy='85.0' r='52' stroke='currentColor' stroke-width='1.5' fill='none'/><text x='70.0' y='82.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>12</text><text x='150.0' y='82.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>5</text><text x='230.0' y='82.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>7</text><text x='30.0' y='150.0' text-anchor='middle' font-size='15' fill='currentColor' font-weight='bold'>6</text><text x='80.0' y='38.0' text-anchor='middle' font-size='14' fill='currentColor'>S</text><text x='220.0' y='38.0' text-anchor='middle' font-size='14' fill='currentColor'>C</text></svg>"
+   },
+   "type": "num",
+   "answer": 0.2,
+   "tol": 0.001,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Union = 17 + 12 - 5. (A fraction like 3/8 is fine too.)",
+   "solution": [
+    {
+     "tex": "17 + 12 - 5 = 24",
+     "why": "swim or cycle"
+    },
+    {
+     "tex": "\\tfrac{6}{30} = 0.2",
+     "why": "neither"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "A bag has 7 red and 3 blue counters. Two are taken without replacement. Find the probability that both are red.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.466667,
+   "tol": 0.001,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "7/10 times 6/9. (A fraction like 3/8 is fine too.)",
+   "solution": [
+    {
+     "tex": "\\tfrac7{10} \\times \\tfrac69 = \\tfrac{42}{90} = \\tfrac{7}{15}",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A bag has 7 red and 3 blue counters. Two are taken without replacement. Find the probability that they are different colours.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.466667,
+   "tol": 0.001,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Red-blue plus blue-red. (A fraction like 3/8 is fine too.)",
+   "solution": [
+    {
+     "tex": "\\tfrac7{10} \\times \\tfrac39 = \\tfrac{21}{90}",
+     "why": "red, blue"
+    },
+    {
+     "tex": "\\tfrac3{10} \\times \\tfrac79 = \\tfrac{21}{90}",
+     "why": "blue, red"
+    },
+    {
+     "tex": "\\tfrac{42}{90} = \\tfrac7{15}",
+     "why": "add"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A box has 5 chocolates: 2 milk and 3 dark. Three are chosen without replacement. Find the probability that all three are dark.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.1,
+   "tol": 0.001,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "3/5 x 2/4 x 1/3. (A fraction like 3/8 is fine too.)",
+   "solution": [
+    {
+     "tex": "\\tfrac35 \\times \\tfrac24 \\times \\tfrac13 = \\tfrac{6}{60}",
+     "why": "multiply"
+    },
+    {
+     "tex": "= \\tfrac1{10} = 0.1",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "The probability that Aiko passes her driving test is \\(0.6\\) at the first attempt; if she fails, it is \\(0.8\\) at the second attempt. Find the probability she passes on the first or second attempt.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.92,
+   "tol": 0.001,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Pass first, or fail then pass. (A fraction like 3/8 is fine too.)",
+   "solution": [
+    {
+     "tex": "0.6",
+     "why": "pass first time"
+    },
+    {
+     "tex": "0.4 \\times 0.8 = 0.32",
+     "why": "fail, then pass"
+    },
+    {
+     "tex": "0.6 + 0.32 = 0.92",
+     "why": "add"
+    }
+   ]
+  }
+ ]
+}

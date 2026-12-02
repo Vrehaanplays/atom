@@ -1,0 +1,1946 @@
+{
+ "id": 4,
+ "title": "Equations 1",
+ "tagline": "balance it, isolate it, solve it",
+ "intro": "An equation is a maths sentence with an equals sign, like x + 4 = 11. It says the two sides have the same value, like a pair of balanced scales. Our job is to find the secret number x. In this chapter we solve equations step by step, then learn factorising (writing an expression as a product, using brackets) and rearranging formulae.",
+ "sections": [
+  {
+   "id": "4-1",
+   "title": "Solving linear equations: the balance law",
+   "rule": {
+    "heading": "The balance law",
+    "points": [
+     "A linear equation has an equals sign and one unknown letter, such as x, that is not squared or cubed (its power is 1). We solve it to find the exact value of the unknown.",
+     "Balance law: an equation is like scales. Whatever you do to one side, you must do to the other side so it stays balanced.",
+     "Our goal is to get the letter on its own (this is called isolating it). We use inverse operations: the opposite action, like subtracting to undo adding.",
+     "Shortcut called 'do the opposite': move a term across the equals sign and flip its operation. + becomes −, − becomes +, × becomes ÷, ÷ becomes ×."
+    ],
+    "tex": [
+     "x+4=11\\Rightarrow x=11-4",
+     "5m=20\\Rightarrow m=\\frac{20}{5}",
+     "\\frac p6=9\\Rightarrow p=9\\times6"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find x: \\(x+4=11\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "An equation says two things are equal. Here, x plus 4 equals 11, and we want to find which number x must be to make that true.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Think of scales: x + 4 on the left weighs the same as 11 on the right. If I change one side, I must change the other in the same way, or the scales tip.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "I want x on its own, so I need to get rid of the plus four. To undo adding four, I subtract four. That is the inverse (opposite) operation.",
+       "write": "x+4-4=11-4",
+       "mark": "circle"
+      },
+      {
+       "say": "Balance law: I took four away on the left, so I must take four away on the right too. On the left, four minus four is nothing, so x is alone. Eleven minus four is seven.",
+       "write": "x=7",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x+4=11",
+       "why": "start"
+      },
+      {
+       "tex": "x+4-4=11-4",
+       "why": "subtract 4 from both sides"
+      },
+      {
+       "tex": "x=7",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x=7\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Solve (a) \\(y-8=3\\) and (b) \\(\\frac p6=9\\) using 'do the opposite'.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Part (a): y minus eight equals three. The minus eight crosses the equals sign and becomes plus eight. That is 'do the opposite'. Three plus eight is eleven.",
+       "write": "y=3+8=11",
+       "mark": "arrow"
+      },
+      {
+       "say": "Part (b): p over six means p divided by six. The opposite of dividing by six is multiplying by six, so p is nine times six, which is 54.",
+       "write": "p=9\\times6=54",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=3+8=11",
+       "why": "opposite of −8"
+      },
+      {
+       "tex": "p=9\\times6=54",
+       "why": "opposite of ÷6"
+      }
+     ],
+     "answer": "\\(y=11,\\ p=54\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Solve \\(9y-12=6\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Two things happen to y: it is multiplied by nine, then twelve is subtracted. I undo the subtraction first. The minus twelve crosses over and becomes plus twelve.",
+       "write": "9y=6+12=18",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now nine times y equals 18. To get y alone I divide by nine, because dividing is the opposite of multiplying. Eighteen divided by nine is two.",
+       "write": "y=\\frac{18}{9}=2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "9y=6+12",
+       "why": "move −12 across"
+      },
+      {
+       "tex": "9y=18",
+       "why": "simplify"
+      },
+      {
+       "tex": "y=2",
+       "why": "divide by 9"
+      }
+     ],
+     "answer": "\\(y=2\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Solve x − 9 = 4.",
+     "visual": null,
+     "type": "num",
+     "answer": 13,
+     "tol": 0,
+     "hint": "x has 9 taken away from it. What is the opposite of taking away 9?",
+     "solution": [
+      {
+       "tex": "x=4+9=13",
+       "why": "opposite of −9"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Solve 7x = 63.",
+     "visual": null,
+     "type": "num",
+     "answer": 9,
+     "tol": 0,
+     "hint": "7x means 7 times x. What is the opposite of multiplying by 7?",
+     "solution": [
+      {
+       "tex": "x=\\frac{63}7=9",
+       "why": "divide by 7"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve x/4 = 5.",
+     "visual": null,
+     "type": "num",
+     "answer": 20,
+     "tol": 0,
+     "hint": "x/4 means x divided by 4. What is the opposite of dividing by 4?",
+     "solution": [
+      {
+       "tex": "x=5\\times4=20",
+       "why": "opposite of ÷4"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve 3x − 5 = 16.",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "hint": "Two things happen to x: times 3, then minus 5. Undo the minus 5 first, by adding 5 to both sides.",
+     "solution": [
+      {
+       "tex": "3x=21",
+       "why": "add 5"
+      },
+      {
+       "tex": "x=7",
+       "why": "divide by 3"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve x/3 − 2 = 5.",
+     "visual": null,
+     "type": "num",
+     "answer": 21,
+     "tol": 0,
+     "hint": "x is divided by 3, then 2 is taken away. Undo the subtraction first: add 2 to both sides.",
+     "solution": [
+      {
+       "tex": "\\frac x3=7",
+       "why": "add 2"
+      },
+      {
+       "tex": "x=21",
+       "why": "multiply by 3"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A number is multiplied by 6 and then 4 is subtracted. The result is 38. Find the number.",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "hint": "Turn the words into an equation. Call the number n. Times 6 gives 6n, take away 4 gives 6n − 4, and that equals 38.",
+     "solution": [
+      {
+       "tex": "6n-4=38",
+       "why": "equation"
+      },
+      {
+       "tex": "6n=42,\\ n=7",
+       "why": "solve"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Changing only one side of the equation. Both sides must get the same change.",
+    "Moving a term across the equals sign but forgetting to flip its sign (+ should become −).",
+    "In 9y − 12 = 6, after adding 12 you must divide the WHOLE right side (6 + 12 = 18) by 9, not just one part."
+   ],
+   "tip": "Before you move anything, ask: what is being done to the letter, and in what order? Then undo those steps in the reverse order."
+  },
+  {
+   "id": "4-2",
+   "title": "Variables on both sides and brackets",
+   "rule": {
+    "heading": "Collect variables on one side, numbers on the other",
+    "points": [
+     "Put all the terms containing the letter on one side and all the plain numbers on the other. When a term crosses the equals sign, flip its sign.",
+     "Brackets: expand first. That means multiplying the number outside by every term inside, then tidying up by collecting like terms.",
+     "Tip: if you can, keep the letter on the side where it stays positive. It makes the sums easier."
+    ],
+    "tex": [
+     "7x-3=2x+12\\Rightarrow7x-2x=12+3\\Rightarrow5x=15"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Solve \\(7x-3=2x+12\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "This equation has x on both sides. We cannot get x alone until all the x terms are together on one side. The big idea: x terms to one side, plain numbers to the other.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "'Like terms' are terms with the same letter part, like 7x and 2x. We can add or subtract like terms, but we cannot combine 7x with a plain number.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "There are x terms on both sides. I will keep the x terms on the left, so the 2x on the right crosses over and becomes minus 2x. That is doing the opposite.",
+       "write": "7x-2x=12+3",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now the numbers. The minus three on the left crosses to the right and becomes plus three. On the left, seven x minus two x is five x. On the right, twelve plus three is fifteen.",
+       "write": "5x=15",
+       "mark": "circle"
+      },
+      {
+       "say": "Five times x equals fifteen. To get x alone, I divide both sides by five. Fifteen divided by five is three.",
+       "write": "x=3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "7x-2x=12+3",
+       "why": "collect"
+      },
+      {
+       "tex": "5x=15",
+       "why": "simplify"
+      },
+      {
+       "tex": "x=3",
+       "why": "÷5"
+      }
+     ],
+     "answer": "\\(x=3\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Solve \\(2(t-4)+t=11\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "There is a bracket, so I expand it first. That means multiplying the 2 outside by each term inside: two times t is 2t, and two times minus four is minus eight.",
+       "write": "2t-8+t=11",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now I collect like terms. The 2t and the t on the left make 3t. Then I move the minus eight across, where it becomes plus eight: eleven plus eight is nineteen.",
+       "write": "3t=11+8=19",
+       "mark": "circle"
+      },
+      {
+       "say": "Three times t equals nineteen, so I divide by three. It does not come out as a whole number, and that is fine. We just leave it as a fraction.",
+       "write": "t=\\frac{19}{3}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2t-8+t=11",
+       "why": "expand"
+      },
+      {
+       "tex": "3t=19",
+       "why": "collect"
+      },
+      {
+       "tex": "t=\\frac{19}3\\ (=6\\tfrac13)",
+       "why": "÷3"
+      }
+     ],
+     "answer": "\\(t=\\frac{19}{3}\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Solve \\(5(x+2)-3(x-4)=40\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Two brackets. Five times x is 5x, five times two is ten. For the second bracket, minus three times x is minus 3x, and minus three times minus four is plus twelve. The minus sign flips both signs inside.",
+       "write": "5x+10-3x+12=40",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now collect like terms. 5x minus 3x is 2x. Ten plus twelve is twenty-two. So we have 2x plus 22 equals 40.",
+       "write": "2x+22=40",
+       "mark": "circle"
+      },
+      {
+       "say": "Subtract 22 from both sides to get 2x equals 18. Then divide both sides by two to get x equals nine.",
+       "write": "2x=18,\\quad x=9",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "5x+10-3x+12=40",
+       "why": "expand"
+      },
+      {
+       "tex": "2x+22=40",
+       "why": "collect"
+      },
+      {
+       "tex": "x=9",
+       "why": "solve"
+      }
+     ],
+     "answer": "\\(x=9\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Solve 5x + 3 = 2x + 15.",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "hint": "Get the x terms together first: take 2x away from both sides.",
+     "solution": [
+      {
+       "tex": "3x=12",
+       "why": "collect"
+      },
+      {
+       "tex": "x=4",
+       "why": "÷3"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Solve 3(x − 2) = 12.",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "hint": "Expand the bracket first: multiply 3 by x and by −2.",
+     "solution": [
+      {
+       "tex": "3x-6=12",
+       "why": "expand"
+      },
+      {
+       "tex": "x=6",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve 2(a − 5) = a + 3.",
+     "visual": null,
+     "type": "num",
+     "answer": 13,
+     "tol": 0,
+     "hint": "Expand the bracket on the left: 2 times a and 2 times −5. Then collect the a terms on one side.",
+     "solution": [
+      {
+       "tex": "2a-10=a+3",
+       "why": "expand"
+      },
+      {
+       "tex": "a=13",
+       "why": "collect"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve 4(2x − 3) = 5x + 9.",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "hint": "Expand the bracket on the left: multiply 4 by 2x and by −3. Then collect the x terms.",
+     "solution": [
+      {
+       "tex": "3x=21",
+       "why": "collect"
+      },
+      {
+       "tex": "x=7",
+       "why": "÷3"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve 7 − 3x = 2x + 22.",
+     "visual": null,
+     "type": "num",
+     "answer": -3,
+     "tol": 0,
+     "hint": "Choose the side where x will stay positive. Add 3x to both sides, and take 22 from both sides.",
+     "solution": [
+      {
+       "tex": "7-22=2x+3x",
+       "why": "collect"
+      },
+      {
+       "tex": "-15=5x\\Rightarrow x=-3",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve 3(2x + 1) = 2(4x − 5).",
+     "visual": null,
+     "type": "num",
+     "answer": 6.5,
+     "tol": 0,
+     "hint": "Expand both brackets first, one on each side. Take care with the signs.",
+     "solution": [
+      {
+       "tex": "6x+3=8x-10",
+       "why": "expand"
+      },
+      {
+       "tex": "13=2x\\Rightarrow x=6.5",
+       "why": "solve"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting to multiply every term inside the bracket, especially the second one.",
+    "Sign slips when a negative term crosses the equals sign.",
+    "Expanding −3(x − 4) as −3x − 12. It should be −3x + 12, because −3 times −4 is +12."
+   ],
+   "tip": "Check your answer by putting it back into the original equation. Both sides should give the same number."
+  },
+  {
+   "id": "4-3",
+   "title": "Equations with fractions",
+   "rule": {
+    "heading": "Multiply through by the lowest common denominator",
+    "points": [
+     "The denominator is the bottom number of a fraction. The lowest common denominator (LCD) is the smallest number that every denominator divides into exactly.",
+     "To get rid of fractions, multiply EVERY term on both sides by the LCD, including terms that are whole numbers.",
+     "If the unknown letter is in a denominator, the LCD includes that letter, for example 2x."
+    ],
+    "tex": [
+     "\\frac x3+2=5\\xrightarrow{\\times3}x+6=15"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Solve \\(\\frac x3+2=5\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A fraction like x over 3 is awkward to work with. The key idea of this section: multiply everything by a number that makes the fractions disappear.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "That number is the lowest common denominator, the smallest number that all the bottom numbers divide into. When we multiply a fraction by its own denominator, the bottom cancels.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The only denominator here is 3. Whole numbers like 2 and 5 can be written over 1, so their denominators are 1. The smallest number that 3 and 1 both go into is 3. So the LCD is 3.",
+       "write": "\\text{LCD}=3",
+       "mark": "circle"
+      },
+      {
+       "say": "I multiply every term on both sides by 3. On the fraction, the 3 on the bottom cancels with my 3. Two times three is six, and five times three is fifteen. So x plus 6 equals 15.",
+       "write": "x+6=15",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now move the six across; it becomes minus six. Fifteen minus six is nine, so x is nine.",
+       "write": "x=9",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3\\left(\\frac x3+2\\right)=3(5)",
+       "why": "multiply by LCD 3"
+      },
+      {
+       "tex": "x+6=15",
+       "why": "cancel"
+      },
+      {
+       "tex": "x=9",
+       "why": "subtract 6"
+      }
+     ],
+     "answer": "\\(x=9\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Solve \\(\\frac x2+\\frac x3=10\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The denominators are 2 and 3. The smallest number both go into is 6, so the LCD is six. I multiply every term by six: both fractions and the ten on the right.",
+       "write": "6\\left(\\frac x2\\right)+6\\left(\\frac x3\\right)=6(10)",
+       "mark": "circle"
+      },
+      {
+       "say": "Six times x over two: the two goes into six three times, giving 3x. Six times x over three gives 2x. Ten times six is sixty. So we get 3x plus 2x equals 60.",
+       "write": "3x+2x=60",
+       "mark": "arrow"
+      },
+      {
+       "say": "Combine the like terms: 3x plus 2x is 5x. Then divide both sides by five. Sixty divided by five is twelve.",
+       "write": "x=12",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{LCD}=6",
+       "why": "2 and 3"
+      },
+      {
+       "tex": "3x+2x=60",
+       "why": "multiply every term by 6"
+      },
+      {
+       "tex": "5x=60\\Rightarrow x=12",
+       "why": "solve"
+      }
+     ],
+     "answer": "\\(x=12\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Solve \\(\\frac2x+\\frac3{2x}=5\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "This time the unknown x is in the denominator. The denominators are x, 2x and 1 (for the five). The smallest thing they all divide into is 2x. So the LCD is 2x.",
+       "write": "\\text{LCD}=2x",
+       "mark": "circle"
+      },
+      {
+       "say": "I rewrite each fraction with 2x on the bottom. Two over x: multiply top and bottom by 2 to get four over 2x. Three over 2x is already fine. And five becomes ten x over 2x.",
+       "write": "\\frac4{2x}+\\frac3{2x}=\\frac{10x}{2x}",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now every fraction has the same denominator, so I can drop the denominators and just compare the tops: 4 plus 3 equals 10x.",
+       "write": "4+3=10x",
+       "mark": "arrow"
+      },
+      {
+       "say": "Seven equals ten x. I divide both sides by ten to get x on its own. So x is seven tenths.",
+       "write": "x=\\frac7{10}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{4}{2x}+\\frac{3}{2x}=\\frac{10x}{2x}",
+       "why": "LCD is 2x"
+      },
+      {
+       "tex": "4+3=10x",
+       "why": "cancel denominators"
+      },
+      {
+       "tex": "x=\\frac7{10}",
+       "why": "÷10"
+      }
+     ],
+     "answer": "\\(x=\\frac7{10}\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Solve x/4 + 3 = 7.",
+     "visual": null,
+     "type": "num",
+     "answer": 16,
+     "tol": 0,
+     "hint": "First, undo the + 3. Take 3 away from both sides to get x/4 on its own.",
+     "solution": [
+      {
+       "tex": "\\frac x4=4",
+       "why": "subtract 3"
+      },
+      {
+       "tex": "x=16",
+       "why": "×4"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Solve (x + 3)/2 = 5.",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "hint": "x + 3 is all divided by 2. Undo the division: multiply both sides by 2.",
+     "solution": [
+      {
+       "tex": "x+3=10",
+       "why": "×2"
+      },
+      {
+       "tex": "x=7",
+       "why": "subtract 3"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve x/2 − x/5 = 3.",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "hint": "The denominators are 2 and 5. The smallest number both go into is 10. Multiply every term by that.",
+     "solution": [
+      {
+       "tex": "5x-2x=30",
+       "why": "×10"
+      },
+      {
+       "tex": "x=10",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve 3/x = 6.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.5,
+     "tol": 0,
+     "hint": "x is in the denominator. Multiply both sides by x to bring it up.",
+     "solution": [
+      {
+       "tex": "3=6x",
+       "why": "×x"
+      },
+      {
+       "tex": "x=0.5",
+       "why": "÷6"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve 1/y + 2/(3y) = 5. Give your answer as a fraction.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "1/3",
+      "y=1/3"
+     ],
+     "hint": "The denominators are y and 3y. The LCD is 3y. Rewrite 1/y as 3/(3y) first.",
+     "solution": [
+      {
+       "tex": "\\frac3{3y}+\\frac2{3y}=\\frac{15y}{3y}",
+       "why": "LCD 3y"
+      },
+      {
+       "tex": "5=15y\\Rightarrow y=\\frac13",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve (2x − 1)/3 = (x + 4)/2.",
+     "visual": null,
+     "type": "num",
+     "answer": 14,
+     "tol": 0,
+     "hint": "The denominators are 3 and 2. Multiply every term by 6, the smallest number both go into.",
+     "solution": [
+      {
+       "tex": "2(2x-1)=3(x+4)",
+       "why": "×6"
+      },
+      {
+       "tex": "4x-2=3x+12\\Rightarrow x=14",
+       "why": "solve"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Multiplying only the fraction by the LCD and forgetting the other terms.",
+    "Choosing a common denominator that is bigger than needed. It still works but the numbers get messy, so pick the lowest.",
+    "Cancelling a denominator that does not belong to the whole side."
+   ],
+   "tip": "Multiply EVERY term by the LCD. Write each product out in full so none is missed."
+  },
+  {
+   "id": "4-4",
+   "title": "Equations with powers",
+   "rule": {
+    "heading": "Same base, so equate the indices",
+    "points": [
+     "A power (or index) is the small raised number that tells you how many times to multiply, like 2³ = 2 × 2 × 2 = 8. The big number underneath is the base.",
+     "If both sides are powers of the same base, then the indices must be equal: if a^m = a^n then m = n.",
+     "First rewrite each number as a power of the same base. For example 8 = 2³, 125 = 5³, 27 = 3³.",
+     "Then you have an ordinary equation using just the indices, and you solve it as usual."
+    ],
+    "tex": [
+     "2^{4x}=8=2^3\\Rightarrow4x=3"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Solve \\(2^{4x}=8\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Here the unknown is up in the power: 2 to the power 4x. This is a different kind of equation.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The big idea: if two powers with the same base are equal, then their indices (the raised numbers) must be equal. So we first make both sides use the same base.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The left side is a power of two. The right side is 8. I know that 2 × 2 × 2 is 8, so 8 is two cubed. I can write both sides as powers of two.",
+       "write": "2^{4x}=2^3",
+       "mark": "circle"
+      },
+      {
+       "say": "Now both sides are 2 to a power, so the powers must be equal. That means 4x equals 3.",
+       "write": "4x=3",
+       "mark": "arrow"
+      },
+      {
+       "say": "This is now an ordinary equation. Divide both sides by four to get x equals three quarters.",
+       "write": "x=\\frac34",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "8=2^3",
+       "why": "same base"
+      },
+      {
+       "tex": "4x=3",
+       "why": "equate indices"
+      },
+      {
+       "tex": "x=\\frac34",
+       "why": "solve"
+      }
+     ],
+     "answer": "\\(x=\\frac34\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Solve \\(5^{2x+1}=125\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The left side has base 5. I need 125 as a power of 5. Five times five is 25, times five again is 125. So 125 is five cubed.",
+       "write": "5^{2x+1}=5^3",
+       "mark": "circle"
+      },
+      {
+       "say": "Same base on both sides, so the indices are equal: 2x plus 1 equals 3.",
+       "write": "2x+1=3",
+       "mark": "arrow"
+      },
+      {
+       "say": "Solve it: subtract one from both sides to get 2x equals 2, then divide by two. So x is one.",
+       "write": "x=1",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "125=5^3",
+       "why": "same base"
+      },
+      {
+       "tex": "2x+1=3",
+       "why": "equate"
+      },
+      {
+       "tex": "x=1",
+       "why": "solve"
+      }
+     ],
+     "answer": "\\(x=1\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Solve \\(9^x=27\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The bases are different: 9 and 27. But both are powers of three. Nine is three squared, and 27 is three cubed. So I replace 9 by three squared.",
+       "write": "(3^2)^x=3^3",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I have a power of a power. The rule is to multiply the indices: 3 squared, all to the power x, is three to the power 2x.",
+       "write": "3^{2x}=3^3",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now both sides have base three, so 2x equals 3. Divide by two: x equals three halves.",
+       "write": "x=\\frac32",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "9=3^2,\\ 27=3^3",
+       "why": "common base 3"
+      },
+      {
+       "tex": "3^{2x}=3^3",
+       "why": "power of a power"
+      },
+      {
+       "tex": "x=\\frac32",
+       "why": "equate indices"
+      }
+     ],
+     "answer": "\\(x=\\frac32\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Solve 3^x = 81.",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "hint": "Write 81 as a power of 3. Try 3 × 3 × 3 × 3.",
+     "solution": [
+      {
+       "tex": "3^x=3^4",
+       "why": "same base"
+      },
+      {
+       "tex": "x=4",
+       "why": "equate"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Solve 2^(x+1) = 32.",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "hint": "Write 32 as a power of 2. Keep multiplying 2 by itself until you reach 32.",
+     "solution": [
+      {
+       "tex": "x+1=5",
+       "why": "equate"
+      },
+      {
+       "tex": "x=4",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve 5^(2x−1) = 25.",
+     "visual": null,
+     "type": "num",
+     "answer": 1.5,
+     "tol": 0,
+     "hint": "Write 25 as a power of 5. It is 5 times 5.",
+     "solution": [
+      {
+       "tex": "2x-1=2",
+       "why": "equate"
+      },
+      {
+       "tex": "x=1.5",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Solve 4^x = 2.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.5,
+     "tol": 0,
+     "hint": "Write 4 as a power of 2, then make both sides base 2. Remember that 2 on its own is 2 to the power 1.",
+     "solution": [
+      {
+       "tex": "2^{2x}=2^1",
+       "why": "same base"
+      },
+      {
+       "tex": "x=\\tfrac12",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve 2^(3x−1) = 1/8. Give your answer as a fraction.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "-2/3",
+      "x=-2/3"
+     ],
+     "hint": "A negative power means one over. 1/8 is the same as 2 to the power minus 3.",
+     "solution": [
+      {
+       "tex": "2^{3x-1}=2^{-3}",
+       "why": "1/8 = 2⁻³"
+      },
+      {
+       "tex": "3x=-2\\Rightarrow x=-\\frac23",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Solve 9^x = 27.",
+     "visual": null,
+     "type": "num",
+     "answer": 1.5,
+     "tol": 0,
+     "hint": "9 and 27 are both powers of 3. Write 9 as 3 squared and 27 as 3 cubed.",
+     "solution": [
+      {
+       "tex": "3^{2x}=3^3",
+       "why": "same base"
+      },
+      {
+       "tex": "x=1.5",
+       "why": "equate"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Equating the indices when the bases are different. First make the bases the same.",
+    "Forgetting that 1/8 = 2⁻³ (a negative power means one over).",
+    "Dropping brackets: in 2^(x+1) the whole of x + 1 is the index."
+   ],
+   "tip": "Spot the common base first: 2, 4, 8, 16 are all powers of 2; 3, 9, 27 are all powers of 3."
+  },
+  {
+   "id": "4-5",
+   "title": "Factorising: common factors",
+   "rule": {
+    "heading": "Factorising is expanding in reverse",
+    "points": [
+     "A factor of a number divides into it exactly. The highest common factor (HCF) of several terms is the biggest thing that divides into all of them.",
+     "To find the HCF: do the numbers first, then the letters. For each letter that appears in every term, take the lowest power.",
+     "Factorising means taking the common factor outside a bracket. It is expanding in reverse. Inside the bracket put what is left of each term.",
+     "Check by expanding: multiplying the bracket out should give you back the original expression."
+    ],
+    "tex": [
+     "18x+27y=9(2x+3y)",
+     "32p^2q-20pq^2=4pq(8p-5q)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the HCF of (a) 12x and 18x², (b) 5ab and 20a²b³.",
+     "visual": null,
+     "board": [
+      {
+       "say": "A factor is a number or letter that divides exactly into something. The highest common factor, or HCF, is the biggest one that fits all the terms.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Look at the numbers first, then the letters. For letters, we take the lowest power that appears in both terms.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Part (a): the numbers 12 and 18. The biggest number that goes into both is 6. Now the letters: 12x has x, and 18x squared has x times x. The lowest power of x is x. So the HCF is 6x.",
+       "write": "6x",
+       "mark": "circle"
+      },
+      {
+       "say": "Part (b): the numbers 5 and 20 have HCF 5. Both terms have an a and a b. The lowest power of a is a, and of b is b. So the HCF is 5ab.",
+       "write": "5ab",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{HCF}(12,18)=6,\\ x\\text{ common}",
+       "why": "6x"
+      },
+      {
+       "tex": "\\text{HCF}(5,20)=5,\\ a,b\\text{ common}",
+       "why": "5ab"
+      }
+     ],
+     "answer": "\\(6x\\text{ and }5ab\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Factorise \\(18x+27y\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Look at the numbers 18 and 27. The biggest number that goes into both is nine, so the HCF is 9.",
+       "write": "\\text{HCF}=9",
+       "mark": "circle"
+      },
+      {
+       "say": "The letters are x and y. They are different, so there is no common letter. I take the nine outside a bracket and ask what is left for each term.",
+       "write": "9(\\ ?\\ +\\ ?\\ )",
+       "mark": "arrow"
+      },
+      {
+       "say": "Nine times what gives 18x? That is 2x. Nine times what gives 27y? That is 3y. So the answer is nine, bracket, 2x plus 3y.",
+       "write": "9(2x+3y)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{HCF}=9",
+       "why": "numbers only"
+      },
+      {
+       "tex": "18x+27y=9(2x+3y)",
+       "why": "divide each term by 9"
+      }
+     ],
+     "answer": "\\(9(2x+3y)\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Factorise \\(32p^2q-20pq^2\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Numbers first: 32 and 20 share the factor 4. Letters: both terms contain p and q. So the HCF is 4pq.",
+       "write": "\\text{HCF}=4pq",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I ask what is left in each term. Four p q times what is 32 p squared q? Divide: 32 over 4 is 8, and p squared q over p q is p. So eight p.",
+       "write": "32p^2q\\div4pq=8p",
+       "mark": "arrow"
+      },
+      {
+       "say": "For the second term, negative twenty p q squared: divide by four p q to get minus five q. Keep the minus sign.",
+       "write": "-20pq^2\\div4pq=-5q",
+       "mark": "arrow"
+      },
+      {
+       "say": "Check by expanding: four p q times eight p is 32 p squared q, and four p q times minus five q is minus 20 p q squared. It matches the original, so we are right.",
+       "write": "4pq(8p-5q)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{HCF}=4pq",
+       "why": "numbers and letters"
+      },
+      {
+       "tex": "4pq\\left(\\frac{32p^2q}{4pq}-\\frac{20pq^2}{4pq}\\right)",
+       "why": "divide each term"
+      },
+      {
+       "tex": "4pq(8p-5q)",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(4pq(8p-5q)\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Factorise 18x + 12.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "6(3x+2)"
+     ],
+     "hint": "Find a number that goes into both 18 and 12. What is the biggest one?",
+     "solution": [
+      {
+       "tex": "6(3x+2)",
+       "why": "÷6"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Factorise 5a + 10.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "5(a+2)"
+     ],
+     "hint": "What number goes into both 5 and 10?",
+     "solution": [
+      {
+       "tex": "5(a+2)",
+       "why": "÷5"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Factorise x² + 4x.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x(x+4)",
+      "x(4+x)"
+     ],
+     "hint": "x² means x times x. What letter is in both terms?",
+     "solution": [
+      {
+       "tex": "x(x+4)",
+       "why": "÷x"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Factorise 6a²b − 9ab².",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "3ab(2a-3b)"
+     ],
+     "hint": "Find the HCF of the numbers 6 and 9, then of the letters a²b and ab².",
+     "solution": [
+      {
+       "tex": "3ab(2a-3b)",
+       "why": "÷3ab"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Factorise 12x²y + 8xy².",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "4xy(3x+2y)",
+      "4xy(2y+3x)"
+     ],
+     "hint": "Find the biggest number that goes into 12 and 8, then the letters in both terms.",
+     "solution": [
+      {
+       "tex": "4xy(3x+2y)",
+       "why": "÷4xy"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Factorise 15p³q² − 25p²q³ completely.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "5p^2q^2(3p-5q)",
+      "5p²q²(3p-5q)"
+     ],
+     "hint": "Take the HCF of the numbers 15 and 25, then the lowest power of p and of q.",
+     "solution": [
+      {
+       "tex": "5p^2q^2(3p-5q)",
+       "why": "÷5p²q²"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Not taking out the HIGHEST common factor, so the bracket still has a common factor left inside.",
+    "Losing a term: if a whole term is the common factor, you still need a 1 left in the bracket.",
+    "Forgetting the minus sign on the second term."
+   ],
+   "tip": "Expand your answer in your head to check you get back the expression you started with."
+  },
+  {
+   "id": "4-6",
+   "title": "Factorising by grouping",
+   "rule": {
+    "heading": "Group the terms into pairs",
+    "points": [
+     "Sometimes four terms have no single common factor. Then we split them into two pairs, so that each pair has its own common factor.",
+     "Factorise each pair separately. If you did it right, the two brackets are identical.",
+     "That matching bracket is now a common factor. Take it out the front, and the leftover parts go in a second bracket."
+    ],
+    "tex": [
+     "4pr+6ps+2qr+3qs=2p(2r+3s)+q(2r+3s)=(2p+q)(2r+3s)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Factorise \\(4pr+6ps+2qr+3qs\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Here there are four terms and no single factor goes into all of them. So we use grouping: split into two pairs, factorise each pair, and hope the brackets match.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "When the two brackets are identical, that bracket is itself a common factor, and we take it out like a number.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "There is no factor common to all four terms, so I group them in pairs. The first two terms both contain p, and the last two both contain q.",
+       "write": "(4pr+6ps)+(2qr+3qs)",
+       "mark": "circle"
+      },
+      {
+       "say": "From the first pair, four p r plus six p s, I take out the common factor 2p. What is left in the bracket? Two r plus three s.",
+       "write": "2p(2r+3s)",
+       "mark": "arrow"
+      },
+      {
+       "say": "From the second pair, two q r plus three q s, I take out q. Notice that the bracket is two r plus three s again. The brackets match!",
+       "write": "q(2r+3s)",
+       "mark": "arrow"
+      },
+      {
+       "say": "Because the bracket matches, it is a common factor. I take it out, and the leftover parts, 2p and q, form the other bracket.",
+       "write": "(2r+3s)(2p+q)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(4pr+6ps)+(2qr+3qs)",
+       "why": "group pairs"
+      },
+      {
+       "tex": "2p(2r+3s)+q(2r+3s)",
+       "why": "factorise each pair"
+      },
+      {
+       "tex": "(2r+3s)(2p+q)",
+       "why": "common bracket"
+      }
+     ],
+     "answer": "\\((2r+3s)(2p+q)\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Factorise \\(4ax+6bx-8ay-12by\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "I want each pair to share a letter, so that matching brackets will appear. I pair 4ax with minus 8ay, and 6bx with minus 12by.",
+       "write": "4ax-8ay+6bx-12by",
+       "mark": "arrow"
+      },
+      {
+       "say": "From the first pair I take out 4a. Four a times x is 4ax, and four a times minus two y is minus 8ay. The bracket is x minus 2y.",
+       "write": "4a(x-2y)",
+       "mark": "arrow"
+      },
+      {
+       "say": "From the second pair I take out 6b. Six b times x is 6bx, and six b times minus two y is minus 12by. Again the bracket is x minus 2y. They match!",
+       "write": "6b(x-2y)",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now x minus 2y is the common bracket. I take it out, and 4a plus 6b is what is left. We can still take a 2 out of that bracket to finish: 2 times 2a plus 3b.",
+       "write": "(4a+6b)(x-2y)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4a(x-2y)+6b(x-2y)",
+       "why": "group and factorise"
+      },
+      {
+       "tex": "(4a+6b)(x-2y)",
+       "why": "common bracket"
+      },
+      {
+       "tex": "2(2a+3b)(x-2y)",
+       "why": "fully factorised"
+      }
+     ],
+     "answer": "\\((4a+6b)(x-2y)=2(2a+3b)(x-2y)\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Factorise \\(xy+3x+2y+6\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Again I group in pairs: the first two terms together and the last two terms together.",
+       "write": "(xy+3x)+(2y+6)",
+       "mark": "circle"
+      },
+      {
+       "say": "From the first pair, x times y plus 3x, I take out x, leaving y plus 3. From the second pair, 2y plus 6, I take out 2, leaving y plus 3.",
+       "write": "x(y+3)+2(y+3)",
+       "mark": "arrow"
+      },
+      {
+       "say": "Both brackets are y plus 3, so I take that out as a common factor. What is left over is x plus 2.",
+       "write": "(x+2)(y+3)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x(y+3)+2(y+3)",
+       "why": "pairs"
+      },
+      {
+       "tex": "(x+2)(y+3)",
+       "why": "common bracket"
+      }
+     ],
+     "answer": "\\((x+2)(y+3)\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Factorise ax + ay + bx + by.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(a+b)(x+y)",
+      "(x+y)(a+b)"
+     ],
+     "hint": "Group the first two terms and the last two terms. What can you take out of ax + ay?",
+     "solution": [
+      {
+       "tex": "a(x+y)+b(x+y)",
+       "why": "pairs"
+      },
+      {
+       "tex": "(a+b)(x+y)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Factorise mx − my + nx − ny.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(m+n)(x-y)",
+      "(x-y)(m+n)"
+     ],
+     "hint": "Group the first two terms and the last two. Take out m from the first pair, and n from the second.",
+     "solution": [
+      {
+       "tex": "(m+n)(x-y)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Factorise 2ax + 2ay + 3bx + 3by.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(2a+3b)(x+y)",
+      "(x+y)(2a+3b)"
+     ],
+     "hint": "Group the first two terms and the last two. Take out 2a from the first pair, 3b from the second.",
+     "solution": [
+      {
+       "tex": "2a(x+y)+3b(x+y)",
+       "why": "pairs"
+      },
+      {
+       "tex": "(2a+3b)(x+y)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Factorise 6xy − 9x + 4y − 6.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(3x+2)(2y-3)",
+      "(2y-3)(3x+2)"
+     ],
+     "hint": "Group 6xy − 9x and 4y − 6. Take out 3x from the first pair and 2 from the second.",
+     "solution": [
+      {
+       "tex": "3x(2y-3)+2(2y-3)",
+       "why": "pairs"
+      },
+      {
+       "tex": "(3x+2)(2y-3)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Factorise xy + 3x + 2y + 6.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "(x+2)(y+3)",
+      "(y+3)(x+2)"
+     ],
+     "hint": "Group xy + 3x and 2y + 6. Take x out of the first pair and 2 out of the second.",
+     "solution": [
+      {
+       "tex": "(x+2)(y+3)",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which expansion checks (4a + 6b)(x − 2y)?",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(4ax-8ay+6bx-12by\\)",
+      "\\(4ax+8ay+6bx+12by\\)",
+      "\\(4ax-8ay-6bx+12by\\)",
+      "\\(4a-2y+6b\\)"
+     ],
+     "answer": 0,
+     "hint": "Expand by multiplying each term in the first bracket by each term in the second.",
+     "solution": [
+      {
+       "tex": "4ax-8ay+6bx-12by",
+       "why": "expand"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Brackets that do not match, for example from a sign mistake. When grouping −8ay − 12by, take out a minus so the bracket matches (x − 2y).",
+    "Stopping at (4a + 6b)(x − 2y) when a 2 can still come out of the first bracket. Factorise fully.",
+    "Not checking by expanding."
+   ],
+   "tip": "If the two brackets do not match, try pairing the terms in a different order, or check the sign you took out."
+  },
+  {
+   "id": "4-7",
+   "title": "Rearranging formulae",
+   "rule": {
+    "heading": "Changing the subject",
+    "points": [
+     "A formula is a rule linking letters, like C = 5n + 2. The subject is the letter on its own on one side. Here the subject is C.",
+     "Changing the subject means rearranging so a different letter is alone. We use the same balance steps as before, but with letters. Undo the operations in reverse order.",
+     "To clear a fraction, multiply both sides. To undo a square root, square both sides. If the new subject appears more than once, collect those terms and factorise."
+    ],
+    "tex": [
+     "m+n=k\\Rightarrow m=k-n",
+     "\\sqrt{w}+k=s\\Rightarrow w=(s-k)^2"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "(a) Make m the subject of \\(m+n=k\\). (b) Make t the subject of \\(3t=p\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A formula is an equation with several letters. 'Make m the subject' means get m on its own on one side. It is the same balancing as before, just with letters instead of numbers.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Do not be put off by letters. Imagine they are numbers, and do the same steps.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Part (a): m plus n equals k. To get m alone I need to get rid of the plus n. I subtract n from both sides. So m equals k minus n.",
+       "write": "m=k-n",
+       "mark": "box"
+      },
+      {
+       "say": "Part (b): three t equals p. Three times t, so I divide both sides by three. That gives t equals p over three.",
+       "write": "t=\\frac p3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "m=k-n",
+       "why": "subtract n"
+      },
+      {
+       "tex": "t=\\frac p3",
+       "why": "divide by 3"
+      }
+     ],
+     "answer": "\\(m=k-n;\\ t=\\frac p3\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Make z the subject of \\(\\frac{z-a}{b}=y\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The letter z is inside the fraction. The whole top, z minus a, is divided by b. To undo the division I multiply both sides by b. That gives z minus a equals y times b.",
+       "write": "z-a=yb",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now z has a minus a next to it. To get z alone I add a to both sides. So z equals b y plus a.",
+       "write": "z=by+a",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "z-a=by",
+       "why": "multiply by b"
+      },
+      {
+       "tex": "z=by+a",
+       "why": "add a"
+      }
+     ],
+     "answer": "\\(z=by+a\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Make w the subject of \\(\\sqrt{w}+k=s\\), and make c the subject of \\(a=\\frac{bc}{k}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Part (a): the square root of w, plus k, equals s. I want the root on its own, so I subtract k from both sides. Now square root of w equals s minus k.",
+       "write": "\\sqrt w=s-k",
+       "mark": "arrow"
+      },
+      {
+       "say": "The opposite of a square root is squaring. I square both sides. The right side, s minus k, has two parts, so it needs brackets: w equals bracket s minus k, squared.",
+       "write": "w=(s-k)^2",
+       "mark": "box"
+      },
+      {
+       "say": "Part (b): a equals b c over k. The letter c is in a fraction with k on the bottom. To clear the fraction I multiply both sides by k, giving a k equals b c.",
+       "write": "ak=bc",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now c is multiplied by b. To get c alone I divide both sides by b. So c equals a k over b.",
+       "write": "c=\\frac{ak}{b}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sqrt w=s-k",
+       "why": "isolate the root"
+      },
+      {
+       "tex": "w=(s-k)^2",
+       "why": "square both sides"
+      },
+      {
+       "tex": "ak=bc",
+       "why": "multiply by k"
+      },
+      {
+       "tex": "c=\\frac{ak}b",
+       "why": "divide by b"
+      }
+     ],
+     "answer": "\\(w=(s-k)^2;\\ c=\\frac{ak}{b}\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Make u the subject of u + k = r.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "u=r-k",
+      "r-k"
+     ],
+     "hint": "k is added to u. What is the opposite of adding k?",
+     "solution": [
+      {
+       "tex": "u=r-k",
+       "why": "subtract k"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Make n the subject of C = 5n + 2.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "n=(c-2)/5",
+      "(c-2)/5",
+      "n=\\frac{c-2}{5}"
+     ],
+     "hint": "Two things happen to n: times 5, then plus 2. Undo the +2 first.",
+     "solution": [
+      {
+       "tex": "5n=C-2",
+       "why": "subtract 2"
+      },
+      {
+       "tex": "n=\\frac{C-2}5",
+       "why": "divide by 5"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Make x the subject of y = (a + b)x.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "x=y/(a+b)",
+      "y/(a+b)"
+     ],
+     "hint": "x is multiplied by the whole bracket (a + b). Divide both sides by that whole bracket.",
+     "solution": [
+      {
+       "tex": "x=\\frac{y}{a+b}",
+       "why": "divide by (a + b)"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Make c the subject of a = bc/k.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "c=ak/b",
+      "ak/b"
+     ],
+     "hint": "c is in a fraction, divided by k. Multiply both sides by k first.",
+     "solution": [
+      {
+       "tex": "c=\\frac{ak}b",
+       "why": "rearrange"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Make s the subject of v² = u² + 2as.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "s=(v^2-u^2)/(2a)",
+      "(v^2-u^2)/(2a)",
+      "s=(v²-u²)/(2a)",
+      "(v²-u²)/(2a)"
+     ],
+     "hint": "s is in the term 2as. Move u² across first, then divide by 2a.",
+     "solution": [
+      {
+       "tex": "2as=v^2-u^2",
+       "why": "subtract u²"
+      },
+      {
+       "tex": "s=\\frac{v^2-u^2}{2a}",
+       "why": "divide by 2a"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Make x the subject of ax + b = cx + d.",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(x=\\frac{d-b}{a-c}\\)",
+      "\\(x=\\frac{d+b}{a+c}\\)",
+      "\\(x=\\frac{d-b}{a+c}\\)",
+      "\\(x=\\frac{b-d}{a-c}\\)"
+     ],
+     "answer": 0,
+     "hint": "Move all the x terms to one side and everything else to the other. Then take x out as a common factor.",
+     "solution": [
+      {
+       "tex": "ax-cx=d-b",
+       "why": "collect x terms"
+      },
+      {
+       "tex": "x(a-c)=d-b",
+       "why": "factorise"
+      },
+      {
+       "tex": "x=\\frac{d-b}{a-c}",
+       "why": "divide"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Squaring only one term: from √w = s − k we get w = (s − k)², not s² − k².",
+    "Forgetting to multiply every term when clearing a fraction.",
+    "Cancelling letters that are added, not multiplied."
+   ],
+   "tip": "Treat every letter like a number. Do exactly the same steps you would do if the letters were numbers."
+  }
+ ],
+ "recap": [
+  "Balance law: do the same thing to both sides. 'Do the opposite' is a shortcut: when a term crosses the equals sign, + becomes −, − becomes +, × becomes ÷ and ÷ becomes ×.",
+  "Brackets: multiply what is outside by every term inside first. Fractions: multiply every term by the lowest common denominator (the smallest number that all the bottom numbers divide into).",
+  "Powers: write both sides as a power of the same base number, then the small raised numbers (the indices) must be equal.",
+  "Factorising undoes expanding brackets: take out the highest common factor (the biggest thing that divides every term), or group the terms in pairs.",
+  "Rearranging a formula uses the same balance steps with letters; to undo a square root, square the whole other side."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Solve 3x − 5 = 16.",
+   "visual": null,
+   "type": "num",
+   "answer": 7,
+   "tol": 0,
+   "hint": "Add 5 to both sides first.",
+   "solution": [
+    {
+     "tex": "3x=21,\\ x=7",
+     "why": "solve"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Solve 9y − 12 = 6.",
+   "visual": null,
+   "type": "num",
+   "answer": 2,
+   "tol": 0,
+   "hint": "Add 12 to both sides first.",
+   "solution": [
+    {
+     "tex": "9y=18,\\ y=2",
+     "why": "solve"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Solve 2(a − 5) = a + 3.",
+   "visual": null,
+   "type": "num",
+   "answer": 13,
+   "tol": 0,
+   "hint": "Expand the bracket first: 2 times a, and 2 times −5.",
+   "solution": [
+    {
+     "tex": "2a-10=a+3,\\ a=13",
+     "why": "solve"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Solve x/2 + x/3 = 10.",
+   "visual": null,
+   "type": "num",
+   "answer": 12,
+   "tol": 0,
+   "hint": "Multiply every term by 6, the smallest number that both 2 and 3 divide into.",
+   "solution": [
+    {
+     "tex": "3x+2x=60,\\ x=12",
+     "why": "solve"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Solve 5^(2x+1) = 125.",
+   "visual": null,
+   "type": "num",
+   "answer": 1,
+   "tol": 0,
+   "hint": "Write 125 as a power of 5, then equate the indices.",
+   "solution": [
+    {
+     "tex": "2x+1=3,\\ x=1",
+     "why": "solve"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Factorise 32p²q − 20pq².",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "4pq(8p-5q)"
+   ],
+   "hint": "Find the HCF: the biggest number dividing 32 and 20, then the letters in both terms.",
+   "solution": [
+    {
+     "tex": "4pq(8p-5q)",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Factorise 4ax + 6bx − 8ay − 12by.",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "(4a+6b)(x-2y)",
+    "2(2a+3b)(x-2y)",
+    "(x-2y)(4a+6b)",
+    "(x-2y)2(2a+3b)",
+    "2(x-2y)(2a+3b)"
+   ],
+   "hint": "Pair 4ax with −8ay, and 6bx with −12by. Take a common factor out of each pair.",
+   "solution": [
+    {
+     "tex": "4a(x-2y)+6b(x-2y)=(4a+6b)(x-2y)",
+     "why": "grouping"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Make w the subject of √w + k = s.",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "w=(s-k)^2",
+    "(s-k)^2",
+    "w=(s-k)²",
+    "(s-k)²"
+   ],
+   "hint": "Subtract k from both sides to get the root alone, then square both sides.",
+   "solution": [
+    {
+     "tex": "w=(s-k)^2",
+     "why": "answer"
+    }
+   ]
+  }
+ ]
+}

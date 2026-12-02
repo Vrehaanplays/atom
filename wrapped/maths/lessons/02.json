@@ -1,0 +1,3075 @@
+{
+ "id": 2,
+ "title": "Fractions, Percentages & Standard Form",
+ "tagline": "same amount, different clothes: fractions, percents and powers of ten",
+ "intro": "Fractions, percentages and standard form are three ways of writing numbers, and you'll use them in almost every exam paper. We'll build up from equivalent fractions (fractions that mean the same amount) to percentage change, and finally to very big and very small numbers. Each step uses one idea: do the same thing to every part, so the value stays correct.",
+ "sections": [
+  {
+   "id": "2-1",
+   "title": "Fractions and equivalent fractions",
+   "rule": {
+    "heading": "What a fraction is, and equivalent fractions",
+    "points": [
+     "A fraction is part of a whole. The denominator (the bottom number) is how many equal parts the whole is cut into; the numerator (the top number) is how many of those parts you have.",
+     "A mixed number is a whole number plus a fraction, for example \\(2\\frac{6}{10}\\).",
+     "Equivalent fractions show the same amount. Multiply or divide the numerator AND the denominator by the same number."
+    ],
+    "tex": [
+     "\\frac{2}{3}=\\frac{2\\times 2}{3\\times 2}=\\frac{4}{6}=\\frac{6}{9}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find three equivalent fractions for \\(\\frac{5}{7}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A fraction is part of a whole. The bottom number, the denominator, says how many equal parts the whole is cut into. The top number, the numerator, says how many of those parts we have.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Equivalent fractions are fractions that look different but mean the same amount, like a half and two quarters. The key idea: multiply the top and the bottom by the same number and the value doesn't change.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Equivalent just means the same amount, so I can multiply the top and the bottom by any number I like. Let's try times two first: five times two is ten, and seven times two is fourteen.",
+       "write": "\\frac{5}{7}=\\frac{5\\times 2}{7\\times 2}=\\frac{10}{14}",
+       "mark": "circle"
+      },
+      {
+       "say": "Now times three. I always do the same thing to the top and the bottom, so five times three is fifteen and seven times three is twenty-one.",
+       "write": "\\frac{5}{7}=\\frac{5\\times 3}{7\\times 3}=\\frac{15}{21}",
+       "mark": null
+      },
+      {
+       "say": "And times five for the third one: twenty-five over thirty-five. Any number works, as long as the top and the bottom get the same one.",
+       "write": "\\frac{5}{7}=\\frac{5\\times 5}{7\\times 5}=\\frac{25}{35}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{5}{7}=\\frac{10}{14}",
+       "why": "multiply top and bottom by 2"
+      },
+      {
+       "tex": "\\frac{5}{7}=\\frac{15}{21}",
+       "why": "multiply top and bottom by 3"
+      },
+      {
+       "tex": "\\frac{5}{7}=\\frac{25}{35}",
+       "why": "multiply top and bottom by 5"
+      }
+     ],
+     "answer": "\\(\\frac{10}{14},\\ \\frac{15}{21},\\ \\frac{25}{35}\\) (any three valid ones)"
+    },
+    {
+     "level": "medium",
+     "question": "Fill in the missing number: \\(\\frac{3}{8}=\\frac{?}{40}\\)",
+     "visual": null,
+     "board": [
+      {
+       "say": "This time the top is missing. The bottoms are both known, so I compare them. How do I get from 8 to 40? I need the number that 8 is multiplied by to make 40.",
+       "write": "8\\times ? = 40",
+       "mark": "circle"
+      },
+      {
+       "say": "It's times five, because 8 times 5 is 40. The bottom was multiplied by five, so the top must be multiplied by five too, otherwise the fraction changes. 3 times 5 is 15.",
+       "write": "3\\times 5 = 15",
+       "mark": "arrow"
+      },
+      {
+       "say": "So the missing number is 15. Three eighths and fifteen fortieths are the same amount.",
+       "write": "\\frac{3}{8}=\\frac{15}{40}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "40\\div 8=5",
+       "why": "find the multiplier on the denominator"
+      },
+      {
+       "tex": "3\\times 5=15",
+       "why": "same multiplier on the numerator"
+      },
+      {
+       "tex": "\\frac{3}{8}=\\frac{15}{40}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(15\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Fill in the missing number: \\(\\frac{2}{3}=\\frac{?}{12}\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "hint": "Compare the bottoms: what do you multiply 3 by to get 12? Then do the same to the top.",
+     "solution": [
+      {
+       "tex": "12\\div 3=4",
+       "why": "multiplier"
+      },
+      {
+       "tex": "2\\times4=8",
+       "why": "apply to top"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Which fraction is equivalent to \\(\\frac{3}{4}\\)?",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(\\frac{6}{8}\\)",
+      "\\(\\frac{6}{7}\\)",
+      "\\(\\frac{4}{5}\\)",
+      "\\(\\frac{9}{16}\\)"
+     ],
+     "answer": 0,
+     "hint": "Pick any number, like 2, and multiply both the top and the bottom of 3/4 by it. Which option matches?",
+     "solution": [
+      {
+       "tex": "\\frac{3\\times2}{4\\times2}=\\frac{6}{8}",
+       "why": "times 2 both"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Fill in the missing number: \\(\\frac{5}{9}=\\frac{35}{?}\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 63,
+     "tol": 0,
+     "hint": "Compare the tops this time: what do you multiply 5 by to get 35? Then do the same to the bottom.",
+     "solution": [
+      {
+       "tex": "35\\div5=7",
+       "why": "multiplier"
+      },
+      {
+       "tex": "9\\times7=63",
+       "why": "apply to bottom"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write \\(2\\frac{3}{5}\\) as an improper fraction.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "13/5"
+     ],
+     "hint": "An improper fraction has a top bigger than its bottom. First turn the 2 wholes into fifths: how many fifths are in 2 wholes? Then add the 3 fifths.",
+     "solution": [
+      {
+       "tex": "2\\frac{3}{5}=\\frac{2\\times5+3}{5}",
+       "why": "turn 2 wholes into fifths"
+      },
+      {
+       "tex": "\\frac{13}{5}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which of these is NOT equivalent to \\(\\frac{3}{5}\\)?",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(\\frac{9}{15}\\)",
+      "\\(\\frac{12}{20}\\)",
+      "\\(\\frac{18}{32}\\)",
+      "\\(\\frac{30}{50}\\)"
+     ],
+     "answer": 2,
+     "hint": "For each option, work out what the 3 and the 5 were multiplied by. If the two multipliers are different, it isn't equivalent.",
+     "solution": [
+      {
+       "tex": "\\frac{18}{32}\\to \\frac{18\\div6}{32\\div6}\\ \\text{is not a whole number}",
+       "why": "5 does not go into 32 a whole number of times"
+      },
+      {
+       "tex": "3\\times6=18\\ \\text{but}\\ 5\\times6=30\\neq32",
+       "why": "the multipliers do not match"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A fraction is equivalent to \\(\\frac{4}{7}\\). Its numerator and denominator add up to 55. What is the numerator?",
+     "visual": null,
+     "type": "num",
+     "answer": 20,
+     "tol": 0,
+     "hint": "Call the multiplier k, so the fraction is 4k over 7k. The top and the bottom added together must make 55.",
+     "solution": [
+      {
+       "tex": "4k+7k=55",
+       "why": "numerator + denominator"
+      },
+      {
+       "tex": "11k=55\\Rightarrow k=5",
+       "why": "solve"
+      },
+      {
+       "tex": "4\\times5=20",
+       "why": "numerator (fraction is 20/35)"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Changing only the top or only the bottom. Whatever you do to one, you must do to the other.",
+    "Adding the same number to the top and bottom doesn't keep the value: \\(\\frac{2}{3}\\) is NOT \\(\\frac{4}{5}\\)."
+   ],
+   "tip": "Look at the denominators first to spot the multiplier, then use the same multiplier on the numerator."
+  },
+  {
+   "id": "2-2",
+   "title": "Simplifying fractions",
+   "rule": {
+    "heading": "Simplest form",
+    "points": [
+     "A fraction is in simplest form when the numerator and denominator share no common factor except 1.",
+     "To simplify, find the HCF (highest common factor: the biggest number that divides into both), then divide the top and the bottom by it.",
+     "If the HCF is 1, the fraction is already as simple as it can be."
+    ],
+    "tex": [
+     "\\frac{24}{36}=\\frac{24\\div12}{36\\div12}=\\frac{2}{3}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Simplify \\(\\frac{15}{25}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Simplifying means writing the same fraction with the smallest possible numbers. It's the opposite of making equivalent fractions: now we divide the top and bottom instead of multiplying.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "To do it in one go, we divide the top and the bottom by their HCF, the highest common factor. That's the biggest number that divides exactly into both.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Step one: find the HCF of 15 and 25. The factors of 15 are 1, 3, 5 and 15. The factors of 25 are 1, 5 and 25. The biggest number in both lists is 5.",
+       "write": "\\text{HCF}=5",
+       "mark": "circle"
+      },
+      {
+       "say": "Step two: divide the top and the bottom by 5. That's fifteen divided by five, over twenty-five divided by five.",
+       "write": "\\frac{15\\div5}{25\\div5}",
+       "mark": "underline"
+      },
+      {
+       "say": "That leaves three over five. Three and five share no factor except one, so we can't simplify any more. We're done.",
+       "write": "\\frac{3}{5}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{HCF}(15,25)=5",
+       "why": "find the HCF"
+      },
+      {
+       "tex": "\\frac{15\\div5}{25\\div5}",
+       "why": "divide both by the HCF"
+      },
+      {
+       "tex": "\\frac{3}{5}",
+       "why": "simplest form"
+      }
+     ],
+     "answer": "\\(\\frac{3}{5}\\)"
+    },
+    {
+     "level": "medium",
+     "question": "True or false: \\(\\frac{18}{36}=\\frac{3}{6}\\)?",
+     "visual": null,
+     "board": [
+      {
+       "say": "To check whether two fractions are equal, I put each one in simplest form and compare. On the left, the HCF of 18 and 36 is 18, so dividing both by 18 gives one half.",
+       "write": "\\frac{18}{36}=\\frac{18\\div18}{36\\div18}=\\frac12",
+       "mark": "arrow"
+      },
+      {
+       "say": "On the right, the HCF of 3 and 6 is 3. Dividing the top and the bottom by 3 gives one half too.",
+       "write": "\\frac{3}{6}=\\frac{3\\div3}{6\\div3}=\\frac12",
+       "mark": "arrow"
+      },
+      {
+       "say": "Both simplify to one half, so they're the same amount. The statement is true.",
+       "write": "\\text{True}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{18}{36}=\\frac12",
+       "why": "divide by 18"
+      },
+      {
+       "tex": "\\frac36=\\frac12",
+       "why": "divide by 3"
+      },
+      {
+       "tex": "\\text{True}",
+       "why": "same simplest form"
+      }
+     ],
+     "answer": "True"
+    },
+    {
+     "level": "exam",
+     "question": "Write \\(\\frac{84}{126}\\) in its simplest form.",
+     "visual": null,
+     "board": [
+      {
+       "say": "These numbers are bigger, so I find the HCF using prime factors, which are the prime numbers that multiply to make a number. 84 is 2 times 2 times 3 times 7, and 126 is 2 times 3 times 3 times 7.",
+       "write": "84=2^2\\times3\\times7,\\ 126=2\\times3^2\\times7",
+       "mark": null
+      },
+      {
+       "say": "The primes they share are one 2, one 3 and one 7. Multiplying those gives 2 times 3 times 7, which is 42. So the HCF is 42.",
+       "write": "\\text{HCF}=42",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I divide the top and the bottom by 42. Eighty-four divided by 42 is 2, and 126 divided by 42 is 3. The answer is two thirds.",
+       "write": "\\frac{84\\div42}{126\\div42}=\\frac{2}{3}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "84=2^2\\times3\\times7,\\ 126=2\\times3^2\\times7",
+       "why": "prime factors"
+      },
+      {
+       "tex": "\\text{HCF}=2\\times3\\times7=42",
+       "why": "common factors"
+      },
+      {
+       "tex": "\\frac{84}{126}=\\frac23",
+       "why": "divide by 42"
+      }
+     ],
+     "answer": "\\(\\frac{2}{3}\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Simplify \\(\\frac{36}{48}\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "3/4"
+     ],
+     "hint": "Find the HCF of 36 and 48 (the biggest number that goes into both), then divide the top and the bottom by it.",
+     "solution": [
+      {
+       "tex": "\\frac{36\\div12}{48\\div12}=\\frac34",
+       "why": "divide by 12"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Simplify \\(\\frac{18}{27}\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "2/3"
+     ],
+     "hint": "List the factors of 18 and of 27. What's the biggest one they share? Divide the top and the bottom by it.",
+     "solution": [
+      {
+       "tex": "\\frac{18\\div9}{27\\div9}=\\frac23",
+       "why": "divide by 9"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "True or false: \\(\\frac{14}{21}=\\frac{22}{33}\\)",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "hint": "Simplify each fraction separately and see whether they end up the same.",
+     "solution": [
+      {
+       "tex": "\\frac{14}{21}=\\frac23",
+       "why": "÷7"
+      },
+      {
+       "tex": "\\frac{22}{33}=\\frac23",
+       "why": "÷11"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify \\(\\frac{63}{84}\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "3/4"
+     ],
+     "hint": "Find a number that divides into both 63 and 84. Try 7 first, then see whether you can go further.",
+     "solution": [
+      {
+       "tex": "\\frac{63\\div21}{84\\div21}=\\frac34",
+       "why": "÷21"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Simplify \\(\\frac{144}{180}\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "4/5"
+     ],
+     "hint": "Divide the top and the bottom by any common factor you spot, such as 4, then keep going until nothing else is shared.",
+     "solution": [
+      {
+       "tex": "\\text{HCF}=36",
+       "why": "144=4×36, 180=5×36"
+      },
+      {
+       "tex": "\\frac45",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Simplify \\(\\frac{252}{378}\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "2/3"
+     ],
+     "hint": "If the HCF isn't obvious, divide the top and the bottom by any common factor you spot (try 2, 3 or 7) and repeat until you can't go further.",
+     "solution": [
+      {
+       "tex": "252\\div126=2,\\ 378\\div126=3",
+       "why": "HCF is 126"
+      },
+      {
+       "tex": "\\frac23",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Dividing by a common factor that isn't the highest one means you must keep going until nothing else is shared.",
+    "Dividing only the numerator. You must divide the top and the bottom."
+   ],
+   "tip": "If you're not sure of the HCF, divide by any common factor you spot and repeat until you can't go any further."
+  },
+  {
+   "id": "2-3",
+   "title": "Adding and subtracting fractions",
+   "rule": {
+    "heading": "Add and subtract fractions",
+    "points": [
+     "The rule: make the denominators the same (a common denominator), then add or subtract the numerators.",
+     "Question Type 1: the denominators are already the same. Keep the denominator and add or subtract the tops.",
+     "Question Type 2: the denominators are different. Use the LCM (lowest common multiple, the smallest number both denominators divide into) as the new denominator.",
+     "Mixed numbers (a whole number plus a fraction): convert them to improper fractions first, or use the calculator's mixed-number key."
+    ],
+    "tex": [
+     "\\frac{a}{c}+\\frac{b}{c}=\\frac{a+b}{c}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Work out \\(\\frac16+\\frac46\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "To add or subtract fractions, the pieces must be the same size. That means the denominators have to match. Then we just count the pieces by adding or subtracting the numerators.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "If the denominators already match, the job is easy. If they don't, we first rewrite the fractions as equivalent fractions that do.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The denominators are both 6, so the pieces are the same size and there's nothing to fix. I add the numerators and keep the six on the bottom.",
+       "write": "\\frac16+\\frac46=\\frac{1+4}{6}",
+       "mark": "underline"
+      },
+      {
+       "say": "One plus four is five. So the answer is five sixths.",
+       "write": "\\frac56",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{1+4}{6}",
+       "why": "same denominator: add the tops"
+      },
+      {
+       "tex": "\\frac56",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(\\frac56\\)",
+     "label": "Question Type 1 (same denominators)",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Work out \\(\\frac35+\\frac29\\) without a calculator.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The denominators are different, so the pieces are different sizes. I need a common denominator. I use the LCM, the smallest number that both 5 and 9 divide into. That's 45.",
+       "write": "\\text{LCM}(5,9)=45",
+       "mark": "circle"
+      },
+      {
+       "say": "To get 45 on the bottom of the first fraction, I multiply 5 by 9. So I multiply the top by 9 as well: 3 times 9 is 27.",
+       "write": "\\frac{3\\times9}{5\\times9}=\\frac{27}{45}",
+       "mark": "arrow"
+      },
+      {
+       "say": "For the second fraction, 9 times 5 is 45, so I multiply the top and the bottom by 5. That gives 10 over 45.",
+       "write": "\\frac{2\\times5}{9\\times5}=\\frac{10}{45}",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now both fractions have 45 on the bottom, so I add the tops: 27 plus 10 is 37. The answer is thirty-seven forty-fifths.",
+       "write": "\\frac{27}{45}+\\frac{10}{45}=\\frac{37}{45}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{3}{5}+\\frac{2}{9}=\\frac{3\\times9}{5\\times9}+\\frac{2\\times5}{9\\times5}",
+       "why": "LCM is 45"
+      },
+      {
+       "tex": "=\\frac{27}{45}+\\frac{10}{45}",
+       "why": "common denominator"
+      },
+      {
+       "tex": "=\\frac{37}{45}",
+       "why": "add numerators"
+      }
+     ],
+     "answer": "\\(\\frac{37}{45}\\)",
+     "label": "Question Type 2 (different denominators)",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Use your calculator: \\(4\\frac18-3\\frac1{16}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "With a calculator I just need to enter the mixed numbers correctly. Press SHIFT then the fraction key to get the mixed-number template: whole number, then top, then bottom. Key names can differ between models.",
+       "write": null,
+       "mark": null,
+       "calc": "SHIFT a b/c 4 ▶ 1 ▶ 8 ▶ −"
+      },
+      {
+       "say": "I enter the second mixed number the same way, with the minus sign between them, then press equals.",
+       "write": null,
+       "mark": null,
+       "calc": "SHIFT a b/c 3 ▶ 1 ▶ 16 EXE"
+      },
+      {
+       "say": "The display shows seventeen over sixteen. I can check by hand: 33 over 8 is 66 over 16, and 3 and 1 over 16 is 49 over 16. The difference is 17 over 16.",
+       "write": "\\frac{17}{16}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4\\frac18=\\frac{33}{8}=\\frac{66}{16}",
+       "why": "improper, denominator 16"
+      },
+      {
+       "tex": "3\\frac1{16}=\\frac{49}{16}",
+       "why": "improper"
+      },
+      {
+       "tex": "\\frac{66-49}{16}=\\frac{17}{16}\\ (=1\\frac1{16})",
+       "why": "subtract"
+      }
+     ],
+     "answer": "\\(\\frac{17}{16}=1\\frac{1}{16}\\)",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Work out \\(\\frac38+\\frac18\\). Give the answer in simplest form.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "1/2"
+     ],
+     "hint": "The denominators already match, so just add the numerators. Then see whether the answer simplifies.",
+     "solution": [
+      {
+       "tex": "\\frac48=\\frac12",
+       "why": "simplify"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Work out \\(\\frac23+\\frac14\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "11/12"
+     ],
+     "hint": "The denominators are different. Find the LCM of 3 and 4 and rewrite both fractions with it on the bottom.",
+     "solution": [
+      {
+       "tex": "\\frac{8}{12}+\\frac{3}{12}=\\frac{11}{12}",
+       "why": "common denominator 12"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Work out \\(\\frac56-\\frac38\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "11/24"
+     ],
+     "hint": "Find the LCM of 6 and 8, rewrite both fractions with it on the bottom, then subtract the tops.",
+     "solution": [
+      {
+       "tex": "\\frac{20}{24}-\\frac{9}{24}=\\frac{11}{24}",
+       "why": "denominator 24"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Work out \\(2\\frac14+1\\frac1{16}+3\\frac38\\) as an improper fraction.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "107/16"
+     ],
+     "hint": "Turn each mixed number into an improper fraction (top bigger than bottom), then find a denominator that 4, 16 and 8 all divide into.",
+     "solution": [
+      {
+       "tex": "\\frac94+\\frac{17}{16}+\\frac{27}{8}=\\frac{36}{16}+\\frac{17}{16}+\\frac{54}{16}",
+       "why": "common denominator 16"
+      },
+      {
+       "tex": "\\frac{107}{16}\\ (=6\\frac{11}{16})",
+       "why": "add"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Work out \\(3\\frac25-1\\frac7{10}\\) as a decimal.",
+     "visual": null,
+     "type": "num",
+     "answer": 1.7,
+     "tol": 0.001,
+     "hint": "Turn both mixed numbers into improper fractions, then use a denominator that both 5 and 10 divide into.",
+     "solution": [
+      {
+       "tex": "\\frac{17}{5}-\\frac{17}{10}=\\frac{34}{10}-\\frac{17}{10}",
+       "why": "denominator 10"
+      },
+      {
+       "tex": "\\frac{17}{10}=1.7",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Adding the denominators as well: \\(\\frac13+\\frac14\\ne\\frac27\\).",
+    "Forgetting to multiply the numerator when you change the denominator.",
+    "Subtracting mixed numbers by treating the whole parts and the fraction parts separately, which goes wrong when you need to borrow. Convert to improper fractions first."
+   ],
+   "tip": "Write the LCM next to the question first. It stops you drifting onto the wrong denominator."
+  },
+  {
+   "id": "2-4",
+   "title": "Multiplying and dividing fractions",
+   "rule": {
+    "heading": "Multiply top x top, bottom x bottom; divide with Keep-Change-Flip",
+    "points": [
+     "To multiply: multiply the numerators together and the denominators together, e.g. \\(\\frac13\\times\\frac58=\\frac5{24}\\).",
+     "Mixed numbers: change them to improper fractions first.",
+     "To divide: Keep the first fraction, Change the divide sign to multiply, and Flip the second fraction upside down."
+    ],
+    "tex": [
+     "\\frac ab\\times\\frac cd=\\frac{ac}{bd}",
+     "\\frac ab\\div\\frac cd=\\frac ab\\times\\frac dc"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Work out \\(1\\frac12\\times\\frac37\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "To multiply fractions we just multiply straight across: top times top, and bottom times bottom. We don't need a common denominator.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "If a question has a mixed number, we first turn it into an improper fraction, which is a fraction whose top is bigger than its bottom.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "There's a mixed number, one and a half, so I turn it into an improper fraction. One whole is two halves, and with the extra half that makes three halves.",
+       "write": "1\\frac12=\\frac22+\\frac12=\\frac32",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I multiply straight across: top times top is 3 times 3, which is 9, and bottom times bottom is 2 times 7, which is 14.",
+       "write": "\\frac32\\times\\frac37=\\frac{9}{14}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "1\\frac12=\\frac32",
+       "why": "improper fraction"
+      },
+      {
+       "tex": "\\frac32\\times\\frac37=\\frac{3\\times3}{2\\times7}",
+       "why": "top × top, bottom × bottom"
+      },
+      {
+       "tex": "=\\frac9{14}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(\\frac{9}{14}\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Work out \\(2\\frac14\\div3\\frac13\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Mixed numbers again, so I convert both. Two and a quarter is nine quarters, and three and a third is ten thirds. Now I have nine quarters divided by ten thirds.",
+       "write": "\\frac94\\div\\frac{10}{3}",
+       "mark": "circle"
+      },
+      {
+       "say": "To divide by a fraction I use keep, change, flip. I keep nine quarters, change the divide into a times, and flip the second fraction upside down, so ten thirds becomes three tenths.",
+       "write": "=\\frac94\\times\\frac3{10}",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now I multiply straight across: 9 times 3 is 27, and 4 times 10 is 40. The answer is twenty-seven fortieths.",
+       "write": "=\\frac{27}{40}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac94\\div\\frac{10}3",
+       "why": "improper fractions"
+      },
+      {
+       "tex": "=\\frac94\\times\\frac{3}{10}",
+       "why": "keep, change, flip"
+      },
+      {
+       "tex": "=\\frac{27}{40}",
+       "why": "multiply"
+      }
+     ],
+     "answer": "\\(\\frac{27}{40}\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Work out \\(\\left(2\\frac14-1\\frac15\\right)\\div2\\frac13\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Brackets come first, but there are mixed numbers inside, so I convert everything to improper fractions: nine quarters, six fifths and seven thirds.",
+       "write": "\\left(\\frac94-\\frac65\\right)\\div\\frac73",
+       "mark": "circle"
+      },
+      {
+       "say": "Inside the bracket I'm subtracting, so I need a common denominator. Four and five both go into twenty. Nine quarters is 45 twentieths, six fifths is 24 twentieths, and the difference is 21 twentieths.",
+       "write": "\\left(\\frac{45}{20}-\\frac{24}{20}\\right)\\div\\frac73=\\frac{21}{20}\\div\\frac73",
+       "mark": null
+      },
+      {
+       "say": "Next I divide by seven thirds. Keep, change, flip: 21 over 20 times 3 over 7. Multiplying across gives 63 over 140.",
+       "write": "\\frac{21}{20}\\times\\frac37=\\frac{63}{140}",
+       "mark": "arrow"
+      },
+      {
+       "say": "Seven goes into both 63 and 140, so I divide the top and the bottom by seven. That simplifies to nine over twenty.",
+       "write": "\\frac{9}{20}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\left(\\frac94-\\frac65\\right)\\div\\frac73",
+       "why": "improper fractions"
+      },
+      {
+       "tex": "=\\frac{21}{20}\\div\\frac73",
+       "why": "bracket first (denominator 20)"
+      },
+      {
+       "tex": "=\\frac{21}{20}\\times\\frac37=\\frac{63}{140}",
+       "why": "keep, change, flip"
+      },
+      {
+       "tex": "=\\frac9{20}",
+       "why": "simplify by 7"
+      }
+     ],
+     "answer": "\\(\\frac{9}{20}\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Work out \\(\\frac25\\times\\frac34\\) in simplest form.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "3/10"
+     ],
+     "hint": "Multiply the tops, multiply the bottoms, then simplify.",
+     "solution": [
+      {
+       "tex": "\\frac{6}{20}=\\frac3{10}",
+       "why": "simplify"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Work out \\(\\frac34\\div\\frac38\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "hint": "Use keep, change, flip: keep 3/4, change ÷ to ×, and flip 3/8 upside down.",
+     "solution": [
+      {
+       "tex": "\\frac34\\times\\frac83=\\frac{24}{12}=2",
+       "why": "flip and multiply"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Work out \\(1\\frac23\\times2\\frac14\\) as a decimal.",
+     "visual": null,
+     "type": "num",
+     "answer": 3.75,
+     "tol": 0.001,
+     "hint": "Change both mixed numbers to improper fractions first, then multiply straight across.",
+     "solution": [
+      {
+       "tex": "\\frac53\\times\\frac94=\\frac{45}{12}",
+       "why": "multiply"
+      },
+      {
+       "tex": "\\frac{15}4=3.75",
+       "why": "simplify"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Work out \\(2\\frac25\\div1\\frac15\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "hint": "Change both mixed numbers to improper fractions first. Then use keep, change, flip.",
+     "solution": [
+      {
+       "tex": "\\frac{12}5\\times\\frac56=2",
+       "why": "flip and multiply"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Work out \\(\\frac56\\) of 18.",
+     "visual": null,
+     "type": "num",
+     "answer": 15,
+     "tol": 0,
+     "hint": "'Of' means multiply. If it helps, write 18 as 18 over 1.",
+     "solution": [
+      {
+       "tex": "\\frac56\\times18=15",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Work out \\(\\left(\\frac34+\\frac12\\right)\\div\\frac58\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "hint": "Do the bracket first: you need a common denominator for 3/4 and 1/2. Then use keep, change, flip.",
+     "solution": [
+      {
+       "tex": "\\frac54\\div\\frac58=\\frac54\\times\\frac85",
+       "why": "bracket then flip"
+      },
+      {
+       "tex": "=2",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Flipping the FIRST fraction instead of the second.",
+    "Multiplying the whole parts and the fraction parts of mixed numbers separately: always convert to improper fractions first.",
+    "Cancelling across an addition instead of a multiplication."
+   ],
+   "tip": "Cross-cancel before you multiply to keep the numbers small. That means dividing a top and a bottom by the same common factor before multiplying."
+  },
+  {
+   "id": "2-5",
+   "title": "Fractions with decimals, and fraction word problems",
+   "rule": {
+    "heading": "Clear the decimals, then simplify",
+    "points": [
+     "Step 1: if there are decimals, turn them into whole numbers by multiplying the top and the bottom by 10, 100, ... (the same number on both).",
+     "Step 2: simplify.",
+     "Fraction of an amount: if one tenth (\\(\\frac1{10}\\)) is 25, then the whole is \\(25\\times10\\)."
+    ],
+    "tex": [
+     "\\frac{0.6}{0.8}=\\frac{6}{8}=\\frac34"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Simplify \\(\\frac{0.6}{0.8}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A fraction can have decimals on the top or bottom, like 0.6 over 0.8. That looks awkward. The idea is to multiply the top and the bottom by 10 or 100 until both are whole numbers.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Then it's an ordinary fraction that we can simplify. We'll also use fractions to work backwards from a part to the whole.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "There are decimals on the top and the bottom. I multiply both by ten to clear them, which moves each decimal point one place right. 0.6 becomes 6 and 0.8 becomes 8.",
+       "write": "\\frac{0.6\\times10}{0.8\\times10}=\\frac68",
+       "mark": "arrow"
+      },
+      {
+       "say": "Now it's six eighths. I divide the top and the bottom by 2, the biggest common factor, to get three quarters.",
+       "write": "\\frac34",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{0.6\\times10}{0.8\\times10}=\\frac68",
+       "why": "clear the decimals"
+      },
+      {
+       "tex": "\\frac34",
+       "why": "simplify"
+      }
+     ],
+     "answer": "\\(\\frac34\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Work out \\(0.6\\div0.12\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A divide can be written as a fraction, so this is 0.6 over 0.12. To clear both decimals I multiply the top and the bottom by a hundred. That gives sixty over twelve.",
+       "write": "\\frac{0.6}{0.12}=\\frac{60}{12}",
+       "mark": "arrow"
+      },
+      {
+       "say": "Sixty divided by twelve is five. So 0.6 divided by 0.12 is five.",
+       "write": "5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{0.6\\times100}{0.12\\times100}=\\frac{60}{12}",
+       "why": "multiply by 100"
+      },
+      {
+       "tex": "=5",
+       "why": "divide"
+      }
+     ],
+     "answer": "\\(5\\)"
+    },
+    {
+     "level": "exam",
+     "question": "One tenth of the students in a school do not have a phone. If 25 students do not have a phone, how many students are in the whole school?",
+     "visual": null,
+     "board": [
+      {
+       "say": "One tenth of the school means the school is split into ten equal parts, and one of those parts is 25 students. The whole school is all ten parts.",
+       "write": "\\frac1{10}=25",
+       "mark": "underline"
+      },
+      {
+       "say": "So I need ten lots of 25. Ten times 25 is 250 students.",
+       "write": "\\frac{10}{10}=25\\times10=250",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac1{10}\\text{ of the school}=25",
+       "why": "given"
+      },
+      {
+       "tex": "\\text{whole}=25\\times10",
+       "why": "ten tenths"
+      },
+      {
+       "tex": "=250",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(250\\) students"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Simplify \\(\\frac{0.3}{0.9}\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "1/3"
+     ],
+     "hint": "Multiply the top and the bottom by 10 to remove the decimals, then simplify.",
+     "solution": [
+      {
+       "tex": "\\frac39=\\frac13",
+       "why": "simplify"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Work out \\(\\frac{0.04}{0.2}\\) as a decimal.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.2,
+     "tol": 0.001,
+     "hint": "Multiply the top and the bottom by 100 so that both become whole numbers, then divide.",
+     "solution": [
+      {
+       "tex": "\\frac{4}{20}=0.2",
+       "why": "divide"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Work out \\(0.9\\div0.15\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "hint": "Write it as a fraction, 0.9 over 0.15. Multiply the top and the bottom by 100 to clear the decimals, then divide.",
+     "solution": [
+      {
+       "tex": "\\frac{90}{15}=6",
+       "why": "divide"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(\\frac25\\) of the students walk to school. 36 students walk. How many students are there?",
+     "visual": null,
+     "type": "num",
+     "answer": 90,
+     "tol": 0,
+     "hint": "2/5 means 2 parts out of 5. If 2 parts are 36 students, how many students is 1 part?",
+     "solution": [
+      {
+       "tex": "\\frac15=36\\div2=18",
+       "why": "fifth"
+      },
+      {
+       "tex": "18\\times5=90",
+       "why": "whole"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(\\frac38\\) of a number is 45. What is the number?",
+     "visual": null,
+     "type": "num",
+     "answer": 120,
+     "tol": 0,
+     "hint": "3/8 means 3 parts out of 8. If 3 parts make 45, how much is one part?",
+     "solution": [
+      {
+       "tex": "\\frac18=45\\div3=15",
+       "why": "one eighth"
+      },
+      {
+       "tex": "15\\times8=120",
+       "why": "whole"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(\\frac35\\) of a club are girls. \\(\\frac23\\) of the girls play chess. 48 girls play chess. How many are in the club?",
+     "visual": null,
+     "type": "num",
+     "answer": 120,
+     "tol": 0,
+     "hint": "Work backwards. 2/3 of the girls are 48, so find the number of girls first. Then those girls are 3/5 of the club.",
+     "solution": [
+      {
+       "tex": "\\text{girls}=48\\div\\frac23=72",
+       "why": "two thirds are 48"
+      },
+      {
+       "tex": "\\text{club}=72\\div\\frac35=120",
+       "why": "three fifths are 72"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Multiplying only the top by 10 when clearing decimals. The bottom needs it too.",
+    "Using the part as if it were the whole in 'one tenth is 25' type questions."
+   ],
+   "tip": "Think: 'if one part is this much, how many parts make the whole?'"
+  },
+  {
+   "id": "2-6",
+   "title": "What percentages are and converting",
+   "rule": {
+    "heading": "Percent means per hundred",
+    "points": [
+     "Per cent means 'out of 100'. 25% is 25 out of every 100.",
+     "Percentage to decimal: divide by 100. Decimal to percentage: multiply by 100.",
+     "Percentage to fraction: write it over 100, then simplify. Fraction to percentage: multiply by 100."
+    ],
+    "tex": [
+     "46\\%=\\frac{46}{100}=0.46=\\frac{23}{50}",
+     "\\frac23\\times100\\%=66.7\\%"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A jar contains 100 marbles and 68 are blue. What percentage are blue?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 190 200'><rect x='10' y='10' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='26' y='10' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='42' y='10' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='58' y='10' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='74' y='10' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='90' y='10' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='106' y='10' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='122' y='10' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='138' y='10' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='154' y='10' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='10' y='26' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='26' y='26' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='42' y='26' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='58' y='26' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='74' y='26' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='90' y='26' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='106' y='26' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='122' y='26' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='138' y='26' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='154' y='26' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='10' y='42' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='26' y='42' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='42' y='42' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='58' y='42' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='74' y='42' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='90' y='42' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='106' y='42' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='122' y='42' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='138' y='42' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='154' y='42' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='10' y='58' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='26' y='58' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='42' y='58' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='58' y='58' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='74' y='58' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='90' y='58' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='106' y='58' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='122' y='58' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='138' y='58' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='154' y='58' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='10' y='74' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='26' y='74' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='42' y='74' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='58' y='74' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='74' y='74' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='90' y='74' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='106' y='74' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='122' y='74' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='138' y='74' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='154' y='74' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='10' y='90' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='26' y='90' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='42' y='90' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='58' y='90' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='74' y='90' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='90' y='90' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='106' y='90' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='122' y='90' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='138' y='90' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='154' y='90' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='10' y='106' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='26' y='106' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='42' y='106' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='58' y='106' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='74' y='106' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='90' y='106' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='106' y='106' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='122' y='106' width='16' height='16' fill='currentColor' fill-opacity='0.55' stroke='currentColor' stroke-width='0.6'/><rect x='138' y='106' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='154' y='106' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='10' y='122' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='26' y='122' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='42' y='122' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='58' y='122' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='74' y='122' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='90' y='122' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='106' y='122' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='122' y='122' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='138' y='122' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='154' y='122' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='10' y='138' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='26' y='138' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='42' y='138' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='58' y='138' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='74' y='138' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='90' y='138' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='106' y='138' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='122' y='138' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='138' y='138' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='154' y='138' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='10' y='154' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='26' y='154' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='42' y='154' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='58' y='154' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='74' y='154' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='90' y='154' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='106' y='154' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='122' y='154' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='138' y='154' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><rect x='154' y='154' width='16' height='16' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='0.6'/><text x='95' y='190' font-size='14' text-anchor='middle' fill='currentColor'>68 shaded out of 100</text></svg>"
+     },
+     "board": [
+      {
+       "say": "'Per cent' comes from a Latin phrase meaning 'per hundred'. A percentage is just a fraction whose bottom number is 100.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "So 68% means 68 out of 100. We'll learn to swap between percentages, decimals and fractions, which are three ways of writing the same amount.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "There are exactly 100 marbles, and 68 are blue. 'Out of 100' is exactly what a percentage means, so the fraction is 68 over 100.",
+       "write": "\\frac{68}{100}",
+       "mark": "circle"
+      },
+      {
+       "say": "That's 68 per cent.",
+       "write": "68\\%",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{68}{100}",
+       "why": "out of 100"
+      },
+      {
+       "tex": "68\\%",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(68\\%\\)"
+    },
+    {
+     "level": "medium",
+     "question": "(a) Write 46% as a decimal and as a fraction in simplest form. (b) Write 0.23 as a percentage. (c) Write \\(\\frac23\\) as a percentage.",
+     "visual": null,
+     "board": [
+      {
+       "say": "46% to a decimal: per cent means per hundred, so I divide by 100. That moves the decimal point two places left: 0.46.",
+       "write": "46\\div100=0.46",
+       "mark": "arrow"
+      },
+      {
+       "say": "To make it a fraction I write 46 over 100, then simplify by dividing the top and the bottom by 2. That gives 23 over 50.",
+       "write": "\\frac{46}{100}=\\frac{23}{50}",
+       "mark": "circle"
+      },
+      {
+       "say": "Decimal to percentage goes the other way: multiply by 100. 0.23 times 100 is 23 per cent.",
+       "write": "0.23\\times100=23\\%",
+       "mark": "box"
+      },
+      {
+       "say": "Fraction to percentage: multiply by 100 as well. Two thirds is about 0.667, so times 100 gives 66.7%.",
+       "write": "\\frac23\\times100=66.7\\%",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "46\\%=0.46",
+       "why": "÷100"
+      },
+      {
+       "tex": "46\\%=\\frac{46}{100}=\\frac{23}{50}",
+       "why": "simplify by 2"
+      },
+      {
+       "tex": "0.23=23\\%",
+       "why": "×100"
+      },
+      {
+       "tex": "\\frac23=66.7\\%\\ (\\text{3 s.f.})",
+       "why": "×100"
+      }
+     ],
+     "answer": "\\(0.46,\\ \\frac{23}{50},\\ 23\\%,\\ 66.7\\%\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Write 0.25% as a fraction in simplest form.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Careful: this is a quarter of one per cent, not 25 per cent. The method is the same: divide by 100. 0.25 divided by 100 is 0.0025.",
+       "write": "0.25\\div100=0.0025",
+       "mark": "circle"
+      },
+      {
+       "say": "To write 0.0025 as a fraction, I count the decimal places. There are four, so it's 25 over 10 000.",
+       "write": "\\frac{25}{10000}",
+       "mark": null
+      },
+      {
+       "say": "I divide the top and the bottom by 25 to simplify. That gives one over 400.",
+       "write": "\\frac1{400}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "0.25\\%=\\frac{0.25}{100}=\\frac{25}{10000}",
+       "why": "over 100, clear decimals"
+      },
+      {
+       "tex": "=\\frac1{400}",
+       "why": "simplify by 25"
+      }
+     ],
+     "answer": "\\(\\frac{1}{400}\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Convert 0.74 to a percentage.",
+     "visual": null,
+     "type": "num",
+     "answer": 74,
+     "tol": 0,
+     "hint": "To change a decimal into a percentage, multiply by 100.",
+     "solution": [
+      {
+       "tex": "0.74\\times100=74",
+       "why": "percent"
+      }
+     ],
+     "unit": "%"
+    },
+    {
+     "level": "warm-up",
+     "q": "Write 3/8 as a percentage.",
+     "visual": null,
+     "type": "num",
+     "answer": 37.5,
+     "tol": 0.01,
+     "hint": "Divide 3 by 8 to get a decimal, then multiply by 100.",
+     "solution": [
+      {
+       "tex": "\\frac38=0.375=37.5\\%",
+       "why": "convert"
+      }
+     ],
+     "unit": "%"
+    },
+    {
+     "level": "medium",
+     "q": "Write 84% as a fraction in simplest form.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "21/25"
+     ],
+     "hint": "Write 84 over 100, then divide the top and the bottom by a common factor like 4.",
+     "solution": [
+      {
+       "tex": "\\frac{84}{100}=\\frac{21}{25}",
+       "why": "÷4"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write 0.6% as a decimal.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.006,
+     "tol": 1e-05,
+     "hint": "To change a percentage into a decimal, divide by 100: move the decimal point two places left.",
+     "solution": [
+      {
+       "tex": "0.6\\div100=0.006",
+       "why": "decimal"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Write 0.25% as a fraction in simplest form.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "1/400"
+     ],
+     "hint": "Divide by 100 first to get a decimal, then write that decimal as a fraction and simplify.",
+     "solution": [
+      {
+       "tex": "\\frac{0.25}{100}=\\frac1{400}",
+       "why": "simplify"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which list is in ascending order? Values: \\(\\frac7{20}\\), 0.34, 33%.",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "33%, 0.34, 7/20",
+      "7/20, 0.34, 33%",
+      "0.34, 33%, 7/20",
+      "33%, 7/20, 0.34"
+     ],
+     "answer": 0,
+     "hint": "Change each value to a decimal so you can compare them: 7/20 means 7 ÷ 20, and 33% means 33 ÷ 100.",
+     "solution": [
+      {
+       "tex": "33\\%=0.33,\\ \\frac7{20}=0.35",
+       "why": "decimals"
+      },
+      {
+       "tex": "0.33<0.34<0.35",
+       "why": "order"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Multiplying by 100 when you should divide (and the other way round). Percentage to decimal makes the number smaller: divide by 100.",
+    "Treating 0.25% as 25%."
+   ],
+   "tip": "Percentage to decimal: slide the decimal point two places to the LEFT."
+  },
+  {
+   "id": "2-7",
+   "title": "One number as a percentage of another, and percentage of an amount",
+   "rule": {
+    "heading": "Part over whole; percentage as a multiplier",
+    "points": [
+     "To write one number as a percentage of another: \\(\\frac{\\text{part}}{\\text{whole}}\\times100\\%\\). The part is the number you're asking about; the whole is the total.",
+     "To find a percentage of a number: change the percentage to a decimal, then multiply."
+    ],
+    "tex": [
+     "\\frac{\\text{part}}{\\text{whole}}\\times100\\%",
+     "20\\%\\text{ of }60=0.2\\times60=12"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Express 14 as a percentage of 35.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Two kinds of question appear in this section. One: 'what percentage is this part of the whole?' Two: 'what is 20% of this amount?'",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "For the first, divide the part by the whole and multiply by 100. For the second, turn the percentage into a decimal and multiply.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The part is the number we're asking about, fourteen. The whole is the total, thirty-five. So I write part over whole: fourteen over thirty-five.",
+       "write": "\\frac{14}{35}",
+       "mark": "circle"
+      },
+      {
+       "say": "I multiply by 100 to turn the fraction into a percentage. Fourteen divided by thirty-five is 0.4, and times 100 is 40 per cent.",
+       "write": "\\frac{14}{35}\\times100=40\\%",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{14}{35}\\times100\\%",
+       "why": "part ÷ whole × 100"
+      },
+      {
+       "tex": "=40\\%",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(40\\%\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Find 20% of 60.",
+     "visual": null,
+     "board": [
+      {
+       "say": "'Of' means multiply. First I turn 20% into a decimal by dividing by 100, which gives 0.2.",
+       "write": "20\\%=0.2",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I multiply the decimal by the amount: 0.2 times 60 is 12.",
+       "write": "0.2\\times60=12",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "20\\%=0.2",
+       "why": "÷100"
+      },
+      {
+       "tex": "0.2\\times60=12",
+       "why": "multiply"
+      }
+     ],
+     "answer": "\\(12\\)"
+    },
+    {
+     "level": "exam",
+     "question": "A class has 32 students. 37.5% are boys. How many are girls?",
+     "visual": null,
+     "board": [
+      {
+       "say": "First I find the boys. 37.5% as a decimal is 0.375, and I multiply it by the 32 students. That gives 12 boys.",
+       "write": "0.375\\times32=12",
+       "mark": "arrow"
+      },
+      {
+       "say": "The question asks for girls, which are all the rest. 32 minus 12 is 20.",
+       "write": "32-12=20",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "0.375\\times32=12",
+       "why": "boys"
+      },
+      {
+       "tex": "32-12=20",
+       "why": "girls"
+      }
+     ],
+     "answer": "\\(20\\) girls"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Express 48 as a percentage of 320.",
+     "visual": null,
+     "type": "num",
+     "answer": 15,
+     "tol": 0,
+     "hint": "The part is 48 and the whole is 320. Write part over whole, then multiply by 100.",
+     "solution": [
+      {
+       "tex": "\\frac{48}{320}\\times100=15",
+       "why": "percent"
+      }
+     ],
+     "unit": "%"
+    },
+    {
+     "level": "warm-up",
+     "q": "Find 35% of 240.",
+     "visual": null,
+     "type": "num",
+     "answer": 84,
+     "tol": 0,
+     "hint": "Change 35% to a decimal by dividing by 100, then multiply by 240.",
+     "solution": [
+      {
+       "tex": "0.35\\times240=84",
+       "why": "multiply"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find 0.01% of 60.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.006,
+     "tol": 1e-05,
+     "hint": "Change 0.01% to a decimal first by dividing by 100, then multiply by 60.",
+     "solution": [
+      {
+       "tex": "0.01\\div100=0.0001",
+       "why": "decimal"
+      },
+      {
+       "tex": "0.0001\\times60=0.006",
+       "why": "multiply"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find 7.5% of 640.",
+     "visual": null,
+     "type": "num",
+     "answer": 48,
+     "tol": 0,
+     "hint": "Change 7.5% to a decimal by dividing by 100, then multiply by 640.",
+     "solution": [
+      {
+       "tex": "0.075\\times640=48",
+       "why": "multiply"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Amy scores 36 out of 90. What percentage is this?",
+     "visual": null,
+     "type": "num",
+     "answer": 40,
+     "tol": 0,
+     "hint": "The part is 36 and the whole is 90. Write part over whole, then multiply by 100.",
+     "solution": [
+      {
+       "tex": "\\frac{36}{90}\\times100=40",
+       "why": "percent"
+      }
+     ],
+     "unit": "%"
+    },
+    {
+     "level": "exam",
+     "q": "In a survey, 18 of 45 people said yes. What percentage did NOT say yes?",
+     "visual": null,
+     "type": "num",
+     "answer": 60,
+     "tol": 0,
+     "hint": "First work out how many people did NOT say yes. Then write that as part over whole, times 100.",
+     "solution": [
+      {
+       "tex": "45-18=27",
+       "why": "said no"
+      },
+      {
+       "tex": "\\frac{27}{45}\\times100=60",
+       "why": "percent"
+      }
+     ],
+     "unit": "%"
+    }
+   ],
+   "traps": [
+    "Dividing the whole by the part (flipping the fraction). The part goes on the top.",
+    "Forgetting to change the percentage to a decimal before multiplying."
+   ],
+   "tip": "Part over whole should be less than 1 (under 100%) unless the part is bigger than the whole. If it isn't, you may have it upside down."
+  },
+  {
+   "id": "2-8",
+   "title": "Percentage increase and decrease",
+   "rule": {
+    "heading": "Percentage change",
+    "points": [
+     "Percentage change = \\(\\frac{\\text{new}-\\text{original}}{\\text{original}}\\times100\\%\\). The 'original' is the value you started with.",
+     "An increase gives a positive answer; a decrease gives a negative one.",
+     "Always divide by the ORIGINAL value."
+    ],
+    "tex": [
+     "\\%\\text{ change}=\\frac{\\text{new}-\\text{original}}{\\text{original}}\\times100\\%"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the percentage change from 56 to 61.6.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Percentage change tells us how much something has gone up or down compared with where it started. It's the change divided by the original value, written as a percentage.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The change is the new value minus the original value. If it's positive, the number went up. If it's negative, it went down.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The new value is 61.6 and the original is 56. The change is new minus original, and that goes on the top. The original goes on the bottom.",
+       "write": "\\frac{61.6-56}{56}\\times100\\%",
+       "mark": "circle"
+      },
+      {
+       "say": "61.6 minus 56 is 5.6, and 5.6 over 56 is 0.1. Times 100 gives 10 per cent, so it's a 10% increase.",
+       "write": "\\frac{5.6}{56}\\times100\\%=10\\%",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{61.6-56}{56}\\times100\\%",
+       "why": "formula"
+      },
+      {
+       "tex": "=\\frac{5.6}{56}\\times100\\%=10\\%",
+       "why": "increase of 10%"
+      }
+     ],
+     "answer": "\\(10\\%\\text{ increase}\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Find the percentage change from 300 to 267.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Same formula: new minus original, over original. The new value, 267, is smaller than 300, so I expect a negative answer.",
+       "write": "\\frac{267-300}{300}\\times100\\%",
+       "mark": "circle"
+      },
+      {
+       "say": "267 minus 300 is minus 33. Minus 33 over 300 is minus 0.11, and times 100 gives minus 11%. That's an 11% decrease.",
+       "write": "=-11\\%",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{267-300}{300}\\times100\\%=\\frac{-33}{300}\\times100\\%",
+       "why": "formula"
+      },
+      {
+       "tex": "=-11\\%",
+       "why": "11% decrease"
+      }
+     ],
+     "answer": "\\(11\\%\\text{ decrease}\\)"
+    },
+    {
+     "level": "exam",
+     "question": "A town's population rises from 48 600 to 53 046. Find the percentage increase, to 3 significant figures.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Same formula again. The original is the starting population, 48 600, so that goes on the bottom. The new one, 53 046, goes in the top part.",
+       "write": "\\frac{53046-48600}{48600}\\times100\\%",
+       "mark": "circle"
+      },
+      {
+       "say": "The difference, 53 046 minus 48 600, is 4446. So I need 4446 over 48 600, times 100.",
+       "write": "\\frac{4446}{48600}\\times100\\%",
+       "mark": null
+      },
+      {
+       "say": "The calculator gives 9.148 and so on. The question wants 3 significant figures, which means three digits starting from the first non-zero one. That gives 9.15%.",
+       "write": "9.15\\%",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{53046-48600}{48600}\\times100",
+       "why": "formula"
+      },
+      {
+       "tex": "=\\frac{4446}{48600}\\times100=9.148\\ldots",
+       "why": "calculator"
+      },
+      {
+       "tex": "9.15\\%\\ (\\text{3 s.f.})",
+       "why": "round"
+      }
+     ],
+     "answer": "\\(9.15\\%\\)",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the percentage increase from 80 to 92.",
+     "visual": null,
+     "type": "num",
+     "answer": 15,
+     "tol": 0,
+     "hint": "Work out the change first: new minus original. Then divide by the original and multiply by 100.",
+     "solution": [
+      {
+       "tex": "\\frac{92-80}{80}\\times100=15",
+       "why": "percent"
+      }
+     ],
+     "unit": "%"
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the percentage change from 250 to 200.",
+     "visual": null,
+     "type": "num",
+     "answer": -20,
+     "tol": 0,
+     "hint": "The new value is smaller, so expect a negative answer. Divide the change by the original, 250.",
+     "solution": [
+      {
+       "tex": "\\frac{200-250}{250}\\times100=-20",
+       "why": "percent"
+      }
+     ],
+     "unit": "%"
+    },
+    {
+     "level": "medium",
+     "q": "A price rises from £12.50 to £15. Find the percentage increase.",
+     "visual": null,
+     "type": "num",
+     "answer": 20,
+     "tol": 0,
+     "hint": "The original is £12.50. Work out new minus original, then divide by 12.5.",
+     "solution": [
+      {
+       "tex": "\\frac{15-12.5}{12.5}\\times100=20",
+       "why": "percent"
+      }
+     ],
+     "unit": "%"
+    },
+    {
+     "level": "medium",
+     "q": "A number goes from 0.8 to 1.2. Percentage increase?",
+     "visual": null,
+     "type": "num",
+     "answer": 50,
+     "tol": 0,
+     "hint": "The original is 0.8. Work out new minus original first, then divide by 0.8.",
+     "solution": [
+      {
+       "tex": "\\frac{0.4}{0.8}\\times100=50",
+       "why": "percent"
+      }
+     ],
+     "unit": "%"
+    },
+    {
+     "level": "exam",
+     "q": "A shop buys a coat for £64 and sells it for £80. Find the percentage profit.",
+     "visual": null,
+     "type": "num",
+     "answer": 25,
+     "tol": 0,
+     "hint": "Profit is the selling price minus the cost price. Divide the profit by the cost price (the original), then multiply by 100.",
+     "solution": [
+      {
+       "tex": "\\frac{80-64}{64}\\times100=25",
+       "why": "percent"
+      }
+     ],
+     "unit": "%"
+    },
+    {
+     "level": "exam",
+     "q": "A phone falls in price from £480 to £420. Find the percentage decrease.",
+     "visual": null,
+     "type": "num",
+     "answer": 12.5,
+     "tol": 0.01,
+     "hint": "Work out how much the price dropped first. Then divide that by the original price, 480.",
+     "solution": [
+      {
+       "tex": "\\frac{60}{480}\\times100=12.5",
+       "why": "percent"
+      }
+     ],
+     "unit": "%"
+    }
+   ],
+   "traps": [
+    "Dividing by the new value instead of the original.",
+    "Getting new − original the wrong way round, which gives the wrong sign."
+   ],
+   "tip": "Say 'change over original' every time."
+  },
+  {
+   "id": "2-9",
+   "title": "New value after a percentage change: multipliers and bar models",
+   "rule": {
+    "heading": "Multiplier method and bar-model method",
+    "points": [
+     "A multiplier is the number you multiply by to get the new value. Increase by p%: multiplier = \\(1+\\frac{p}{100}\\). Decrease by p%: multiplier = \\(1-\\frac p{100}\\).",
+     "For example, increase by 10%: multiply by 1.1. Decrease by 10%: multiply by 0.9.",
+     "Bar model: draw a bar where 100% is the original, find 1%, then scale up to the new percentage.",
+     "Repeated change (such as the same percentage each year): multiply by the multiplier each time, so \\(\\text{multiplier}^n\\) for n times."
+    ],
+    "tex": [
+     "\\text{new}=\\text{original}\\times\\text{multiplier}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Increase 72 by 112%.",
+     "visual": null,
+     "board": [
+      {
+       "say": "There's a quick way to find a value after a percentage change: the multiplier. A multiplier is the one number we multiply by to get straight to the answer.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "100% is the original amount. An increase of 10% leaves us with 110%, which is 1.1 as a decimal. So the multiplier is 1.1.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "This is an increase, so the multiplier is one plus the percentage as a decimal. The 1 stands for the original 100%, and 112 over 100 is 1.12.",
+       "write": "1+\\frac{112}{100}=1+1.12",
+       "mark": "circle"
+      },
+      {
+       "say": "That makes the multiplier 1 plus 1.12, which is 2.12. I multiply 72 by 2.12 to get 152.64.",
+       "write": "72\\times2.12=152.64",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "1+\\frac{112}{100}=2.12",
+       "why": "multiplier"
+      },
+      {
+       "tex": "72\\times2.12=152.64",
+       "why": "new value"
+      }
+     ],
+     "answer": "\\(152.64\\)",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "Decrease 200 by 20% using a bar model.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 100'><rect x='20.0' y='30' width='240.0' height='34' fill='currentColor' fill-opacity='0.35' stroke='currentColor' stroke-width='1.5'/><rect x='260.0' y='30' width='60.0' height='34' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='1.5'/><text x='140.0' y='52' font-size='13' text-anchor='middle' fill='currentColor'>80%</text><text x='290.0' y='52' font-size='13' text-anchor='middle' fill='currentColor'>20%</text><text x='170' y='88' font-size='13' text-anchor='middle' fill='currentColor'>100% = 200, new value is 80%</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A bar model is a picture of the amounts as percentages. The whole bar is the original, so 100% is 200.",
+       "write": "100\\%=200",
+       "mark": "underline"
+      },
+      {
+       "say": "It drops by 20%, so we're left with 80%. To get there I first find 1%: 200 divided by 100 is 2.",
+       "write": "1\\%=200\\div100=2",
+       "mark": "arrow"
+      },
+      {
+       "say": "Then 80% is 80 lots of 1%, which is 80 times 2. That's 160.",
+       "write": "80\\%=80\\times2=160",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "100\\%=200",
+       "why": "original"
+      },
+      {
+       "tex": "1\\%=2",
+       "why": "÷100"
+      },
+      {
+       "tex": "80\\%=80\\times2=160",
+       "why": "new value"
+      }
+     ],
+     "answer": "\\(160\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Decrease 480 by 37.5% using a multiplier.",
+     "visual": null,
+     "board": [
+      {
+       "say": "It's a decrease, so the multiplier is one minus the percentage as a decimal. 37.5% is 0.375, and 1 minus 0.375 is 0.625.",
+       "write": "1-0.375=0.625",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I multiply 480 by the multiplier, 0.625, to get 300.",
+       "write": "480\\times0.625=300",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "37.5\\%=0.375",
+       "why": "decimal"
+      },
+      {
+       "tex": "1-0.375=0.625",
+       "why": "multiplier"
+      },
+      {
+       "tex": "480\\times0.625=300",
+       "why": "new value"
+      }
+     ],
+     "answer": "\\(300\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Increase 90 by 10%.",
+     "visual": null,
+     "type": "num",
+     "answer": 99,
+     "tol": 0,
+     "hint": "An increase of 10% leaves you with 110% of the amount. What's 110% as a decimal? Multiply by it.",
+     "solution": [
+      {
+       "tex": "90\\times1.1=99",
+       "why": "multiplier"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Decrease 250 by 30%.",
+     "visual": null,
+     "type": "num",
+     "answer": 175,
+     "tol": 0,
+     "hint": "A decrease of 30% leaves you with 70%. Write 70% as a decimal and multiply.",
+     "solution": [
+      {
+       "tex": "250\\times0.7=175",
+       "why": "multiplier"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Increase 80 by 15% (bar model: 100% = 80, find 1%, then 115%).",
+     "visual": null,
+     "type": "num",
+     "answer": 92,
+     "tol": 0,
+     "hint": "100% is 80. Divide by 100 to find 1%, then multiply by 115 to get the new value.",
+     "solution": [
+      {
+       "tex": "1\\%=0.8",
+       "why": "÷100"
+      },
+      {
+       "tex": "115\\%=115\\times0.8=92",
+       "why": "scale"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Decrease 640 by 12.5%.",
+     "visual": null,
+     "type": "num",
+     "answer": 560,
+     "tol": 0,
+     "hint": "A decrease of 12.5% leaves you with 87.5%. Write that as a decimal and multiply.",
+     "solution": [
+      {
+       "tex": "640\\times0.875=560",
+       "why": "multiplier"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "£2400 is invested at 5% compound interest per year. How much is it worth after 2 years?",
+     "visual": null,
+     "type": "num",
+     "answer": 2646,
+     "tol": 0,
+     "hint": "Compound interest means interest is added every year, so the amount is multiplied by the same multiplier twice. A 5% increase has multiplier 1.05.",
+     "solution": [
+      {
+       "tex": "2400\\times1.05^2",
+       "why": "two years"
+      },
+      {
+       "tex": "=2646",
+       "why": "£"
+      }
+     ],
+     "unit": "£"
+    },
+    {
+     "level": "exam",
+     "q": "A population of 20 000 grows by 3% each year. What is it after 2 years (nearest whole number)?",
+     "visual": null,
+     "type": "num",
+     "answer": 21218,
+     "tol": 0.5,
+     "hint": "A 3% rise each year means multiplying by 1.03 each year. Do that twice.",
+     "solution": [
+      {
+       "tex": "20000\\times1.03^2=21218",
+       "why": "multiplier twice"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using 0.1 as the multiplier for a 10% increase instead of 1.1.",
+    "Adding 3% + 3% for two years. Repeated change needs the multiplier raised to a power.",
+    "A 20% increase followed by a 20% decrease does not bring you back to the start, because the second 20% is taken from a bigger number."
+   ],
+   "tip": "A multiplier above 1 means growth and below 1 means shrinkage. Use that as a quick sanity check."
+  },
+  {
+   "id": "2-10",
+   "title": "Reverse percentages",
+   "rule": {
+    "heading": "Work backwards to the original",
+    "points": [
+     "A 15% discount means you pay 85% of the original price.",
+     "Bar model: 85% = 680. Find 1% by dividing by 85, then multiply by 100 to get the original.",
+     "Or in one step: original = final ÷ multiplier."
+    ],
+    "tex": [
+     "\\text{original}=\\frac{\\text{final}}{\\text{multiplier}}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "After a 15% discount the price is £680. Find the original price.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 100'><rect x='20.0' y='30' width='255.0' height='34' fill='currentColor' fill-opacity='0.35' stroke='currentColor' stroke-width='1.5'/><rect x='275.0' y='30' width='45.0' height='34' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='1.5'/><text x='147.5' y='52' font-size='13' text-anchor='middle' fill='currentColor'>85% = £680</text><text x='297.5' y='52' font-size='13' text-anchor='middle' fill='currentColor'>15%</text><text x='170' y='88' font-size='13' text-anchor='middle' fill='currentColor'>original = 100%</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A reverse percentage question gives us the price AFTER a change and asks for the original price. We have to work backwards.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The key idea: the final amount is a percentage of the original, not 100%. So first work out which percentage we have, then find 1%, then scale up to 100%.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A 15% discount takes 15% off, so I only pay 85% of the original price. That means 85% equals £680.",
+       "write": "85\\%=680",
+       "mark": "underline"
+      },
+      {
+       "say": "To find 1%, I divide £680 by 85. That gives 8.",
+       "write": "1\\%=\\frac{680}{85}=8",
+       "mark": "arrow"
+      },
+      {
+       "say": "The original price is 100%, which is 100 lots of 1%. 8 times 100 is £800.",
+       "write": "100\\%=8\\times100=800",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "85\\%=680",
+       "why": "you pay 85%"
+      },
+      {
+       "tex": "1\\%=\\frac{680}{85}=8",
+       "why": "÷85"
+      },
+      {
+       "tex": "100\\%=800",
+       "why": "×100"
+      }
+     ],
+     "answer": "\\(£800\\)"
+    },
+    {
+     "level": "medium",
+     "question": "A shirt is sold for £42 after a 30% discount. What was the price before the discount?",
+     "visual": null,
+     "board": [
+      {
+       "say": "30% off means I paid the other 70%. So 70% equals £42.",
+       "write": "70\\%=42",
+       "mark": "underline"
+      },
+      {
+       "say": "One per cent is 42 divided by 70, which is 0.6.",
+       "write": "1\\%=0.6",
+       "mark": "arrow"
+      },
+      {
+       "say": "I multiply by 100 to get the original price: 0.6 times 100 is £60.",
+       "write": "100\\%=60",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "70\\%=42",
+       "why": "you pay 70%"
+      },
+      {
+       "tex": "1\\%=0.6",
+       "why": "÷70"
+      },
+      {
+       "tex": "100\\%=60",
+       "why": "×100"
+      }
+     ],
+     "answer": "\\(£60\\)"
+    },
+    {
+     "level": "exam",
+     "question": "After a 25% discount an item costs £300. What was the original price?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 100'><rect x='20.0' y='30' width='225.0' height='34' fill='currentColor' fill-opacity='0.35' stroke='currentColor' stroke-width='1.5'/><rect x='245.0' y='30' width='75.0' height='34' fill='none' fill-opacity='1' stroke='currentColor' stroke-width='1.5'/><text x='132.5' y='52' font-size='13' text-anchor='middle' fill='currentColor'>75% = £300</text><text x='282.5' y='52' font-size='13' text-anchor='middle' fill='currentColor'>25%</text><text x='170' y='88' font-size='13' text-anchor='middle' fill='currentColor'>original = 100%</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A 25% discount means I pay 75% of the original. So 75% is £300.",
+       "write": "75\\%=300",
+       "mark": "underline"
+      },
+      {
+       "say": "To get 1%, I divide 300 by 75. That's 4.",
+       "write": "1\\%=\\frac{300}{75}=4",
+       "mark": "arrow"
+      },
+      {
+       "say": "So the original, 100%, is 4 times 100, which is £400.",
+       "write": "100\\%=400",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "75\\%=300",
+       "why": "pay 75%"
+      },
+      {
+       "tex": "1\\%=4",
+       "why": "÷75"
+      },
+      {
+       "tex": "100\\%=£400",
+       "why": "×100"
+      }
+     ],
+     "answer": "\\(£400\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "After a 10% discount the price is £180. Find the original price.",
+     "visual": null,
+     "type": "num",
+     "answer": 200,
+     "tol": 0,
+     "hint": "After a 10% discount you pay 90% of the original. So £180 is 90%. Find 1% first, then 100%.",
+     "solution": [
+      {
+       "tex": "180\\div0.9=200",
+       "why": "reverse"
+      }
+     ],
+     "unit": "£"
+    },
+    {
+     "level": "warm-up",
+     "q": "After a 40% discount a bag costs £36. Find the original price.",
+     "visual": null,
+     "type": "num",
+     "answer": 60,
+     "tol": 0,
+     "hint": "£36 is the 60% that was paid. Divide by 60 to get 1%, then multiply by 100.",
+     "solution": [
+      {
+       "tex": "36\\div0.6=60",
+       "why": "reverse"
+      }
+     ],
+     "unit": "£"
+    },
+    {
+     "level": "medium",
+     "q": "A price after a 12% increase is £56. What was the price before?",
+     "visual": null,
+     "type": "num",
+     "answer": 50,
+     "tol": 0,
+     "hint": "A 12% increase means £56 is 112% of the original. Find 1% first.",
+     "solution": [
+      {
+       "tex": "56\\div1.12=50",
+       "why": "reverse"
+      }
+     ],
+     "unit": "£"
+    },
+    {
+     "level": "medium",
+     "q": "A town's population is now 5400 after an 8% rise. What was it before?",
+     "visual": null,
+     "type": "num",
+     "answer": 5000,
+     "tol": 0,
+     "hint": "An 8% rise means 5400 is 108% of the original. Find 1%, then 100%.",
+     "solution": [
+      {
+       "tex": "5400\\div1.08=5000",
+       "why": "reverse"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A meal costs £138 including 20% VAT. What is the price before VAT?",
+     "visual": null,
+     "type": "num",
+     "answer": 115,
+     "tol": 0,
+     "hint": "Including 20% VAT means £138 is 120% of the price before VAT. Find 1%, then 100%.",
+     "solution": [
+      {
+       "tex": "138\\div1.2=115",
+       "why": "reverse"
+      }
+     ],
+     "unit": "£"
+    },
+    {
+     "level": "exam",
+     "q": "A car loses 15% of its value and is now worth £6800. What was it worth before?",
+     "visual": null,
+     "type": "num",
+     "answer": 8000,
+     "tol": 0,
+     "hint": "Losing 15% leaves 85% of the value, so £6800 is 85%. Find 1%, then 100%.",
+     "solution": [
+      {
+       "tex": "6800\\div0.85=8000",
+       "why": "reverse"
+      }
+     ],
+     "unit": "£"
+    }
+   ],
+   "traps": [
+    "Taking 15% of the final price and adding it on. That gives the wrong original, because the 15% was taken from the original, not from the final price.",
+    "Using 15% when you should use 85%, the percentage you're actually given."
+   ],
+   "tip": "Ask yourself: 'what percentage am I looking at?' Then find 1% and scale up."
+  },
+  {
+   "id": "2-11",
+   "title": "Standard form",
+   "rule": {
+    "heading": "A x 10^n",
+    "points": [
+     "Standard form is \\(A\\times10^n\\) where A is at least 1 but less than 10 (\\(1\\le A<10\\)) and n is a whole number (positive or negative).",
+     "Big number: the decimal point moves left and n is positive. Small number: the decimal point moves right and n is negative.",
+     "On a calculator the standard-form key is \\(\\times10^x\\) or E, and 3.2E6 means \\(3.2\\times10^6\\)."
+    ],
+    "tex": [
+     "45000=4.5\\times10^4",
+     "0.0063=6.3\\times10^{-3}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Write 45 000 and 0.0063 in standard form.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Standard form is a short way to write very big or very small numbers. It looks like a number between 1 and 10, times a power of 10.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The power of 10 tells us how far to slide the decimal point. A positive power means a big number, and a negative power means a small number.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "First I write 45 000 with its decimal point at the end: 45000.0. I want a number between 1 and 10, so the point needs to sit just after the 4.",
+       "write": "45000.0",
+       "mark": "circle"
+      },
+      {
+       "say": "The point moves four places to the left. That's a big number, so the power is positive four: 4.5 times 10 to the 4.",
+       "write": "4.5\\times10^4",
+       "mark": "box"
+      },
+      {
+       "say": "Now 0.0063 is a small number. I want 6.3, so the point moves three places to the right. That makes the power negative: minus three.",
+       "write": "6.3\\times10^{-3}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "45000=4.5\\times10^4",
+       "why": "4 places left"
+      },
+      {
+       "tex": "0.0063=6.3\\times10^{-3}",
+       "why": "3 places right"
+      }
+     ],
+     "answer": "\\(4.5\\times10^4,\\ 6.3\\times10^{-3}\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Write 2.4 x 10^6 and 3.6 x 10^-4 as ordinary numbers.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The power is positive six, so the decimal point moves six places to the right. I fill the empty places with zeros: 2 400 000.",
+       "write": "2.4\\times10^6=2\\,400\\,000",
+       "mark": "arrow"
+      },
+      {
+       "say": "The power is negative four, so the point moves four places to the left, filling the gaps with zeros: 0.00036.",
+       "write": "3.6\\times10^{-4}=0.00036",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2.4\\times10^6=2\\,400\\,000",
+       "why": "6 places right"
+      },
+      {
+       "tex": "3.6\\times10^{-4}=0.00036",
+       "why": "4 places left"
+      }
+     ],
+     "answer": "\\(2\\,400\\,000,\\ 0.00036\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Type \\(3.2\\times10^6\\) into the calculator.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Find the standard-form key on your calculator. On my Casio it's the x10 key. You type 3.2, press that key, then type 6.",
+       "write": null,
+       "mark": null,
+       "calc": "3 . 2 ×10ˣ 6 EXE"
+      },
+      {
+       "say": "The display shows 3.2E6. The E stands for 'times ten to the power', so it means 3.2 times 10 to the 6.",
+       "write": "3.2\\text{E}6=3.2\\times10^6",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3.2\\text{E}6",
+       "why": "calculator display"
+      },
+      {
+       "tex": "=3.2\\times10^6",
+       "why": "meaning"
+      }
+     ],
+     "answer": "\\(3.2\\times10^6\\)",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Write 380 in standard form.",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(3.8\\times10^2\\)",
+      "\\(38\\times10^1\\)",
+      "\\(3.8\\times10^3\\)",
+      "\\(0.38\\times10^3\\)"
+     ],
+     "answer": 0,
+     "hint": "You want a number between 1 and 10. Which way, and how far, must the decimal point move? Big numbers have a positive power.",
+     "solution": [
+      {
+       "tex": "380=3.8\\times10^2",
+       "why": "2 places left"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Write 0.004 in standard form.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "4x10^-3",
+      "4x10^{-3}",
+      "4*10^-3",
+      "4*10^{-3}",
+      "4×10^-3",
+      "4×10^{-3}",
+      "4\\times10^-3",
+      "4\\times10^{-3}"
+     ],
+     "hint": "This is a small number, so the power will be negative. Move the point right until you have a number between 1 and 10, and count the steps.",
+     "solution": [
+      {
+       "tex": "0.004=4\\times10^{-3}",
+       "why": "3 places right"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write 5400 in standard form.",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "5.4x10^3",
+      "5.4x10^{3}",
+      "5.4*10^3",
+      "5.4*10^{3}",
+      "5.4×10^3",
+      "5.4×10^{3}",
+      "5.4\\times10^3",
+      "5.4\\times10^{3}"
+     ],
+     "hint": "Put the decimal point after the first digit, count how many places it moved, and use that as the power.",
+     "solution": [
+      {
+       "tex": "5400=5.4\\times10^3",
+       "why": "3 places left"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write \\(6.7\\times10^{-3}\\) as an ordinary number.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.0067,
+     "tol": 1e-06,
+     "hint": "A negative power means a small number. Move the decimal point 3 places to the left.",
+     "solution": [
+      {
+       "tex": "6.7\\times10^{-3}=0.0067",
+       "why": "3 places left"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which is the correct standard form of \\(0.23\\times10^5\\)?",
+     "visual": null,
+     "type": "mcq",
+     "options": [
+      "\\(2.3\\times10^4\\)",
+      "\\(2.3\\times10^5\\)",
+      "\\(23\\times10^3\\)",
+      "\\(2.3\\times10^6\\)"
+     ],
+     "answer": 0,
+     "hint": "In standard form the first number must be between 1 and 10. Rewrite 0.23 as 2.3 times a power of ten, then combine the powers.",
+     "solution": [
+      {
+       "tex": "0.23\\times10^5=2.3\\times10^{-1}\\times10^5",
+       "why": "rewrite 0.23"
+      },
+      {
+       "tex": "=2.3\\times10^4",
+       "why": "add indices"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Write \\(7.1\\times10^5\\) as an ordinary number.",
+     "visual": null,
+     "type": "num",
+     "answer": 710000,
+     "tol": 0,
+     "hint": "A positive power of 5 means the decimal point moves 5 places to the right. Fill the gaps with zeros.",
+     "solution": [
+      {
+       "tex": "7.1\\times10^5=710\\,000",
+       "why": "5 places right"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "A must be between 1 and 10: \\(0.23\\times10^5\\) is NOT standard form.",
+    "Mixing up the sign of the index: big numbers have a positive power, small numbers have a negative power.",
+    "The index must be a whole number."
+   ],
+   "tip": "Check your answer: is the number between 1 and 10, and does the sign of n match a big or a small number?"
+  },
+  {
+   "id": "2-12",
+   "title": "Calculations in standard form",
+   "rule": {
+    "heading": "Multiply, divide, add and subtract",
+    "points": [
+     "Multiply: multiply the numbers and add the powers. Divide: divide the numbers and subtract the powers.",
+     "Add or subtract: first make the powers of 10 the same, then add or subtract the numbers.",
+     "Finally, put the answer back into proper standard form."
+    ],
+    "tex": [
+     "(a\\times10^m)(b\\times10^n)=ab\\times10^{m+n}",
+     "\\frac{a\\times10^m}{b\\times10^n}=\\frac ab\\times10^{m-n}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Work out \\((3\\times10^4)\\times(2\\times10^3)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Every standard form number has two parts: the number part and the power of 10. When we multiply or divide, we deal with each part separately.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "When we add or subtract, the powers of ten must match first, just like fractions need matching denominators.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "I separate the number parts from the powers of ten. Number parts first: three times two is six.",
+       "write": "(3\\times2)\\times(10^4\\times10^3)",
+       "mark": "underline"
+      },
+      {
+       "say": "Now the powers of ten. When we multiply powers of the same base, we add the indices: 4 plus 3 is 7. So the answer is 6 times 10 to the 7.",
+       "write": "6\\times10^{4+3}=6\\times10^7",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(3\\times2)\\times(10^4\\times10^3)",
+       "why": "separate"
+      },
+      {
+       "tex": "=6\\times10^7",
+       "why": "add the powers"
+      }
+     ],
+     "answer": "\\(6\\times10^7\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Work out \\((5.2\\times10^4)+(3.1\\times10^5)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "To add, the powers of ten must match first. I rewrite 10 to the 5 as 10 times 10 to the 4, which turns 3.1 into 31, so both numbers are now 'times 10 to the 4'.",
+       "write": "3.1\\times10^5=3.1\\times10\\times10^4=31\\times10^4",
+       "mark": "circle"
+      },
+      {
+       "say": "Now both have 10 to the 4, so I can add the number parts: 5.2 plus 31 is 36.2.",
+       "write": "(5.2+31)\\times10^4=36.2\\times10^4",
+       "mark": "arrow"
+      },
+      {
+       "say": "But 36.2 is bigger than 10, so it isn't proper standard form. I move the decimal point one place left, which adds one to the power: 3.62 times 10 to the 5.",
+       "write": "3.62\\times10^5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3.1\\times10^5=31\\times10^4",
+       "why": "same power"
+      },
+      {
+       "tex": "(5.2+31)\\times10^4=36.2\\times10^4",
+       "why": "add"
+      },
+      {
+       "tex": "=3.62\\times10^5",
+       "why": "standard form"
+      }
+     ],
+     "answer": "\\(3.62\\times10^5\\)"
+    },
+    {
+     "level": "exam",
+     "question": "Work out \\((6.2\\times10^{-3})+(8.9\\times10^{-4})-(2.5\\times10^{-2})\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "All three powers need to match. I'll choose 10 to the minus 3. 8.9 times 10 to the minus 4 is 0.89 times 10 to the minus 3, because the number got ten times smaller and the power got ten times bigger.",
+       "write": "8.9\\times10^{-4}=0.89\\times10^{-3}",
+       "mark": "circle"
+      },
+      {
+       "say": "And 2.5 times 10 to the minus 2 becomes 25 times 10 to the minus 3, by the same idea going the other way.",
+       "write": "2.5\\times10^{-2}=25\\times10^{-3}",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I combine the number parts over the common power: 6.2 plus 0.89 minus 25 is minus 17.91.",
+       "write": "(6.2+0.89-25)\\times10^{-3}=-17.91\\times10^{-3}",
+       "mark": "arrow"
+      },
+      {
+       "say": "Minus 17.91 isn't between 1 and 10, so I move the decimal point one place left and increase the power by one: minus 1.791 times 10 to the minus 2.",
+       "write": "-1.791\\times10^{-2}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "8.9\\times10^{-4}=0.89\\times10^{-3},\\ 2.5\\times10^{-2}=25\\times10^{-3}",
+       "why": "common power"
+      },
+      {
+       "tex": "(6.2+0.89-25)\\times10^{-3}=-17.91\\times10^{-3}",
+       "why": "combine"
+      },
+      {
+       "tex": "=-1.791\\times10^{-2}",
+       "why": "standard form"
+      }
+     ],
+     "answer": "\\(-1.791\\times10^{-2}\\)",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Work out \\((4\\times10^5)\\times(5\\times10^3)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "2x10^9",
+      "2x10^{9}",
+      "2*10^9",
+      "2*10^{9}",
+      "2×10^9",
+      "2×10^{9}",
+      "2\\times10^9",
+      "2\\times10^{9}"
+     ],
+     "hint": "Multiply the number parts, and add the powers. Then check that the number part is between 1 and 10.",
+     "solution": [
+      {
+       "tex": "20\\times10^8=2\\times10^9",
+       "why": "standard form"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Work out \\((3.6\\times10^8)\\div(9\\times10^2)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "4x10^5",
+      "4x10^{5}",
+      "4*10^5",
+      "4*10^{5}",
+      "4×10^5",
+      "4×10^{5}",
+      "4\\times10^5",
+      "4\\times10^{5}"
+     ],
+     "hint": "Divide the number parts, and subtract the powers. Then check the answer is in proper standard form.",
+     "solution": [
+      {
+       "tex": "0.4\\times10^6=4\\times10^5",
+       "why": "standard form"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Work out \\((6\\times10^{-3})\\times(4\\times10^5)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "2.4x10^3",
+      "2.4x10^{3}",
+      "2.4*10^3",
+      "2.4*10^{3}",
+      "2.4×10^3",
+      "2.4×10^{3}",
+      "2.4\\times10^3",
+      "2.4\\times10^{3}"
+     ],
+     "hint": "Multiply the number parts, 6 × 4. Then add the powers, including the negative one.",
+     "solution": [
+      {
+       "tex": "24\\times10^2=2.4\\times10^3",
+       "why": "standard form"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Work out \\((2.5\\times10^3)+(4\\times10^2)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "2.9x10^3",
+      "2.9x10^{3}",
+      "2.9*10^3",
+      "2.9*10^{3}",
+      "2.9×10^3",
+      "2.9×10^{3}",
+      "2.9\\times10^3",
+      "2.9\\times10^{3}"
+     ],
+     "hint": "Make the powers of 10 the same first. Write 4 × 10² as a number times 10³.",
+     "solution": [
+      {
+       "tex": "(2.5+0.4)\\times10^3=2.9\\times10^3",
+       "why": "add"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Work out \\((7.51\\times10^6)-(2.81\\times10^4)\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "7.4819x10^6",
+      "7.4819x10^{6}",
+      "7.4819*10^6",
+      "7.4819*10^{6}",
+      "7.4819×10^6",
+      "7.4819×10^{6}",
+      "7.4819\\times10^6",
+      "7.4819\\times10^{6}"
+     ],
+     "hint": "Make the powers the same first: write 7.51 × 10⁶ as a number times 10⁴ (it becomes much bigger), then subtract.",
+     "solution": [
+      {
+       "tex": "(751-2.81)\\times10^4=748.19\\times10^4",
+       "why": "same power"
+      },
+      {
+       "tex": "=7.4819\\times10^6",
+       "why": "standard form"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Work out \\((7.2\\times10^4)\\div(1.8\\times10^{-2})\\).",
+     "visual": null,
+     "type": "text",
+     "accept": [
+      "4x10^6",
+      "4x10^{6}",
+      "4*10^6",
+      "4*10^{6}",
+      "4×10^6",
+      "4×10^{6}",
+      "4\\times10^6",
+      "4\\times10^{6}"
+     ],
+     "hint": "Divide 7.2 by 1.8, then subtract the powers: 4 − (−2). Subtracting a negative means adding.",
+     "solution": [
+      {
+       "tex": "4\\times10^{4-(-2)}=4\\times10^6",
+       "why": "subtract powers"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Adding the numbers without making the powers of 10 the same first.",
+    "Forgetting to convert 36.2×10^4 back into proper standard form.",
+    "Subtracting the powers wrongly when the index is negative: 4 − (−2) = 6."
+   ],
+   "tip": "Multiplying or dividing: handle the numbers and the powers separately. Adding or subtracting: make the powers equal first."
+  }
+ ],
+ "recap": [
+  "Equivalent fractions: multiply or divide the top and the bottom by the same number. To simplify, divide both by their HCF (highest common factor).",
+  "Add or subtract fractions with a common denominator; multiply straight across; divide using keep, change, flip.",
+  "Percentage change = (new − original) ÷ original × 100. New value = original × multiplier.",
+  "Reverse percentage: the final value is a percentage of the original. Find 1%, then multiply by 100.",
+  "Standard form is A × 10^n with 1 ≤ A < 10. Make the powers equal before adding or subtracting."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Simplify \\(\\frac{42}{63}\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "2/3"
+   ],
+   "hint": "Find the biggest number that divides into both 42 and 63, then divide the top and the bottom by it.",
+   "solution": [
+    {
+     "tex": "\\frac{42\\div21}{63\\div21}=\\frac23",
+     "why": "÷21"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Work out \\(\\frac23+\\frac34\\).",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "17/12"
+   ],
+   "hint": "The denominators are different. Find the LCM of 3 and 4 and rewrite both fractions with it on the bottom.",
+   "solution": [
+    {
+     "tex": "\\frac{8}{12}+\\frac{9}{12}=\\frac{17}{12}",
+     "why": "common denominator"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Work out \\(1\\frac12\\times\\frac37\\) as a decimal (3 d.p.).",
+   "visual": null,
+   "type": "num",
+   "answer": 0.643,
+   "tol": 0.001,
+   "hint": "Change the mixed number to an improper fraction, multiply straight across, then turn the answer into a decimal.",
+   "solution": [
+    {
+     "tex": "\\frac32\\times\\frac37=\\frac9{14}=0.643",
+     "why": "improper first"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Express 36 as a percentage of 90.",
+   "visual": null,
+   "type": "num",
+   "answer": 40,
+   "tol": 0,
+   "hint": "Part over whole, times 100. The part is 36 and the whole is 90.",
+   "solution": [
+    {
+     "tex": "\\frac{36}{90}\\times100=40",
+     "why": "percent"
+    }
+   ],
+   "unit": "%"
+  },
+  {
+   "level": "medium",
+   "q": "Decrease 480 by 37.5%.",
+   "visual": null,
+   "type": "num",
+   "answer": 300,
+   "tol": 0,
+   "hint": "A decrease of 37.5% leaves 62.5%. Write that as a decimal and multiply.",
+   "solution": [
+    {
+     "tex": "480\\times0.625=300",
+     "why": "multiplier"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "After a 25% discount an item costs £300. Find the original price.",
+   "visual": null,
+   "type": "num",
+   "answer": 400,
+   "tol": 0,
+   "hint": "A 25% discount means £300 is 75% of the original. Find 1%, then 100%.",
+   "solution": [
+    {
+     "tex": "300\\div0.75=400",
+     "why": "reverse"
+    }
+   ],
+   "unit": "£"
+  },
+  {
+   "level": "exam",
+   "q": "Write 0.00072 in standard form.",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "7.2x10^-4",
+    "7.2x10^{-4}",
+    "7.2*10^-4",
+    "7.2*10^{-4}",
+    "7.2×10^-4",
+    "7.2×10^{-4}",
+    "7.2\\times10^-4",
+    "7.2\\times10^{-4}"
+   ],
+   "hint": "This is a small number, so the power is negative. Move the point right until you have a number between 1 and 10.",
+   "solution": [
+    {
+     "tex": "0.00072=7.2\\times10^{-4}",
+     "why": "4 places right"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Work out \\((5.2\\times10^4)+(3.1\\times10^5)\\) in standard form.",
+   "visual": null,
+   "type": "text",
+   "accept": [
+    "3.62x10^5",
+    "3.62x10^{5}",
+    "3.62*10^5",
+    "3.62*10^{5}",
+    "3.62×10^5",
+    "3.62×10^{5}",
+    "3.62\\times10^5",
+    "3.62\\times10^{5}"
+   ],
+   "hint": "Make the powers of 10 the same first, add the numbers, then tidy the answer into proper standard form.",
+   "solution": [
+    {
+     "tex": "5.2\\times10^4+31\\times10^4=36.2\\times10^4=3.62\\times10^5",
+     "why": "add"
+    }
+   ]
+  }
+ ]
+}

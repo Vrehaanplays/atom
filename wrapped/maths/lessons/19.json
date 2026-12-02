@@ -1,0 +1,2289 @@
+{
+ "id": 19,
+ "title": "Data Collection, Organization, and Visualization",
+ "tagline": "collect it, tidy it, draw it, read it",
+ "intro": "Statistics is the branch of maths that collects, organises, displays and interprets data. In this chapter we learn what kinds of data there are, how to tidy raw data into tables and stem-and-leaf diagrams, and how to read and interpret pictograms, bar charts, pie charts and line graphs.",
+ "sections": [
+  {
+   "id": "19-1",
+   "title": "Types of data and collection methods",
+   "rule": {
+    "heading": "Types of data",
+    "points": [
+     "Statistics is about collecting, organising, displaying and interpreting data.",
+     "Categorical data uses words or labels (eye colour, favourite sport).",
+     "Numerical data uses numbers. Discrete: only certain separate values (shoe size, number of siblings). Continuous: any value in a range (height, time, temperature).",
+     "Collection methods: survey, questionnaire, interview, observation, experiment."
+    ],
+    "tex": [],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Data",
+      "Categorical",
+      "Numerical discrete",
+      "Numerical continuous"
+     ],
+     "rows": [
+      [
+       "Example",
+       "Eye colour",
+       "Number of siblings",
+       "Height"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Classify each type of data: (a) shoe size, (b) eye colour, (c) temperature, (d) number of siblings.",
+     "visual": null,
+     "board": [
+      {
+       "say": "First ask: is it described with words or with numbers? Words means categorical data; numbers means numerical data.",
+       "write": "words = categorical, numbers = numerical",
+       "mark": "underline"
+      },
+      {
+       "say": "Shoe size uses numbers: 5, 5.5, 6. It jumps in steps and can never be 6.315. Separate steps means discrete.",
+       "write": "numerical, discrete",
+       "mark": "box"
+      },
+      {
+       "say": "Eye colour is brown, blue, black. Those are words, so categorical.",
+       "write": "categorical",
+       "mark": "box"
+      },
+      {
+       "say": "Temperature can be 15.613 degrees. It can take any value in a range, so continuous.",
+       "write": "numerical, continuous",
+       "mark": "box"
+      },
+      {
+       "say": "Number of siblings: you can have 3 or 5 but not 3.4. Numerical, discrete.",
+       "write": "numerical, discrete",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{(a) numerical, discrete}",
+       "why": "numbers in steps"
+      },
+      {
+       "tex": "\\text{(b) categorical}",
+       "why": "words"
+      },
+      {
+       "tex": "\\text{(c) numerical, continuous}",
+       "why": "any value in a range"
+      },
+      {
+       "tex": "\\text{(d) numerical, discrete}",
+       "why": "counted whole numbers"
+      }
+     ],
+     "answer": "(a) numerical discrete (b) categorical (c) numerical continuous (d) numerical discrete",
+     "label": "Worked Example 1"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Classify: favourite sport.",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{words, not numbers}",
+       "why": "categorical"
+      }
+     ],
+     "options": [
+      "Categorical",
+      "Numerical discrete",
+      "Numerical continuous"
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Classify: height of a student.",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{can be any value, e.g. 1.653 m}",
+       "why": "continuous"
+      }
+     ],
+     "options": [
+      "Categorical",
+      "Numerical discrete",
+      "Numerical continuous"
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Classify: number of books owned.",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{counted in whole numbers}",
+       "why": "discrete"
+      }
+     ],
+     "options": [
+      "Categorical",
+      "Numerical discrete",
+      "Numerical continuous"
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Classify: the time taken to run 100 m.",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{time can take any value in a range}",
+       "why": "continuous"
+      }
+     ],
+     "options": [
+      "Categorical",
+      "Numerical discrete",
+      "Numerical continuous"
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A school wants the opinions of all 600 students about the canteen. Which method is most suitable?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "hint": "Think about speed with many people.",
+     "solution": [
+      {
+       "tex": "\\text{a questionnaire reaches many people quickly}",
+       "why": "suitable for large groups"
+      }
+     ],
+     "options": [
+      "Interview every student",
+      "Questionnaire",
+      "An experiment"
+     ]
+    }
+   ],
+   "traps": [
+    "Calling shoe size or number of siblings continuous. They are counted in steps (discrete).",
+    "Thinking all numbers are continuous. Ask: can it take every value between two numbers?"
+   ],
+   "tip": "Ask 'can it be a decimal in between?' If no, it is discrete."
+  },
+  {
+   "id": "19-2",
+   "title": "Tally tables and frequency tables",
+   "rule": {
+    "heading": "Tally and frequency tables",
+    "points": [
+     "A tally table records raw data quickly. Tallies are grouped in fives (four strokes crossed by a fifth).",
+     "A frequency table shows each category (or value) and how often it occurs.",
+     "Work through the data one item at a time and cross it off as you count it."
+    ],
+    "tex": [],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Drink",
+      "Tally",
+      "Frequency"
+     ],
+     "rows": [
+      [
+       "Tea",
+       "|||| |",
+       "6"
+      ],
+      [
+       "Juice",
+       "||||",
+       "4"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Favourite drinks of students: Tea, Juice, Tea, Water, Juice, Tea, Water, Juice, Tea, Water, Juice, Tea, Water, Tea, Juice. Create a tally table.",
+     "visual": null,
+     "board": [
+      {
+       "say": "I go through the list one by one and cross each item out so I never count it twice. First is tea, so one stroke in the tea row.",
+       "write": "Tea |",
+       "mark": "underline"
+      },
+      {
+       "say": "Then juice, tea, water, and so on. When tea reaches four strokes, the fifth one is drawn across them to make a bundle of five.",
+       "write": "|||| = 5",
+       "mark": "circle"
+      },
+      {
+       "say": "At the end I count: tea has 6, juice 5, and water 4. The frequency is just the tally turned into a number.",
+       "write": "Tea 6, Juice 5, Water 4",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Tea: } |||| \\ | = 6",
+       "why": "one bundle plus one"
+      },
+      {
+       "tex": "\\text{Juice: } |||| \\ | = 5",
+       "why": "one bundle"
+      },
+      {
+       "tex": "\\text{Water: } |||| = 4",
+       "why": "four strokes"
+      }
+     ],
+     "answer": "Tea 6, Juice 5, Water 4.",
+     "label": "Worked Example 2"
+    },
+    {
+     "level": "warm-up",
+     "question": "Test scores: 4, 1, 5, 3, 4, 2, 5, 4, 3, 2, 4, 1, 2, 4. Construct a frequency table.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The different scores are 1, 2, 3, 4 and 5, so these are my rows.",
+       "write": "scores 1 to 5",
+       "mark": "underline"
+      },
+      {
+       "say": "I count how many 1s: there are two. How many 2s: three.",
+       "write": "1 -> 2, 2 -> 3",
+       "mark": "circle"
+      },
+      {
+       "say": "Count the 3s: two. The 4s: five. The 5s: two.",
+       "write": "3 -> 2, 4 -> 5, 5 -> 2",
+       "mark": "circle"
+      },
+      {
+       "say": "Check: 2 + 3 + 2 + 5 + 2 is 14, which matches the 14 scores I started with.",
+       "write": "total = 14",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "1{:}\\ 2,\\ 2{:}\\ 3,\\ 3{:}\\ 2,\\ 4{:}\\ 5,\\ 5{:}\\ 2",
+       "why": "count each score"
+      },
+      {
+       "tex": "2+3+2+5+2=14",
+       "why": "check the total"
+      }
+     ],
+     "answer": "Frequencies for scores 1 to 5: 2, 3, 2, 5, 2.",
+     "label": "Worked Example 3"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Pets: Cat, Dog, Cat, Fish, Dog, Cat, Cat, Dog, Fish, Cat. How many cats?",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "hint": "Cross them off as you count.",
+     "solution": [
+      {
+       "tex": "\\text{count the cats}",
+       "why": "5"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "Using the same list, what is the frequency of fish?",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "hint": "Count fish only.",
+     "solution": [
+      {
+       "tex": "\\text{2 fish}",
+       "why": "count"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Dice scores: 2, 5, 3, 5, 1, 5, 6, 2, 5, 4, 3, 5. What is the frequency of 5?",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "hint": "Cross each 5 off.",
+     "solution": [
+      {
+       "tex": "\\text{five 5s in 12 throws}",
+       "why": "count"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "A tally shows |||| |||| ||. What frequency is this?",
+     "visual": null,
+     "type": "num",
+     "answer": 12,
+     "hint": "Each bundle is 5.",
+     "solution": [
+      {
+       "tex": "5+5+2=12",
+       "why": "bundles of five"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "A frequency table has total frequency 40. Red 14, Blue 11, Green 9, Yellow is the rest. Find the frequency of Yellow.",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "hint": "Total minus the others.",
+     "solution": [
+      {
+       "tex": "14+11+9=34",
+       "why": "sum so far"
+      },
+      {
+       "tex": "40-34=6",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Writing the fifth tally beside the others instead of crossing the bundle.",
+    "Losing track in a long list. Cross items off, and check the total matches."
+   ],
+   "tip": "Always check that your frequencies add up to the number of data items."
+  },
+  {
+   "id": "19-3",
+   "title": "Grouped frequency tables",
+   "rule": {
+    "heading": "Grouped frequency table",
+    "points": [
+     "When there is lots of numerical data, group it into class intervals (e.g. 150-159, 160-169).",
+     "Count how many values fall into each interval; each value is counted once.",
+     "It gives a clear overview, but you can no longer see the original values."
+    ],
+    "tex": [],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Height (cm)",
+      "150-159",
+      "160-169",
+      "170-179",
+      "180-189"
+     ],
+     "rows": [
+      [
+       "Frequency",
+       "2",
+       "3",
+       "2",
+       "1"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "Organise these heights into the class intervals 150-159, 160-169, 170-179, 180-189: 152, 168, 171, 159, 163, 177, 181, 169.",
+     "visual": null,
+     "board": [
+      {
+       "say": "A class interval is a range of values grouped together. I take the first interval, 150 to 159, and tick every height that sits in it.",
+       "write": "150-159",
+       "mark": "underline"
+      },
+      {
+       "say": "152 is in. 159 is in. That is two.",
+       "write": "152, 159 -> 2",
+       "mark": "circle"
+      },
+      {
+       "say": "160 to 169: 168, 163 and 169. Three.",
+       "write": "168, 163, 169 -> 3",
+       "mark": "circle"
+      },
+      {
+       "say": "170 to 179: 171 and 177, two. And 181 is the only one in 180 to 189.",
+       "write": "171, 177 -> 2; 181 -> 1",
+       "mark": "circle"
+      },
+      {
+       "say": "2 + 3 + 2 + 1 is 8, and I started with 8 heights. All counted.",
+       "write": "total = 8",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "150\\text{-}159: 2,\\ 160\\text{-}169: 3",
+       "why": "tick values into classes"
+      },
+      {
+       "tex": "170\\text{-}179: 2,\\ 180\\text{-}189: 1",
+       "why": "remaining classes"
+      },
+      {
+       "tex": "2+3+2+1=8",
+       "why": "check"
+      }
+     ],
+     "answer": "Frequencies 2, 3, 2, 1.",
+     "label": "Worked Example 4"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Which class interval does 163 belong to?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "160 \\le 163 \\le 169",
+       "why": "class 160-169"
+      }
+     ],
+     "options": [
+      "150-159",
+      "160-169",
+      "170-179"
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Heights: 143, 158, 162, 171, 165, 149, 155, 168, 172, 160, 147, 177. How many are in the class 160-169?",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "hint": "Look for 160 to 169.",
+     "solution": [
+      {
+       "tex": "162, 165, 168, 160",
+       "why": "four values"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Same heights. How many are in the class 140-149?",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "hint": "Look for 140 to 149.",
+     "solution": [
+      {
+       "tex": "143, 149, 147",
+       "why": "three values"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Same heights. Write down the frequencies for 140-149, 150-159, 160-169, 170-179 (separated by commas).",
+     "visual": null,
+     "type": "text",
+     "answer": "3,2,4,3",
+     "hint": "The total must be 12.",
+     "solution": [
+      {
+       "tex": "3,\\ 2,\\ 4,\\ 3",
+       "why": "counts; total 12"
+      }
+     ],
+     "accept": [
+      "3,2,4,3"
+     ]
+    }
+   ],
+   "traps": [
+    "Counting a value in two classes, or missing one. Check the total.",
+    "Using overlapping intervals such as 150-160 and 160-170."
+   ],
+   "tip": "Cross each value off as you place it so none is missed."
+  },
+  {
+   "id": "19-4",
+   "title": "Stem-and-leaf diagrams",
+   "rule": {
+    "heading": "Stem-and-leaf diagram",
+    "points": [
+     "Organises data while keeping every original value visible.",
+     "The stem is the first digit(s), the leaf is the last digit. Stem 1 with leaf 4 means 14.",
+     "Choose stems from the smallest to the largest value, write leaves, then rewrite them in order, and add a key."
+    ],
+    "tex": [],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Stem",
+      "Leaf"
+     ],
+     "rows": [
+      [
+       "1",
+       "1 2 4 5"
+      ],
+      [
+       "2",
+       "1 2 4 7"
+      ],
+      [
+       "3",
+       "1 4 5"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "Create a stem-and-leaf diagram for these test scores: 84, 67, 91, 58, 73, 46, 99, 62, 75, 88, 54, 70, 81, 36, 95, 60, 77, 48, 68, 90.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Stem",
+       "Leaf"
+      ],
+      "rows": [
+       [
+        "3",
+        "6"
+       ],
+       [
+        "4",
+        "6 8"
+       ],
+       [
+        "5",
+        "4 8"
+       ],
+       [
+        "6",
+        "0 2 7 8"
+       ],
+       [
+        "7",
+        "0 3 5 7"
+       ],
+       [
+        "8",
+        "1 4 8"
+       ],
+       [
+        "9",
+        "0 1 5 9"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Smallest score is 36 and largest is 99, so my stems run from 3 to 9.",
+       "write": "stems 3 4 5 6 7 8 9",
+       "mark": "underline"
+      },
+      {
+       "say": "I take the numbers one at a time. 84: tens digit 8 is the stem, units digit 4 is the leaf. Put 4 in the 8 row.",
+       "write": "8 | 4",
+       "mark": "circle"
+      },
+      {
+       "say": "67 goes in row 6 as 7, 91 goes in row 9 as 1, and so on until every number is crossed off.",
+       "write": "cross off as I go",
+       "mark": null
+      },
+      {
+       "say": "Now I tidy up so each row's leaves are in ascending order.",
+       "write": "order the leaves",
+       "mark": "box"
+      },
+      {
+       "say": "And I add a key so the reader knows what it means: 3 | 6 means 36.",
+       "write": "Key: 3 | 6 = 36",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3\\mid6",
+       "why": "36"
+      },
+      {
+       "tex": "4\\mid6\\ 8",
+       "why": "46, 48"
+      },
+      {
+       "tex": "5\\mid4\\ 8",
+       "why": "54, 58"
+      },
+      {
+       "tex": "6\\mid0\\ 2\\ 7\\ 8",
+       "why": "60, 62, 67, 68"
+      },
+      {
+       "tex": "7\\mid0\\ 3\\ 5\\ 7",
+       "why": "70, 73, 75, 77"
+      },
+      {
+       "tex": "8\\mid1\\ 4\\ 8",
+       "why": "81, 84, 88"
+      },
+      {
+       "tex": "9\\mid0\\ 1\\ 5\\ 9",
+       "why": "90, 91, 95, 99"
+      },
+      {
+       "tex": "\\text{Key: } 3\\mid6 = 36",
+       "why": "always include a key"
+      }
+     ],
+     "answer": "See the diagram: 3|6, 4|6 8, 5|4 8, 6|0 2 7 8, 7|0 3 5 7, 8|1 4 8, 9|0 1 5 9.",
+     "label": "Worked Example 5"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "In a stem-and-leaf diagram with key 2 | 3 = 23, what number is shown by 4 | 7?",
+     "visual": null,
+     "type": "num",
+     "answer": 47,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "47",
+       "why": "stem 4, leaf 7"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "Using the diagram of test scores, how many students scored in the 70s?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Stem",
+       "Leaf"
+      ],
+      "rows": [
+       [
+        "3",
+        "6"
+       ],
+       [
+        "4",
+        "6 8"
+       ],
+       [
+        "5",
+        "4 8"
+       ],
+       [
+        "6",
+        "0 2 7 8"
+       ],
+       [
+        "7",
+        "0 3 5 7"
+       ],
+       [
+        "8",
+        "1 4 8"
+       ],
+       [
+        "9",
+        "0 1 5 9"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 4,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "7\\mid0\\ 3\\ 5\\ 7 \\Rightarrow 4",
+       "why": "count the leaves"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Ages: 42, 77, 15, 68, 53, 81, 24, 59, 73, 36, 84, 47, 62, 19, 71, 55, 28, 66, 40, 79. Draw an ordered stem-and-leaf diagram. How many people are older than 50?",
+     "visual": null,
+     "type": "num",
+     "answer": 12,
+     "hint": "Every leaf in rows 5 to 8 counts, since 50 itself is not in the data.",
+     "solution": [
+      {
+       "tex": "1\\mid5\\ 9,\\ 2\\mid4\\ 8,\\ 3\\mid6,\\ 4\\mid0\\ 2\\ 7",
+       "why": "stems 1 to 4"
+      },
+      {
+       "tex": "5\\mid3\\ 5\\ 9,\\ 6\\mid2\\ 6\\ 8,\\ 7\\mid1\\ 3\\ 7\\ 9,\\ 8\\mid1\\ 4",
+       "why": "stems 5 to 8"
+      },
+      {
+       "tex": "\\text{older than 50: } 53,55,59,62,66,68,71,73,77,79,81,84 = 12",
+       "why": "count"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Using the same ages, what is the age gap between the oldest and youngest person?",
+     "visual": null,
+     "type": "num",
+     "answer": 69,
+     "hint": "Oldest 84, youngest 15.",
+     "solution": [
+      {
+       "tex": "84-15=69",
+       "why": "largest minus smallest"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Forgetting to order the leaves within each row.",
+    "Missing a key.",
+    "Leaving out a stem that has no leaves; keep every stem in sequence."
+   ],
+   "tip": "Cross off each value as you place it so you don't skip or repeat any."
+  },
+  {
+   "id": "19-5",
+   "title": "Two-way tables",
+   "rule": {
+    "heading": "Two-way table",
+    "points": [
+     "Compares two categories at once (rows and columns).",
+     "Add across a row or down a column to get totals.",
+     "Missing entries can be found by subtracting from a known total."
+    ],
+    "tex": [],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "",
+      "Boys",
+      "Girls"
+     ],
+     "rows": [
+      [
+       "Football",
+       "8",
+       "3"
+      ],
+      [
+       "Basketball",
+       "5",
+       "7"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The table shows boys and girls who play football or basketball. Find (a) the total number of students playing football, (b) the total number of boys, (c) the total number of girls.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "",
+       "Boys",
+       "Girls"
+      ],
+      "rows": [
+       [
+        "Football",
+        "8",
+        "3"
+       ],
+       [
+        "Basketball",
+        "5",
+        "7"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Football is one row. I add the boys and the girls in that row: 8 plus 3.",
+       "write": "8 + 3 = 11",
+       "mark": "circle"
+      },
+      {
+       "say": "Boys is one column. I add down it: football boys 8 plus basketball boys 5.",
+       "write": "8 + 5 = 13",
+       "mark": "circle"
+      },
+      {
+       "say": "Girls is the other column: 3 plus 7.",
+       "write": "3 + 7 = 10",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "8+3=11",
+       "why": "football row"
+      },
+      {
+       "tex": "8+5=13",
+       "why": "boys column"
+      },
+      {
+       "tex": "3+7=10",
+       "why": "girls column"
+      }
+     ],
+     "answer": "(a) 11 (b) 13 (c) 10",
+     "label": "Worked Example 6"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Using the table, how many students play basketball altogether?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "",
+       "Boys",
+       "Girls"
+      ],
+      "rows": [
+       [
+        "Football",
+        "8",
+        "3"
+       ],
+       [
+        "Basketball",
+        "5",
+        "7"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 12,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "5+7=12",
+       "why": "basketball row"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "Using the table, how many students are there altogether?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "",
+       "Boys",
+       "Girls"
+      ],
+      "rows": [
+       [
+        "Football",
+        "8",
+        "3"
+       ],
+       [
+        "Basketball",
+        "5",
+        "7"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 23,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "8+3+5+7=23",
+       "why": "add all four cells"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "In a class of 30 students, 17 are girls. 9 girls and 6 boys walk to school; the rest travel by bus. How many boys travel by bus?",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "hint": "First find the number of boys.",
+     "solution": [
+      {
+       "tex": "30-17=13\\ \\text{boys}",
+       "why": "total boys"
+      },
+      {
+       "tex": "13-6=7",
+       "why": "boys who bus"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "A survey of 50 people: 28 are adults. 18 adults and 10 children prefer tea. The rest prefer coffee. How many children prefer coffee?",
+     "visual": null,
+     "type": "num",
+     "answer": 12,
+     "hint": "Find the number of children first.",
+     "solution": [
+      {
+       "tex": "50-28=22\\ \\text{children}",
+       "why": "total children"
+      },
+      {
+       "tex": "22-10=12",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Adding the wrong row or column.",
+    "Forgetting the overall total is the sum of the row totals (or column totals), not both."
+   ],
+   "tip": "Draw in the totals row and totals column so you can check across and down."
+  },
+  {
+   "id": "19-6",
+   "title": "Pictograms",
+   "rule": {
+    "heading": "Pictograms",
+    "points": [
+     "Use symbols or pictures to represent data. Always use a key.",
+     "Number of items = number of symbols x value of one symbol.",
+     "Symbols should be the same size."
+    ],
+    "tex": [],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Day",
+      "Apples sold (each symbol = 5 apples)"
+     ],
+     "rows": [
+      [
+       "Monday",
+       "● ● ●"
+      ],
+      [
+       "Tuesday",
+       "● ● ● ●"
+      ],
+      [
+       "Wednesday",
+       "● ●"
+      ],
+      [
+       "Thursday",
+       "● ● ● ● ●"
+      ],
+      [
+       "Friday",
+       "● ● ●"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A teacher records books read: Amy 8, Ben 6, Carl 4, Dina 10. Key: one symbol = 2 books. How many symbols for each student?",
+     "visual": null,
+     "board": [
+      {
+       "say": "The key says one symbol stands for 2 books, so I divide each number by 2.",
+       "write": "symbols = books ÷ 2",
+       "mark": "underline"
+      },
+      {
+       "say": "Amy: 8 divided by 2 is 4 symbols. Ben: 6 divided by 2 is 3.",
+       "write": "4, 3",
+       "mark": "circle"
+      },
+      {
+       "say": "Carl: 2 symbols. Dina: 10 divided by 2 is 5.",
+       "write": "2, 5",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "8\\div2=4,\\ 6\\div2=3,\\ 4\\div2=2,\\ 10\\div2=5",
+       "why": "divide by the key"
+      }
+     ],
+     "answer": "Amy 4, Ben 3, Carl 2, Dina 5 symbols.",
+     "label": "Worked Example 7"
+    },
+    {
+     "level": "warm-up",
+     "question": "In the pictogram one symbol = 5 apples. (a) How many apples on Wednesday? (b) Which day had the highest sales? (c) How many on Thursday? (d) How many on Monday and Friday together?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Day",
+       "Apples sold (each symbol = 5 apples)"
+      ],
+      "rows": [
+       [
+        "Monday",
+        "● ● ●"
+       ],
+       [
+        "Tuesday",
+        "● ● ● ●"
+       ],
+       [
+        "Wednesday",
+        "● ●"
+       ],
+       [
+        "Thursday",
+        "● ● ● ● ●"
+       ],
+       [
+        "Friday",
+        "● ● ●"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Wednesday has 2 symbols, and each is 5 apples, so 2 times 5.",
+       "write": "2 × 5 = 10",
+       "mark": "circle"
+      },
+      {
+       "say": "Highest sales is the day with the most symbols: Thursday.",
+       "write": "Thursday",
+       "mark": "circle"
+      },
+      {
+       "say": "Thursday has 5 symbols: 5 times 5 is 25.",
+       "write": "5 × 5 = 25",
+       "mark": "circle"
+      },
+      {
+       "say": "Monday has 3 and Friday has 3. That is 6 symbols, 6 times 5 is 30.",
+       "write": "6 × 5 = 30",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2\\times5=10",
+       "why": "Wednesday"
+      },
+      {
+       "tex": "\\text{Thursday}",
+       "why": "most symbols"
+      },
+      {
+       "tex": "5\\times5=25",
+       "why": "Thursday"
+      },
+      {
+       "tex": "(3+3)\\times5=30",
+       "why": "Monday + Friday"
+      }
+     ],
+     "answer": "(a) 10 (b) Thursday (c) 25 (d) 30",
+     "label": "Worked Example 8"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "One symbol = 2 bicycles. How many bicycles were rented in the morning?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Time",
+       "Bicycles rented (each symbol = 2 bicycles)"
+      ],
+      "rows": [
+       [
+        "Morning",
+        "◆ ◆ ◆"
+       ],
+       [
+        "Afternoon",
+        "◆ ◆ ◆ ◆ ◆"
+       ],
+       [
+        "Evening",
+        "◆ ◆"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 6,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "3\\times2=6",
+       "why": "symbols x key"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "Which time had the most bicycles rented?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Time",
+       "Bicycles rented (each symbol = 2 bicycles)"
+      ],
+      "rows": [
+       [
+        "Morning",
+        "◆ ◆ ◆"
+       ],
+       [
+        "Afternoon",
+        "◆ ◆ ◆ ◆ ◆"
+       ],
+       [
+        "Evening",
+        "◆ ◆"
+       ]
+      ]
+     },
+     "type": "text",
+     "answer": "afternoon",
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{afternoon has 5 symbols}",
+       "why": "most symbols"
+      }
+     ],
+     "accept": [
+      "afternoon"
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "How many bicycles were rented in total?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Time",
+       "Bicycles rented (each symbol = 2 bicycles)"
+      ],
+      "rows": [
+       [
+        "Morning",
+        "◆ ◆ ◆"
+       ],
+       [
+        "Afternoon",
+        "◆ ◆ ◆ ◆ ◆"
+       ],
+       [
+        "Evening",
+        "◆ ◆"
+       ]
+      ]
+     },
+     "type": "num",
+     "answer": 20,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "3+5+2=10\\ \\text{symbols}",
+       "why": "add the symbols"
+      },
+      {
+       "tex": "10\\times2=20",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "A pictogram uses one symbol for 4 cars. Monday shows 3 symbols and a half symbol. How many cars on Monday?",
+     "visual": null,
+     "type": "num",
+     "answer": 14,
+     "hint": "A half symbol is half of 4.",
+     "solution": [
+      {
+       "tex": "3.5\\times4=14",
+       "why": "half symbol = 2"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Ignoring the key. Always check what one symbol is worth.",
+    "Forgetting half symbols."
+   ],
+   "tip": "Write the key's value at the side before you start."
+  },
+  {
+   "id": "19-7",
+   "title": "Bar charts: simple, horizontal, dual and composite",
+   "rule": {
+    "heading": "Bar charts",
+    "points": [
+     "Rectangular bars show frequencies. Features: title, labelled axes, equal bar widths, equal gaps, a scale.",
+     "Horizontal bar charts work the same (useful for long category names).",
+     "Dual bar chart: two bars per category to compare two groups.",
+     "Composite (stacked) bar chart: shows the total and how it splits into parts."
+    ],
+    "tex": [],
+    "visual": {
+     "kind": "svg",
+     "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Favourite subject</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Subject</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Number of students</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='46' y1='162.6' x2='330' y2='162.6' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='166.6' font-size='11' text-anchor='end' fill='currentColor'>2</text><line x1='46' y1='140.1' x2='330' y2='140.1' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='144.1' font-size='11' text-anchor='end' fill='currentColor'>4</text><line x1='46' y1='117.7' x2='330' y2='117.7' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='121.7' font-size='11' text-anchor='end' fill='currentColor'>6</text><line x1='46' y1='95.3' x2='330' y2='95.3' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='99.3' font-size='11' text-anchor='end' fill='currentColor'>8</text><line x1='46' y1='72.9' x2='330' y2='72.9' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='76.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='46' y1='50.4' x2='330' y2='50.4' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='54.4' font-size='11' text-anchor='end' fill='currentColor'>12</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>14</text><rect x='60.2' y='50.4' width='42.6' height='134.6' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='81.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Maths</text><rect x='131.2' y='84.1' width='42.6' height='100.9' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='152.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Science</text><rect x='202.2' y='106.5' width='42.6' height='78.5' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='223.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>English</text><rect x='273.2' y='128.9' width='42.6' height='56.1' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='294.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Art</text></svg>"
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Use the bar chart to answer: (a) Which subject is most popular? (b) How many students chose English? (c) How many more chose Maths than Art?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Favourite subject</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Subject</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Number of students</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='46' y1='162.6' x2='330' y2='162.6' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='166.6' font-size='11' text-anchor='end' fill='currentColor'>2</text><line x1='46' y1='140.1' x2='330' y2='140.1' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='144.1' font-size='11' text-anchor='end' fill='currentColor'>4</text><line x1='46' y1='117.7' x2='330' y2='117.7' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='121.7' font-size='11' text-anchor='end' fill='currentColor'>6</text><line x1='46' y1='95.3' x2='330' y2='95.3' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='99.3' font-size='11' text-anchor='end' fill='currentColor'>8</text><line x1='46' y1='72.9' x2='330' y2='72.9' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='76.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='46' y1='50.4' x2='330' y2='50.4' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='54.4' font-size='11' text-anchor='end' fill='currentColor'>12</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>14</text><rect x='60.2' y='50.4' width='42.6' height='134.6' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='81.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Maths</text><rect x='131.2' y='84.1' width='42.6' height='100.9' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='152.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Science</text><rect x='202.2' y='106.5' width='42.6' height='78.5' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='223.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>English</text><rect x='273.2' y='128.9' width='42.6' height='56.1' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='294.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Art</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Most popular means tallest bar. That is Maths.",
+       "write": "Maths",
+       "mark": "circle"
+      },
+      {
+       "say": "English's bar reaches 7 on the scale.",
+       "write": "English = 7",
+       "mark": "circle"
+      },
+      {
+       "say": "Maths is 12 and Art is 5. 'How many more' means subtract: 12 minus 5.",
+       "write": "12 - 5 = 7",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Maths}",
+       "why": "tallest bar"
+      },
+      {
+       "tex": "7",
+       "why": "read the bar"
+      },
+      {
+       "tex": "12-5=7",
+       "why": "difference"
+      }
+     ],
+     "answer": "(a) Maths (b) 7 (c) 7",
+     "label": "Worked Example 9"
+    },
+    {
+     "level": "medium",
+     "question": "Horizontal bar chart. (a) Which section had the fewest books borrowed? (b) How many from Fiction and Science combined? (c) How many more from Fiction than Biography?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 200'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Library books borrowed</text><line x1='80' y1='160' x2='325' y2='160' stroke='currentColor'/><line x1='80' y1='24' x2='80' y2='160' stroke='currentColor'/><text x='202.5' y='196' font-size='12' text-anchor='middle' fill='currentColor'>Books borrowed</text><line x1='80.0' y1='24' x2='80.0' y2='160' stroke='currentColor' stroke-opacity='0.15'/><text x='80.0' y='174' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='141.2' y1='24' x2='141.2' y2='160' stroke='currentColor' stroke-opacity='0.15'/><text x='141.2' y='174' font-size='11' text-anchor='middle' fill='currentColor'>5</text><line x1='202.5' y1='24' x2='202.5' y2='160' stroke='currentColor' stroke-opacity='0.15'/><text x='202.5' y='174' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='263.8' y1='24' x2='263.8' y2='160' stroke='currentColor' stroke-opacity='0.15'/><text x='263.8' y='174' font-size='11' text-anchor='middle' fill='currentColor'>15</text><line x1='325.0' y1='24' x2='325.0' y2='160' stroke='currentColor' stroke-opacity='0.15'/><text x='325.0' y='174' font-size='11' text-anchor='middle' fill='currentColor'>20</text><rect x='80' y='30.8' width='220.5' height='20.4' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='76' y='44.4' font-size='11' text-anchor='end' fill='currentColor'>Fiction</text><rect x='80' y='64.8' width='122.5' height='20.4' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='76' y='78.4' font-size='11' text-anchor='end' fill='currentColor'>Science</text><rect x='80' y='98.8' width='85.8' height='20.4' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='76' y='112.4' font-size='11' text-anchor='end' fill='currentColor'>History</text><rect x='80' y='132.8' width='61.2' height='20.4' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='76' y='146.4' font-size='11' text-anchor='end' fill='currentColor'>Biography</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Fewest means the shortest bar: Biography.",
+       "write": "Biography",
+       "mark": "circle"
+      },
+      {
+       "say": "Fiction is 18 and Science is 10, so combined is 28.",
+       "write": "18 + 10 = 28",
+       "mark": "box"
+      },
+      {
+       "say": "Fiction 18 and Biography 5, difference 13.",
+       "write": "18 - 5 = 13",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Biography}",
+       "why": "shortest bar"
+      },
+      {
+       "tex": "18+10=28",
+       "why": "add"
+      },
+      {
+       "tex": "18-5=13",
+       "why": "subtract"
+      }
+     ],
+     "answer": "(a) Biography (b) 28 (c) 13",
+     "label": "Worked Example 10"
+    },
+    {
+     "level": "medium",
+     "question": "Dual bar chart of sports participation. (a) Which sports had more girls than boys? (b) How many boys took part in total? (c) Which sport had the least total participation?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Sports participation</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Sport</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Students</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='46' y1='165.4' x2='330' y2='165.4' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='169.4' font-size='11' text-anchor='end' fill='currentColor'>2</text><line x1='46' y1='145.8' x2='330' y2='145.8' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='149.8' font-size='11' text-anchor='end' fill='currentColor'>4</text><line x1='46' y1='126.1' x2='330' y2='126.1' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='130.1' font-size='11' text-anchor='end' fill='currentColor'>6</text><line x1='46' y1='106.5' x2='330' y2='106.5' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='110.5' font-size='11' text-anchor='end' fill='currentColor'>8</text><line x1='46' y1='86.9' x2='330' y2='86.9' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='90.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='46' y1='67.2' x2='330' y2='67.2' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='71.2' font-size='11' text-anchor='end' fill='currentColor'>12</text><line x1='46' y1='47.6' x2='330' y2='47.6' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='51.6' font-size='11' text-anchor='end' fill='currentColor'>14</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>16</text><text x='93.3' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Football</text><rect x='60.2' y='47.6' width='33.1' height='137.4' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='93.3' y='126.1' width='33.1' height='58.9' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Basketball</text><rect x='154.9' y='96.7' width='33.1' height='88.3' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='188.0' y='77.1' width='33.1' height='107.9' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='282.7' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Badminton</text><rect x='249.5' y='135.9' width='33.1' height='49.1' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='282.7' y='57.4' width='33.1' height='127.6' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><rect x='52' y='22' width='10' height='10' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><text x='66' y='31' font-size='11' fill='currentColor'>Boys</text><rect x='110' y='22' width='10' height='10' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='124' y='31' font-size='11' fill='currentColor'>Girls</text></svg>"
+     },
+     "board": [
+      {
+       "say": "I compare the two bars in each pair. Basketball: girls 11 beat boys 9. Badminton: girls 13 beat boys 5.",
+       "write": "basketball, badminton",
+       "mark": "circle"
+      },
+      {
+       "say": "Boys' bars: 14, 9 and 5. Add them to get 28.",
+       "write": "14 + 9 + 5 = 28",
+       "mark": "box"
+      },
+      {
+       "say": "Totals: football 14 + 6 = 20, basketball 9 + 11 = 20, badminton 5 + 13 = 18. The least is badminton.",
+       "write": "badminton = 18",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{basketball and badminton}",
+       "why": "girls' bar taller"
+      },
+      {
+       "tex": "14+9+5=28",
+       "why": "boys"
+      },
+      {
+       "tex": "20,\\ 20,\\ 18 \\Rightarrow \\text{badminton}",
+       "why": "totals"
+      }
+     ],
+     "answer": "(a) basketball and badminton (b) 28 (c) badminton",
+     "label": "Worked Example 11"
+    },
+    {
+     "level": "medium",
+     "question": "Composite bar chart of drinks sold. (a) Which drink had the greatest total sales? (b) How many cold chocolates were sold? (c) Which drink had more cold sales than hot sales?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Drinks sold at a cafe</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Drink</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Drinks sold</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='46' y1='145.8' x2='330' y2='145.8' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='149.8' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='46' y1='106.5' x2='330' y2='106.5' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='110.5' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='46' y1='67.2' x2='330' y2='67.2' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='71.2' font-size='11' text-anchor='end' fill='currentColor'>15</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>20</text><text x='93.3' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Coffee</text><rect x='60.2' y='90.8' width='66.3' height='94.2' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='60.2' y='51.6' width='66.3' height='39.2' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Tea</text><rect x='154.9' y='122.2' width='66.3' height='62.8' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='154.9' y='90.8' width='66.3' height='31.4' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='282.7' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Chocolate</text><rect x='249.5' y='137.9' width='66.3' height='47.1' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='249.5' y='83.0' width='66.3' height='54.9' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><rect x='52' y='22' width='10' height='10' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><text x='66' y='31' font-size='11' fill='currentColor'>Hot</text><rect x='102' y='22' width='10' height='10' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='116' y='31' font-size='11' fill='currentColor'>Cold</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Each whole bar is the total for that drink. The tallest whole bar is coffee at 17.",
+       "write": "coffee",
+       "mark": "circle"
+      },
+      {
+       "say": "Chocolate's top section is cold drinks: 7.",
+       "write": "cold chocolate = 7",
+       "mark": "circle"
+      },
+      {
+       "say": "Compare cold and hot in each bar. Coffee: 5 cold, 12 hot. Tea: 4 and 8. Chocolate: 7 cold and 6 hot, so cold wins only for chocolate.",
+       "write": "chocolate",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{coffee (17)}",
+       "why": "tallest bar"
+      },
+      {
+       "tex": "7",
+       "why": "cold section of chocolate"
+      },
+      {
+       "tex": "\\text{chocolate: } 7 > 6",
+       "why": "cold > hot"
+      }
+     ],
+     "answer": "(a) Coffee (b) 7 (c) Chocolate",
+     "label": "Worked Example 12"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Use the favourite-subject bar chart: how many students chose Science?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Favourite subject</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Subject</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Number of students</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='46' y1='162.6' x2='330' y2='162.6' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='166.6' font-size='11' text-anchor='end' fill='currentColor'>2</text><line x1='46' y1='140.1' x2='330' y2='140.1' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='144.1' font-size='11' text-anchor='end' fill='currentColor'>4</text><line x1='46' y1='117.7' x2='330' y2='117.7' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='121.7' font-size='11' text-anchor='end' fill='currentColor'>6</text><line x1='46' y1='95.3' x2='330' y2='95.3' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='99.3' font-size='11' text-anchor='end' fill='currentColor'>8</text><line x1='46' y1='72.9' x2='330' y2='72.9' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='76.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='46' y1='50.4' x2='330' y2='50.4' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='54.4' font-size='11' text-anchor='end' fill='currentColor'>12</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>14</text><rect x='60.2' y='50.4' width='42.6' height='134.6' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='81.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Maths</text><rect x='131.2' y='84.1' width='42.6' height='100.9' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='152.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Science</text><rect x='202.2' y='106.5' width='42.6' height='78.5' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='223.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>English</text><rect x='273.2' y='128.9' width='42.6' height='56.1' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='294.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Art</text></svg>"
+     },
+     "type": "num",
+     "answer": 9,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "9",
+       "why": "read the Science bar"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "Library chart: how many more books were borrowed from Science than History?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 200'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Library books borrowed</text><line x1='80' y1='160' x2='325' y2='160' stroke='currentColor'/><line x1='80' y1='24' x2='80' y2='160' stroke='currentColor'/><text x='202.5' y='196' font-size='12' text-anchor='middle' fill='currentColor'>Books borrowed</text><line x1='80.0' y1='24' x2='80.0' y2='160' stroke='currentColor' stroke-opacity='0.15'/><text x='80.0' y='174' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='141.2' y1='24' x2='141.2' y2='160' stroke='currentColor' stroke-opacity='0.15'/><text x='141.2' y='174' font-size='11' text-anchor='middle' fill='currentColor'>5</text><line x1='202.5' y1='24' x2='202.5' y2='160' stroke='currentColor' stroke-opacity='0.15'/><text x='202.5' y='174' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='263.8' y1='24' x2='263.8' y2='160' stroke='currentColor' stroke-opacity='0.15'/><text x='263.8' y='174' font-size='11' text-anchor='middle' fill='currentColor'>15</text><line x1='325.0' y1='24' x2='325.0' y2='160' stroke='currentColor' stroke-opacity='0.15'/><text x='325.0' y='174' font-size='11' text-anchor='middle' fill='currentColor'>20</text><rect x='80' y='30.8' width='220.5' height='20.4' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='76' y='44.4' font-size='11' text-anchor='end' fill='currentColor'>Fiction</text><rect x='80' y='64.8' width='122.5' height='20.4' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='76' y='78.4' font-size='11' text-anchor='end' fill='currentColor'>Science</text><rect x='80' y='98.8' width='85.8' height='20.4' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='76' y='112.4' font-size='11' text-anchor='end' fill='currentColor'>History</text><rect x='80' y='132.8' width='61.2' height='20.4' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='76' y='146.4' font-size='11' text-anchor='end' fill='currentColor'>Biography</text></svg>"
+     },
+     "type": "num",
+     "answer": 3,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "10-7=3",
+       "why": "difference"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Dual bar chart: how many girls took part in total?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Sports participation</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Sport</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Students</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='46' y1='165.4' x2='330' y2='165.4' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='169.4' font-size='11' text-anchor='end' fill='currentColor'>2</text><line x1='46' y1='145.8' x2='330' y2='145.8' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='149.8' font-size='11' text-anchor='end' fill='currentColor'>4</text><line x1='46' y1='126.1' x2='330' y2='126.1' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='130.1' font-size='11' text-anchor='end' fill='currentColor'>6</text><line x1='46' y1='106.5' x2='330' y2='106.5' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='110.5' font-size='11' text-anchor='end' fill='currentColor'>8</text><line x1='46' y1='86.9' x2='330' y2='86.9' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='90.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='46' y1='67.2' x2='330' y2='67.2' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='71.2' font-size='11' text-anchor='end' fill='currentColor'>12</text><line x1='46' y1='47.6' x2='330' y2='47.6' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='51.6' font-size='11' text-anchor='end' fill='currentColor'>14</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>16</text><text x='93.3' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Football</text><rect x='60.2' y='47.6' width='33.1' height='137.4' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='93.3' y='126.1' width='33.1' height='58.9' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Basketball</text><rect x='154.9' y='96.7' width='33.1' height='88.3' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='188.0' y='77.1' width='33.1' height='107.9' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='282.7' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Badminton</text><rect x='249.5' y='135.9' width='33.1' height='49.1' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='282.7' y='57.4' width='33.1' height='127.6' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><rect x='52' y='22' width='10' height='10' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><text x='66' y='31' font-size='11' fill='currentColor'>Boys</text><rect x='110' y='22' width='10' height='10' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='124' y='31' font-size='11' fill='currentColor'>Girls</text></svg>"
+     },
+     "type": "num",
+     "answer": 30,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "6+11+13=30",
+       "why": "girls' bars"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Stacked chart of books sold: which genre sold more non-fiction than fiction?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Books sold in one week</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Genre</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Books sold</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='46' y1='145.8' x2='330' y2='145.8' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='149.8' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='46' y1='106.5' x2='330' y2='106.5' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='110.5' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='46' y1='67.2' x2='330' y2='67.2' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='71.2' font-size='11' text-anchor='end' fill='currentColor'>15</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>20</text><text x='93.3' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Adventure</text><rect x='60.2' y='90.8' width='66.3' height='94.2' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='60.2' y='51.6' width='66.3' height='39.2' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Mystery</text><rect x='154.9' y='114.3' width='66.3' height='70.7' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='154.9' y='59.4' width='66.3' height='54.9' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='282.7' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Science</text><rect x='249.5' y='153.6' width='66.3' height='31.4' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='249.5' y='67.2' width='66.3' height='86.4' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><rect x='52' y='22' width='10' height='10' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><text x='66' y='31' font-size='11' fill='currentColor'>Fiction</text><rect x='134' y='22' width='10' height='10' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='148' y='31' font-size='11' fill='currentColor'>Non-fiction</text></svg>"
+     },
+     "type": "text",
+     "answer": "science",
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{science: non-fiction 11 > fiction 4}",
+       "why": "compare the parts"
+      }
+     ],
+     "accept": [
+      "science"
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Stacked chart of books sold: find the total number of books sold.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Books sold in one week</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Genre</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Books sold</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='46' y1='145.8' x2='330' y2='145.8' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='149.8' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='46' y1='106.5' x2='330' y2='106.5' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='110.5' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='46' y1='67.2' x2='330' y2='67.2' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='71.2' font-size='11' text-anchor='end' fill='currentColor'>15</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>20</text><text x='93.3' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Adventure</text><rect x='60.2' y='90.8' width='66.3' height='94.2' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='60.2' y='51.6' width='66.3' height='39.2' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Mystery</text><rect x='154.9' y='114.3' width='66.3' height='70.7' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='154.9' y='59.4' width='66.3' height='54.9' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='282.7' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Science</text><rect x='249.5' y='153.6' width='66.3' height='31.4' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='249.5' y='67.2' width='66.3' height='86.4' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><rect x='52' y='22' width='10' height='10' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><text x='66' y='31' font-size='11' fill='currentColor'>Fiction</text><rect x='134' y='22' width='10' height='10' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='148' y='31' font-size='11' fill='currentColor'>Non-fiction</text></svg>"
+     },
+     "type": "num",
+     "answer": 48,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "17+16+15=48",
+       "why": "totals of the three bars"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Cafe chart: how many hot drinks were sold in total?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Drinks sold at a cafe</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Drink</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Drinks sold</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='46' y1='145.8' x2='330' y2='145.8' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='149.8' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='46' y1='106.5' x2='330' y2='106.5' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='110.5' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='46' y1='67.2' x2='330' y2='67.2' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='71.2' font-size='11' text-anchor='end' fill='currentColor'>15</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>20</text><text x='93.3' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Coffee</text><rect x='60.2' y='90.8' width='66.3' height='94.2' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='60.2' y='51.6' width='66.3' height='39.2' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Tea</text><rect x='154.9' y='122.2' width='66.3' height='62.8' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='154.9' y='90.8' width='66.3' height='31.4' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='282.7' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Chocolate</text><rect x='249.5' y='137.9' width='66.3' height='47.1' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><rect x='249.5' y='83.0' width='66.3' height='54.9' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><rect x='52' y='22' width='10' height='10' fill='currentColor' fill-opacity='0.45' stroke='currentColor'/><text x='66' y='31' font-size='11' fill='currentColor'>Hot</text><rect x='102' y='22' width='10' height='10' fill='currentColor' fill-opacity='0.15' stroke='currentColor'/><text x='116' y='31' font-size='11' fill='currentColor'>Cold</text></svg>"
+     },
+     "type": "num",
+     "answer": 26,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "12+8+6=26",
+       "why": "hot sections"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Reading a stacked bar's top value instead of just the part you want: subtract the section below.",
+    "'How many more' means subtract; 'altogether' means add.",
+    "Misreading the scale: check what each gridline is worth."
+   ],
+   "tip": "Read the scale before you read any bar."
+  },
+  {
+   "id": "19-8",
+   "title": "Pie charts",
+   "rule": {
+    "heading": "Pie charts",
+    "points": [
+     "A circle divided into sectors. The whole circle is 360 degrees and represents the whole data set.",
+     "Angle = frequency / total x 360. Frequency = angle / 360 x total. Percentage = angle / 360 x 100.",
+     "The biggest sector is the most popular category."
+    ],
+    "tex": [
+     "\\text{angle} = \\frac{\\text{frequency}}{\\text{total}}\\times 360^\\circ",
+     "\\text{frequency} = \\frac{\\text{angle}}{360^\\circ}\\times \\text{total}"
+    ],
+    "visual": {
+     "kind": "svg",
+     "svg": "<svg viewBox='0 0 300 230'><text x='150' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Favourite drinks (30 students)</text><path d='M150,120 L150.0,42.0 A78,78 0 0 1 195.8,183.1 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='196.0' y='109.1' font-size='11' text-anchor='middle' fill='currentColor'>Water 40%</text><path d='M150,120 L195.8,183.1 A78,78 0 0 1 75.8,144.1 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='135.1' y='170.0' font-size='11' text-anchor='middle' fill='currentColor'>Juice 30%</text><path d='M150,120 L75.8,144.1 A78,78 0 0 1 104.2,56.9 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='104.0' y='109.1' font-size='11' text-anchor='middle' fill='currentColor'>Milk 20%</text><path d='M150,120 L104.2,56.9 A78,78 0 0 1 150.0,42.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='135.1' y='78.0' font-size='11' text-anchor='middle' fill='currentColor'>Soda 10%</text></svg>"
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Use the pie chart: (a) most popular drink, (b) smallest sector, (c) fraction who chose Milk, (d) percentage who chose Soda.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 230'><text x='150' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Favourite drinks (30 students)</text><path d='M150,120 L150.0,42.0 A78,78 0 0 1 195.8,183.1 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='196.0' y='109.1' font-size='11' text-anchor='middle' fill='currentColor'>Water 40%</text><path d='M150,120 L195.8,183.1 A78,78 0 0 1 75.8,144.1 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='135.1' y='170.0' font-size='11' text-anchor='middle' fill='currentColor'>Juice 30%</text><path d='M150,120 L75.8,144.1 A78,78 0 0 1 104.2,56.9 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='104.0' y='109.1' font-size='11' text-anchor='middle' fill='currentColor'>Milk 20%</text><path d='M150,120 L104.2,56.9 A78,78 0 0 1 150.0,42.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='135.1' y='78.0' font-size='11' text-anchor='middle' fill='currentColor'>Soda 10%</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Most popular is the biggest sector: Water.",
+       "write": "Water",
+       "mark": "circle"
+      },
+      {
+       "say": "Smallest sector: Soda.",
+       "write": "Soda",
+       "mark": "circle"
+      },
+      {
+       "say": "The chart says Milk is 20%. As a fraction that is twenty hundredths, which simplifies to one fifth.",
+       "write": "20% = 1/5",
+       "mark": "box"
+      },
+      {
+       "say": "Soda is labelled 10%.",
+       "write": "10%",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Water}",
+       "why": "largest sector"
+      },
+      {
+       "tex": "\\text{Soda}",
+       "why": "smallest sector"
+      },
+      {
+       "tex": "20\\% = \\tfrac15",
+       "why": "simplify"
+      },
+      {
+       "tex": "10\\%",
+       "why": "read from chart"
+      }
+     ],
+     "answer": "(a) Water (b) Soda (c) \\(\\tfrac15\\) (d) 10%",
+     "label": "Worked Example 13"
+    },
+    {
+     "level": "medium",
+     "question": "A pie chart shows 72 students' favourite after-school activity. (a) Find the angle for Sports. (b) How many chose Reading and Gaming? (c) What percentage chose Music? (d) Which activity was chosen by one quarter of the students?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 230'><text x='150' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Favourite after-school activity (72 students)</text><path d='M150,120 L150.0,42.0 A78,78 0 0 1 217.5,159.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='191.9' y='99.8' font-size='11' text-anchor='middle' fill='currentColor'>Reading 120</text><path d='M150,120 L217.5,159.0 A78,78 0 0 1 111.0,187.5 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='162.5' y='170.7' font-size='11' text-anchor='middle' fill='currentColor'>Gaming 90</text><path d='M150,120 L111.0,187.5 A78,78 0 0 1 111.0,52.5 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='101.6' y='124.0' font-size='11' text-anchor='middle' fill='currentColor'>Sports ?</text><path d='M150,120 L111.0,52.5 A78,78 0 0 1 150.0,42.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='137.5' y='77.3' font-size='11' text-anchor='middle' fill='currentColor'>Music 30</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The angles in a circle add up to 360. So Sports is 360 minus the other three.",
+       "write": "360 - 120 - 90 - 30",
+       "mark": "underline"
+      },
+      {
+       "say": "That gives 120 degrees for Sports.",
+       "write": "Sports = 120°",
+       "mark": "box"
+      },
+      {
+       "say": "Reading is 120 degrees out of 360. Fraction of the circle times the 72 students.",
+       "write": "120/360 × 72 = 24",
+       "mark": "box"
+      },
+      {
+       "say": "Gaming is 90 degrees: 90 over 360 times 72 gives 18.",
+       "write": "90/360 × 72 = 18",
+       "mark": "box"
+      },
+      {
+       "say": "Music is 30 degrees: 30 over 360 times 100 gives about 8.33 percent.",
+       "write": "30/360 × 100 = 8.33%",
+       "mark": "box"
+      },
+      {
+       "say": "A quarter of the circle is 90 degrees. That sector is Gaming.",
+       "write": "1/4 of 360 = 90 -> Gaming",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "360-120-90-30=120",
+       "why": "Sports angle"
+      },
+      {
+       "tex": "\\tfrac{120}{360}\\times72=24,\\ \\tfrac{90}{360}\\times72=18",
+       "why": "Reading, Gaming"
+      },
+      {
+       "tex": "\\tfrac{30}{360}\\times100=8.33\\%",
+       "why": "Music"
+      },
+      {
+       "tex": "\\tfrac14\\times360=90^\\circ \\Rightarrow \\text{Gaming}",
+       "why": "quarter sector"
+      }
+     ],
+     "answer": "(a) 120 degrees (b) Reading 24, Gaming 18 (c) 8.33% (d) Gaming",
+     "label": "Worked Example 14",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A pie chart has sectors of 150, 90 and 72 degrees and one unlabelled sector. Find the missing angle.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 230'><text x='150' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Favourite sport (60 students)</text><path d='M150,120 L150.0,42.0 A78,78 0 0 1 189.0,187.5 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='196.7' y='111.5' font-size='11' text-anchor='middle' fill='currentColor'>Football 150</text><path d='M150,120 L189.0,187.5 A78,78 0 0 1 82.5,159.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='137.5' y='170.7' font-size='11' text-anchor='middle' fill='currentColor'>Tennis 90</text><path d='M150,120 L82.5,159.0 A78,78 0 0 1 92.0,67.8 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='101.9' y='118.9' font-size='11' text-anchor='middle' fill='currentColor'>Swimming 72</text><path d='M150,120 L92.0,67.8 A78,78 0 0 1 150.0,42.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='130.3' y='79.8' font-size='11' text-anchor='middle' fill='currentColor'>Other ?</text></svg>"
+     },
+     "type": "num",
+     "answer": 48,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "360-150-90-72=48",
+       "why": "angles add to 360"
+      }
+     ],
+     "tol": 0,
+     "unit": "degrees"
+    },
+    {
+     "level": "warm-up",
+     "q": "60 students chose a sport. How many chose Football (150 degrees)?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 230'><text x='150' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Favourite sport (60 students)</text><path d='M150,120 L150.0,42.0 A78,78 0 0 1 189.0,187.5 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='196.7' y='111.5' font-size='11' text-anchor='middle' fill='currentColor'>Football 150</text><path d='M150,120 L189.0,187.5 A78,78 0 0 1 82.5,159.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='137.5' y='170.7' font-size='11' text-anchor='middle' fill='currentColor'>Tennis 90</text><path d='M150,120 L82.5,159.0 A78,78 0 0 1 92.0,67.8 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='101.9' y='118.9' font-size='11' text-anchor='middle' fill='currentColor'>Swimming 72</text><path d='M150,120 L92.0,67.8 A78,78 0 0 1 150.0,42.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='130.3' y='79.8' font-size='11' text-anchor='middle' fill='currentColor'>Other ?</text></svg>"
+     },
+     "type": "num",
+     "answer": 25,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac{150}{360}\\times60=25",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "How many students chose Swimming (72 degrees) out of 60?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 230'><text x='150' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Favourite sport (60 students)</text><path d='M150,120 L150.0,42.0 A78,78 0 0 1 189.0,187.5 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='196.7' y='111.5' font-size='11' text-anchor='middle' fill='currentColor'>Football 150</text><path d='M150,120 L189.0,187.5 A78,78 0 0 1 82.5,159.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='137.5' y='170.7' font-size='11' text-anchor='middle' fill='currentColor'>Tennis 90</text><path d='M150,120 L82.5,159.0 A78,78 0 0 1 92.0,67.8 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='101.9' y='118.9' font-size='11' text-anchor='middle' fill='currentColor'>Swimming 72</text><path d='M150,120 L92.0,67.8 A78,78 0 0 1 150.0,42.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='130.3' y='79.8' font-size='11' text-anchor='middle' fill='currentColor'>Other ?</text></svg>"
+     },
+     "type": "num",
+     "answer": 12,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac{72}{360}\\times60=12",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "What percentage of students chose Tennis (90 degrees)?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 230'><text x='150' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Favourite sport (60 students)</text><path d='M150,120 L150.0,42.0 A78,78 0 0 1 189.0,187.5 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='196.7' y='111.5' font-size='11' text-anchor='middle' fill='currentColor'>Football 150</text><path d='M150,120 L189.0,187.5 A78,78 0 0 1 82.5,159.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='137.5' y='170.7' font-size='11' text-anchor='middle' fill='currentColor'>Tennis 90</text><path d='M150,120 L82.5,159.0 A78,78 0 0 1 92.0,67.8 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='101.9' y='118.9' font-size='11' text-anchor='middle' fill='currentColor'>Swimming 72</text><path d='M150,120 L92.0,67.8 A78,78 0 0 1 150.0,42.0 Z' fill='currentColor' fill-opacity='0.12' stroke='currentColor'/><text x='130.3' y='79.8' font-size='11' text-anchor='middle' fill='currentColor'>Other ?</text></svg>"
+     },
+     "type": "num",
+     "answer": 25,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac{90}{360}\\times100=25",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": "%"
+    },
+    {
+     "level": "exam",
+     "q": "40 pupils travel to school: bus 16, walk 12, car 8, cycle 4. What is the angle for 'bus' in a pie chart?",
+     "visual": null,
+     "type": "num",
+     "answer": 144,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac{16}{40}\\times360=144",
+       "why": "frequency over total times 360"
+      }
+     ],
+     "tol": 0.5,
+     "unit": "degrees"
+    },
+    {
+     "level": "exam",
+     "q": "Same survey: what is the angle for 'cycle'?",
+     "visual": null,
+     "type": "num",
+     "answer": 36,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\tfrac{4}{40}\\times360=36",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": "degrees"
+    }
+   ],
+   "traps": [
+    "Forgetting the angles must add to 360.",
+    "Using the angle as the number of people. Convert using angle/360 x total.",
+    "Dividing by 100 instead of 360."
+   ],
+   "tip": "Each person in a pie chart is worth 360 divided by the total, which can make angles easy."
+  },
+  {
+   "id": "19-9",
+   "title": "Line graphs",
+   "rule": {
+    "heading": "Line graphs",
+    "points": [
+     "Points joined by straight lines to show how a (continuous) quantity changes, mainly over time.",
+     "Going up = increase, going down = decrease. The steeper the line, the faster the change.",
+     "To describe a trend, mention rises, falls and the overall pattern, with values."
+    ],
+    "tex": [],
+    "visual": {
+     "kind": "svg",
+     "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Five-day temperature</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Day</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Temperature (C)</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='46' y1='153.6' x2='330' y2='153.6' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='157.6' font-size='11' text-anchor='end' fill='currentColor'>22</text><line x1='46' y1='122.2' x2='330' y2='122.2' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='126.2' font-size='11' text-anchor='end' fill='currentColor'>24</text><line x1='46' y1='90.8' x2='330' y2='90.8' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='94.8' font-size='11' text-anchor='end' fill='currentColor'>26</text><line x1='46' y1='59.4' x2='330' y2='59.4' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='63.4' font-size='11' text-anchor='end' fill='currentColor'>28</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>30</text><text x='74.4' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Mon</text><text x='131.2' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Tue</text><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Wed</text><text x='244.8' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Thu</text><text x='301.6' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Fri</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='74.4,153.6 131.2,122.2 188.0,75.1 244.8,106.5 301.6,43.7'/><circle cx='74.4' cy='153.6' r='3' fill='currentColor'/><circle cx='131.2' cy='122.2' r='3' fill='currentColor'/><circle cx='188.0' cy='75.1' r='3' fill='currentColor'/><circle cx='244.8' cy='106.5' r='3' fill='currentColor'/><circle cx='301.6' cy='43.7' r='3' fill='currentColor'/></svg>"
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Use the line graph: (a) On which day was the temperature highest? (b) Between which days did it decrease? (c) What was it on Tuesday? (d) What was the total increase from Monday to Friday?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Five-day temperature</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Day</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Temperature (C)</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='46' y1='153.6' x2='330' y2='153.6' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='157.6' font-size='11' text-anchor='end' fill='currentColor'>22</text><line x1='46' y1='122.2' x2='330' y2='122.2' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='126.2' font-size='11' text-anchor='end' fill='currentColor'>24</text><line x1='46' y1='90.8' x2='330' y2='90.8' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='94.8' font-size='11' text-anchor='end' fill='currentColor'>26</text><line x1='46' y1='59.4' x2='330' y2='59.4' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='63.4' font-size='11' text-anchor='end' fill='currentColor'>28</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>30</text><text x='74.4' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Mon</text><text x='131.2' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Tue</text><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Wed</text><text x='244.8' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Thu</text><text x='301.6' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Fri</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='74.4,153.6 131.2,122.2 188.0,75.1 244.8,106.5 301.6,43.7'/><circle cx='74.4' cy='153.6' r='3' fill='currentColor'/><circle cx='131.2' cy='122.2' r='3' fill='currentColor'/><circle cx='188.0' cy='75.1' r='3' fill='currentColor'/><circle cx='244.8' cy='106.5' r='3' fill='currentColor'/><circle cx='301.6' cy='43.7' r='3' fill='currentColor'/></svg>"
+     },
+     "board": [
+      {
+       "say": "Highest point on the line is Friday.",
+       "write": "Friday",
+       "mark": "circle"
+      },
+      {
+       "say": "The line slopes downwards only from Wednesday to Thursday.",
+       "write": "Wed -> Thu",
+       "mark": "circle"
+      },
+      {
+       "say": "Tuesday's point is at 24.",
+       "write": "24 C",
+       "mark": "box"
+      },
+      {
+       "say": "Monday is 22 and Friday is 29, so the increase is 29 minus 22.",
+       "write": "29 - 22 = 7 C",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Friday}",
+       "why": "highest point"
+      },
+      {
+       "tex": "\\text{Wednesday to Thursday}",
+       "why": "line goes down"
+      },
+      {
+       "tex": "24",
+       "why": "read"
+      },
+      {
+       "tex": "29-22=7",
+       "why": "increase"
+      }
+     ],
+     "answer": "(a) Friday (b) Wednesday to Thursday (c) 24 C (d) 7 C",
+     "label": "Worked Example 15"
+    },
+    {
+     "level": "medium",
+     "question": "The line graph shows park visitors in a week. (a) Which day had the most visitors? (b) Between which two days did visitors decrease the most? (c) How many more visitors on Saturday than Monday? (d) Describe the overall trend.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Park visitors</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Day</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Visitors</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='46' y1='162.6' x2='330' y2='162.6' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='166.6' font-size='11' text-anchor='end' fill='currentColor'>80</text><line x1='46' y1='140.1' x2='330' y2='140.1' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='144.1' font-size='11' text-anchor='end' fill='currentColor'>100</text><line x1='46' y1='117.7' x2='330' y2='117.7' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='121.7' font-size='11' text-anchor='end' fill='currentColor'>120</text><line x1='46' y1='95.3' x2='330' y2='95.3' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='99.3' font-size='11' text-anchor='end' fill='currentColor'>140</text><line x1='46' y1='72.9' x2='330' y2='72.9' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='76.9' font-size='11' text-anchor='end' fill='currentColor'>160</text><line x1='46' y1='50.4' x2='330' y2='50.4' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='54.4' font-size='11' text-anchor='end' fill='currentColor'>180</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>200</text><text x='66.3' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Mon</text><text x='106.9' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Tue</text><text x='147.4' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Wed</text><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Thu</text><text x='228.6' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Fri</text><text x='269.1' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Sat</text><text x='309.7' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Sun</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='66.3,162.6 106.9,145.8 147.4,117.7 188.0,128.9 228.6,95.3 269.1,50.4 309.7,72.9'/><circle cx='66.3' cy='162.6' r='3' fill='currentColor'/><circle cx='106.9' cy='145.8' r='3' fill='currentColor'/><circle cx='147.4' cy='117.7' r='3' fill='currentColor'/><circle cx='188.0' cy='128.9' r='3' fill='currentColor'/><circle cx='228.6' cy='95.3' r='3' fill='currentColor'/><circle cx='269.1' cy='50.4' r='3' fill='currentColor'/><circle cx='309.7' cy='72.9' r='3' fill='currentColor'/></svg>"
+     },
+     "board": [
+      {
+       "say": "Peak of the line: Saturday, 180.",
+       "write": "Saturday",
+       "mark": "circle"
+      },
+      {
+       "say": "The line goes down twice: Wed to Thu loses 10 and Sat to Sun loses 20. The biggest fall is Saturday to Sunday.",
+       "write": "Sat -> Sun (-20)",
+       "mark": "circle"
+      },
+      {
+       "say": "Saturday 180 and Monday 80: 180 minus 80 is 100.",
+       "write": "180 - 80 = 100",
+       "mark": "box"
+      },
+      {
+       "say": "Overall: numbers rise to Wednesday, dip slightly on Thursday, climb to the Saturday peak, then drop on Sunday.",
+       "write": "rise, dip, peak, fall",
+       "mark": "underline"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Saturday}",
+       "why": "peak"
+      },
+      {
+       "tex": "\\text{Saturday to Sunday } (-20)",
+       "why": "largest drop"
+      },
+      {
+       "tex": "180-80=100",
+       "why": "difference"
+      },
+      {
+       "tex": "\\text{Rises to Sat (with a dip on Thu), then falls on Sun}",
+       "why": "trend"
+      }
+     ],
+     "answer": "(a) Saturday (b) Saturday to Sunday (c) 100 (d) Increases overall to Saturday, small dip on Thursday, then falls on Sunday."
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Monthly sales line graph: what were the sales in April?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Monthly sales</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Month</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Sales</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='46' y1='145.8' x2='330' y2='145.8' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='149.8' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='46' y1='106.5' x2='330' y2='106.5' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='110.5' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='46' y1='67.2' x2='330' y2='67.2' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='71.2' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>60</text><text x='74.4' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Jan</text><text x='131.2' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Feb</text><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Mar</text><text x='244.8' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Apr</text><text x='301.6' y='199' font-size='11' text-anchor='middle' fill='currentColor'>May</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='74.4,145.8 131.2,114.3 188.0,126.1 244.8,83.0 301.6,59.4'/><circle cx='74.4' cy='145.8' r='3' fill='currentColor'/><circle cx='131.2' cy='114.3' r='3' fill='currentColor'/><circle cx='188.0' cy='126.1' r='3' fill='currentColor'/><circle cx='244.8' cy='83.0' r='3' fill='currentColor'/><circle cx='301.6' cy='59.4' r='3' fill='currentColor'/></svg>"
+     },
+     "type": "num",
+     "answer": 46,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "46",
+       "why": "read the graph"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "Which month had the lowest sales?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Monthly sales</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Month</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Sales</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='46' y1='145.8' x2='330' y2='145.8' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='149.8' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='46' y1='106.5' x2='330' y2='106.5' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='110.5' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='46' y1='67.2' x2='330' y2='67.2' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='71.2' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>60</text><text x='74.4' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Jan</text><text x='131.2' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Feb</text><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Mar</text><text x='244.8' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Apr</text><text x='301.6' y='199' font-size='11' text-anchor='middle' fill='currentColor'>May</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='74.4,145.8 131.2,114.3 188.0,126.1 244.8,83.0 301.6,59.4'/><circle cx='74.4' cy='145.8' r='3' fill='currentColor'/><circle cx='131.2' cy='114.3' r='3' fill='currentColor'/><circle cx='188.0' cy='126.1' r='3' fill='currentColor'/><circle cx='244.8' cy='83.0' r='3' fill='currentColor'/><circle cx='301.6' cy='59.4' r='3' fill='currentColor'/></svg>"
+     },
+     "type": "text",
+     "answer": "january",
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{January, 30}",
+       "why": "lowest point"
+      }
+     ],
+     "accept": [
+      "january",
+      "jan"
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Between which two months did sales fall?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Monthly sales</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Month</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Sales</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='46' y1='145.8' x2='330' y2='145.8' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='149.8' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='46' y1='106.5' x2='330' y2='106.5' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='110.5' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='46' y1='67.2' x2='330' y2='67.2' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='71.2' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>60</text><text x='74.4' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Jan</text><text x='131.2' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Feb</text><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Mar</text><text x='244.8' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Apr</text><text x='301.6' y='199' font-size='11' text-anchor='middle' fill='currentColor'>May</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='74.4,145.8 131.2,114.3 188.0,126.1 244.8,83.0 301.6,59.4'/><circle cx='74.4' cy='145.8' r='3' fill='currentColor'/><circle cx='131.2' cy='114.3' r='3' fill='currentColor'/><circle cx='188.0' cy='126.1' r='3' fill='currentColor'/><circle cx='244.8' cy='83.0' r='3' fill='currentColor'/><circle cx='301.6' cy='59.4' r='3' fill='currentColor'/></svg>"
+     },
+     "type": "text",
+     "answer": "february to march",
+     "hint": "",
+     "solution": [
+      {
+       "tex": "38 \\to 35",
+       "why": "sales dip"
+      }
+     ],
+     "accept": [
+      "febtomar",
+      "februarytomarch",
+      "february-march",
+      "feb-mar",
+      "feb,mar"
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "What was the total increase in sales from January to May?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Monthly sales</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Month</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Sales</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='46' y1='145.8' x2='330' y2='145.8' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='149.8' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='46' y1='106.5' x2='330' y2='106.5' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='110.5' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='46' y1='67.2' x2='330' y2='67.2' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='71.2' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>60</text><text x='74.4' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Jan</text><text x='131.2' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Feb</text><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Mar</text><text x='244.8' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Apr</text><text x='301.6' y='199' font-size='11' text-anchor='middle' fill='currentColor'>May</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='74.4,145.8 131.2,114.3 188.0,126.1 244.8,83.0 301.6,59.4'/><circle cx='74.4' cy='145.8' r='3' fill='currentColor'/><circle cx='131.2' cy='114.3' r='3' fill='currentColor'/><circle cx='188.0' cy='126.1' r='3' fill='currentColor'/><circle cx='244.8' cy='83.0' r='3' fill='currentColor'/><circle cx='301.6' cy='59.4' r='3' fill='currentColor'/></svg>"
+     },
+     "type": "num",
+     "answer": 22,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "52-30=22",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Using the park visitor graph, how many more visitors were there on Friday than Thursday?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Park visitors</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Day</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Visitors</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='46' y1='162.6' x2='330' y2='162.6' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='166.6' font-size='11' text-anchor='end' fill='currentColor'>80</text><line x1='46' y1='140.1' x2='330' y2='140.1' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='144.1' font-size='11' text-anchor='end' fill='currentColor'>100</text><line x1='46' y1='117.7' x2='330' y2='117.7' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='121.7' font-size='11' text-anchor='end' fill='currentColor'>120</text><line x1='46' y1='95.3' x2='330' y2='95.3' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='99.3' font-size='11' text-anchor='end' fill='currentColor'>140</text><line x1='46' y1='72.9' x2='330' y2='72.9' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='76.9' font-size='11' text-anchor='end' fill='currentColor'>160</text><line x1='46' y1='50.4' x2='330' y2='50.4' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='54.4' font-size='11' text-anchor='end' fill='currentColor'>180</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>200</text><text x='66.3' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Mon</text><text x='106.9' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Tue</text><text x='147.4' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Wed</text><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Thu</text><text x='228.6' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Fri</text><text x='269.1' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Sat</text><text x='309.7' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Sun</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='66.3,162.6 106.9,145.8 147.4,117.7 188.0,128.9 228.6,95.3 269.1,50.4 309.7,72.9'/><circle cx='66.3' cy='162.6' r='3' fill='currentColor'/><circle cx='106.9' cy='145.8' r='3' fill='currentColor'/><circle cx='147.4' cy='117.7' r='3' fill='currentColor'/><circle cx='188.0' cy='128.9' r='3' fill='currentColor'/><circle cx='228.6' cy='95.3' r='3' fill='currentColor'/><circle cx='269.1' cy='50.4' r='3' fill='currentColor'/><circle cx='309.7' cy='72.9' r='3' fill='currentColor'/></svg>"
+     },
+     "type": "num",
+     "answer": 30,
+     "hint": "",
+     "solution": [
+      {
+       "tex": "140-110=30",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Misreading the scale on the vertical axis.",
+    "Describing a trend without any values; quote numbers."
+   ],
+   "tip": "Say 'increases from ... to ...' with numbers when describing a trend."
+  }
+ ],
+ "recap": [
+  "Data is categorical or numerical; numerical data is discrete (counted in steps) or continuous (any value).",
+  "Tally and frequency tables organise raw data; grouped tables use class intervals; stem-and-leaf diagrams keep the original values.",
+  "Two-way tables compare two categories; add along rows and columns for totals.",
+  "Pictograms use a key; bar charts need labelled axes and equal widths; dual and composite bars compare groups.",
+  "Pie chart: angle = frequency / total x 360; line graphs show change over time."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Classify: the number of cars in a car park.",
+   "visual": null,
+   "type": "mcq",
+   "answer": 1,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\text{counted in whole numbers}",
+     "why": "discrete"
+    }
+   ],
+   "options": [
+    "Categorical",
+    "Numerical discrete",
+    "Numerical continuous"
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Scores: 3, 1, 2, 3, 3, 2, 1, 3. What is the frequency of 3?",
+   "visual": null,
+   "type": "num",
+   "answer": 4,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\text{four 3s}",
+     "why": "count"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "medium",
+   "q": "In a pictogram one symbol = 4 pupils. 7 symbols represent how many pupils?",
+   "visual": null,
+   "type": "num",
+   "answer": 28,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "7\\times4=28",
+     "why": "symbols x key"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "medium",
+   "q": "In the favourite-subject bar chart, how many students are there altogether?",
+   "visual": {
+    "kind": "svg",
+    "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Favourite subject</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Subject</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Number of students</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='46' y1='162.6' x2='330' y2='162.6' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='166.6' font-size='11' text-anchor='end' fill='currentColor'>2</text><line x1='46' y1='140.1' x2='330' y2='140.1' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='144.1' font-size='11' text-anchor='end' fill='currentColor'>4</text><line x1='46' y1='117.7' x2='330' y2='117.7' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='121.7' font-size='11' text-anchor='end' fill='currentColor'>6</text><line x1='46' y1='95.3' x2='330' y2='95.3' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='99.3' font-size='11' text-anchor='end' fill='currentColor'>8</text><line x1='46' y1='72.9' x2='330' y2='72.9' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='76.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='46' y1='50.4' x2='330' y2='50.4' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='54.4' font-size='11' text-anchor='end' fill='currentColor'>12</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>14</text><rect x='60.2' y='50.4' width='42.6' height='134.6' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='81.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Maths</text><rect x='131.2' y='84.1' width='42.6' height='100.9' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='152.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Science</text><rect x='202.2' y='106.5' width='42.6' height='78.5' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='223.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>English</text><rect x='273.2' y='128.9' width='42.6' height='56.1' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='294.5' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Art</text></svg>"
+   },
+   "type": "num",
+   "answer": 33,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "12+9+7+5=33",
+     "why": "add the bars"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "medium",
+   "q": "A pie chart of 72 students: Reading is 120 degrees. How many chose Reading?",
+   "visual": null,
+   "type": "num",
+   "answer": 24,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\tfrac{120}{360}\\times72=24",
+     "why": "angle/360 x total"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "exam",
+   "q": "Test scores in a stem-and-leaf diagram: 3|6; 4|6 8; 5|4 8; 6|0 2 7 8; 7|0 3 5 7; 8|1 4 8; 9|0 1 5 9 (key 3|6 = 36). How many students scored 80 or more?",
+   "visual": {
+    "kind": "table",
+    "head": [
+     "Stem",
+     "Leaf"
+    ],
+    "rows": [
+     [
+      "3",
+      "6"
+     ],
+     [
+      "4",
+      "6 8"
+     ],
+     [
+      "5",
+      "4 8"
+     ],
+     [
+      "6",
+      "0 2 7 8"
+     ],
+     [
+      "7",
+      "0 3 5 7"
+     ],
+     [
+      "8",
+      "1 4 8"
+     ],
+     [
+      "9",
+      "0 1 5 9"
+     ]
+    ]
+   },
+   "type": "num",
+   "answer": 7,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "3+4=7",
+     "why": "leaves in rows 8 and 9"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "exam",
+   "q": "A two-way table: boys playing football 8, girls 3; boys basketball 5, girls 7. What fraction of all students are girls? Give a decimal to 2 d.p.",
+   "visual": {
+    "kind": "table",
+    "head": [
+     "",
+     "Boys",
+     "Girls"
+    ],
+    "rows": [
+     [
+      "Football",
+      "8",
+      "3"
+     ],
+     [
+      "Basketball",
+      "5",
+      "7"
+     ]
+    ]
+   },
+   "type": "num",
+   "answer": 0.43,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\tfrac{10}{23}=0.43",
+     "why": "girls / total"
+    }
+   ],
+   "tol": 0.005,
+   "unit": ""
+  },
+  {
+   "level": "exam",
+   "q": "Using the park visitors line graph, find the percentage increase from Monday (80) to Saturday (180).",
+   "visual": {
+    "kind": "svg",
+    "svg": "<svg viewBox='0 0 340 230'><text x='170.0' y='14' font-size='13' text-anchor='middle' fill='currentColor'>Park visitors</text><line x1='46' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='46' y1='28' x2='46' y2='185' stroke='currentColor'/><text x='188.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Day</text><text x='12' y='106.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 106.5)'>Visitors</text><line x1='46' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='46' y1='162.6' x2='330' y2='162.6' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='166.6' font-size='11' text-anchor='end' fill='currentColor'>80</text><line x1='46' y1='140.1' x2='330' y2='140.1' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='144.1' font-size='11' text-anchor='end' fill='currentColor'>100</text><line x1='46' y1='117.7' x2='330' y2='117.7' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='121.7' font-size='11' text-anchor='end' fill='currentColor'>120</text><line x1='46' y1='95.3' x2='330' y2='95.3' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='99.3' font-size='11' text-anchor='end' fill='currentColor'>140</text><line x1='46' y1='72.9' x2='330' y2='72.9' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='76.9' font-size='11' text-anchor='end' fill='currentColor'>160</text><line x1='46' y1='50.4' x2='330' y2='50.4' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='54.4' font-size='11' text-anchor='end' fill='currentColor'>180</text><line x1='46' y1='28.0' x2='330' y2='28.0' stroke='currentColor' stroke-opacity='0.15'/><text x='42' y='32.0' font-size='11' text-anchor='end' fill='currentColor'>200</text><text x='66.3' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Mon</text><text x='106.9' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Tue</text><text x='147.4' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Wed</text><text x='188.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Thu</text><text x='228.6' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Fri</text><text x='269.1' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Sat</text><text x='309.7' y='199' font-size='11' text-anchor='middle' fill='currentColor'>Sun</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='66.3,162.6 106.9,145.8 147.4,117.7 188.0,128.9 228.6,95.3 269.1,50.4 309.7,72.9'/><circle cx='66.3' cy='162.6' r='3' fill='currentColor'/><circle cx='106.9' cy='145.8' r='3' fill='currentColor'/><circle cx='147.4' cy='117.7' r='3' fill='currentColor'/><circle cx='188.0' cy='128.9' r='3' fill='currentColor'/><circle cx='228.6' cy='95.3' r='3' fill='currentColor'/><circle cx='269.1' cy='50.4' r='3' fill='currentColor'/><circle cx='309.7' cy='72.9' r='3' fill='currentColor'/></svg>"
+   },
+   "type": "num",
+   "answer": 125,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\tfrac{180-80}{80}\\times100=125",
+     "why": "increase over original"
+    }
+   ],
+   "tol": 0,
+   "unit": "%"
+  }
+ ]
+}

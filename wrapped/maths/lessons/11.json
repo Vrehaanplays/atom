@@ -1,0 +1,2176 @@
+{
+ "id": 11,
+ "title": "Geometry Foundation",
+ "tagline": "angles, shapes and circles: the rules behind every geometry question",
+ "intro": "Welcome to geometry! In this chapter we build the foundation: the types of angles, the angle rules for lines, triangles and quadrilaterals, parallel lines, polygons and the vocabulary of circles. Once you know a handful of rules, you can solve a lot of questions, so we'll learn each rule and then practise using them together.",
+ "sections": [
+  {
+   "id": "11-1",
+   "title": "Points, lines and types of angles",
+   "rule": {
+    "heading": "Points, lines and angle types",
+    "points": [
+     "A point shows a position (no size). Two points make a line, named by those points, e.g. line XY.",
+     "Parallel lines never meet and stay the same distance apart (marked with arrows). Perpendicular lines meet at 90°.",
+     "An angle is formed where two lines meet at a point called the vertex.",
+     "Measure with a protractor: centre on the vertex, baseline on one arm, use the scale that starts at 0, read where the other arm crosses.",
+     "For a reflex angle, measure the smaller angle and subtract it from 360°."
+    ],
+    "tex": [
+     "\\text{reflex}=360^\\circ-\\text{smaller angle}"
+    ],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Name",
+      "Size"
+     ],
+     "rows": [
+      [
+       "Acute",
+       "less than 90°"
+      ],
+      [
+       "Right",
+       "exactly 90°"
+      ],
+      [
+       "Obtuse",
+       "between 90° and 180°"
+      ],
+      [
+       "Straight",
+       "exactly 180°"
+      ],
+      [
+       "Reflex",
+       "between 180° and 360°"
+      ],
+      [
+       "Revolution",
+       "360° (full turn)"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Name each angle: \\(35^\\circ\\), \\(90^\\circ\\), \\(142^\\circ\\), \\(180^\\circ\\), \\(255^\\circ\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Think of the number line of angles: 0 to 90 is acute, exactly 90 is a right angle.",
+       "write": "35^\\circ<90^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "35 is less than 90, so it's acute. 90 is exactly the corner of a page, a right angle.",
+       "write": "35^\\circ\\ \\text{acute};\\ 90^\\circ\\ \\text{right}",
+       "mark": "underline"
+      },
+      {
+       "say": "142 is between 90 and 180, that makes it obtuse. 180 is a straight line.",
+       "write": "142^\\circ\\ \\text{obtuse};\\ 180^\\circ\\ \\text{straight}",
+       "mark": "circle"
+      },
+      {
+       "say": "255 is more than 180 but less than 360, so it's a reflex angle.",
+       "write": "255^\\circ\\ \\text{reflex}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "35^\\circ:\\ \\text{acute}",
+       "why": "less than 90"
+      },
+      {
+       "tex": "90^\\circ:\\ \\text{right}",
+       "why": "exactly 90"
+      },
+      {
+       "tex": "142^\\circ:\\ \\text{obtuse}",
+       "why": "between 90 and 180"
+      },
+      {
+       "tex": "180^\\circ:\\ \\text{straight}",
+       "why": "a straight line"
+      },
+      {
+       "tex": "255^\\circ:\\ \\text{reflex}",
+       "why": "between 180 and 360"
+      }
+     ],
+     "answer": "Acute, right, obtuse, straight, reflex.",
+     "label": "Types of angle",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Using a protractor, the smaller angle at \\(P\\) measures \\(36^\\circ\\). The angle wanted is the big one going the other way round. Find it.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='110' y1='110' x2='210' y2='110' stroke='currentColor' stroke-width='2' /><line x1='110' y1='110' x2='190.9' y2='51.2' stroke='currentColor' stroke-width='2' /><text x='169' y='95.7' fill='currentColor' font-size='14' text-anchor='middle'>36°</text><path d='M 132 110 A 22 22 0 0 0 127.8 97.1' fill='none' stroke='currentColor' stroke-width='1.2'/><path d='M 150 110 A 40 40 0 1 0 142.4 86.5' fill='none' stroke='currentColor' stroke-width='1.2' stroke-dasharray='3 3'/><text x='75' y='154.6' fill='currentColor' font-size='13' text-anchor='middle'>reflex?</text><text x='110' y='132.6' fill='currentColor' font-size='13' text-anchor='middle'>P</text><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A protractor only goes up to 180 degrees, so I can't read a reflex angle directly.",
+       "write": "\\text{protractor max }180^\\circ",
+       "mark": "underline"
+      },
+      {
+       "say": "What I'll do is measure the smaller angle on the inside, and it reads 36.",
+       "write": "36^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "A full turn is 360, so the angle on the outside is 360 minus 36.",
+       "write": "360-36",
+       "mark": "arrow"
+      },
+      {
+       "say": "And that is 324 degrees.",
+       "write": "324^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{smaller angle}=36^\\circ",
+       "why": "measure with the protractor"
+      },
+      {
+       "tex": "360^\\circ-36^\\circ",
+       "why": "angles in a full turn"
+      },
+      {
+       "tex": "324^\\circ",
+       "why": "answer"
+      }
+     ],
+     "answer": "The reflex angle is \\(324^\\circ\\).",
+     "label": "Measuring an angle more than 180°",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Describe how to draw an angle of \\(215^\\circ\\) using a protractor.",
+     "visual": null,
+     "board": [
+      {
+       "say": "215 is more than 180, so I can't draw it in one go. First I draw a baseline and mark the vertex.",
+       "write": "\\text{baseline}",
+       "mark": "underline"
+      },
+      {
+       "say": "I start with a straight line, which is 180 degrees. How much more do I need? 215 minus 180 is 35.",
+       "write": "215-180=35",
+       "mark": "circle"
+      },
+      {
+       "say": "So I place the protractor on the baseline and measure 35 degrees from the zero, on the OTHER side of the line.",
+       "write": "35^\\circ\\ \\text{beyond the straight line}",
+       "mark": "arrow"
+      },
+      {
+       "say": "Join the vertex to my mark. The reflex angle going round is 180 plus 35, which is 215.",
+       "write": "180+35=215",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "215^\\circ=180^\\circ+35^\\circ",
+       "why": "split into a straight angle plus a bit"
+      },
+      {
+       "tex": "\\text{draw baseline, mark }35^\\circ\\text{ on the far side}",
+       "why": "protractor"
+      },
+      {
+       "tex": "\\text{angle round}=180^\\circ+35^\\circ=215^\\circ",
+       "why": "check"
+      }
+     ],
+     "answer": "Draw a straight line, measure \\(35^\\circ\\) below it; the angle round the long way is \\(215^\\circ\\).",
+     "label": "Drawing an angle more than 180°",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "An angle of \\(128^\\circ\\) is...",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "options": [
+      "acute",
+      "right",
+      "obtuse",
+      "reflex"
+     ],
+     "hint": "Between 90 and 180.",
+     "solution": [
+      {
+       "tex": "90^\\circ<128^\\circ<180^\\circ",
+       "why": "so it is obtuse"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Two lines that meet at 90° are called...",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "options": [
+      "parallel",
+      "perpendicular",
+      "adjacent",
+      "vertical"
+     ],
+     "hint": "Think of the corner of a page.",
+     "solution": [
+      {
+       "tex": "\\text{meet at }90^\\circ",
+       "why": "perpendicular"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The smaller angle at a point measures \\(47^\\circ\\). Find the reflex angle.",
+     "visual": null,
+     "type": "num",
+     "answer": 313,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "A full turn is 360 degrees.",
+     "solution": [
+      {
+       "tex": "360-47=313",
+       "why": "reflex = 360 minus the smaller angle"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "To draw an angle of \\(248^\\circ\\) you draw a straight line and then measure an extra angle beyond it. How many degrees is the extra angle?",
+     "visual": null,
+     "type": "num",
+     "answer": 68,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Take away the straight angle.",
+     "solution": [
+      {
+       "tex": "248-180=68",
+       "why": "straight line is 180"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "What is the name for an angle of 360° (a full turn)?",
+     "visual": null,
+     "type": "text",
+     "answer": "revolution",
+     "accept": [
+      "revolution",
+      "fullturn",
+      "fullrotation",
+      "fullcircle"
+     ],
+     "options": [],
+     "hint": "One word, starts with r.",
+     "solution": [
+      {
+       "tex": "360^\\circ",
+       "why": "a complete turn is called a revolution"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Reading the wrong scale on the protractor: use the scale that starts at 0 on your baseline.",
+    "Giving the smaller angle when the question wants the reflex one (or vice versa).",
+    "Forgetting that 90° is right, not acute, and 180° is straight, not obtuse."
+   ],
+   "tip": "To check a protractor answer, ask yourself whether the angle looks acute or obtuse first. A 131 reading on a clearly acute angle means you used the wrong scale."
+  },
+  {
+   "id": "11-2",
+   "title": "Angle facts: lines, points and vertically opposite angles",
+   "rule": {
+    "heading": "Four facts to find angles",
+    "points": [
+     "Complementary angles add up to 90° (they fill a right angle).",
+     "Angles on a straight line add up to 180° (supplementary).",
+     "Angles around a point add up to 360°.",
+     "When two lines cross, vertically opposite angles are equal.",
+     "Solve the easy angle first, then use it to find the harder ones."
+    ],
+    "tex": [
+     "a+b=90^\\circ",
+     "a+b=180^\\circ\\ \\text{(straight line)}",
+     "\\text{angles at a point}=360^\\circ"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "(a) In a rectangle corner, angles \\(x\\) and \\(32^\\circ\\) fill the right angle. Find \\(x\\). (b) On a straight line, angles of \\(116^\\circ\\) and \\(x\\) meet. Find \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 600 190'><line x1='110' y1='165' x2='230' y2='165' stroke='currentColor' stroke-width='2' /><line x1='110' y1='165' x2='211.8' y2='101.4' stroke='currentColor' stroke-width='2' /><line x1='110' y1='165' x2='110' y2='45' stroke='currentColor' stroke-width='2' /><text x='186.9' y='147.8' fill='currentColor' font-size='14' text-anchor='middle'>32°</text><path d='M 132 165 A 22 22 0 0 0 128.7 153.3' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='141.5' y='113' fill='currentColor' font-size='14' text-anchor='middle'>x</text><path d='M 128.7 153.3 A 22 22 0 0 0 110 143' fill='none' stroke='currentColor' stroke-width='1.2'/><polyline points='122,165 122,153 110,153' fill='none' stroke='currentColor' stroke-width='1.5'/><line x1='440' y1='165' x2='560' y2='165' stroke='currentColor' stroke-width='2' /><line x1='440' y1='165' x2='387.4' y2='57.1' stroke='currentColor' stroke-width='2' /><line x1='440' y1='165' x2='320' y2='165' stroke='currentColor' stroke-width='2' /><text x='471.8' y='119' fill='currentColor' font-size='14' text-anchor='middle'>116°</text><path d='M 462 165 A 22 22 0 0 0 430.4 145.2' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='387.4' y='137' fill='currentColor' font-size='14' text-anchor='middle'>x</text><path d='M 430.4 145.2 A 22 22 0 0 0 418 165' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='110' y='24.6' fill='currentColor' font-size='13' text-anchor='middle'>complementary</text><text x='440' y='24.6' fill='currentColor' font-size='13' text-anchor='middle'>supplementary</text></svg>"
+     },
+     "board": [
+      {
+       "say": "(a) It's a rectangle, so the corner is 90 degrees. The two angles share it, so x plus 32 equals 90.",
+       "write": "x+32=90",
+       "mark": "underline"
+      },
+      {
+       "say": "Move the 32 across: x is 90 minus 32.",
+       "write": "x=90-32=58^\\circ",
+       "mark": "box"
+      },
+      {
+       "say": "(b) Now it's a straight line, so everything adds to 180. 116 plus x is 180.",
+       "write": "116+x=180",
+       "mark": "underline"
+      },
+      {
+       "say": "x is 180 minus 116, which is 64.",
+       "write": "x=180-116=64^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x+32=90",
+       "why": "complementary: fills a right angle"
+      },
+      {
+       "tex": "x=58^\\circ",
+       "why": "answer (a)"
+      },
+      {
+       "tex": "116+x=180",
+       "why": "angles on a straight line"
+      },
+      {
+       "tex": "x=64^\\circ",
+       "why": "answer (b)"
+      }
+     ],
+     "answer": "(a) \\(x=58^\\circ\\) (b) \\(x=64^\\circ\\)",
+     "label": "Complementary and supplementary angles",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Three angles meet at a point: \\(113^\\circ\\), \\(121^\\circ\\) and \\(x\\). Find \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='150' y1='105' x2='240' y2='105' stroke='currentColor' stroke-width='2' /><line x1='150' y1='105' x2='114.8' y2='22.2' stroke='currentColor' stroke-width='2' /><line x1='150' y1='105' x2='97.1' y2='177.8' stroke='currentColor' stroke-width='2' /><text x='176.5' y='69.9' fill='currentColor' font-size='14' text-anchor='middle'>113°</text><path d='M 172 105 A 22 22 0 0 0 141.4 84.7' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='100.3' y='104.2' fill='currentColor' font-size='14' text-anchor='middle'>121°</text><path d='M 141.4 84.7 A 22 22 0 0 0 137.1 122.8' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='171.8' y='152.7' fill='currentColor' font-size='14' text-anchor='middle'>x</text><path d='M 137.1 122.8 A 22 22 0 0 0 172 105' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A whole revolution is 360 degrees, so all three angles must add up to 360.",
+       "write": "113+121+x=360",
+       "mark": "underline"
+      },
+      {
+       "say": "Let me add the two I know first: 113 plus 121 is 234.",
+       "write": "113+121=234",
+       "mark": "circle"
+      },
+      {
+       "say": "So x is 360 minus 234, and that's 126.",
+       "write": "x=360-234=126^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "113+121+x=360",
+       "why": "angles around a point"
+      },
+      {
+       "tex": "x=360-113-121",
+       "why": "subtract the known angles"
+      },
+      {
+       "tex": "x=126^\\circ",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x=126^\\circ\\)",
+     "label": "Angles around a point",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "In the left diagram, two lines cross and one angle is \\(61^\\circ\\). In the right diagram, angles on a straight line are \\(106^\\circ\\) and \\(y\\). Find \\(x\\) and \\(y\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 600 200'><line x1='150' y1='105' x2='245' y2='105' stroke='currentColor' stroke-width='2' /><line x1='150' y1='105' x2='196.1' y2='21.9' stroke='currentColor' stroke-width='2' /><line x1='150' y1='105' x2='55' y2='105' stroke='currentColor' stroke-width='2' /><line x1='150' y1='105' x2='103.9' y2='188.1' stroke='currentColor' stroke-width='2' /><text x='197.4' y='82' fill='currentColor' font-size='14' text-anchor='middle'>61°</text><path d='M 172 105 A 22 22 0 0 0 160.7 85.8' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='105.2' y='136.3' fill='currentColor' font-size='14' text-anchor='middle'>x</text><path d='M 128 105 A 22 22 0 0 0 139.3 124.2' fill='none' stroke='currentColor' stroke-width='1.2'/><line x1='450' y1='150' x2='560' y2='150' stroke='currentColor' stroke-width='2' /><line x1='450' y1='150' x2='419.7' y2='44.3' stroke='currentColor' stroke-width='2' /><line x1='450' y1='150' x2='340' y2='150' stroke='currentColor' stroke-width='2' /><text x='487.3' y='105.4' fill='currentColor' font-size='14' text-anchor='middle'>106°</text><path d='M 472 150 A 22 22 0 0 0 443.9 128.9' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='408.5' y='123.6' fill='currentColor' font-size='14' text-anchor='middle'>y</text><path d='M 443.9 128.9 A 22 22 0 0 0 428 150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='300' y='193.8' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Two lines cross on the left, so the angle opposite 61 is the same. No calculation needed: x is 61.",
+       "write": "x=61^\\circ",
+       "mark": "box"
+      },
+      {
+       "say": "For y: it's on a straight line with 106, so it's supplementary to 106.",
+       "write": "y+106=180",
+       "mark": "underline"
+      },
+      {
+       "say": "180 minus 106 gives 74.",
+       "write": "y=180-106=74^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=61^\\circ",
+       "why": "vertically opposite angles are equal"
+      },
+      {
+       "tex": "y=180-106",
+       "why": "angles on a straight line"
+      },
+      {
+       "tex": "y=74^\\circ",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x=61^\\circ\\) and \\(y=74^\\circ\\)",
+     "label": "Vertically opposite angles",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Angles of \\(27^\\circ\\) and \\(x\\) fill a right angle. Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 63,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Total is 90.",
+     "solution": [
+      {
+       "tex": "x=90-27=63",
+       "why": "complementary"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Angles on a straight line are \\(142^\\circ\\) and \\(x\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 38,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Total is 180.",
+     "solution": [
+      {
+       "tex": "x=180-142=38",
+       "why": "straight line"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Three angles around a point are \\(95^\\circ\\), \\(140^\\circ\\) and \\(x\\). Find \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='150' y1='105' x2='240' y2='105' stroke='currentColor' stroke-width='2' /><line x1='150' y1='105' x2='142.2' y2='15.3' stroke='currentColor' stroke-width='2' /><line x1='150' y1='105' x2='98.4' y2='178.7' stroke='currentColor' stroke-width='2' /><text x='182.4' y='74.5' fill='currentColor' font-size='14' text-anchor='middle'>95°</text><path d='M 172 105 A 22 22 0 0 0 148.1 83.1' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='106.5' y='98.3' fill='currentColor' font-size='14' text-anchor='middle'>140°</text><path d='M 148.1 83.1 A 22 22 0 0 0 137.4 123' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='172.2' y='152.5' fill='currentColor' font-size='14' text-anchor='middle'>x</text><path d='M 137.4 123 A 22 22 0 0 0 172 105' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "type": "num",
+     "answer": 125,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Total is 360.",
+     "solution": [
+      {
+       "tex": "x=360-95-140=125",
+       "why": "around a point"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Two lines cross. One angle is \\(117^\\circ\\). Find the angle \\(y\\) next to it on a straight line.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='150' y1='105' x2='245' y2='105' stroke='currentColor' stroke-width='2' /><line x1='150' y1='105' x2='193.1' y2='20.4' stroke='currentColor' stroke-width='2' /><line x1='150' y1='105' x2='55' y2='105' stroke='currentColor' stroke-width='2' /><line x1='150' y1='105' x2='106.9' y2='189.6' stroke='currentColor' stroke-width='2' /><text x='121.3' y='63' fill='currentColor' font-size='14' text-anchor='middle'>117°</text><path d='M 160 85.4 A 22 22 0 0 0 128 105' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='201.2' y='78.6' fill='currentColor' font-size='14' text-anchor='middle'>y</text><path d='M 172 105 A 22 22 0 0 0 160 85.4' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "type": "num",
+     "answer": 63,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Adjacent angles add to 180.",
+     "solution": [
+      {
+       "tex": "y=180-117=63",
+       "why": "adjacent angles on a straight line"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find \\(x\\). (Don't be distracted by the \\(40^\\circ\\) angle.)",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='150' y1='130' x2='260' y2='130' stroke='currentColor' stroke-width='2' /><line x1='150' y1='130' x2='103.5' y2='30.3' stroke='currentColor' stroke-width='2' /><line x1='150' y1='130' x2='50.3' y2='83.5' stroke='currentColor' stroke-width='2' /><line x1='150' y1='130' x2='40' y2='130' stroke='currentColor' stroke-width='2' /><text x='106.2' y='91.1' fill='currentColor' font-size='14' text-anchor='middle'>40°</text><path d='M 140.7 110.1 A 22 22 0 0 0 130.1 120.7' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='81.7' y='119.7' fill='currentColor' font-size='14' text-anchor='middle'>x</text><path d='M 130.1 120.7 A 22 22 0 0 0 128 130' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='168.4' y='51.9' fill='currentColor' font-size='14' text-anchor='middle'>155°</text><path d='M 172 130 A 22 22 0 0 0 130.1 120.7' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "type": "num",
+     "answer": 25,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Which angle is on the same straight line as x?",
+     "solution": [
+      {
+       "tex": "x+155=180",
+       "why": "x and 155 are on a straight line"
+      },
+      {
+       "tex": "x=25",
+       "why": "the 40° is not needed"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Adding angles that are not on the same straight line or around the same point.",
+    "Confusing 90 (complementary) with 180 (supplementary).",
+    "Using extra given angles that are not needed: pick the one next to x or opposite x."
+   ],
+   "tip": "Always solve the easy angle first. Here x is supplementary to 155, and the 40 degrees was a decoy."
+  },
+  {
+   "id": "11-3",
+   "title": "Angles in parallel lines",
+   "rule": {
+    "heading": "F, Z and C angles (parallel lines only)",
+    "points": [
+     "A transversal is a line that cuts through two parallel lines. The rules only work if the lines are parallel.",
+     "Corresponding angles (F shape) are equal: a = e, b = f, c = g, d = h.",
+     "Alternate angles (Z shape) are equal: c = e, d = f.",
+     "Co-interior angles (C shape) add up to 180°: c + f = 180°, d + e = 180°.",
+     "Vertically opposite and straight-line facts still help: a = c, b = d, a + b = 180°."
+    ],
+    "tex": [
+     "\\text{corresponding (F): equal}",
+     "\\text{alternate (Z): equal}",
+     "\\text{co-interior (C): sum}=180^\\circ"
+    ],
+    "visual": {
+     "kind": "svg",
+     "svg": "<svg viewBox='0 0 300 200'><line x1='20' y1='70' x2='280' y2='70' stroke='currentColor' stroke-width='2' /><line x1='20' y1='140' x2='280' y2='140' stroke='currentColor' stroke-width='2' /><polyline points='255,65 265,70 255,75' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='255,135 265,140 255,145' fill='none' stroke='currentColor' stroke-width='1.5'/><line x1='114.7' y1='180.8' x2='185.3' y2='29.2' stroke='currentColor' stroke-width='2' /><text x='200.1' y='53.1' fill='currentColor' font-size='13' text-anchor='middle'>a</text><text x='144.8' y='40.8' fill='currentColor' font-size='13' text-anchor='middle'>b</text><text x='132.6' y='96' fill='currentColor' font-size='13' text-anchor='middle'>c</text><text x='187.8' y='108.3' fill='currentColor' font-size='13' text-anchor='middle'>d</text><text x='167.4' y='123.1' fill='currentColor' font-size='13' text-anchor='middle'>e</text><text x='112.2' y='110.8' fill='currentColor' font-size='13' text-anchor='middle'>f</text><text x='99.9' y='166' fill='currentColor' font-size='13' text-anchor='middle'>g</text><text x='155.2' y='178.3' fill='currentColor' font-size='13' text-anchor='middle'>h</text></svg>"
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The lines are parallel. Find \\(x\\) and \\(y\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='20' y1='70' x2='280' y2='70' stroke='currentColor' stroke-width='2' /><line x1='20' y1='140' x2='280' y2='140' stroke='currentColor' stroke-width='2' /><polyline points='255,65 265,70 255,75' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='255,135 265,140 255,145' fill='none' stroke='currentColor' stroke-width='1.5'/><line x1='117.6' y1='181.4' x2='182.4' y2='28.6' stroke='currentColor' stroke-width='2' /><text x='113.1' y='111.2' fill='currentColor' font-size='13' text-anchor='middle'>113°</text><text x='186.9' y='107.9' fill='currentColor' font-size='13' text-anchor='middle'>y</text><text x='198.2' y='52.5' fill='currentColor' font-size='13' text-anchor='middle'>x</text></svg>"
+     },
+     "board": [
+      {
+       "say": "First I look at y. It's in a Z shape with the 113, so it's an alternate angle. That means y is 113.",
+       "write": "y=113^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "Now x. It sits on a straight line with y, so they're supplementary.",
+       "write": "x+y=180",
+       "mark": "underline"
+      },
+      {
+       "say": "x is 180 minus 113, which is 67.",
+       "write": "x=180-113=67^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=113^\\circ",
+       "why": "alternate angles (Z shape) are equal"
+      },
+      {
+       "tex": "x=180-113",
+       "why": "angles on a straight line"
+      },
+      {
+       "tex": "x=67^\\circ",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(y=113^\\circ\\), \\(x=67^\\circ\\)",
+     "label": "Question Type 1 (alternate + straight line)",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "The lines are parallel. The angle \\(77^\\circ\\) is marked. Find \\(x\\) (alternate to it) and \\(y\\) (co-interior to it).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='20' y1='70' x2='280' y2='70' stroke='currentColor' stroke-width='2' /><line x1='20' y1='140' x2='280' y2='140' stroke='currentColor' stroke-width='2' /><polyline points='255,65 265,70 255,75' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='255,135 265,140 255,145' fill='none' stroke='currentColor' stroke-width='1.5'/><line x1='131.8' y1='183.8' x2='168.2' y2='26.2' stroke='currentColor' stroke-width='2' /><text x='173.2' y='119.6' fill='currentColor' font-size='13' text-anchor='middle'>77°</text><text x='126.8' y='99.5' fill='currentColor' font-size='13' text-anchor='middle'>x</text><text x='183' y='105.9' fill='currentColor' font-size='13' text-anchor='middle'>y</text></svg>"
+     },
+     "board": [
+      {
+       "say": "x makes a Z shape with 77, so x is an alternate angle. I don't even need to calculate: x is 77.",
+       "write": "x=77^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "y makes a C shape with 77. Unlike F and Z, a C shape means the two angles ADD to 180.",
+       "write": "y+77=180",
+       "mark": "underline"
+      },
+      {
+       "say": "So y is 180 minus 77.",
+       "write": "y=103^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=77^\\circ",
+       "why": "alternate (Z)"
+      },
+      {
+       "tex": "y+77=180",
+       "why": "co-interior (C) add to 180"
+      },
+      {
+       "tex": "y=103^\\circ",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x=77^\\circ\\), \\(y=103^\\circ\\)",
+     "label": "Question Type 2 (alternate and co-interior)",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "The lines are parallel. The alternate angles are \\((3x+10)^\\circ\\) and \\((5x-30)^\\circ\\). Find \\(x\\) and the size of each angle.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='20' y1='70' x2='280' y2='70' stroke='currentColor' stroke-width='2' /><line x1='20' y1='140' x2='280' y2='140' stroke='currentColor' stroke-width='2' /><polyline points='255,65 265,70 255,75' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='255,135 265,140 255,145' fill='none' stroke='currentColor' stroke-width='1.5'/><line x1='178.1' y1='182.3' x2='121.9' y2='27.7' stroke='currentColor' stroke-width='2' /><text x='170' y='97.5' fill='currentColor' font-size='13' text-anchor='middle'>(3x+10)°</text><text x='130' y='121.6' fill='currentColor' font-size='13' text-anchor='middle'>(5x-30)°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "They're alternate angles, so they're equal. That gives me an equation.",
+       "write": "3x+10=5x-30",
+       "mark": "underline"
+      },
+      {
+       "say": "Collect the x's on one side and the numbers on the other: 10 plus 30 equals 5x minus 3x.",
+       "write": "40=2x",
+       "mark": "circle"
+      },
+      {
+       "say": "So x is 20.",
+       "write": "x=20",
+       "mark": "box"
+      },
+      {
+       "say": "Always go back: 3 times 20 plus 10 is 70, and 5 times 20 minus 30 is also 70. They match, good.",
+       "write": "3(20)+10=70",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3x+10=5x-30",
+       "why": "alternate angles are equal"
+      },
+      {
+       "tex": "40=2x\\Rightarrow x=20",
+       "why": "solve"
+      },
+      {
+       "tex": "3(20)+10=70;\\ 5(20)-30=70",
+       "why": "check both angles"
+      }
+     ],
+     "answer": "\\(x=20\\) and each angle is \\(70^\\circ\\).",
+     "label": "With algebra",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "The lines are parallel. Find the corresponding angle \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='20' y1='70' x2='280' y2='70' stroke='currentColor' stroke-width='2' /><line x1='20' y1='140' x2='280' y2='140' stroke='currentColor' stroke-width='2' /><polyline points='255,65 265,70 255,75' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='255,135 265,140 255,145' fill='none' stroke='currentColor' stroke-width='1.5'/><line x1='114.7' y1='180.8' x2='185.3' y2='29.2' stroke='currentColor' stroke-width='2' /><text x='200.1' y='53.1' fill='currentColor' font-size='13' text-anchor='middle'>65°</text><text x='167.4' y='123.1' fill='currentColor' font-size='13' text-anchor='middle'>x</text></svg>"
+     },
+     "type": "num",
+     "answer": 65,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "F shape: equal angles.",
+     "solution": [
+      {
+       "tex": "x=65",
+       "why": "corresponding angles (F) are equal"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "The lines are parallel. Find the alternate angle \\(y\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='20' y1='70' x2='280' y2='70' stroke='currentColor' stroke-width='2' /><line x1='20' y1='140' x2='280' y2='140' stroke='currentColor' stroke-width='2' /><polyline points='255,65 265,70 255,75' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='255,135 265,140 255,145' fill='none' stroke='currentColor' stroke-width='1.5'/><line x1='114.7' y1='180.8' x2='185.3' y2='29.2' stroke='currentColor' stroke-width='2' /><text x='112.2' y='110.8' fill='currentColor' font-size='13' text-anchor='middle'>115°</text><text x='187.8' y='108.3' fill='currentColor' font-size='13' text-anchor='middle'>y</text></svg>"
+     },
+     "type": "num",
+     "answer": 115,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Z shape: equal angles.",
+     "solution": [
+      {
+       "tex": "y=115",
+       "why": "alternate angles (Z) are equal"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The lines are parallel. Find the co-interior angle \\(z\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='20' y1='70' x2='280' y2='70' stroke='currentColor' stroke-width='2' /><line x1='20' y1='140' x2='280' y2='140' stroke='currentColor' stroke-width='2' /><polyline points='255,65 265,70 255,75' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='255,135 265,140 255,145' fill='none' stroke='currentColor' stroke-width='1.5'/><line x1='88.4' y1='173.4' x2='211.6' y2='36.6' stroke='currentColor' stroke-width='2' /><text x='155' y='128.3' fill='currentColor' font-size='13' text-anchor='middle'>48°</text><text x='197.8' y='111.1' fill='currentColor' font-size='13' text-anchor='middle'>z</text></svg>"
+     },
+     "type": "num",
+     "answer": 132,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "C shape: they add to 180.",
+     "solution": [
+      {
+       "tex": "z=180-48=132",
+       "why": "co-interior (C) angles add to 180"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The lines are parallel. Find \\(x\\). (Two steps: first the angle next to \\(56^\\circ\\).)",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='20' y1='70' x2='280' y2='70' stroke='currentColor' stroke-width='2' /><line x1='20' y1='140' x2='280' y2='140' stroke='currentColor' stroke-width='2' /><polyline points='255,65 265,70 255,75' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='255,135 265,140 255,145' fill='none' stroke='currentColor' stroke-width='1.5'/><line x1='101.2' y1='177.3' x2='198.8' y2='32.7' stroke='currentColor' stroke-width='2' /><text x='208.9' y='55.8' fill='currentColor' font-size='13' text-anchor='middle'>56°</text><text x='145.2' y='179.9' fill='currentColor' font-size='13' text-anchor='middle'>x</text></svg>"
+     },
+     "type": "num",
+     "answer": 124,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Use a straight line first, then F.",
+     "solution": [
+      {
+       "tex": "180-56=124",
+       "why": "angle on straight line with 56 is 124"
+      },
+      {
+       "tex": "x=124",
+       "why": "corresponding to that angle"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The lines are parallel. The co-interior angles are \\((2x+20)^\\circ\\) and \\((3x+10)^\\circ\\). Find \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='20' y1='70' x2='280' y2='70' stroke='currentColor' stroke-width='2' /><line x1='20' y1='140' x2='280' y2='140' stroke='currentColor' stroke-width='2' /><polyline points='255,65 265,70 255,75' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='255,135 265,140 255,145' fill='none' stroke='currentColor' stroke-width='1.5'/><line x1='164' y1='184.3' x2='136' y2='25.7' stroke='currentColor' stroke-width='2' /><text x='174.5' y='100.3' fill='currentColor' font-size='13' text-anchor='middle'>(2x+20)°</text><text x='181.9' y='113.9' fill='currentColor' font-size='13' text-anchor='middle'>(3x+10)°</text></svg>"
+     },
+     "type": "num",
+     "answer": 30,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Add them and put it equal to 180.",
+     "solution": [
+      {
+       "tex": "(2x+20)+(3x+10)=180",
+       "why": "co-interior angles add to 180"
+      },
+      {
+       "tex": "5x+30=180\\Rightarrow x=30",
+       "why": "solve"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using F/Z/C rules when the lines are not marked parallel.",
+    "Thinking a C shape gives equal angles. C shape angles ADD to 180.",
+    "Giving an answer like 93 when the question asks for x, after setting up 3x = 93: finish the algebra."
+   ],
+   "tip": "Give the reason with every angle: 'alternate angles', 'corresponding angles', 'co-interior angles'. The marks are for the reasons."
+  },
+  {
+   "id": "11-4",
+   "title": "Angles in triangles",
+   "rule": {
+    "heading": "Types of triangle and the angle sum",
+    "points": [
+     "By sides: isosceles (two equal sides, so two equal base angles), scalene (all different), equilateral (all equal, each angle 60°).",
+     "By angles: acute (all < 90°), right-angled (one 90°), obtuse (one > 90°).",
+     "The three angles of any triangle add up to 180°.",
+     "An exterior angle (one side extended) equals the sum of the two opposite interior angles."
+    ],
+    "tex": [
+     "a+b+c=180^\\circ",
+     "\\text{exterior angle}=\\text{sum of two opposite interior angles}"
+    ],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Triangle",
+      "Sides",
+      "Angles"
+     ],
+     "rows": [
+      [
+       "Isosceles",
+       "2 equal",
+       "2 equal base angles"
+      ],
+      [
+       "Scalene",
+       "all different",
+       "all different"
+      ],
+      [
+       "Equilateral",
+       "3 equal",
+       "all 60°"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the unknown angle \\(x\\) in the triangle.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='50,140 250,90 190,175' fill='none' stroke='currentColor' stroke-width='2' /><text x='76' y='143.4' fill='currentColor' font-size='13' text-anchor='middle'>x</text><text x='223.4' y='108.4' fill='currentColor' font-size='13' text-anchor='middle'>60°</text><text x='173.4' y='154.6' fill='currentColor' font-size='13' text-anchor='middle'>66°</text><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A triangle's angles add up to 180 degrees.",
+       "write": "x+60+66=180",
+       "mark": "underline"
+      },
+      {
+       "say": "60 plus 66 is 126, so x is 180 minus 126.",
+       "write": "x=180-60-66",
+       "mark": "arrow"
+      },
+      {
+       "say": "That's 54 degrees.",
+       "write": "x=54^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x+60+66=180",
+       "why": "angle sum of a triangle"
+      },
+      {
+       "tex": "x=180-60-66",
+       "why": "rearrange"
+      },
+      {
+       "tex": "x=54^\\circ",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x=54^\\circ\\)",
+     "label": "Angle sum",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Find \\(x\\) and \\(y\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='20' y1='165' x2='265' y2='165' stroke='currentColor' stroke-width='2' /><line x1='80' y1='165' x2='190' y2='90' stroke='currentColor' stroke-width='2' /><line x1='190' y1='90' x2='265' y2='165' stroke='currentColor' stroke-width='2' /><text x='70.6' y='139' fill='currentColor' font-size='13' text-anchor='middle'>x</text><text x='116.8' y='160.2' fill='currentColor' font-size='13' text-anchor='middle'>34°</text><text x='182.7' y='125.7' fill='currentColor' font-size='13' text-anchor='middle'>117°</text><text x='232.3' y='160.1' fill='currentColor' font-size='13' text-anchor='middle'>y</text><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "I always solve the easy one first. x is supplementary to 34, as they sit on a straight line.",
+       "write": "x=180-34=146^\\circ",
+       "mark": "box"
+      },
+      {
+       "say": "For y, I use the triangle: it has 117, 34 and y. So y is 180 minus 117 minus 34.",
+       "write": "y=180-117-34",
+       "mark": "arrow"
+      },
+      {
+       "say": "That's 29 degrees.",
+       "write": "y=29^\\circ",
+       "mark": "box"
+      },
+      {
+       "say": "Spot check: the exterior angle x should be the sum of the two opposite angles, 117 plus 29, which is 146. Yes!",
+       "write": "117+29=146",
+       "mark": "underline"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=180-34=146^\\circ",
+       "why": "angles on a straight line"
+      },
+      {
+       "tex": "y=180-117-34=29^\\circ",
+       "why": "angle sum of triangle"
+      },
+      {
+       "tex": "117^\\circ+29^\\circ=146^\\circ",
+       "why": "check: exterior angle"
+      }
+     ],
+     "answer": "\\(x=146^\\circ\\), \\(y=29^\\circ\\)",
+     "label": "Exterior angle",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Find \\(x\\), \\(y\\) and \\(z\\). (The bottom is a straight line.)",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='60' y1='170' x2='237.8' y2='170' stroke='currentColor' stroke-width='2' /><line x1='60' y1='170' x2='111.3' y2='60' stroke='currentColor' stroke-width='2' /><line x1='111.3' y1='60' x2='180' y2='170' stroke='currentColor' stroke-width='2' /><line x1='111.3' y1='60' x2='237.8' y2='170' stroke='currentColor' stroke-width='2' /><text x='90.4' y='155.2' fill='currentColor' font-size='13' text-anchor='middle'>65°</text><text x='164' y='158.2' fill='currentColor' font-size='12' text-anchor='middle'>58°</text><text x='192' y='152.6' fill='currentColor' font-size='13' text-anchor='middle'>x</text><text x='209.7' y='163.7' fill='currentColor' font-size='12' text-anchor='middle'>41°</text><text x='113.3' y='100.6' fill='currentColor' font-size='13' text-anchor='middle'>y</text><text x='144.3' y='108.6' fill='currentColor' font-size='13' text-anchor='middle'>z</text><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Easy one first: x is on a straight line with the 58, so x is 180 minus 58.",
+       "write": "x=180-58=122^\\circ",
+       "mark": "box"
+      },
+      {
+       "say": "For y, look at the left triangle. It has 65 and 58, so y is 180 minus 65 minus 58.",
+       "write": "y=180-65-58=57^\\circ",
+       "mark": "box"
+      },
+      {
+       "say": "For z, look at the right triangle: it has x, which we now know is 122, and 41. So z is 180 minus 122 minus 41.",
+       "write": "z=180-122-41=17^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=180-58=122^\\circ",
+       "why": "straight line"
+      },
+      {
+       "tex": "y=180-65-58=57^\\circ",
+       "why": "triangle on the left"
+      },
+      {
+       "tex": "z=180-122-41=17^\\circ",
+       "why": "triangle on the right"
+      }
+     ],
+     "answer": "\\(x=122^\\circ\\), \\(y=57^\\circ\\), \\(z=17^\\circ\\)",
+     "label": "Several triangles",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Two angles in a triangle are \\(48^\\circ\\) and \\(75^\\circ\\). Find the third angle.",
+     "visual": null,
+     "type": "num",
+     "answer": 57,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Total is 180.",
+     "solution": [
+      {
+       "tex": "180-48-75=57",
+       "why": "angle sum"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "An isosceles triangle has an apex angle of \\(32^\\circ\\). Find each base angle.",
+     "visual": null,
+     "type": "num",
+     "answer": 74,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Base angles are equal.",
+     "solution": [
+      {
+       "tex": "180-32=148",
+       "why": "remaining angles"
+      },
+      {
+       "tex": "148\\div2=74",
+       "why": "base angles are equal"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Triangle \\(PQR\\) has \\(PQ=PR\\). The angle outside the triangle at \\(Q\\) (going the long way round) is \\(290^\\circ\\). Find \\(x\\), the angle at \\(P\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='70,165 230,165 150,30' fill='none' stroke='currentColor' stroke-width='2' /><line x1='104.8' y1='94.4' x2='115.2' y2='100.6' stroke='currentColor' stroke-width='2' /><line x1='184.8' y1='100.6' x2='195.2' y2='94.4' stroke='currentColor' stroke-width='2' /><text x='150' y='66.5' fill='currentColor' font-size='13' text-anchor='middle'>x</text><text x='98' y='154.6' fill='currentColor' font-size='13' text-anchor='middle'>y</text><text x='34' y='154.6' fill='currentColor' font-size='13' text-anchor='middle'>290°</text><path d='M 52 168 A 24 24 0 1 0 76 140' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "type": "num",
+     "answer": 40,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Find the angle inside the triangle at Q first.",
+     "solution": [
+      {
+       "tex": "y=360-290=70",
+       "why": "angles round a point: this is the base angle PQR"
+      },
+      {
+       "tex": "\\text{angle }R=70",
+       "why": "isosceles: base angles are equal"
+      },
+      {
+       "tex": "x=180-70-70=40",
+       "why": "angle sum"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(DE\\) is parallel to \\(BC\\). Find \\(x\\), the angle at \\(A\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='150,30 50,170 250,170' fill='none' stroke='currentColor' stroke-width='2' /><line x1='105' y1='93' x2='195' y2='93' stroke='currentColor' stroke-width='2' /><polyline points='162.8,98 169.8,93 162.8,88' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='187,175 194,170 187,165' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='150' y='68.5' fill='currentColor' font-size='13' text-anchor='middle'>x</text><text x='131.7' y='83.8' fill='currentColor' font-size='13' text-anchor='middle'>48°</text><text x='73.6' y='163.6' fill='currentColor' font-size='13' text-anchor='middle'>y</text><text x='221' y='161' fill='currentColor' font-size='13' text-anchor='middle'>28°</text><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "type": "num",
+     "answer": 104,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Use the corresponding angle rule first.",
+     "solution": [
+      {
+       "tex": "\\angle ABC=48",
+       "why": "corresponding to ADE: F shape"
+      },
+      {
+       "tex": "x=180-48-28=104",
+       "why": "angle sum of triangle ABC"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Two straight lines cross. Find \\(y\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='50' y1='165' x2='200' y2='45' stroke='currentColor' stroke-width='2' /><line x1='250' y1='165' x2='100' y2='45' stroke='currentColor' stroke-width='2' /><line x1='50' y1='165' x2='250' y2='165' stroke='currentColor' stroke-width='2' /><text x='150' y='118.5' fill='currentColor' font-size='13' text-anchor='middle'>93°</text><text x='150' y='56.5' fill='currentColor' font-size='13' text-anchor='middle'>3x</text><text x='82.8' y='143' fill='currentColor' font-size='12' text-anchor='middle'>37°</text><text x='221.9' y='147.1' fill='currentColor' font-size='13' text-anchor='middle'>2y</text><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "type": "num",
+     "answer": 25,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Start with the triangle: angles 93, 37 and 2y.",
+     "solution": [
+      {
+       "tex": "3x=93",
+       "why": "vertically opposite angles"
+      },
+      {
+       "tex": "2y=180-93-37=50",
+       "why": "angle sum of the triangle"
+      },
+      {
+       "tex": "y=25",
+       "why": "divide by 2"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting to divide by 2 or 3 when the angle is written as 2y or 3x: always give x and y, not 2y.",
+    "Believing the base angles of an isosceles triangle are the ones touching the unequal side - they are the angles opposite the equal sides.",
+    "Not noticing a hidden straight line (supplementary angle) next to the triangle."
+   ],
+   "tip": "Three rules solve almost every triangle question: 180 in a triangle, 180 on a straight line, equal base angles in an isosceles triangle."
+  },
+  {
+   "id": "11-5",
+   "title": "Angles in quadrilaterals",
+   "rule": {
+    "heading": "Four sides, four angles, 360°",
+    "points": [
+     "A quadrilateral has 4 sides, 4 vertices and 4 interior angles that add up to 360° (two triangles).",
+     "Rectangle and square: all angles 90°. Rhombus and square: all sides equal.",
+     "Parallelogram and rhombus: opposite angles equal, adjacent (co-interior) angles add to 180°.",
+     "Trapezium: exactly one pair of parallel sides. Kite: two pairs of adjacent equal sides."
+    ],
+    "tex": [
+     "\\text{sum of angles}=360^\\circ"
+    ],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Shape",
+      "Sides",
+      "Angles / parallel"
+     ],
+     "rows": [
+      [
+       "Rectangle",
+       "opposite equal",
+       "all 90°; opposite sides parallel"
+      ],
+      [
+       "Square",
+       "all equal",
+       "all 90°"
+      ],
+      [
+       "Rhombus",
+       "all equal",
+       "opposite angles equal; adjacent add to 180°"
+      ],
+      [
+       "Parallelogram",
+       "opposite equal",
+       "opposite angles equal; adjacent add to 180°"
+      ],
+      [
+       "Trapezium",
+       "one pair parallel",
+       "co-interior angles between the parallels add to 180°"
+      ],
+      [
+       "Kite",
+       "two pairs of adjacent sides equal",
+       "one pair of opposite angles equal"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The rectangle has a diagonal. Find \\(y\\) and then \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='40,30 260,30 260,160 40,160' fill='none' stroke='currentColor' stroke-width='2' /><line x1='40' y1='30' x2='260' y2='160' stroke='currentColor' stroke-width='2' /><polyline points='248,30 248,42 260,42' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='52,160 52,148 40,148' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='234' y='93.8' fill='currentColor' font-size='11' text-anchor='middle'>90°</text><text x='211.8' y='151' fill='currentColor' font-size='12' text-anchor='middle'>34°</text><text x='243.1' y='135' fill='currentColor' font-size='13' text-anchor='middle'>y</text><text x='90.2' y='48.3' fill='currentColor' font-size='13' text-anchor='middle'>x</text><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "It's a rectangle, so the whole corner is 90 degrees. The 34 and y share it: y is 90 minus 34.",
+       "write": "y=90-34=56^\\circ",
+       "mark": "box"
+      },
+      {
+       "say": "Pro tip: write the answer on the diagram so it helps you see the next step.",
+       "write": "y=56^\\circ",
+       "mark": "underline"
+      },
+      {
+       "say": "Now there's a triangle with a right angle, y=56, and x. So x is 180 minus 90 minus 56.",
+       "write": "x=180-90-56=34^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=90-34=56^\\circ",
+       "why": "complementary: fills the right-angled corner"
+      },
+      {
+       "tex": "x=180-90-56=34^\\circ",
+       "why": "angle sum of the triangle"
+      }
+     ],
+     "answer": "\\(y=56^\\circ\\), \\(x=34^\\circ\\)",
+     "label": "Rectangle",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "\\(ABCD\\) is a parallelogram (angle \\(D=58^\\circ\\)). Find \\(a\\), \\(b\\) and \\(c\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='90,40 270,40 220,160 40,160' fill='none' stroke='currentColor' stroke-width='2' /><polyline points='212.6,45 219.6,40 212.6,35' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='162.6,165 169.6,160 162.6,155' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='106.6' y='69.5' fill='currentColor' font-size='13' text-anchor='middle'>a</text><text x='243.4' y='62.3' fill='currentColor' font-size='13' text-anchor='middle'>b</text><text x='202.2' y='137.9' fill='currentColor' font-size='13' text-anchor='middle'>c</text><text x='73.3' y='142' fill='currentColor' font-size='12' text-anchor='middle'>58°</text><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The easy one: b is opposite to the 58 in a parallelogram, so b is 58.",
+       "write": "b=58^\\circ",
+       "mark": "box"
+      },
+      {
+       "say": "A, and C are co-interior with the 58 (C shape), so they add to 180 with it.",
+       "write": "a+58=180",
+       "mark": "underline"
+      },
+      {
+       "say": "180 minus 58 is 122. By symmetry, a and c are both 122.",
+       "write": "a=c=122^\\circ",
+       "mark": "box"
+      },
+      {
+       "say": "Check: 58 plus 58 plus 122 plus 122 is 360. Great.",
+       "write": "58+58+122+122=360",
+       "mark": "arrow"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "b=58^\\circ",
+       "why": "opposite angles of a parallelogram are equal"
+      },
+      {
+       "tex": "a=180-58=122^\\circ",
+       "why": "co-interior angles"
+      },
+      {
+       "tex": "c=122^\\circ",
+       "why": "opposite to a"
+      },
+      {
+       "tex": "58+58+122+122=360",
+       "why": "check: sum of angles"
+      }
+     ],
+     "answer": "\\(a=122^\\circ\\), \\(b=58^\\circ\\), \\(c=122^\\circ\\)",
+     "label": "Parallelogram",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "The trapezium has the top and bottom sides parallel. Find \\(y\\) and \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><line x1='10' y1='50' x2='210' y2='50' stroke='currentColor' stroke-width='2' /><line x1='90' y1='50' x2='30' y2='160' stroke='currentColor' stroke-width='2' /><line x1='30' y1='160' x2='270' y2='160' stroke='currentColor' stroke-width='2' /><line x1='270' y1='160' x2='210' y2='50' stroke='currentColor' stroke-width='2' /><polyline points='169.4,55 176.4,50 169.4,45' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='195.8,165 202.8,160 195.8,155' fill='none' stroke='currentColor' stroke-width='1.5'/><text x='38' y='68.2' fill='currentColor' font-size='12' text-anchor='middle'>61°</text><text x='61' y='146.2' fill='currentColor' font-size='13' text-anchor='middle'>y</text><text x='233.9' y='142.8' fill='currentColor' font-size='12' text-anchor='middle'>58°</text><text x='194.7' y='80.3' fill='currentColor' font-size='13' text-anchor='middle'>x</text><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The top line is extended, and the angle 61 is outside the shape. Look at the Z shape: 61 is alternate to y.",
+       "write": "y=61^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "Another way: 180 minus 61 gives the angle inside at the top left, 119. Then I know three angles and want the fourth.",
+       "write": "180-61=119^\\circ",
+       "mark": "arrow"
+      },
+      {
+       "say": "Total is 360, so x is 360 minus 119 minus 61 minus 58.",
+       "write": "x=360-119-61-58",
+       "mark": "underline"
+      },
+      {
+       "say": "That's 122. Quick check, x and 58 are co-interior so they add to 180: 122 plus 58 is 180. Perfect.",
+       "write": "x=122^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=61^\\circ",
+       "why": "alternate angles"
+      },
+      {
+       "tex": "\\text{top-left}=180-61=119^\\circ",
+       "why": "straight line"
+      },
+      {
+       "tex": "x=360-119-61-58=122^\\circ",
+       "why": "angle sum of quadrilateral"
+      },
+      {
+       "tex": "122+58=180",
+       "why": "check: co-interior"
+      }
+     ],
+     "answer": "\\(y=61^\\circ\\), \\(x=122^\\circ\\)",
+     "label": "Trapezium",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Three angles of a quadrilateral are \\(85^\\circ\\), \\(110^\\circ\\) and \\(92^\\circ\\). Find the fourth.",
+     "visual": null,
+     "type": "num",
+     "answer": 73,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Total is 360.",
+     "solution": [
+      {
+       "tex": "360-85-110-92=73",
+       "why": "sum of angles is 360"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A rhombus has an angle of \\(70^\\circ\\). Find the angle next to it.",
+     "visual": null,
+     "type": "num",
+     "answer": 110,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Adjacent angles in a rhombus add to 180.",
+     "solution": [
+      {
+       "tex": "180-70=110",
+       "why": "adjacent angles add to 180"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which quadrilateral has exactly one pair of parallel sides?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "options": [
+      "parallelogram",
+      "rhombus",
+      "trapezium",
+      "rectangle"
+     ],
+     "hint": "Think of a roof shape.",
+     "solution": [
+      {
+       "tex": "\\text{exactly one pair of parallel sides}",
+       "why": "trapezium"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The angles of a quadrilateral are \\(x\\), \\(2x\\), \\(3x\\) and \\(4x\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 36,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Add the four angles and put equal to 360.",
+     "solution": [
+      {
+       "tex": "x+2x+3x+4x=360",
+       "why": "sum 360"
+      },
+      {
+       "tex": "10x=360\\Rightarrow x=36",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A parallelogram has adjacent angles \\(4x\\) and \\(2x\\). Find \\(x\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 30,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Adjacent angles in a parallelogram add up to 180.",
+     "solution": [
+      {
+       "tex": "4x+2x=180",
+       "why": "adjacent angles add to 180"
+      },
+      {
+       "tex": "x=30",
+       "why": "solve"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Thinking a rhombus and a parallelogram are the same: a rhombus has all four sides equal.",
+    "Using 180 instead of 360 for the sum of angles in a quadrilateral.",
+    "Using co-interior angles on a trapezium where the sides are not the parallel ones."
+   ],
+   "tip": "If you can't see a shortcut, draw a diagonal. Two triangles give 2 times 180 = 360."
+  },
+  {
+   "id": "11-6",
+   "title": "Polygons",
+   "rule": {
+    "heading": "Interior and exterior angles",
+    "points": [
+     "A polygon has 5 or more straight sides. Names: pentagon 5, hexagon 6, heptagon 7, octagon 8, nonagon 9, decagon 10.",
+     "Regular: all sides and all angles equal. Convex: all interior angles less than 180°. Concave: at least one interior angle greater than 180°.",
+     "Sum of interior angles of an n-sided polygon: (n - 2) × 180° (you can make n - 2 triangles).",
+     "The exterior angles of any polygon add up to 360° (walk round it and you turn one full circle).",
+     "Regular polygon: exterior angle = 360 ÷ n and interior angle = 180° - exterior."
+    ],
+    "tex": [
+     "\\text{interior sum}=(n-2)\\times180^\\circ",
+     "\\text{exterior sum}=360^\\circ",
+     "\\text{regular: exterior}=\\frac{360^\\circ}{n}"
+    ],
+    "visual": {
+     "kind": "table",
+     "head": [
+      "Sides",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "rows": [
+      [
+       "Name",
+       "pentagon",
+       "hexagon",
+       "heptagon",
+       "octagon",
+       "nonagon",
+       "decagon"
+      ]
+     ]
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "(a) Find the sum of the interior angles of a nine-sided polygon. (b) The sum of the interior angles of a polygon is \\(1980^\\circ\\). How many sides has it?",
+     "visual": null,
+     "board": [
+      {
+       "say": "(a) Nine sides, so n is 9. The formula is n minus 2 times 180.",
+       "write": "(9-2)\\times180",
+       "mark": "underline"
+      },
+      {
+       "say": "9 minus 2 is 7, and 7 times 180 is 1260.",
+       "write": "7\\times180=1260^\\circ",
+       "mark": "box"
+      },
+      {
+       "say": "(b) Now the other way round. I write the formula and put it equal to 1980.",
+       "write": "(n-2)\\times180=1980",
+       "mark": "underline"
+      },
+      {
+       "say": "Divide by 180: that gives 11. So n minus 2 is 11.",
+       "write": "n-2=11",
+       "mark": "circle"
+      },
+      {
+       "say": "Careful, n isn't 11: add the 2 back. n is 13.",
+       "write": "n=13",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(9-2)\\times180=1260^\\circ",
+       "why": "interior angle sum"
+      },
+      {
+       "tex": "(n-2)\\times180=1980",
+       "why": "form the equation"
+      },
+      {
+       "tex": "n-2=\\frac{1980}{180}=11",
+       "why": "divide by 180"
+      },
+      {
+       "tex": "n=13",
+       "why": "add 2"
+      }
+     ],
+     "answer": "(a) \\(1260^\\circ\\) (b) \\(13\\) sides",
+     "label": "Sum of interior angles",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Find \\(x\\) in the pentagon. (Three angles are \\(90^\\circ\\) and the other two are equal.)",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='150,35 211.8,79.9 188.2,152.6 111.8,152.6 88.2,79.9' fill='none' stroke='currentColor' stroke-width='2' /><text x='150' y='15.6' fill='currentColor' font-size='13' text-anchor='middle'>x</text><text x='234.6' y='77' fill='currentColor' font-size='13' text-anchor='middle'>x</text><text x='202.3' y='176.6' fill='currentColor' font-size='13' text-anchor='middle'>90°</text><text x='97.7' y='176.6' fill='currentColor' font-size='13' text-anchor='middle'>90°</text><text x='65.4' y='77' fill='currentColor' font-size='13' text-anchor='middle'>90°</text><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "It's a pentagon, five sides, so the interior angles add up to (5 minus 2) times 180.",
+       "write": "(5-2)\\times180=540^\\circ",
+       "mark": "underline"
+      },
+      {
+       "say": "Three of the angles are 90, that's 270 altogether.",
+       "write": "3\\times90=270",
+       "mark": "circle"
+      },
+      {
+       "say": "The two x's share the rest: 540 minus 270 is 270.",
+       "write": "2x=540-270=270",
+       "mark": "arrow"
+      },
+      {
+       "say": "Divide by 2. x is 135.",
+       "write": "x=135^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "(5-2)\\times180=540^\\circ",
+       "why": "interior angle sum"
+      },
+      {
+       "tex": "2x+3(90)=540",
+       "why": "angles add to 540"
+      },
+      {
+       "tex": "2x=270",
+       "why": "subtract 270"
+      },
+      {
+       "tex": "x=135^\\circ",
+       "why": "divide by 2"
+      }
+     ],
+     "answer": "\\(x=135^\\circ\\)",
+     "label": "Unknown angle in a pentagon",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Find the interior angle of a regular hexagon. Then find \\(x\\) in the seven-sided polygon with angles \\(120^\\circ, 130^\\circ, 125^\\circ, 140^\\circ, 118^\\circ, 130^\\circ\\) and \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><polygon points='150,42 195.3,63.8 206.5,112.9 175.2,152.3 124.8,152.3 93.5,112.9 104.7,63.8' fill='none' stroke='currentColor' stroke-width='2' /><text x='150' y='20.2' fill='currentColor' font-size='12' text-anchor='middle'>120°</text><text x='215.7' y='51.8' fill='currentColor' font-size='12' text-anchor='middle'>130°</text><text x='231.9' y='122.9' fill='currentColor' font-size='12' text-anchor='middle'>125°</text><text x='186.4' y='179.9' fill='currentColor' font-size='12' text-anchor='middle'>140°</text><text x='113.6' y='179.9' fill='currentColor' font-size='12' text-anchor='middle'>118°</text><text x='68.1' y='122.9' fill='currentColor' font-size='12' text-anchor='middle'>130°</text><text x='84.3' y='51.8' fill='currentColor' font-size='12' text-anchor='middle'>x</text><text x='150' y='192' fill='currentColor' font-size='11' text-anchor='middle'>(not to scale)</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A hexagon has six sides: 6 minus 2 is 4, times 180 gives 720.",
+       "write": "(6-2)\\times180=720^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "Regular means all six angles are equal, so divide by 6.",
+       "write": "720\\div6=120^\\circ",
+       "mark": "box"
+      },
+      {
+       "say": "Now the seven-sided one. First count the sides: 1, 2, 3, 4, 5, 6, 7. Seven sides. So 7 minus 2 is 5, times 180 is 900.",
+       "write": "(7-2)\\times180=900^\\circ",
+       "mark": "circle"
+      },
+      {
+       "say": "The six known angles add up to 763. So x is 900 minus 763.",
+       "write": "x=900-763",
+       "mark": "arrow"
+      },
+      {
+       "say": "That's 137.",
+       "write": "x=137^\\circ",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{hexagon: }720^\\circ\\div6=120^\\circ",
+       "why": "each angle of a regular hexagon"
+      },
+      {
+       "tex": "(7-2)\\times180=900^\\circ",
+       "why": "heptagon sum"
+      },
+      {
+       "tex": "120+130+125+140+118+130=763",
+       "why": "known angles"
+      },
+      {
+       "tex": "x=900-763=137^\\circ",
+       "why": "answer"
+      }
+     ],
+     "answer": "Hexagon: \\(120^\\circ\\) each. \\(x=137^\\circ\\).",
+     "label": "Regular and irregular polygons",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the sum of the interior angles of an octagon.",
+     "visual": null,
+     "type": "num",
+     "answer": 1080,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "n - 2 times 180.",
+     "solution": [
+      {
+       "tex": "(8-2)\\times180=1080",
+       "why": "n = 8"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the size of each interior angle of a regular decagon.",
+     "visual": null,
+     "type": "num",
+     "answer": 144,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Sum, then divide by 10.",
+     "solution": [
+      {
+       "tex": "(10-2)\\times180=1440",
+       "why": "sum"
+      },
+      {
+       "tex": "1440\\div10=144",
+       "why": "10 equal angles"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A polygon has interior angles that add up to \\(2520^\\circ\\). How many sides does it have?",
+     "visual": null,
+     "type": "num",
+     "answer": 16,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Divide by 180, then add 2.",
+     "solution": [
+      {
+       "tex": "(n-2)\\times180=2520",
+       "why": "equation"
+      },
+      {
+       "tex": "n-2=14\\Rightarrow n=16",
+       "why": "divide, add 2"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A regular polygon has an exterior angle of \\(24^\\circ\\). How many sides?",
+     "visual": null,
+     "type": "num",
+     "answer": 15,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "360 divided by the exterior angle.",
+     "solution": [
+      {
+       "tex": "n=360\\div24=15",
+       "why": "exterior angles add to 360"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Four angles of a pentagon are \\(100^\\circ\\), \\(110^\\circ\\), \\(120^\\circ\\) and \\(130^\\circ\\). Find the fifth angle.",
+     "visual": null,
+     "type": "num",
+     "answer": 80,
+     "tol": 0,
+     "unit": "°",
+     "accept": [],
+     "options": [],
+     "hint": "Sum of pentagon angles is 540.",
+     "solution": [
+      {
+       "tex": "(5-2)\\times180=540",
+       "why": "pentagon angle sum"
+      },
+      {
+       "tex": "540-460=80",
+       "why": "subtract known angles"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Giving n - 2 = 11 as the number of sides: add the 2 back.",
+    "Forgetting the interior angle of a regular polygon needs (n - 2) x 180 divided by n.",
+    "Miscounting sides in an irregular drawing - count carefully, 1, 2, 3...",
+    "Mixing up sum of interior (depends on n) and sum of exterior (always 360)."
+   ],
+   "tip": "The exterior angles always sum to 360, no matter how many sides. For a regular polygon, exterior = 360 divided by n is the quickest route."
+  },
+  {
+   "id": "11-7",
+   "title": "Parts of a circle",
+   "rule": {
+    "heading": "Circle vocabulary",
+    "points": [
+     "A circle is the set of all points the same distance from a fixed point, the centre.",
+     "Radius: centre to the circumference. Diameter: a straight line through the centre joining two points on the circumference (twice the radius).",
+     "Circumference: the perimeter of the circle. Arc: part of the circumference (minor arc < 180°, major arc > 180°).",
+     "Sector: region formed by two radii and an arc ('slice of pizza'). Segment: region formed by a chord and an arc.",
+     "Chord: a straight line joining two points on the circumference. Tangent: a line that touches the circle at exactly one point.",
+     "Semicircle: half a circle, cut by a diameter. The angle at the circumference is formed by two chords meeting on the circumference."
+    ],
+    "tex": [
+     "d=2r"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Name the parts of the circle labelled \\(A\\), \\(B\\), \\(C\\) and \\(D\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200'><circle cx='150' cy='100' r='70' fill='none' stroke='currentColor' stroke-width='2'/><line x1='150' y1='100' x2='199.5' y2='50.5' stroke='currentColor' stroke-width='2' /><line x1='80' y1='100' x2='220' y2='100' stroke='currentColor' stroke-width='2' /><line x1='92.7' y1='140.2' x2='207.3' y2='140.2' stroke='currentColor' stroke-width='2' /><line x1='90' y1='30' x2='210' y2='30' stroke='currentColor' stroke-width='2' /><circle cx='150' cy='100' r='2.5' fill='currentColor'/><text x='150' y='97.2' fill='currentColor' font-size='12' text-anchor='middle'>O</text><text x='192' y='70.9' fill='currentColor' font-size='14' text-anchor='middle' font-weight='bold'>A</text><text x='124' y='116.9' fill='currentColor' font-size='14' text-anchor='middle' font-weight='bold'>B</text><text x='150' y='164.9' fill='currentColor' font-size='14' text-anchor='middle' font-weight='bold'>C</text><text x='150' y='24.9' fill='currentColor' font-size='14' text-anchor='middle' font-weight='bold'>D</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A starts at the centre O and goes to the edge. That's a radius.",
+       "write": "A=\\text{radius}",
+       "mark": "circle"
+      },
+      {
+       "say": "B is a straight line through the centre, edge to edge. That's the diameter.",
+       "write": "B=\\text{diameter}",
+       "mark": "circle"
+      },
+      {
+       "say": "C joins two points on the circle but doesn't pass through the centre. That's a chord.",
+       "write": "C=\\text{chord}",
+       "mark": "circle"
+      },
+      {
+       "say": "D just touches the circle at one point and doesn't cut through. That's a tangent.",
+       "write": "D=\\text{tangent}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A=\\text{radius}",
+       "why": "centre to circumference"
+      },
+      {
+       "tex": "B=\\text{diameter}",
+       "why": "through the centre"
+      },
+      {
+       "tex": "C=\\text{chord}",
+       "why": "joins two points on the circle"
+      },
+      {
+       "tex": "D=\\text{tangent}",
+       "why": "touches at exactly one point"
+      }
+     ],
+     "answer": "A radius, B diameter, C chord, D tangent.",
+     "label": "Radius, diameter, chord, tangent",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Name the shaded region in each diagram: \\(P\\) and \\(Q\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 360 200'><circle cx='90' cy='100' r='65' fill='none' stroke='currentColor' stroke-width='2'/><path d='M 90 100 L 151.1 77.8 A 65 65 0 0 0 78.7 36 Z' fill='currentColor' fill-opacity='0.25' stroke='currentColor' stroke-width='2'/><circle cx='270' cy='100' r='65' fill='none' stroke='currentColor' stroke-width='2'/><path d='M 331.1 77.8 A 65 65 0 0 0 258.7 36 Z' fill='currentColor' fill-opacity='0.25' stroke='currentColor' stroke-width='2'/><text x='90' y='194.9' fill='currentColor' font-size='14' text-anchor='middle' font-weight='bold'>P</text><text x='270' y='194.9' fill='currentColor' font-size='14' text-anchor='middle' font-weight='bold'>Q</text></svg>"
+     },
+     "board": [
+      {
+       "say": "In P the shaded region has two straight sides that both start at the centre. Two radii and an arc: that's a sector. Think of a slice of pizza.",
+       "write": "P=\\text{sector (2 radii + arc)}",
+       "mark": "circle"
+      },
+      {
+       "say": "In Q there is no centre involved. The straight side is a chord, and together with the arc it makes a segment.",
+       "write": "Q=\\text{segment (chord + arc)}",
+       "mark": "circle"
+      },
+      {
+       "say": "A handy way to remember: sector uses radii, segment uses a chord.",
+       "write": "\\text{sector}\\to\\text{radii};\\ \\text{segment}\\to\\text{chord}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "P=\\text{sector}",
+       "why": "bounded by two radii and an arc"
+      },
+      {
+       "tex": "Q=\\text{segment}",
+       "why": "bounded by a chord and an arc"
+      },
+      {
+       "tex": "\\text{minor sector/segment: smaller part}",
+       "why": "major is the larger part"
+      }
+     ],
+     "answer": "P is a (minor) sector and Q is a (minor) segment.",
+     "label": "Sector and segment",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A circle has diameter \\(14\\) cm. What is its radius?",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Halve it.",
+     "solution": [
+      {
+       "tex": "r=14\\div2=7",
+       "why": "radius is half the diameter"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A straight line joining two points on a circle and passing through the centre is a...",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "options": [
+      "radius",
+      "chord",
+      "diameter",
+      "tangent"
+     ],
+     "hint": "It is the longest chord.",
+     "solution": [
+      {
+       "tex": "\\text{through the centre}",
+       "why": "diameter"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A region bounded by two radii and an arc is called a...",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "options": [
+      "segment",
+      "sector",
+      "chord",
+      "semicircle"
+     ],
+     "hint": "Slice of pizza.",
+     "solution": [
+      {
+       "tex": "\\text{two radii + arc}",
+       "why": "sector"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A straight line that touches a circle at exactly one point is called a ______.",
+     "visual": null,
+     "type": "text",
+     "answer": "tangent",
+     "accept": [
+      "tangent"
+     ],
+     "options": [],
+     "hint": "Starts with t.",
+     "solution": [
+      {
+       "tex": "\\text{touches at one point}",
+       "why": "tangent"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "An arc is larger than a semicircle. What is this arc called? (major or minor)",
+     "visual": null,
+     "type": "text",
+     "answer": "major",
+     "accept": [
+      "major",
+      "majorarc"
+     ],
+     "options": [],
+     "hint": "Bigger one.",
+     "solution": [
+      {
+       "tex": "\\text{arc}>180^\\circ",
+       "why": "major arc"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Mixing up sector (radii) and segment (chord).",
+    "Confusing radius and diameter - the diameter is twice the radius.",
+    "Thinking a tangent can cross the circle: it touches at exactly one point."
+   ],
+   "tip": "Learn these words now. They appear in every circle question for the rest of the course."
+  }
+ ],
+ "recap": [
+  "Acute < 90, right 90, obtuse 90-180, straight 180, reflex 180-360, revolution 360. Reflex = 360 minus the smaller angle.",
+  "Complementary = 90, straight line = 180, around a point = 360, vertically opposite angles are equal.",
+  "Parallel lines: F (corresponding) equal, Z (alternate) equal, C (co-interior) add to 180.",
+  "Triangle angles = 180 and exterior angle = sum of the two opposite angles; quadrilateral = 360.",
+  "Polygon interior sum = (n - 2) x 180; exterior angles always sum to 360; regular exterior = 360 / n.",
+  "Circle: radius, diameter, chord, tangent, arc, sector (radii), segment (chord)."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Angles on a straight line are \\(3x+20\\) and \\(2x+10\\) (degrees). Find \\(x\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 30,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Add them and set equal to 180.",
+   "solution": [
+    {
+     "tex": "(3x+20)+(2x+10)=180",
+     "why": "straight line"
+    },
+    {
+     "tex": "5x+30=180\\Rightarrow x=30",
+     "why": "solve"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "The lines are parallel. Find the co-interior angle \\(x\\).",
+   "visual": {
+    "kind": "svg",
+    "svg": "<svg viewBox='0 0 300 200'><line x1='20' y1='70' x2='280' y2='70' stroke='currentColor' stroke-width='2' /><line x1='20' y1='140' x2='280' y2='140' stroke='currentColor' stroke-width='2' /><polyline points='255,65 265,70 255,75' fill='none' stroke='currentColor' stroke-width='1.5'/><polyline points='255,135 265,140 255,145' fill='none' stroke='currentColor' stroke-width='1.5'/><line x1='110.3' y1='179.7' x2='189.7' y2='30.3' stroke='currentColor' stroke-width='2' /><text x='189.2' y='108.8' fill='currentColor' font-size='13' text-anchor='middle'>118°</text><text x='165.7' y='123.9' fill='currentColor' font-size='13' text-anchor='middle'>x</text></svg>"
+   },
+   "type": "num",
+   "answer": 62,
+   "tol": 0,
+   "unit": "°",
+   "accept": [],
+   "options": [],
+   "hint": "C shape: add to 180.",
+   "solution": [
+    {
+     "tex": "x=180-118=62",
+     "why": "co-interior angles add to 180"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Two interior angles of a triangle are \\(48^\\circ\\) and \\(67^\\circ\\). Find the exterior angle at the third vertex.",
+   "visual": null,
+   "type": "num",
+   "answer": 115,
+   "tol": 0,
+   "unit": "°",
+   "accept": [],
+   "options": [],
+   "hint": "Add the two opposite interior angles.",
+   "solution": [
+    {
+     "tex": "48+67=115",
+     "why": "exterior angle = sum of the two opposite interior angles"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "The angles of a quadrilateral are \\(3x\\), \\(2x+10\\), \\(90\\) and \\(100\\) (degrees). Find \\(x\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 32,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Add and put equal to 360.",
+   "solution": [
+    {
+     "tex": "3x+2x+10+90+100=360",
+     "why": "quadrilateral sum"
+    },
+    {
+     "tex": "5x+200=360\\Rightarrow x=32",
+     "why": "solve"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the size of each interior angle of a regular 18-sided polygon.",
+   "visual": null,
+   "type": "num",
+   "answer": 160,
+   "tol": 0,
+   "unit": "°",
+   "accept": [],
+   "options": [],
+   "hint": "Exterior angle is 360 divided by n.",
+   "solution": [
+    {
+     "tex": "\\text{exterior}=360\\div18=20",
+     "why": "regular polygon"
+    },
+    {
+     "tex": "180-20=160",
+     "why": "interior angle"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "The sum of the interior angles of a polygon is \\(1620^\\circ\\). How many sides? Type the number.",
+   "visual": null,
+   "type": "text",
+   "answer": "11",
+   "accept": [
+    "11"
+   ],
+   "options": [],
+   "hint": "Divide by 180 then add 2.",
+   "solution": [
+    {
+     "tex": "(n-2)\\times180=1620",
+     "why": "equation"
+    },
+    {
+     "tex": "n-2=9\\Rightarrow n=11",
+     "why": "solve"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "An isosceles triangle has equal base angles. The exterior angle at one base vertex is \\(130^\\circ\\). Find the angle at the apex.",
+   "visual": null,
+   "type": "num",
+   "answer": 80,
+   "tol": 0,
+   "unit": "°",
+   "accept": [],
+   "options": [],
+   "hint": "Find the base angle first.",
+   "solution": [
+    {
+     "tex": "\\text{base angle}=180-130=50",
+     "why": "straight line"
+    },
+    {
+     "tex": "\\text{apex}=180-50-50=80",
+     "why": "angle sum"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Which line joins two points on a circle without passing through the centre?",
+   "visual": null,
+   "type": "mcq",
+   "answer": 2,
+   "options": [
+    "diameter",
+    "radius",
+    "chord",
+    "tangent"
+   ],
+   "hint": "Not through the centre.",
+   "solution": [
+    {
+     "tex": "\\text{two points on the circle, not through the centre}",
+     "why": "chord"
+    }
+   ]
+  }
+ ]
+}

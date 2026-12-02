@@ -1,0 +1,2392 @@
+{
+ "id": 13,
+ "title": "Measurement",
+ "tagline": "same unit first, half a unit for bounds, multiply to go forward",
+ "intro": "Measurement is about numbers with units, like centimetres, kilograms or hours. In this chapter we change between units, read clocks and timetables, work out how far a rounded number could really be from the truth, read conversion graphs and change money between currencies. These are easy marks if you stay careful, and the golden rule is: put everything in the same unit first.",
+ "sections": [
+  {
+   "id": "13-1",
+   "title": "Length, mass and capacity",
+   "rule": {
+    "heading": "Metric conversion: bigger unit = fewer, smaller unit = more",
+    "points": [
+     "Length: \\(1\\text{ cm}=10\\text{ mm}\\), \\(1\\text{ m}=100\\text{ cm}\\), \\(1\\text{ km}=1000\\text{ m}\\).",
+     "Mass: \\(1\\text{ g}=1000\\text{ mg}\\), \\(1\\text{ kg}=1000\\text{ g}\\), \\(1\\text{ tonne}=1000\\text{ kg}\\).",
+     "Capacity: \\(1\\text{ cl}=10\\text{ ml}\\), \\(1\\text{ l}=100\\text{ cl}\\), \\(1\\text{ l}=1000\\text{ ml}\\).",
+     "Going to a smaller unit: multiply. Going to a bigger unit: divide."
+    ],
+    "tex": [
+     "\\text{big unit}\\ \\xrightarrow{\\ \\times\\ }\\ \\text{small unit}",
+     "\\text{small unit}\\ \\xrightarrow{\\ \\div\\ }\\ \\text{big unit}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Convert \\(450\\text{ cm}\\) to metres.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Different units measure the same thing in different sizes, like centimetres and metres. To change between them we use a fixed number: 100 cm make 1 m, for example.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The key idea: if you go to a smaller unit you need more of them, so multiply. If you go to a bigger unit you need fewer, so divide.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "We are changing centimetres (cm, small) into metres (m, big). A metre is the bigger unit, so I expect a smaller number at the end.",
+       "write": "450\\text{ cm}\\to\\text{m}",
+       "mark": "underline"
+      },
+      {
+       "say": "There are 100 cm in 1 m. To turn centimetres into metres I divide by 100, because it takes 100 of the small ones to make one big one.",
+       "write": "450\\div100",
+       "mark": "circle"
+      },
+      {
+       "say": "That gives 4.5 metres. It makes sense: 450 cm is a bit more than 4 metres.",
+       "write": "4.5\\text{ m}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "100\\text{ cm}=1\\text{ m}",
+       "why": "conversion fact"
+      },
+      {
+       "tex": "450\\div100=4.5",
+       "why": "cm to m: divide by 100"
+      },
+      {
+       "tex": "4.5\\text{ m}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(4.5\\text{ m}\\)",
+     "label": "Question Type 1 (length)",
+     "calculator": false
+    },
+    {
+     "level": "warm-up",
+     "question": "Convert \\(85\\text{ mg}\\) to grams.",
+     "visual": null,
+     "board": [
+      {
+       "say": "A milligram (mg) is a tiny mass and a gram (g) is bigger, so the number should get smaller.",
+       "write": "85\\text{ mg}\\to\\text{g}",
+       "mark": "underline"
+      },
+      {
+       "say": "There are 1000 mg in 1 g. We are going to the bigger unit, so I divide by 1000.",
+       "write": "85\\div1000",
+       "mark": "circle"
+      },
+      {
+       "say": "85 divided by 1000 is 0.085. So 85 mg is 0.085 grams.",
+       "write": "0.085\\text{ g}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "1000\\text{ mg}=1\\text{ g}",
+       "why": "conversion fact"
+      },
+      {
+       "tex": "85\\div1000=0.085",
+       "why": "mg to g: divide by 1000"
+      },
+      {
+       "tex": "0.085\\text{ g}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(0.085\\text{ g}\\)",
+     "label": "Question Type 2 (mass)",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Convert \\(18\\text{ cl}\\) to millilitres.",
+     "visual": null,
+     "board": [
+      {
+       "say": "A centilitre (cl) and a millilitre (ml) both measure how much liquid a container holds. The key fact: 1 cl is the same as 10 ml.",
+       "write": "1\\text{ cl}=10\\text{ ml}",
+       "mark": "underline"
+      },
+      {
+       "say": "We are going from centilitres to the smaller unit, millilitres, so we need more of them. I multiply by 10.",
+       "write": "18\\times10",
+       "mark": "circle"
+      },
+      {
+       "say": "18 times 10 is 180, so the answer is 180 millilitres.",
+       "write": "180\\text{ ml}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "1\\text{ cl}=10\\text{ ml}",
+       "why": "conversion fact"
+      },
+      {
+       "tex": "18\\times10=180",
+       "why": "cl to ml: multiply by 10"
+      },
+      {
+       "tex": "180\\text{ ml}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(180\\text{ ml}\\)",
+     "label": "Question Type 3 (capacity)",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Convert \\(3\\text{ km}\\) to metres.",
+     "visual": null,
+     "type": "num",
+     "answer": 3000,
+     "tol": 0,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "1 km = 1000 m, so multiply.",
+     "solution": [
+      {
+       "tex": "3\\times1000",
+       "why": "km to m"
+      },
+      {
+       "tex": "3000\\text{ m}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Convert \\(2.6\\text{ m}\\) to centimetres.",
+     "visual": null,
+     "type": "num",
+     "answer": 260,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Metres to centimetres: multiply by 100.",
+     "solution": [
+      {
+       "tex": "2.6\\times100=260",
+       "why": "m to cm"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Convert \\(4.5\\) tonnes to kilograms.",
+     "visual": null,
+     "type": "num",
+     "answer": 4500,
+     "tol": 0,
+     "unit": "kg",
+     "accept": [],
+     "options": [],
+     "hint": "1 tonne = 1000 kg.",
+     "solution": [
+      {
+       "tex": "4.5\\times1000=4500",
+       "why": "tonne to kg"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Convert \\(350\\text{ ml}\\) to litres.",
+     "visual": null,
+     "type": "num",
+     "answer": 0.35,
+     "tol": 0,
+     "unit": "l",
+     "accept": [],
+     "options": [],
+     "hint": "Millilitres to litres: divide by 1000.",
+     "solution": [
+      {
+       "tex": "350\\div1000=0.35",
+       "why": "ml to l"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which is heavier: \\(0.8\\text{ kg}\\) or \\(750\\text{ g}\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(0.8\\text{ kg}\\)",
+      "\\(750\\text{ g}\\)",
+      "They are equal"
+     ],
+     "hint": "Put both in the same unit first.",
+     "solution": [
+      {
+       "tex": "0.8\\text{ kg}=800\\text{ g}",
+       "why": "kg to g"
+      },
+      {
+       "tex": "800>750",
+       "why": "so 0.8 kg is heavier"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A path is \\(0.0372\\text{ km}\\) long. Write its length in centimetres.",
+     "visual": null,
+     "type": "num",
+     "answer": 3720,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "km to m is x1000, then m to cm is x100: x100 000 in total.",
+     "solution": [
+      {
+       "tex": "0.0372\\times1000=37.2\\text{ m}",
+       "why": "km to m"
+      },
+      {
+       "tex": "37.2\\times100=3720\\text{ cm}",
+       "why": "m to cm"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Multiplying when you should divide. Ask: 'should the number get bigger or smaller?' - a smaller unit needs a bigger number.",
+    "Mixing up \\(1\\text{ cl}=10\\text{ ml}\\) (not 100)."
+   ],
+   "tip": "Memorise the three tables once - length, mass, capacity - and every conversion becomes one line of working."
+  },
+  {
+   "id": "13-2",
+   "title": "Area and volume units",
+   "rule": {
+    "heading": "Area and volume conversions",
+    "points": [
+     "Area: \\(1\\text{ cm}^2=100\\text{ mm}^2\\), \\(1\\text{ m}^2=10\\,000\\text{ cm}^2\\), \\(1\\text{ ha}=10\\,000\\text{ m}^2\\), \\(1\\text{ km}^2=1\\,000\\,000\\text{ m}^2\\), \\(1\\text{ km}^2=100\\text{ ha}\\).",
+     "Volume: \\(1\\text{ m}^3=1\\,000\\,000\\text{ cm}^3\\), \\(1\\text{ cm}^3=1000\\text{ mm}^3\\), \\(1\\text{ cm}^3=1\\text{ ml}\\), \\(1\\text{ l}=1000\\text{ cm}^3\\).",
+     "Why? \\(1\\text{ m}=100\\text{ cm}\\), so \\(1\\text{ m}^2=100\\times100\\) and \\(1\\text{ m}^3=100\\times100\\times100\\)."
+    ],
+    "tex": [
+     "1\\text{ m}^2=100^2\\text{ cm}^2=10\\,000\\text{ cm}^2",
+     "1\\text{ m}^3=100^3\\text{ cm}^3=1\\,000\\,000\\text{ cm}^3"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Convert \\(5\\text{ m}^2\\) to \\(\\text{cm}^2\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Area measures how much flat surface a shape covers, so it uses square units like cm squared. Volume measures how much space a solid takes up, so it uses cubic units like cm cubed.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Because area has two lengths multiplied and volume has three, the conversion number gets squared for area and cubed for volume. That is why the numbers look so big.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "We want to change square metres into square centimetres. A square 1 m by 1 m is 100 cm by 100 cm, which is 10 000 square centimetres.",
+       "write": "1\\text{ m}^2=10\\,000\\text{ cm}^2",
+       "mark": "underline"
+      },
+      {
+       "say": "Square metres to square centimetres is going to the smaller unit, so I multiply: 5 times 10 000.",
+       "write": "5\\times10\\,000",
+       "mark": "circle"
+      },
+      {
+       "say": "That gives 50 000 square centimetres.",
+       "write": "50\\,000\\text{ cm}^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "1\\text{ m}^2=10\\,000\\text{ cm}^2",
+       "why": "fact"
+      },
+      {
+       "tex": "5\\times10\\,000=50\\,000",
+       "why": "multiply"
+      },
+      {
+       "tex": "50\\,000\\text{ cm}^2",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(50\\,000\\text{ cm}^2\\)",
+     "label": "Question Type 1 (area)",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Convert \\(4\\text{ m}^3\\) to \\(\\text{cm}^3\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "For volume we cube the number. A cube of 1 m by 1 m by 1 m is 100 by 100 by 100 cm, which is a million cubic centimetres.",
+       "write": "1\\text{ m}^3=1\\,000\\,000\\text{ cm}^3",
+       "mark": "underline"
+      },
+      {
+       "say": "We have four cubic metres, so we need four times a million.",
+       "write": "4\\times1\\,000\\,000",
+       "mark": "circle"
+      },
+      {
+       "say": "That is 4 000 000 cubic centimetres.",
+       "write": "4\\,000\\,000\\text{ cm}^3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "1\\text{ m}^3=1\\,000\\,000\\text{ cm}^3",
+       "why": "fact"
+      },
+      {
+       "tex": "4\\times1\\,000\\,000",
+       "why": "multiply"
+      },
+      {
+       "tex": "4\\,000\\,000\\text{ cm}^3",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(4\\,000\\,000\\text{ cm}^3\\)",
+     "label": "Question Type 2 (volume)",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Convert \\(32\\,000\\text{ mm}^3\\) to \\(\\text{cm}^3\\), then write \\(7500\\text{ cm}^3\\) in millilitres.",
+     "visual": null,
+     "board": [
+      {
+       "say": "A cube with sides of 1 cm is also 10 mm by 10 mm by 10 mm. Multiply those: 10 times 10 times 10 is 1000 cubic millimetres in each cubic centimetre.",
+       "write": "1\\text{ cm}^3=1000\\text{ mm}^3",
+       "mark": "underline"
+      },
+      {
+       "say": "We go from the small unit (mm cubed) to the bigger one (cm cubed), so I divide: 32 000 divided by 1000 is 32.",
+       "write": "32\\,000\\div1000=32",
+       "mark": "circle"
+      },
+      {
+       "say": "For the second part there is a lovely fact: 1 cubic centimetre holds exactly 1 millilitre of liquid. So 7500 cm cubed is simply 7500 ml.",
+       "write": "7500\\text{ cm}^3=7500\\text{ ml}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "32\\,000\\div1000=32\\text{ cm}^3",
+       "why": "mm^3 to cm^3: divide by 1000"
+      },
+      {
+       "tex": "1\\text{ cm}^3=1\\text{ ml}",
+       "why": "fact"
+      },
+      {
+       "tex": "7500\\text{ cm}^3=7500\\text{ ml}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(32\\text{ cm}^3\\) and \\(7500\\text{ ml}\\)",
+     "label": "Question Type 3",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Convert \\(35\\,000\\text{ cm}^2\\) to \\(\\text{m}^2\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 3.5,
+     "tol": 0,
+     "unit": "m^2",
+     "accept": [],
+     "options": [],
+     "hint": "Divide by 10 000.",
+     "solution": [
+      {
+       "tex": "35\\,000\\div10\\,000=3.5",
+       "why": "cm^2 to m^2"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Convert \\(2\\text{ hectares}\\) to \\(\\text{m}^2\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 20000,
+     "tol": 0,
+     "unit": "m^2",
+     "accept": [],
+     "options": [],
+     "hint": "1 ha = 10 000 m^2.",
+     "solution": [
+      {
+       "tex": "2\\times10\\,000=20\\,000",
+       "why": "ha to m^2"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Convert \\(3.5\\text{ km}^2\\) to hectares.",
+     "visual": null,
+     "type": "num",
+     "answer": 350,
+     "tol": 0,
+     "unit": "ha",
+     "accept": [],
+     "options": [],
+     "hint": "1 km^2 = 100 ha.",
+     "solution": [
+      {
+       "tex": "3.5\\times100=350",
+       "why": "km^2 to ha"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Convert \\(2.4\\text{ m}^3\\) to litres. (\\(1\\text{ m}^3=1000\\text{ l}\\))",
+     "visual": null,
+     "type": "num",
+     "answer": 2400,
+     "tol": 0,
+     "unit": "l",
+     "accept": [],
+     "options": [],
+     "hint": "Multiply by 1000.",
+     "solution": [
+      {
+       "tex": "2.4\\times1000=2400",
+       "why": "m^3 to litres"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Convert \\(0.6\\text{ m}^2\\) to \\(\\text{cm}^2\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 6000,
+     "tol": 0,
+     "unit": "cm^2",
+     "accept": [],
+     "options": [],
+     "hint": "Multiply by 10 000.",
+     "solution": [
+      {
+       "tex": "0.6\\times10\\,000=6000",
+       "why": "m^2 to cm^2"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A tank holds \\(8\\,000\\,000\\text{ cm}^3\\) of water. Give its volume in \\(\\text{m}^3\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "m^3",
+     "accept": [],
+     "options": [],
+     "hint": "Divide by 1 000 000.",
+     "solution": [
+      {
+       "tex": "8\\,000\\,000\\div1\\,000\\,000=8",
+       "why": "cm^3 to m^3"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using \\(1\\text{ m}=100\\text{ cm}\\) for areas: it's \\(100^2=10\\,000\\) for area and \\(100^3\\) for volume.",
+    "Forgetting that \\(1\\text{ cm}^3=1\\text{ ml}\\) - it's a free conversion."
+   ],
+   "tip": "If you can't remember a number, rebuild it: 100 x 100 for square metres to square centimetres."
+  },
+  {
+   "id": "13-3",
+   "title": "Mixed units, ordering and problems",
+   "rule": {
+    "heading": "Same unit first - then add, compare or divide",
+    "points": [
+     "Mixed measures: convert each part to the target unit, then add.",
+     "To order measurements: convert all to ONE unit, compare, then order.",
+     "For volume answers in a different unit, calculate first, then convert."
+    ],
+    "tex": [
+     "4\\text{ m }35\\text{ cm}=400+35=435\\text{ cm}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Write \\(4\\text{ m }35\\text{ cm}\\) in cm, \\(7\\text{ kg }450\\text{ g}\\) in g, and \\(2\\text{ l }250\\text{ ml}\\) in ml.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Sometimes a length is given in two units at once, like 4 m 35 cm. To use it we turn it all into one unit.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The method: convert the big part into the small unit, then add the leftover small part.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "We want everything in centimetres. 1 m is 100 cm, so 4 m is 4 times 100, which is 400 cm.",
+       "write": "4\\text{ m}=400\\text{ cm}",
+       "mark": "underline"
+      },
+      {
+       "say": "Now I add the 35 cm that were left over: 400 plus 35 is 435 cm.",
+       "write": "400+35=435\\text{ cm}",
+       "mark": "box"
+      },
+      {
+       "say": "Same idea with mass. 1 kg is 1000 g, so 7 kg is 7000 g. Add the extra 450 g to get 7450 g.",
+       "write": "7000+450=7450\\text{ g}",
+       "mark": "box"
+      },
+      {
+       "say": "And for liquid: 1 litre is 1000 ml, so 2 litres is 2000 ml. Add the 250 ml and we get 2250 ml.",
+       "write": "2000+250=2250\\text{ ml}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4\\text{ m}35\\text{ cm}=400+35=435\\text{ cm}",
+       "why": "convert big part, add"
+      },
+      {
+       "tex": "7\\text{ kg }450\\text{ g}=7000+450=7450\\text{ g}",
+       "why": "same method"
+      },
+      {
+       "tex": "2\\text{ l }250\\text{ ml}=2000+250=2250\\text{ ml}",
+       "why": "same method"
+      }
+     ],
+     "answer": "\\(435\\text{ cm},\\ 7450\\text{ g},\\ 2250\\text{ ml}\\)",
+     "label": "Mixed measures",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Arrange from smallest to largest: \\(2.8\\text{ m},\\ 275\\text{ cm},\\ 3100\\text{ mm}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "We cannot compare numbers that are in different units, so first we choose one unit for all of them. I will use metres.",
+       "write": "\\text{unit: m}",
+       "mark": "circle"
+      },
+      {
+       "say": "275 cm to metres: the unit gets bigger so I divide by 100. That gives 2.75 m.",
+       "write": "275\\text{ cm}=2.75\\text{ m}",
+       "mark": null
+      },
+      {
+       "say": "3100 mm is a lot of millimetres. I go to centimetres first (divide by 10 to get 310 cm), then to metres (divide by 100 to get 3.1 m).",
+       "write": "3100\\text{ mm}=310\\text{ cm}=3.1\\text{ m}",
+       "mark": null
+      },
+      {
+       "say": "Now all three are in metres, so we just compare: 2.75 is smallest, then 2.8, then 3.1.",
+       "write": "2.75<2.8<3.1",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "275\\text{ cm}=2.75\\text{ m}",
+       "why": "convert to metres"
+      },
+      {
+       "tex": "3100\\text{ mm}=3.1\\text{ m}",
+       "why": "convert to metres"
+      },
+      {
+       "tex": "2.75<2.8<3.1",
+       "why": "compare"
+      },
+      {
+       "tex": "275\\text{ cm},\\ 2.8\\text{ m},\\ 3100\\text{ mm}",
+       "why": "answer in original units"
+      }
+     ],
+     "answer": "\\(275\\text{ cm},\\ 2.8\\text{ m},\\ 3100\\text{ mm}\\)",
+     "label": "Ordering",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "A cube has sides of length \\(40\\text{ cm}\\). Find its volume in \\(\\text{m}^3\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The answer must be in cubic metres, but the sides are in centimetres. So I find the volume in cm cubed first, by multiplying 40 by 40 by 40.",
+       "write": "V=40^3=64\\,000\\text{ cm}^3",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I change cm cubed into m cubed. There are 1 000 000 cm cubed in 1 m cubed, and we go to the bigger unit, so I divide by a million.",
+       "write": "64\\,000\\div1\\,000\\,000",
+       "mark": "underline"
+      },
+      {
+       "say": "That gives 0.064 cubic metres.",
+       "write": "0.064\\text{ m}^3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "V=40\\times40\\times40=64\\,000\\text{ cm}^3",
+       "why": "volume of a cube"
+      },
+      {
+       "tex": "64\\,000\\div1\\,000\\,000=0.064",
+       "why": "cm^3 to m^3"
+      },
+      {
+       "tex": "0.064\\text{ m}^3",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(0.064\\text{ m}^3\\)",
+     "label": "Hard question",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Write \\(3\\text{ kg }80\\text{ g}\\) in grams.",
+     "visual": null,
+     "type": "num",
+     "answer": 3080,
+     "tol": 0,
+     "unit": "g",
+     "accept": [],
+     "options": [],
+     "hint": "3 kg = 3000 g.",
+     "solution": [
+      {
+       "tex": "3000+80=3080",
+       "why": "add"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A bottle holds \\(0.45\\text{ l}\\). Each cup holds \\(150\\text{ ml}\\). How many cups can be filled?",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Change 0.45 l to ml first.",
+     "solution": [
+      {
+       "tex": "0.45\\times1000=450\\text{ ml}",
+       "why": "to ml"
+      },
+      {
+       "tex": "450\\div150=3",
+       "why": "divide"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which is the largest: \\(2.5\\text{ m},\\ 245\\text{ cm},\\ 2600\\text{ mm},\\ 0.003\\text{ km}\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(2.5\\text{ m}\\)",
+      "\\(245\\text{ cm}\\)",
+      "\\(2600\\text{ mm}\\)",
+      "\\(0.003\\text{ km}\\)"
+     ],
+     "hint": "Put everything in metres: 2.5, 2.45, 2.6, 3.",
+     "solution": [
+      {
+       "tex": "2.45<2.5<2.6<3",
+       "why": "all in metres"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Convert \\(3.2\\text{ m}^2\\) to \\(\\text{cm}^2\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 32000,
+     "tol": 0,
+     "unit": "cm^2",
+     "accept": [],
+     "options": [],
+     "hint": "x 10 000.",
+     "solution": [
+      {
+       "tex": "3.2\\times10\\,000=32\\,000",
+       "why": "m^2 to cm^2"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A cuboid measures \\(50\\text{ cm}\\) by \\(20\\text{ cm}\\) by \\(30\\text{ cm}\\). Find its volume in litres.",
+     "visual": null,
+     "type": "num",
+     "answer": 30,
+     "tol": 0,
+     "unit": "l",
+     "accept": [],
+     "options": [],
+     "hint": "Volume in cm^3 then 1000 cm^3 = 1 litre.",
+     "solution": [
+      {
+       "tex": "50\\times20\\times30=30\\,000\\text{ cm}^3",
+       "why": "volume"
+      },
+      {
+       "tex": "30\\,000\\div1000=30",
+       "why": "cm^3 to litres"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Comparing \\(275\\) and \\(2.8\\) without converting.",
+    "Squaring/cubing the conversion factor for area/volume - do not just use 100 for \\(\\text{m}^2\\)."
+   ],
+   "tip": "Say the target unit out loud before you calculate - 'I want m cubed'."
+  },
+  {
+   "id": "13-4",
+   "title": "Time and timetables",
+   "rule": {
+    "heading": "12-hour clock, 24-hour clock and durations",
+    "points": [
+     "12-hour clock: am (midnight to noon) and pm (noon to midnight). 24-hour clock runs 0000 to 2359.",
+     "For pm times add 12 hours to get the 24-hour time: \\(4.35\\text{ pm}=1635\\).",
+     "Duration: count up to the next whole hour, then hours, then minutes. 1 hour = 60 minutes (not 100!).",
+     "Timetables: find the next departure after you arrive; waiting time = departure - arrival."
+    ],
+    "tex": [
+     "\\text{duration}=\\text{end}-\\text{start}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Write \\(4.35\\text{ pm}\\) in the 24-hour clock and \\(2150\\) in the 12-hour clock.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The 12-hour clock uses am for the morning (midnight to noon) and pm for the afternoon and evening. The 24-hour clock just counts the hours from 00 to 23, so 4 pm becomes 16.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "To change a pm time into the 24-hour clock, add 12 hours. To go back, take 12 away.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The time is 4.35 pm, an afternoon time. I add 12 to the hour: 4 plus 12 is 16, so the time is 16:35, written 1635.",
+       "write": "4.35\\text{ pm}=1635",
+       "mark": "box"
+      },
+      {
+       "say": "For 2150 I do the opposite. The hour is 21, and 21 minus 12 is 9. It is after noon, so it is 9.50 pm.",
+       "write": "2150-1200=9.50\\text{ pm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4.35\\text{ pm}=16:35",
+       "why": "add 12 h"
+      },
+      {
+       "tex": "21:50=9.50\\text{ pm}",
+       "why": "subtract 12 h"
+      }
+     ],
+     "answer": "\\(1635\\) and \\(9.50\\text{ pm}\\)",
+     "label": "Clocks"
+    },
+    {
+     "level": "medium",
+     "question": "(a) A film starts at \\(15{:}20\\) and ends at \\(17{:}05\\). How long is it? (b) A bus leaves at \\(20{:}15\\) and arrives at \\(01{:}05\\) the next day. How long is the journey?",
+     "visual": null,
+     "board": [
+      {
+       "say": "To find how long something lasts, I count up to the next whole hour first. From 15:20 to 16:00 is 40 minutes.",
+       "write": "15{:}20\\to16{:}00:\\ 40\\text{ min}",
+       "mark": "underline"
+      },
+      {
+       "say": "Then 16:00 to 17:00 is a whole hour, and there are 5 more minutes to reach 17:05. In total 40 + 60 + 5 = 105 minutes, which is 1 hour 45 minutes.",
+       "write": "40+60+5=105\\text{ min}=1\\text{ h }45\\text{ min}",
+       "mark": "box"
+      },
+      {
+       "say": "For part (b) the journey goes past midnight, so I split it there. From 20:15 up to midnight (24:00) is 3 hours 45 minutes.",
+       "write": "20{:}15\\to24{:}00:\\ 3\\text{ h }45\\text{ min}",
+       "mark": "underline"
+      },
+      {
+       "say": "Then from midnight to 01:05 is 1 hour 5 minutes. I add the two parts: 3 h 45 min plus 1 h 5 min is 4 hours 50 minutes.",
+       "write": "3\\text{ h }45+1\\text{ h }05=4\\text{ h }50\\text{ min}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "15{:}20\\to16{:}00\\to17{:}00\\to17{:}05:\\ 40+60+5=105\\text{ min}",
+       "why": "count up to the hour"
+      },
+      {
+       "tex": "\\text{(a) }1\\text{ h }45\\text{ min}",
+       "why": "answer (a)"
+      },
+      {
+       "tex": "20{:}15\\to24{:}00:\\ 3\\text{ h }45;\\ 00{:}00\\to01{:}05:\\ 1\\text{ h }05",
+       "why": "split at midnight"
+      },
+      {
+       "tex": "\\text{(b) }4\\text{ h }50\\text{ min}",
+       "why": "answer (b)"
+      }
+     ],
+     "answer": "(a) \\(1\\text{ h }45\\text{ min}\\); (b) \\(4\\text{ h }50\\text{ min}\\)",
+     "label": "Duration (same day and across days)"
+    },
+    {
+     "level": "exam",
+     "question": "Lina arrives at Oak Town at \\(16{:}55\\). What is the next train she can catch to Central City? David arrives at River Park at \\(17{:}20\\): how long is his wait for the next train?",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Station",
+       "Train A",
+       "Train B",
+       "Train C"
+      ],
+      "rows": [
+       [
+        "Oak Town",
+        "16:20",
+        "17:00",
+        "17:40"
+       ],
+       [
+        "River Park",
+        "16:32",
+        "17:12",
+        "17:52"
+       ],
+       [
+        "Hill View",
+        "16:45",
+        "17:25",
+        "18:05"
+       ],
+       [
+        "Central City",
+        "17:05",
+        "17:45",
+        "18:25"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "A timetable lists the times each train leaves each stop. Lina arrives at 16:55, so she has already missed the 16:20 train. I look along her row for the first time after 16:55.",
+       "write": "16{:}55\\to17{:}00",
+       "mark": "circle"
+      },
+      {
+       "say": "The first train after 16:55 is Train B at 17:00.",
+       "write": "\\text{Train B, }17{:}00",
+       "mark": "box"
+      },
+      {
+       "say": "David is at River Park and arrives at 17:20. Trains there leave at 16:32 and 17:12, which are both too early, so he needs the next time after 17:20, which is 17:52.",
+       "write": "17{:}20\\to17{:}52",
+       "mark": "underline"
+      },
+      {
+       "say": "His wait is the time he catches it minus the time he arrives: 17:52 minus 17:20 is 32 minutes.",
+       "write": "32\\text{ min}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{(a) next train after }16{:}55\\text{ at Oak Town}=17{:}00\\ (\\text{Train B})",
+       "why": "first departure after arrival"
+      },
+      {
+       "tex": "\\text{(b) }17{:}52-17{:}20=32\\text{ min}",
+       "why": "waiting time"
+      }
+     ],
+     "answer": "(a) Train B at \\(17{:}00\\); (b) \\(32\\text{ min}\\)",
+     "label": "Timetable"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Write \\(7.45\\text{ pm}\\) as a 24-hour time (four digits).",
+     "visual": null,
+     "type": "num",
+     "answer": 1945,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Add 12 to the hour.",
+     "solution": [
+      {
+       "tex": "7+12=19",
+       "why": "add 12 h"
+      },
+      {
+       "tex": "1945",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "How many minutes are there from \\(08{:}50\\) to \\(11{:}25\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 155,
+     "tol": 0,
+     "unit": "min",
+     "accept": [],
+     "options": [],
+     "hint": "10 min to 09:00, 2 h to 11:00, then 25 min.",
+     "solution": [
+      {
+       "tex": "10+120+25=155",
+       "why": "add up"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A film starts at \\(18{:}50\\) and lasts \\(2\\text{ h }35\\text{ min}\\). Give the finish time in 24-hour form.",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "2125",
+      "21:25",
+      "21.25"
+     ],
+     "options": [],
+     "hint": "18:50 + 2 h = 20:50, then 35 min more.",
+     "solution": [
+      {
+       "tex": "20{:}50+35\\text{ min}=21{:}25",
+       "why": "add"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A ferry leaves at \\(22{:}15\\) and arrives at \\(06{:}05\\) the next day. How many minutes does the crossing take?",
+     "visual": null,
+     "type": "num",
+     "answer": 470,
+     "tol": 0,
+     "unit": "min",
+     "accept": [],
+     "options": [],
+     "hint": "22:15 to midnight is 1 h 45; then 6 h 05.",
+     "solution": [
+      {
+       "tex": "1\\text{ h }45+6\\text{ h }05=7\\text{ h }50",
+       "why": "split at midnight"
+      },
+      {
+       "tex": "7\\times60+50=470",
+       "why": "to minutes"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Treating an hour as 100 minutes (e.g. \\(11{:}25-8{:}50=2.75\\) is wrong).",
+    "Crossing midnight: split the journey at midnight."
+   ],
+   "tip": "In timetable questions, underline the arrival time before you look at the table - then find the first departure AFTER it."
+  },
+  {
+   "id": "13-5",
+   "title": "Upper and lower bounds",
+   "rule": {
+    "heading": "Rounded values live in an error interval",
+    "points": [
+     "A rounded value is not exact. The true value could be anywhere in a small range called the error interval.",
+     "The lower bound is the smallest value that would still round to our number. The upper bound is the largest (just below it, in fact).",
+     "Method: (1) find the unit of rounding (nearest 10, nearest 0.1 ...), (2) halve it, (3) subtract the half to get the lower bound, add it to get the upper bound."
+    ],
+    "tex": [
+     "LB=x-\\tfrac12(\\text{unit}),\\qquad UB=x+\\tfrac12(\\text{unit})",
+     "LB\\le\\text{true value}<UB"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A mass is \\(24\\text{ kg}\\), correct to the nearest kg. Find the lower and upper bounds.",
+     "visual": null,
+     "board": [
+      {
+       "say": "When a number has been rounded, it is not exact. For example, 24 kg to the nearest kg could really be 23.6 kg or 24.4 kg.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The smallest the true value could be is called the lower bound, and the biggest is the upper bound. We find them by going half a rounding unit down and half a rounding unit up.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The mass is to the nearest kilogram, so the unit of rounding is 1. Half of that is 0.5.",
+       "write": "\\tfrac12\\times1=0.5",
+       "mark": "underline"
+      },
+      {
+       "say": "For the lower bound I take the half-unit away from 24: 24 minus 0.5 is 23.5.",
+       "write": "24-0.5=23.5",
+       "mark": "circle"
+      },
+      {
+       "say": "For the upper bound I add the half-unit: 24 plus 0.5 is 24.5.",
+       "write": "24+0.5=24.5",
+       "mark": "circle"
+      },
+      {
+       "say": "So the true mass is at least 23.5 and below 24.5. In symbols, 23.5 is less than or equal to m, which is less than 24.5.",
+       "write": "23.5\\le m<24.5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{half of }1=0.5",
+       "why": "half the rounding unit"
+      },
+      {
+       "tex": "LB=24-0.5=23.5\\text{ kg}",
+       "why": "lower bound"
+      },
+      {
+       "tex": "UB=24+0.5=24.5\\text{ kg}",
+       "why": "upper bound"
+      }
+     ],
+     "answer": "\\(23.5\\text{ kg}\\) and \\(24.5\\text{ kg}\\)",
+     "label": "Question Type 1 (nearest whole)",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "A temperature is \\(18.6^\\circ\\text{C}\\), correct to 1 decimal place. Find the bounds.",
+     "visual": null,
+     "board": [
+      {
+       "say": "To 1 decimal place means we rounded to the nearest 0.1. The unit is 0.1, so half of it is 0.05.",
+       "write": "\\tfrac12\\times0.1=0.05",
+       "mark": "underline"
+      },
+      {
+       "say": "Lower bound: 18.6 minus 0.05 is 18.55.",
+       "write": "18.6-0.05=18.55",
+       "mark": "circle"
+      },
+      {
+       "say": "Upper bound: 18.6 plus 0.05 is 18.65.",
+       "write": "18.6+0.05=18.65",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\tfrac12\\times0.1=0.05",
+       "why": "half the unit"
+      },
+      {
+       "tex": "LB=18.55,\\quad UB=18.65",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(18.55\\) and \\(18.65\\)",
+     "label": "Question Type 2 (decimal places)",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "A population is \\(36\\,200\\), rounded to the nearest hundred. Write the error interval.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The error interval is the range of values the number could really be. Nearest hundred means the unit is 100, and half of 100 is 50.",
+       "write": "\\tfrac12\\times100=50",
+       "mark": "underline"
+      },
+      {
+       "say": "Lower bound: 36 200 minus 50 is 36 150.",
+       "write": "36\\,200-50=36\\,150",
+       "mark": "circle"
+      },
+      {
+       "say": "Upper bound: 36 200 plus 50 is 36 250.",
+       "write": "36\\,200+50=36\\,250",
+       "mark": "circle"
+      },
+      {
+       "say": "A value of exactly 36 250 would round up to 36 300, so the upper bound is not included. I write less than or equal to for the lower end, and just less than for the upper end.",
+       "write": "36\\,150\\le p<36\\,250",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "LB=36\\,150",
+       "why": "subtract 50"
+      },
+      {
+       "tex": "UB=36\\,250",
+       "why": "add 50"
+      },
+      {
+       "tex": "36\\,150\\le p<36\\,250",
+       "why": "error interval"
+      }
+     ],
+     "answer": "\\(36\\,150\\le p<36\\,250\\)",
+     "label": "Question Type 3 (nearest hundred)",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A length is \\(2\\text{ cm}\\) to the nearest cm. Write the lower bound.",
+     "visual": null,
+     "type": "num",
+     "answer": 1.5,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Half of 1 is 0.5.",
+     "solution": [
+      {
+       "tex": "2-0.5=1.5",
+       "why": "subtract half unit"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A length is \\(7.3\\text{ m}\\) to 1 d.p. Write the lower bound.",
+     "visual": null,
+     "type": "num",
+     "answer": 7.25,
+     "tol": 0,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "Half of 0.1 is 0.05.",
+     "solution": [
+      {
+       "tex": "7.3-0.05=7.25",
+       "why": "subtract half unit"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A distance is \\(450\\text{ m}\\) to the nearest 10 m. Write the upper bound.",
+     "visual": null,
+     "type": "num",
+     "answer": 455,
+     "tol": 0,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "Half of 10 is 5.",
+     "solution": [
+      {
+       "tex": "450+5=455",
+       "why": "add half unit"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A number is \\(5.62\\) to 2 d.p. Write the lower bound.",
+     "visual": null,
+     "type": "num",
+     "answer": 5.615,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Half of 0.01 is 0.005.",
+     "solution": [
+      {
+       "tex": "5.62-0.005=5.615",
+       "why": "subtract half unit"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(x=300\\) correct to 1 significant figure. Write the error interval for \\(x\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "250<=x<350",
+      "250≤x<350",
+      "250<=x<350"
+     ],
+     "options": [],
+     "hint": "To 1 s.f. the unit is 100 (the hundreds digit), so the half-unit is 50.",
+     "solution": [
+      {
+       "tex": "300-50=250,\\ 300+50=350",
+       "why": "half-unit 50"
+      },
+      {
+       "tex": "250\\le x<350",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using the whole rounding unit instead of HALF of it.",
+    "Writing the upper bound as part of the interval with a \"less than or equal to\" sign. The upper bound itself is not included, so use < for it."
+   ],
+   "tip": "Bounds are always 'half the last place value'. For significant figures, work out the place value of the last significant digit first."
+  },
+  {
+   "id": "13-6",
+   "title": "Bounds in calculations",
+   "rule": {
+    "heading": "Choose the right bound for the right job",
+    "points": [
+     "Bounds in calculations: first find the lower and upper bound of each number, then combine them.",
+     "Add: smallest answer = lower bound + lower bound; largest answer = upper bound + upper bound.",
+     "Multiply (positive numbers): smallest = lower x lower; largest = upper x upper.",
+     "Subtract: smallest a - b uses the lower bound of a and the upper bound of b; largest uses the upper bound of a and the lower bound of b.",
+     "Divide: smallest a / b = lower bound of a divided by upper bound of b; largest = upper bound of a divided by lower bound of b."
+    ],
+    "tex": [
+     "\\text{smallest }a-b=a_{LB}-b_{UB}",
+     "\\text{largest }\\frac{a}{b}=\\frac{a_{UB}}{b_{LB}}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A rectangle is \\(25\\text{ m}\\) by \\(8\\text{ m}\\), each correct to the nearest metre. Find the smallest and largest possible area.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Now the numbers in a calculation are rounded, so the answer can only be given as a range: a smallest possible and a largest possible value.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The idea: first find the lower and upper bound of each number. Then decide which bounds make the answer as small, or as big, as possible.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "First I find the bounds of each side. Nearest metre means half a unit is 0.5, so the length is from 24.5 to 25.5 and the width is from 7.5 to 8.5.",
+       "write": "24.5\\le L<25.5,\\quad 7.5\\le W<8.5",
+       "mark": "underline"
+      },
+      {
+       "say": "The area is length times width. To get the smallest area I use the smallest length and the smallest width: 24.5 times 7.5 is 183.75.",
+       "write": "24.5\\times7.5=183.75",
+       "mark": "circle",
+       "calc": "24.5 x 7.5 ="
+      },
+      {
+       "say": "For the largest area I use the biggest of both: 25.5 times 8.5 is 216.75.",
+       "write": "25.5\\times8.5=216.75",
+       "mark": "circle",
+       "calc": "25.5 x 8.5 ="
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "24.5\\le L<25.5,\\ 7.5\\le W<8.5",
+       "why": "bounds for each side"
+      },
+      {
+       "tex": "A_{min}=24.5\\times7.5=183.75\\text{ m}^2",
+       "why": "lower bounds"
+      },
+      {
+       "tex": "A_{max}=25.5\\times8.5=216.75\\text{ m}^2",
+       "why": "upper bounds"
+      }
+     ],
+     "answer": "\\(183.75\\text{ m}^2\\) and \\(216.75\\text{ m}^2\\)",
+     "label": "Problem solving",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "\\(x=9\\) to the nearest whole number and \\(y=4.8\\) to 1 d.p. Find the lower and upper bounds of \\(x+y\\) and of \\(xy\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Start with x. It is a whole number, so the half-unit is 0.5, and x is between 8.5 and 9.5.",
+       "write": "8.5\\le x<9.5",
+       "mark": "underline"
+      },
+      {
+       "say": "Now y. It is to 1 decimal place, so the half-unit is 0.05, and y is between 4.75 and 4.85.",
+       "write": "4.75\\le y<4.85",
+       "mark": "underline"
+      },
+      {
+       "say": "For x plus y: the smallest total is the two lower bounds added (13.25), and the largest total is the two upper bounds added (14.35).",
+       "write": "8.5+4.75=13.25,\\quad 9.5+4.85=14.35",
+       "mark": "circle"
+      },
+      {
+       "say": "Multiplying works the same way. Smallest: 8.5 times 4.75 is 40.375. Largest: 9.5 times 4.85 is 46.075.",
+       "write": "8.5\\times4.75=40.375,\\quad 9.5\\times4.85=46.075",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "8.5\\le x<9.5,\\ 4.75\\le y<4.85",
+       "why": "bounds"
+      },
+      {
+       "tex": "13.25\\le x+y<14.35",
+       "why": "add matching bounds"
+      },
+      {
+       "tex": "40.375\\le xy<46.075",
+       "why": "multiply matching bounds"
+      }
+     ],
+     "answer": "\\(x+y\\): \\(13.25\\) to \\(14.35\\); \\(xy\\): \\(40.375\\) to \\(46.075\\)",
+     "label": "Combining bounds",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "Using the same \\(x\\) and \\(y\\), find the upper bound of \\(x-y\\) and the lower bound of \\(\\dfrac{x}{y}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Subtraction is the tricky one. To make x minus y as big as possible I want the biggest x and the smallest y, because taking away a small number leaves more.",
+       "write": "UB(x)-LB(y)",
+       "mark": "circle"
+      },
+      {
+       "say": "So I use the upper bound of x (9.5) and the lower bound of y (4.75): 9.5 minus 4.75 is 4.75.",
+       "write": "9.5-4.75=4.75",
+       "mark": "box"
+      },
+      {
+       "say": "Division is similar. To make x divided by y as small as possible I want the smallest top number and the biggest bottom number. That is 8.5 divided by 4.85.",
+       "write": "\\frac{LB(x)}{UB(y)}=\\frac{8.5}{4.85}",
+       "mark": "circle"
+      },
+      {
+       "say": "This comes to 1.75 to three significant figures.",
+       "write": "1.75",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x-y\\text{ largest}=9.5-4.75=4.75",
+       "why": "UB(x) - LB(y)"
+      },
+      {
+       "tex": "\\frac xy\\text{ smallest}=\\frac{8.5}{4.85}=1.7526\\ldots",
+       "why": "LB(x) / UB(y)"
+      },
+      {
+       "tex": "1.75\\ (3\\text{ s.f.})",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(4.75\\) and \\(1.75\\) (3 s.f.)",
+     "label": "Subtraction and division",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\(a=12\\) and \\(b=5\\), both to the nearest whole number. Find the largest possible value of \\(a+b\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 18,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Upper bounds: 12.5 + 5.5.",
+     "solution": [
+      {
+       "tex": "12.5+5.5=18",
+       "why": "UB + UB"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A rectangle has sides \\(12\\text{ cm}\\) and \\(5\\text{ cm}\\), each to the nearest cm. Find the smallest possible area.",
+     "visual": null,
+     "type": "num",
+     "answer": 51.75,
+     "tol": 0,
+     "unit": "cm^2",
+     "accept": [],
+     "options": [],
+     "hint": "Use lower bounds: 11.5 x 4.5.",
+     "solution": [
+      {
+       "tex": "11.5\\times4.5=51.75",
+       "why": "LB x LB"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(a=20\\), \\(b=6\\) both to the nearest whole number. Find the smallest possible value of \\(a-b\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 13,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Smallest a minus LARGEST b: 19.5 - 6.5.",
+     "solution": [
+      {
+       "tex": "19.5-6.5=13",
+       "why": "LB(a) - UB(b)"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A car travels \\(100\\text{ m}\\) (nearest 10 m) in \\(12.4\\text{ s}\\) (1 d.p.). Find the greatest possible speed, to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 8.502024291497976,
+     "tol": 0.01,
+     "unit": "m/s",
+     "accept": [],
+     "options": [],
+     "hint": "Speed = distance / time. Biggest speed: biggest distance, smallest time.",
+     "solution": [
+      {
+       "tex": "UB(d)=105,\\ LB(t)=12.35",
+       "why": "bounds"
+      },
+      {
+       "tex": "105\\div12.35=8.50\\text{ m/s}",
+       "why": "greatest speed"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using LB for both numbers in a subtraction or division - one of them must be the opposite bound.",
+    "Rounding the bounds before combining - keep full values."
+   ],
+   "tip": "Ask: 'what makes the answer biggest?' - then use the biggest or smallest value of each number to achieve it."
+  },
+  {
+   "id": "13-7",
+   "title": "Conversion graphs",
+   "rule": {
+    "heading": "Straight-line graphs that convert one quantity into another",
+    "points": [
+     "A conversion graph is a straight line that links two quantities, one on each axis (for example hours and cost). Read across and down, do not guess.",
+     "To convert: find your value on one axis, go straight to the line, then straight to the other axis and read the value there.",
+     "The value where the line meets the vertical axis (x = 0) is the starting amount. The gradient (how steep the line is) is the rate, such as price per hour or yen per dollar."
+    ],
+    "tex": [
+     "\\text{gradient}=\\frac{\\text{change in }y}{\\text{change in }x}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The graph shows the cost of parking against hours parked. Find the cost of parking for 2 hours.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       12
+      ],
+      "fns": [
+       "2+1.5*x"
+      ],
+      "points": [
+       [
+        2,
+        5,
+        "(2, 5)"
+       ],
+       [
+        4,
+        8,
+        "(4, 8)"
+       ],
+       [
+        0,
+        2,
+        "(0, 2)"
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "A conversion graph is a straight-line graph that turns one quantity into another, for example hours into cost. Each axis shows one of the quantities.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "To use it you do not need any maths, just careful reading: start on one axis, go to the line, then go to the other axis.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Hours are on the horizontal axis (the x-axis), so I find 2 hours there.",
+       "write": "x=2",
+       "mark": "underline"
+      },
+      {
+       "say": "From 2 I go straight up until I hit the line. Then I go straight across to the cost axis and read the value, which is 5.",
+       "write": "x=2\\to y=5",
+       "mark": "arrow"
+      },
+      {
+       "say": "So parking for 2 hours costs 5 dollars.",
+       "write": "\\$5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=2",
+       "why": "locate 2 hours"
+      },
+      {
+       "tex": "\\text{line at }x=2\\text{ gives }y=5",
+       "why": "read the graph"
+      },
+      {
+       "tex": "\\$5",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(\\$5\\)",
+     "label": "Reading a conversion graph"
+    },
+    {
+     "level": "medium",
+     "question": "Using the parking graph: (a) how long can you park for \\(\\$8\\)? (b) What is the cost before any time has been used?",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       12
+      ],
+      "fns": [
+       "2+1.5*x"
+      ],
+      "points": [
+       [
+        2,
+        5,
+        "(2, 5)"
+       ],
+       [
+        4,
+        8,
+        "(4, 8)"
+       ],
+       [
+        0,
+        2,
+        "(0, 2)"
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "This time we start with the cost. I find 8 dollars on the cost axis, go across to the line, and then straight down to the hours axis. That reads 4.",
+       "write": "y=8\\to x=4",
+       "mark": "arrow"
+      },
+      {
+       "say": "So 8 dollars buys 4 hours of parking.",
+       "write": "4\\text{ hours}",
+       "mark": "box"
+      },
+      {
+       "say": "Before any time is used means the time is 0 hours. I look where the line crosses the cost axis, which is where x is 0. It crosses at 2.",
+       "write": "x=0\\to y=2",
+       "mark": "circle"
+      },
+      {
+       "say": "So there is a starting charge of 2 dollars.",
+       "write": "\\$2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=8\\Rightarrow x=4",
+       "why": "go across from 8, then down"
+      },
+      {
+       "tex": "x=0\\Rightarrow y=2",
+       "why": "y-intercept = fixed charge"
+      }
+     ],
+     "answer": "(a) \\(4\\text{ hours}\\); (b) \\(\\$2\\)"
+    },
+    {
+     "level": "exam",
+     "question": "The graph converts Singapore dollars (x) to Japanese yen (y). (a) Convert \\(\\text{S}\\$5\\) to yen. (b) Convert \\(800\\) yen to S$.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       1000
+      ],
+      "fns": [
+       "100*x"
+      ],
+      "points": [
+       [
+        5,
+        500,
+        "(5, 500)"
+       ],
+       [
+        8,
+        800,
+        "(8, 800)"
+       ]
+      ],
+      "grid": true
+     },
+     "board": [
+      {
+       "say": "This graph changes Singapore dollars (on the x-axis) into Japanese yen (on the y-axis). I find 5 on the dollar axis, go up to the line, then across to the yen axis. It reads 500.",
+       "write": "5\\to500",
+       "mark": "arrow"
+      },
+      {
+       "say": "So 5 Singapore dollars is 500 yen.",
+       "write": "500\\text{ yen}",
+       "mark": "box"
+      },
+      {
+       "say": "Now the other way. I find 800 on the yen axis, go across to the line, and then straight down to the dollar axis. It reads 8.",
+       "write": "800\\to8",
+       "mark": "arrow"
+      },
+      {
+       "say": "So 800 yen is 8 Singapore dollars.",
+       "write": "\\text{S}\\$8",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=5\\Rightarrow y=500",
+       "why": "read up and across"
+      },
+      {
+       "tex": "y=800\\Rightarrow x=8",
+       "why": "read across and down"
+      }
+     ],
+     "answer": "(a) \\(500\\) yen; (b) \\(\\text{S}\\$8\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Use the graph to convert 50 miles to kilometres.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       100
+      ],
+      "y": [
+       0,
+       170
+      ],
+      "fns": [
+       "1.6*x"
+      ],
+      "points": [
+       [
+        50,
+        80,
+        "(50, 80)"
+       ]
+      ],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 80,
+     "tol": 0,
+     "unit": "km",
+     "accept": [],
+     "options": [],
+     "hint": "Find 50 on the miles axis, go up to the line.",
+     "solution": [
+      {
+       "tex": "x=50\\Rightarrow y=80",
+       "why": "read graph"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Use the graph to convert 120 kilometres to miles.",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       100
+      ],
+      "y": [
+       0,
+       170
+      ],
+      "fns": [
+       "1.6*x"
+      ],
+      "points": [
+       [
+        50,
+        80,
+        "(50, 80)"
+       ]
+      ],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 75,
+     "tol": 0,
+     "unit": "miles",
+     "accept": [],
+     "options": [],
+     "hint": "Find 120 on the km axis (vertical), go across to the line, then down.",
+     "solution": [
+      {
+       "tex": "y=120\\Rightarrow x=75",
+       "why": "read graph"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Use the temperature graph to convert \\(30^\\circ\\text{C}\\) to \\(^\\circ\\text{F}\\).",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       40
+      ],
+      "y": [
+       0,
+       120
+      ],
+      "fns": [
+       "1.8*x+32"
+      ],
+      "points": [
+       [
+        0,
+        32,
+        "(0, 32)"
+       ],
+       [
+        30,
+        86,
+        "(30, 86)"
+       ]
+      ],
+      "grid": true
+     },
+     "type": "num",
+     "answer": 86,
+     "tol": 0,
+     "unit": "F",
+     "accept": [],
+     "options": [],
+     "hint": "Find 30 on the C axis, up to the line.",
+     "solution": [
+      {
+       "tex": "x=30\\Rightarrow y=86",
+       "why": "read graph"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "On the temperature graph, what does the point \\((0,32)\\) tell you, and what is the gradient?",
+     "visual": {
+      "kind": "plot",
+      "x": [
+       0,
+       40
+      ],
+      "y": [
+       0,
+       120
+      ],
+      "fns": [
+       "1.8*x+32"
+      ],
+      "points": [
+       [
+        0,
+        32,
+        "(0, 32)"
+       ],
+       [
+        30,
+        86,
+        "(30, 86)"
+       ]
+      ],
+      "grid": true
+     },
+     "type": "self",
+     "answer": "(0, 32): 0 degrees C is 32 degrees F (freezing point). Gradient = (86 - 32)/30 = 1.8: each 1 degree C is 1.8 degrees F.",
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Gradient = rise/run between two points.",
+     "solution": [
+      {
+       "tex": "\\frac{86-32}{30-0}=1.8",
+       "why": "gradient"
+      },
+      {
+       "tex": "0^\\circ\\text{C}=32^\\circ\\text{F}",
+       "why": "meaning of (0, 32)"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Reading the wrong axis - always check which axis the given value is on.",
+    "Not using the scale: count the small squares carefully."
+   ],
+   "tip": "Draw light pencil arrows (across then down) so the examiner can see your reading."
+  },
+  {
+   "id": "13-8",
+   "title": "Currency conversion",
+   "rule": {
+    "heading": "Multiply to go forward, divide to go back",
+    "points": [
+     "An exchange rate tells you how much of the second currency you get for 1 unit of the first, e.g. 1 USD = 3.94 MYR means one US dollar buys 3.94 Malaysian ringgit.",
+     "To change into the currency the rate points to: multiply by the rate.",
+     "To change back: divide by the rate."
+    ],
+    "tex": [
+     "\\text{new amount}=\\text{amount}\\times\\text{rate}\\qquad\\text{amount}=\\frac{\\text{new amount}}{\\text{rate}}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "\\(1\\text{ euro}=4.5\\text{ ringgit}\\). Convert (a) 30 euro to ringgit, (b) 260 ringgit to euro (2 d.p.).",
+     "visual": null,
+     "board": [
+      {
+       "say": "When you travel, you swap your money for another currency. The exchange rate tells you the price: 1 euro = 4.5 ringgit means one euro buys 4.5 ringgit.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The rule is simple. Going from the currency with the 1 in the rate, multiply. Going back, divide.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "One euro buys 4.5 ringgit, so 30 euros buy 30 times as much. I multiply 30 by 4.5 and get 135 ringgit.",
+       "write": "30\\times4.5=135",
+       "mark": "circle",
+       "calc": "30 x 4.5 ="
+      },
+      {
+       "say": "Now the other way: 260 ringgit into euros. Going back means I divide by the rate, so I work out 260 divided by 4.5.",
+       "write": "260\\div4.5",
+       "mark": "underline",
+       "calc": "260 ÷ 4.5 ="
+      },
+      {
+       "say": "That gives 57.78 euro, rounded to two decimal places.",
+       "write": "57.78\\text{ euro}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "30\\times4.5=135\\text{ ringgit}",
+       "why": "euro to ringgit: multiply"
+      },
+      {
+       "tex": "260\\div4.5=57.78\\text{ euro}",
+       "why": "ringgit to euro: divide"
+      }
+     ],
+     "answer": "(a) \\(135\\) ringgit; (b) \\(57.78\\) euro",
+     "label": "Currency 1",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "\\(\\text{S}\\$1=\\text{US}\\$0.75\\). Convert \\(\\text{S}\\$80\\) to US dollars and \\(\\text{US}\\$60\\) back to Singapore dollars.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The rate says 1 Singapore dollar is 0.75 US dollars. We start from Singapore dollars, so I multiply: 80 times 0.75 is 60 US dollars.",
+       "write": "80\\times0.75=60",
+       "mark": "circle"
+      },
+      {
+       "say": "Now back from US dollars to Singapore dollars. I divide by the rate: 60 divided by 0.75 is 80.",
+       "write": "60\\div0.75=80",
+       "mark": "circle"
+      },
+      {
+       "say": "The two answers match up (60 US dollars and 80 Singapore dollars), which is a nice check that I used multiply and divide the right way round.",
+       "write": "\\text{US}\\$60\\ \\&\\ \\text{S}\\$80",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "80\\times0.75=\\text{US}\\$60",
+       "why": "multiply"
+      },
+      {
+       "tex": "60\\div0.75=\\text{S}\\$80",
+       "why": "divide"
+      }
+     ],
+     "answer": "\\(\\text{US}\\$60\\) and \\(\\text{S}\\$80\\)",
+     "label": "Currency 2",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "\\(1\\text{ pound}=6\\text{ CNY}\\). Find the CNY for 45 pounds, and the pounds for 120 CNY.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The rate says 1 pound is 6 CNY (Chinese yuan). Pounds to CNY, I multiply by 6: 45 times 6 is 270 CNY.",
+       "write": "45\\times6=270",
+       "mark": "circle"
+      },
+      {
+       "say": "CNY back to pounds, I divide by 6: 120 divided by 6 is 20 pounds.",
+       "write": "120\\div6=20",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "45\\times6=270\\text{ CNY}",
+       "why": "multiply"
+      },
+      {
+       "tex": "120\\div6=20\\text{ pounds}",
+       "why": "divide"
+      }
+     ],
+     "answer": "\\(270\\text{ CNY}\\) and \\(20\\) pounds",
+     "label": "Currency 3",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\(1\\text{ USD}=3.94\\text{ MYR}\\). Convert \\(50\\text{ USD}\\) to MYR.",
+     "visual": null,
+     "type": "num",
+     "answer": 197.0,
+     "tol": 0,
+     "unit": "MYR",
+     "accept": [],
+     "options": [],
+     "hint": "Multiply by 3.94.",
+     "solution": [
+      {
+       "tex": "50\\times3.94=197",
+       "why": "multiply"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(1\\text{ USD}=3.94\\text{ MYR}\\). Convert \\(500\\text{ MYR}\\) to USD, to 2 d.p.",
+     "visual": null,
+     "type": "num",
+     "answer": 126.90355329949239,
+     "tol": 0.01,
+     "unit": "USD",
+     "accept": [],
+     "options": [],
+     "hint": "Divide by 3.94.",
+     "solution": [
+      {
+       "tex": "500\\div3.94=126.90",
+       "why": "divide"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(1\\text{ GBP}=1.25\\text{ EUR}\\). How many GBP is \\(200\\text{ EUR}\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 160,
+     "tol": 0,
+     "unit": "GBP",
+     "accept": [],
+     "options": [],
+     "hint": "Euro to pounds: divide by 1.25.",
+     "solution": [
+      {
+       "tex": "200\\div1.25=160",
+       "why": "divide"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A watch costs \\(85\\) euro in France and \\(\\$96\\) in the USA. \\(1\\text{ euro}=\\$1.12\\). Where is it cheaper?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "France",
+      "USA",
+      "Same price"
+     ],
+     "hint": "Convert 85 euro to dollars.",
+     "solution": [
+      {
+       "tex": "85\\times1.12=95.2",
+       "why": "euro to dollars"
+      },
+      {
+       "tex": "95.2<96",
+       "why": "France is cheaper"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Dividing when you should multiply. Sanity check: if the currency per 1 is bigger, you should get MORE of the other currency.",
+    "Rounding money: 2 decimal places."
+   ],
+   "tip": "Always write the rate as '1 unit = ... units' before you start."
+  }
+ ],
+ "recap": [
+  "A unit is what we measure in (cm, kg, litres). Going to a smaller unit, multiply. Going to a bigger unit, divide. For area the conversion number is squared, for volume it is cubed.",
+  "Time: there are 60 minutes in an hour, not 100. Split a long time at the next whole hour, or at midnight.",
+  "Bounds: a rounded number is not exact. The true value is up to half the rounding unit above or below it. For a - b and a / b you must mix a lower and an upper bound.",
+  "Conversion graphs: pick the value on one axis, go straight to the line, then straight to the other axis. Where the line starts on the vertical axis is the starting amount.",
+  "Currency: multiply by the exchange rate to go forward, divide by the rate to go back."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Convert \\(2500\\text{ ml}\\) to litres.",
+   "visual": null,
+   "type": "num",
+   "answer": 2.5,
+   "tol": 0,
+   "unit": "l",
+   "accept": [],
+   "options": [],
+   "hint": "Divide by 1000.",
+   "solution": [
+    {
+     "tex": "2500\\div1000=2.5",
+     "why": "ml to l"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Convert \\(12\\text{ m}^2\\) to \\(\\text{cm}^2\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 120000,
+   "tol": 0,
+   "unit": "cm^2",
+   "accept": [],
+   "options": [],
+   "hint": "x 10 000.",
+   "solution": [
+    {
+     "tex": "12\\times10\\,000=120\\,000",
+     "why": "m^2 to cm^2"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "A train leaves at \\(21{:}40\\) and arrives at \\(02{:}10\\) the next day. Find the journey time in minutes.",
+   "visual": null,
+   "type": "num",
+   "answer": 270,
+   "tol": 0,
+   "unit": "min",
+   "accept": [],
+   "options": [],
+   "hint": "To midnight is 2 h 20 min, then 2 h 10 min.",
+   "solution": [
+    {
+     "tex": "2\\text{ h }20+2\\text{ h }10=4\\text{ h }30",
+     "why": "split at midnight"
+    },
+    {
+     "tex": "270\\text{ min}",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "\\(m=64\\text{ kg}\\) to the nearest kg. Find the upper bound of \\(m\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 64.5,
+   "tol": 0,
+   "unit": "kg",
+   "accept": [],
+   "options": [],
+   "hint": "Add half a kg.",
+   "solution": [
+    {
+     "tex": "64+0.5=64.5",
+     "why": "UB"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Convert \\(75\\) euro to dollars when \\(1\\text{ euro}=\\$1.2\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 90,
+   "tol": 0,
+   "unit": "$",
+   "accept": [],
+   "options": [],
+   "hint": "Multiply by 1.2.",
+   "solution": [
+    {
+     "tex": "75\\times1.2=90",
+     "why": "multiply"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A square has side \\(10\\text{ cm}\\) to the nearest cm. Find the greatest possible area.",
+   "visual": null,
+   "type": "num",
+   "answer": 110.25,
+   "tol": 0,
+   "unit": "cm^2",
+   "accept": [],
+   "options": [],
+   "hint": "Upper bound of the side is 10.5.",
+   "solution": [
+    {
+     "tex": "10.5^2=110.25",
+     "why": "UB squared"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A cuboid is \\(20\\text{ cm}\\) by \\(50\\text{ cm}\\) by \\(1.5\\text{ m}\\). Find its volume in \\(\\text{m}^3\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 0.15,
+   "tol": 0,
+   "unit": "m^3",
+   "accept": [],
+   "options": [],
+   "hint": "Make all lengths the same unit before multiplying.",
+   "solution": [
+    {
+     "tex": "0.2\\times0.5\\times1.5=0.15",
+     "why": "in metres"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Use the SGD/yen graph (\\(y=100x\\)) to find how many yen you get for \\(\\text{S}\\$6.50\\).",
+   "visual": {
+    "kind": "plot",
+    "x": [
+     0,
+     10
+    ],
+    "y": [
+     0,
+     1000
+    ],
+    "fns": [
+     "100*x"
+    ],
+    "points": [
+     [
+      5,
+      500,
+      "(5, 500)"
+     ],
+     [
+      8,
+      800,
+      "(8, 800)"
+     ]
+    ],
+    "grid": true
+   },
+   "type": "num",
+   "answer": 650,
+   "tol": 0,
+   "unit": "yen",
+   "accept": [],
+   "options": [],
+   "hint": "Read at x = 6.5.",
+   "solution": [
+    {
+     "tex": "6.5\\times100=650",
+     "why": "read"
+    }
+   ]
+  }
+ ]
+}

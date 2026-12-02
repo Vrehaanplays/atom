@@ -1,0 +1,1166 @@
+{
+ "id": 21,
+ "title": "Scatter Diagram, Histogram, Cumulative Frequency Graph",
+ "tagline": "plot it, read it, estimate from it",
+ "intro": "In this chapter we turn data into pictures that we can actually reason with. Scatter diagrams show whether two quantities are linked, histograms handle grouped continuous data, and cumulative frequency graphs let us read off medians, quartiles and percentiles. Let's get plotting.",
+ "sections": [
+  {
+   "id": "21-1",
+   "title": "Scatter diagrams and correlation",
+   "rule": {
+    "heading": "Bivariate data and scatter diagrams",
+    "points": [
+     "Bivariate data = two variables measured together, e.g. hours revised and test score.",
+     "Each pair is one point \\((x, y)\\). Put the variable that depends on the other (the one you are trying to explain) on the vertical axis.",
+     "Upward slope = positive correlation. Downward slope = negative correlation. No pattern = zero (no) correlation.",
+     "Positive: as one quantity increases, the other increases. Negative: as one increases, the other decreases."
+    ],
+    "tex": [],
+    "visual": {
+     "kind": "svg",
+     "svg": "<svg viewBox='0 0 340 240'><line x1='48' y1='195' x2='328' y2='195' stroke='currentColor'/><line x1='48' y1='14' x2='48' y2='195' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Hours revised</text><text x='12' y='104.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 104.5)'>Test score</text><line x1='48' y1='195.0' x2='328' y2='195.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='199.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='48' y1='176.9' x2='328' y2='176.9' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='180.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='48' y1='158.8' x2='328' y2='158.8' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='162.8' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='48' y1='140.7' x2='328' y2='140.7' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='144.7' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='48' y1='122.6' x2='328' y2='122.6' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='126.6' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='48' y1='104.5' x2='328' y2='104.5' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='108.5' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='48' y1='86.4' x2='328' y2='86.4' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='90.4' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='48' y1='68.3' x2='328' y2='68.3' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='72.3' font-size='11' text-anchor='end' fill='currentColor'>70</text><line x1='48' y1='50.2' x2='328' y2='50.2' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='54.2' font-size='11' text-anchor='end' fill='currentColor'>80</text><line x1='48' y1='32.1' x2='328' y2='32.1' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='36.1' font-size='11' text-anchor='end' fill='currentColor'>90</text><line x1='48' y1='14.0' x2='328' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>100</text><line x1='48.0' y1='14' x2='48.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='48.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='76.0' y1='14' x2='76.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='76.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>1</text><line x1='104.0' y1='14' x2='104.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='104.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>2</text><line x1='132.0' y1='14' x2='132.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='132.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>3</text><line x1='160.0' y1='14' x2='160.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='160.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>4</text><line x1='188.0' y1='14' x2='188.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='188.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>5</text><line x1='216.0' y1='14' x2='216.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='216.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>6</text><line x1='244.0' y1='14' x2='244.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='244.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>7</text><line x1='272.0' y1='14' x2='272.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='272.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>8</text><line x1='300.0' y1='14' x2='300.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='300.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>9</text><line x1='328.0' y1='14' x2='328.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='328.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>10</text><circle cx='76.0' cy='119.0' r='3' fill='currentColor'/><circle cx='104.0' cy='108.1' r='3' fill='currentColor'/><circle cx='132.0' cy='99.1' r='3' fill='currentColor'/><circle cx='160.0' cy='91.8' r='3' fill='currentColor'/><circle cx='188.0' cy='81.0' r='3' fill='currentColor'/><circle cx='216.0' cy='73.7' r='3' fill='currentColor'/><circle cx='244.0' cy='61.1' r='3' fill='currentColor'/><circle cx='272.0' cy='52.0' r='3' fill='currentColor'/></svg>"
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The table shows the hours students revised and their test scores. Construct a scatter diagram and describe the correlation.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Hours revised",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8"
+      ],
+      "rows": [
+       [
+        "Test score",
+        "42",
+        "48",
+        "53",
+        "57",
+        "63",
+        "67",
+        "74",
+        "79"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Each row is one coordinate. Hours revised goes along the x-axis and test score goes up the y-axis, because the score depends on the revision.",
+       "write": "x = hours, y = score",
+       "mark": "underline"
+      },
+      {
+       "say": "Looking at the vertical axis, from 40 to 50 there are five little boxes, so one box is worth two marks. That tells me where 42 and 53 sit.",
+       "write": "1 box = 2 marks",
+       "mark": "circle"
+      },
+      {
+       "say": "First student: 1 hour, 42. I find 1 across and 42 up, and put a cross.",
+       "write": "(1, 42)",
+       "mark": null
+      },
+      {
+       "say": "Then (2, 48), (3, 53) which is in the middle of 52 and 54, (4, 57), (5, 63), (6, 67), (7, 74) and (8, 79).",
+       "write": "(2,48) (3,53) (4,57) (5,63) (6,67) (7,74) (8,79)",
+       "mark": null
+      },
+      {
+       "say": "Now stand back and look at the pattern. The points climb upwards from left to right.",
+       "write": "points go up",
+       "mark": "arrow"
+      },
+      {
+       "say": "So when revision time goes up, the test score goes up too. That is positive correlation.",
+       "write": "Positive correlation",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Plot } (1,42),(2,48),(3,53),(4,57),(5,63),(6,67),(7,74),(8,79)",
+       "why": "plot each pair as one point"
+      },
+      {
+       "tex": "\\text{Points rise from left to right}",
+       "why": "look at the overall shape"
+      },
+      {
+       "tex": "\\text{Positive correlation}",
+       "why": "more revision, higher score"
+      }
+     ],
+     "answer": "Positive correlation: as hours revised increase, test score increases.",
+     "label": "Worked Example 1"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "As the outside temperature falls, a family's heating bill rises. What type of correlation is this?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "hint": "One goes up, the other goes down.",
+     "solution": [
+      {
+       "tex": "\\text{one goes down while the other goes up}",
+       "why": "opposite directions"
+      },
+      {
+       "tex": "\\text{negative correlation}",
+       "why": "answer"
+      }
+     ],
+     "options": [
+      "Positive",
+      "Negative",
+      "Zero (none)"
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "On a scatter diagram of 'hours spent playing games' against 'test score', which variable goes on the vertical axis if we want to see whether the score depends on gaming time?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "hint": "The quantity being affected goes up the y-axis.",
+     "solution": [
+      {
+       "tex": "\\text{the dependent variable goes on the vertical axis}",
+       "why": "the score depends on the hours"
+      }
+     ],
+     "options": [
+      "Hours spent playing games",
+      "Test score"
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Describe the correlation shown in the scatter diagram (one word: positive, negative or zero).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><line x1='48' y1='195' x2='328' y2='195' stroke='currentColor'/><line x1='48' y1='14' x2='48' y2='195' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Hours of TV per day</text><text x='12' y='104.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 104.5)'>Test score</text><line x1='48' y1='195.0' x2='328' y2='195.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='199.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='48' y1='176.9' x2='328' y2='176.9' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='180.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='48' y1='158.8' x2='328' y2='158.8' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='162.8' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='48' y1='140.7' x2='328' y2='140.7' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='144.7' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='48' y1='122.6' x2='328' y2='122.6' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='126.6' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='48' y1='104.5' x2='328' y2='104.5' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='108.5' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='48' y1='86.4' x2='328' y2='86.4' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='90.4' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='48' y1='68.3' x2='328' y2='68.3' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='72.3' font-size='11' text-anchor='end' fill='currentColor'>70</text><line x1='48' y1='50.2' x2='328' y2='50.2' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='54.2' font-size='11' text-anchor='end' fill='currentColor'>80</text><line x1='48' y1='32.1' x2='328' y2='32.1' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='36.1' font-size='11' text-anchor='end' fill='currentColor'>90</text><line x1='48' y1='14.0' x2='328' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>100</text><line x1='48.0' y1='14' x2='48.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='48.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='88.0' y1='14' x2='88.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='88.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>1</text><line x1='128.0' y1='14' x2='128.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='128.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>2</text><line x1='168.0' y1='14' x2='168.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='168.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>3</text><line x1='208.0' y1='14' x2='208.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='208.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>4</text><line x1='248.0' y1='14' x2='248.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='248.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>5</text><line x1='288.0' y1='14' x2='288.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='288.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>6</text><line x1='328.0' y1='14' x2='328.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='328.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>7</text><circle cx='88.0' cy='50.2' r='3' fill='currentColor'/><circle cx='128.0' cy='64.7' r='3' fill='currentColor'/><circle cx='168.0' cy='77.3' r='3' fill='currentColor'/><circle cx='208.0' cy='95.4' r='3' fill='currentColor'/><circle cx='248.0' cy='104.5' r='3' fill='currentColor'/><circle cx='288.0' cy='120.8' r='3' fill='currentColor'/></svg>"
+     },
+     "type": "text",
+     "answer": "negative",
+     "hint": "Which way does the pattern slope?",
+     "solution": [
+      {
+       "tex": "\\text{the points slope downwards}",
+       "why": "as TV time rises the score falls"
+      },
+      {
+       "tex": "\\text{negative}",
+       "why": "answer"
+      }
+     ],
+     "accept": [
+      "negative",
+      "negativecorrelation"
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Describe the correlation shown in the scatter diagram.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><line x1='48' y1='195' x2='328' y2='195' stroke='currentColor'/><line x1='48' y1='14' x2='48' y2='195' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Shoe size</text><text x='12' y='104.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 104.5)'>Test score</text><line x1='48' y1='195.0' x2='328' y2='195.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='199.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='48' y1='176.9' x2='328' y2='176.9' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='180.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='48' y1='158.8' x2='328' y2='158.8' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='162.8' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='48' y1='140.7' x2='328' y2='140.7' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='144.7' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='48' y1='122.6' x2='328' y2='122.6' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='126.6' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='48' y1='104.5' x2='328' y2='104.5' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='108.5' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='48' y1='86.4' x2='328' y2='86.4' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='90.4' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='48' y1='68.3' x2='328' y2='68.3' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='72.3' font-size='11' text-anchor='end' fill='currentColor'>70</text><line x1='48' y1='50.2' x2='328' y2='50.2' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='54.2' font-size='11' text-anchor='end' fill='currentColor'>80</text><line x1='48' y1='32.1' x2='328' y2='32.1' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='36.1' font-size='11' text-anchor='end' fill='currentColor'>90</text><line x1='48' y1='14.0' x2='328' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>100</text><line x1='48.0' y1='14' x2='48.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='48.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='79.1' y1='14' x2='79.1' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='79.1' y='209' font-size='11' text-anchor='middle' fill='currentColor'>1</text><line x1='110.2' y1='14' x2='110.2' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='110.2' y='209' font-size='11' text-anchor='middle' fill='currentColor'>2</text><line x1='141.3' y1='14' x2='141.3' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='141.3' y='209' font-size='11' text-anchor='middle' fill='currentColor'>3</text><line x1='172.4' y1='14' x2='172.4' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='172.4' y='209' font-size='11' text-anchor='middle' fill='currentColor'>4</text><line x1='203.6' y1='14' x2='203.6' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='203.6' y='209' font-size='11' text-anchor='middle' fill='currentColor'>5</text><line x1='234.7' y1='14' x2='234.7' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='234.7' y='209' font-size='11' text-anchor='middle' fill='currentColor'>6</text><line x1='265.8' y1='14' x2='265.8' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='265.8' y='209' font-size='11' text-anchor='middle' fill='currentColor'>7</text><line x1='296.9' y1='14' x2='296.9' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='296.9' y='209' font-size='11' text-anchor='middle' fill='currentColor'>8</text><line x1='328.0' y1='14' x2='328.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='328.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>9</text><circle cx='79.1' cy='140.7' r='3' fill='currentColor'/><circle cx='110.2' cy='68.3' r='3' fill='currentColor'/><circle cx='141.3' cy='113.5' r='3' fill='currentColor'/><circle cx='172.4' cy='158.8' r='3' fill='currentColor'/><circle cx='203.6' cy='77.3' r='3' fill='currentColor'/><circle cx='234.7' cy='122.6' r='3' fill='currentColor'/><circle cx='265.8' cy='59.2' r='3' fill='currentColor'/><circle cx='296.9' cy='131.7' r='3' fill='currentColor'/></svg>"
+     },
+     "type": "text",
+     "answer": "zero",
+     "hint": "Is there any slope?",
+     "solution": [
+      {
+       "tex": "\\text{no pattern at all}",
+       "why": "points are scattered everywhere"
+      },
+      {
+       "tex": "\\text{zero correlation}",
+       "why": "answer"
+      }
+     ],
+     "accept": [
+      "zero",
+      "none",
+      "nocorrelation",
+      "zerocorrelation",
+      "no"
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The table shows the height (cm) and arm span (cm) of six students: (150,148), (155,156), (160,159), (165,166), (170,169), (175,177). Plot a scatter diagram and describe the correlation.",
+     "visual": null,
+     "type": "self",
+     "answer": "",
+     "hint": "Choose a scale like 145 to 180 on both axes.",
+     "solution": [
+      {
+       "tex": "\\text{plot the six points with height on the x-axis}",
+       "why": "each pair is one point"
+      },
+      {
+       "tex": "\\text{points rise steeply and lie nearly on a straight line}",
+       "why": "look at the shape"
+      },
+      {
+       "tex": "\\text{strong positive correlation}",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Putting the dependent variable on the horizontal axis. The thing you want to explain goes up the side.",
+    "Calling it 'positive' just because the numbers are positive. Positive correlation means both rise together.",
+    "Saying that correlation proves one thing causes the other. It only shows a relationship."
+   ],
+   "tip": "Count how many small boxes make one unit on each axis before you plot, so every point lands in the right place."
+  },
+  {
+   "id": "21-2",
+   "title": "Line of best fit and predictions",
+   "rule": {
+    "heading": "Line of best fit",
+    "points": [
+     "A straight line through the overall trend of the points, drawn with a ruler.",
+     "About the same number of points should be above and below the line. It does not need to pass through any point.",
+     "To estimate: go from the given value on one axis up (or across) to the line, then across (or down) to read the other value.",
+     "Estimating inside the data range is interpolation. Going beyond the data (e.g. 10 hours here) is extrapolation, less reliable."
+    ],
+    "tex": [],
+    "visual": {
+     "kind": "svg",
+     "svg": "<svg viewBox='0 0 340 240'><line x1='48' y1='195' x2='328' y2='195' stroke='currentColor'/><line x1='48' y1='14' x2='48' y2='195' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Hours revised</text><text x='12' y='104.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 104.5)'>Test score</text><line x1='48' y1='195.0' x2='328' y2='195.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='199.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='48' y1='176.9' x2='328' y2='176.9' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='180.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='48' y1='158.8' x2='328' y2='158.8' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='162.8' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='48' y1='140.7' x2='328' y2='140.7' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='144.7' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='48' y1='122.6' x2='328' y2='122.6' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='126.6' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='48' y1='104.5' x2='328' y2='104.5' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='108.5' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='48' y1='86.4' x2='328' y2='86.4' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='90.4' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='48' y1='68.3' x2='328' y2='68.3' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='72.3' font-size='11' text-anchor='end' fill='currentColor'>70</text><line x1='48' y1='50.2' x2='328' y2='50.2' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='54.2' font-size='11' text-anchor='end' fill='currentColor'>80</text><line x1='48' y1='32.1' x2='328' y2='32.1' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='36.1' font-size='11' text-anchor='end' fill='currentColor'>90</text><line x1='48' y1='14.0' x2='328' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>100</text><line x1='48.0' y1='14' x2='48.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='48.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='76.0' y1='14' x2='76.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='76.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>1</text><line x1='104.0' y1='14' x2='104.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='104.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>2</text><line x1='132.0' y1='14' x2='132.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='132.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>3</text><line x1='160.0' y1='14' x2='160.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='160.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>4</text><line x1='188.0' y1='14' x2='188.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='188.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>5</text><line x1='216.0' y1='14' x2='216.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='216.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>6</text><line x1='244.0' y1='14' x2='244.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='244.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>7</text><line x1='272.0' y1='14' x2='272.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='272.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>8</text><line x1='300.0' y1='14' x2='300.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='300.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>9</text><line x1='328.0' y1='14' x2='328.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='328.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='48.0' y1='129.8' x2='328.0' y2='32.1' stroke='currentColor' stroke-width='1.5'/><circle cx='76.0' cy='119.0' r='3' fill='currentColor'/><circle cx='104.0' cy='108.1' r='3' fill='currentColor'/><circle cx='132.0' cy='99.1' r='3' fill='currentColor'/><circle cx='160.0' cy='91.8' r='3' fill='currentColor'/><circle cx='188.0' cy='81.0' r='3' fill='currentColor'/><circle cx='216.0' cy='73.7' r='3' fill='currentColor'/><circle cx='244.0' cy='61.1' r='3' fill='currentColor'/><circle cx='272.0' cy='52.0' r='3' fill='currentColor'/></svg>"
+    }
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "Draw a line of best fit for the data. Then estimate the test score of a student who revised for 10 hours.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><line x1='48' y1='195' x2='328' y2='195' stroke='currentColor'/><line x1='48' y1='14' x2='48' y2='195' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Hours revised</text><text x='12' y='104.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 104.5)'>Test score</text><line x1='48' y1='195.0' x2='328' y2='195.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='199.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='48' y1='176.9' x2='328' y2='176.9' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='180.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='48' y1='158.8' x2='328' y2='158.8' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='162.8' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='48' y1='140.7' x2='328' y2='140.7' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='144.7' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='48' y1='122.6' x2='328' y2='122.6' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='126.6' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='48' y1='104.5' x2='328' y2='104.5' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='108.5' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='48' y1='86.4' x2='328' y2='86.4' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='90.4' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='48' y1='68.3' x2='328' y2='68.3' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='72.3' font-size='11' text-anchor='end' fill='currentColor'>70</text><line x1='48' y1='50.2' x2='328' y2='50.2' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='54.2' font-size='11' text-anchor='end' fill='currentColor'>80</text><line x1='48' y1='32.1' x2='328' y2='32.1' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='36.1' font-size='11' text-anchor='end' fill='currentColor'>90</text><line x1='48' y1='14.0' x2='328' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>100</text><line x1='48.0' y1='14' x2='48.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='48.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='76.0' y1='14' x2='76.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='76.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>1</text><line x1='104.0' y1='14' x2='104.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='104.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>2</text><line x1='132.0' y1='14' x2='132.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='132.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>3</text><line x1='160.0' y1='14' x2='160.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='160.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>4</text><line x1='188.0' y1='14' x2='188.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='188.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>5</text><line x1='216.0' y1='14' x2='216.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='216.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>6</text><line x1='244.0' y1='14' x2='244.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='244.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>7</text><line x1='272.0' y1='14' x2='272.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='272.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>8</text><line x1='300.0' y1='14' x2='300.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='300.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>9</text><line x1='328.0' y1='14' x2='328.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='328.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='48.0' y1='129.8' x2='328.0' y2='32.1' stroke='currentColor' stroke-width='1.5'/><circle cx='76.0' cy='119.0' r='3' fill='currentColor'/><circle cx='104.0' cy='108.1' r='3' fill='currentColor'/><circle cx='132.0' cy='99.1' r='3' fill='currentColor'/><circle cx='160.0' cy='91.8' r='3' fill='currentColor'/><circle cx='188.0' cy='81.0' r='3' fill='currentColor'/><circle cx='216.0' cy='73.7' r='3' fill='currentColor'/><circle cx='244.0' cy='61.1' r='3' fill='currentColor'/><circle cx='272.0' cy='52.0' r='3' fill='currentColor'/></svg>"
+     },
+     "board": [
+      {
+       "say": "Pull out the ruler. I want a straight line that follows the overall trend of the crosses.",
+       "write": "ruler!",
+       "mark": "underline"
+      },
+      {
+       "say": "I make sure there are about the same number of points above and below, here three above and three below.",
+       "write": "3 above, 3 below",
+       "mark": "circle"
+      },
+      {
+       "say": "My line is hand-drawn so it is not perfect, but that is fine. It is an estimate.",
+       "write": "estimate only",
+       "mark": null
+      },
+      {
+       "say": "We have no student who revised 10 hours, so I extend the line. From x = 10 on the bottom, I go straight up to the line.",
+       "write": "x = 10",
+       "mark": "arrow"
+      },
+      {
+       "say": "Then I go across to the score axis and read it off. About 90.",
+       "write": "score about 90",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{Draw a straight line through the trend}",
+       "why": "balanced above and below"
+      },
+      {
+       "tex": "\\text{From } x=10 \\text{ go up to the line, then across}",
+       "why": "read the score axis"
+      },
+      {
+       "tex": "\\text{score} \\approx 90",
+       "why": "extrapolation"
+      }
+     ],
+     "answer": "About 90 (accept values close to this, depending on your line)."
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "True or false: a line of best fit must pass through at least two of the plotted points.",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "hint": "What is it for?",
+     "solution": [
+      {
+       "tex": "\\text{it only needs to follow the trend}",
+       "why": "balanced above and below"
+      }
+     ],
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Using the line of best fit shown, estimate the test score for a student who revised 5 hours.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><line x1='48' y1='195' x2='328' y2='195' stroke='currentColor'/><line x1='48' y1='14' x2='48' y2='195' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Hours revised</text><text x='12' y='104.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 104.5)'>Test score</text><line x1='48' y1='195.0' x2='328' y2='195.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='199.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='48' y1='176.9' x2='328' y2='176.9' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='180.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='48' y1='158.8' x2='328' y2='158.8' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='162.8' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='48' y1='140.7' x2='328' y2='140.7' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='144.7' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='48' y1='122.6' x2='328' y2='122.6' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='126.6' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='48' y1='104.5' x2='328' y2='104.5' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='108.5' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='48' y1='86.4' x2='328' y2='86.4' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='90.4' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='48' y1='68.3' x2='328' y2='68.3' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='72.3' font-size='11' text-anchor='end' fill='currentColor'>70</text><line x1='48' y1='50.2' x2='328' y2='50.2' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='54.2' font-size='11' text-anchor='end' fill='currentColor'>80</text><line x1='48' y1='32.1' x2='328' y2='32.1' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='36.1' font-size='11' text-anchor='end' fill='currentColor'>90</text><line x1='48' y1='14.0' x2='328' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>100</text><line x1='48.0' y1='14' x2='48.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='48.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='76.0' y1='14' x2='76.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='76.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>1</text><line x1='104.0' y1='14' x2='104.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='104.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>2</text><line x1='132.0' y1='14' x2='132.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='132.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>3</text><line x1='160.0' y1='14' x2='160.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='160.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>4</text><line x1='188.0' y1='14' x2='188.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='188.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>5</text><line x1='216.0' y1='14' x2='216.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='216.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>6</text><line x1='244.0' y1='14' x2='244.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='244.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>7</text><line x1='272.0' y1='14' x2='272.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='272.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>8</text><line x1='300.0' y1='14' x2='300.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='300.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>9</text><line x1='328.0' y1='14' x2='328.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='328.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='48.0' y1='129.8' x2='328.0' y2='32.1' stroke='currentColor' stroke-width='1.5'/><circle cx='76.0' cy='119.0' r='3' fill='currentColor'/><circle cx='104.0' cy='108.1' r='3' fill='currentColor'/><circle cx='132.0' cy='99.1' r='3' fill='currentColor'/><circle cx='160.0' cy='91.8' r='3' fill='currentColor'/><circle cx='188.0' cy='81.0' r='3' fill='currentColor'/><circle cx='216.0' cy='73.7' r='3' fill='currentColor'/><circle cx='244.0' cy='61.1' r='3' fill='currentColor'/><circle cx='272.0' cy='52.0' r='3' fill='currentColor'/></svg>"
+     },
+     "type": "num",
+     "answer": 63,
+     "hint": "Line goes through (0, 36) and (10, 90).",
+     "solution": [
+      {
+       "tex": "\\text{from } x=5 \\text{ go up to the line, across to } y",
+       "why": "read the graph"
+      },
+      {
+       "tex": "y\\approx 63",
+       "why": "answer"
+      }
+     ],
+     "tol": 2,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Using the same line of best fit, estimate the score for a student who revised 9 hours.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><line x1='48' y1='195' x2='328' y2='195' stroke='currentColor'/><line x1='48' y1='14' x2='48' y2='195' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Hours revised</text><text x='12' y='104.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 104.5)'>Test score</text><line x1='48' y1='195.0' x2='328' y2='195.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='199.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='48' y1='176.9' x2='328' y2='176.9' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='180.9' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='48' y1='158.8' x2='328' y2='158.8' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='162.8' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='48' y1='140.7' x2='328' y2='140.7' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='144.7' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='48' y1='122.6' x2='328' y2='122.6' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='126.6' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='48' y1='104.5' x2='328' y2='104.5' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='108.5' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='48' y1='86.4' x2='328' y2='86.4' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='90.4' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='48' y1='68.3' x2='328' y2='68.3' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='72.3' font-size='11' text-anchor='end' fill='currentColor'>70</text><line x1='48' y1='50.2' x2='328' y2='50.2' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='54.2' font-size='11' text-anchor='end' fill='currentColor'>80</text><line x1='48' y1='32.1' x2='328' y2='32.1' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='36.1' font-size='11' text-anchor='end' fill='currentColor'>90</text><line x1='48' y1='14.0' x2='328' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>100</text><line x1='48.0' y1='14' x2='48.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='48.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='76.0' y1='14' x2='76.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='76.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>1</text><line x1='104.0' y1='14' x2='104.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='104.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>2</text><line x1='132.0' y1='14' x2='132.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='132.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>3</text><line x1='160.0' y1='14' x2='160.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='160.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>4</text><line x1='188.0' y1='14' x2='188.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='188.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>5</text><line x1='216.0' y1='14' x2='216.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='216.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>6</text><line x1='244.0' y1='14' x2='244.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='244.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>7</text><line x1='272.0' y1='14' x2='272.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='272.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>8</text><line x1='300.0' y1='14' x2='300.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='300.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>9</text><line x1='328.0' y1='14' x2='328.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='328.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='48.0' y1='129.8' x2='328.0' y2='32.1' stroke='currentColor' stroke-width='1.5'/><circle cx='76.0' cy='119.0' r='3' fill='currentColor'/><circle cx='104.0' cy='108.1' r='3' fill='currentColor'/><circle cx='132.0' cy='99.1' r='3' fill='currentColor'/><circle cx='160.0' cy='91.8' r='3' fill='currentColor'/><circle cx='188.0' cy='81.0' r='3' fill='currentColor'/><circle cx='216.0' cy='73.7' r='3' fill='currentColor'/><circle cx='244.0' cy='61.1' r='3' fill='currentColor'/><circle cx='272.0' cy='52.0' r='3' fill='currentColor'/></svg>"
+     },
+     "type": "num",
+     "answer": 84.6,
+     "hint": "The line rises 54 marks over 10 hours.",
+     "solution": [
+      {
+       "tex": "\\text{line: } y = 36 + 5.4x",
+       "why": "from the two points (0,36) and (10,90)"
+      },
+      {
+       "tex": "y = 36 + 5.4(9) = 84.6",
+       "why": "answer"
+      }
+     ],
+     "tol": 2,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "The scatter diagram shows temperature and smoothies sold. Draw a line of best fit through (16, 10) and (36, 46) and estimate the sales at 30 degrees C.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><line x1='48' y1='195' x2='328' y2='195' stroke='currentColor'/><line x1='48' y1='14' x2='48' y2='195' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Temperature (C)</text><text x='12' y='104.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 104.5)'>Smoothies sold</text><line x1='48' y1='195.0' x2='328' y2='195.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='199.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='48' y1='164.8' x2='328' y2='164.8' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='168.8' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='48' y1='134.7' x2='328' y2='134.7' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='138.7' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='48' y1='104.5' x2='328' y2='104.5' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='108.5' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='48' y1='74.3' x2='328' y2='74.3' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='78.3' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='48' y1='44.2' x2='328' y2='44.2' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='48.2' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='48' y1='14.0' x2='328' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='48.0' y1='14' x2='48.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='48.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>14</text><line x1='69.5' y1='14' x2='69.5' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='69.5' y='209' font-size='11' text-anchor='middle' fill='currentColor'>16</text><line x1='91.1' y1='14' x2='91.1' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='91.1' y='209' font-size='11' text-anchor='middle' fill='currentColor'>18</text><line x1='112.6' y1='14' x2='112.6' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='112.6' y='209' font-size='11' text-anchor='middle' fill='currentColor'>20</text><line x1='134.2' y1='14' x2='134.2' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='134.2' y='209' font-size='11' text-anchor='middle' fill='currentColor'>22</text><line x1='155.7' y1='14' x2='155.7' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='155.7' y='209' font-size='11' text-anchor='middle' fill='currentColor'>24</text><line x1='177.2' y1='14' x2='177.2' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='177.2' y='209' font-size='11' text-anchor='middle' fill='currentColor'>26</text><line x1='198.8' y1='14' x2='198.8' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='198.8' y='209' font-size='11' text-anchor='middle' fill='currentColor'>28</text><line x1='220.3' y1='14' x2='220.3' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='220.3' y='209' font-size='11' text-anchor='middle' fill='currentColor'>30</text><line x1='241.8' y1='14' x2='241.8' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='241.8' y='209' font-size='11' text-anchor='middle' fill='currentColor'>32</text><line x1='263.4' y1='14' x2='263.4' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='263.4' y='209' font-size='11' text-anchor='middle' fill='currentColor'>34</text><line x1='284.9' y1='14' x2='284.9' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='284.9' y='209' font-size='11' text-anchor='middle' fill='currentColor'>36</text><line x1='306.5' y1='14' x2='306.5' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='306.5' y='209' font-size='11' text-anchor='middle' fill='currentColor'>38</text><line x1='328.0' y1='14' x2='328.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='328.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>40</text><line x1='69.5' y1='164.8' x2='284.9' y2='56.2' stroke='currentColor' stroke-width='1.5'/><circle cx='69.5' cy='158.8' r='3' fill='currentColor'/><circle cx='112.6' cy='137.7' r='3' fill='currentColor'/><circle cx='155.7' cy='122.6' r='3' fill='currentColor'/><circle cx='198.8' cy='95.4' r='3' fill='currentColor'/><circle cx='241.8' cy='74.3' r='3' fill='currentColor'/><circle cx='284.9' cy='59.2' r='3' fill='currentColor'/></svg>"
+     },
+     "type": "num",
+     "answer": 35.2,
+     "hint": "Draw up from 30 to the line, then across.",
+     "solution": [
+      {
+       "tex": "\\text{gradient} = \\frac{46-10}{36-16} = 1.8",
+       "why": "rise over run"
+      },
+      {
+       "tex": "y = 10 + 1.8(30-16) = 35.2",
+       "why": "about 35"
+      }
+     ],
+     "tol": 2,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Using the smoothie line of best fit, a student estimates the sales when the temperature is 45 degrees C. Give one reason why this estimate may be unreliable.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 240'><line x1='48' y1='195' x2='328' y2='195' stroke='currentColor'/><line x1='48' y1='14' x2='48' y2='195' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Temperature (C)</text><text x='12' y='104.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 104.5)'>Smoothies sold</text><line x1='48' y1='195.0' x2='328' y2='195.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='199.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='48' y1='164.8' x2='328' y2='164.8' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='168.8' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='48' y1='134.7' x2='328' y2='134.7' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='138.7' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='48' y1='104.5' x2='328' y2='104.5' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='108.5' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='48' y1='74.3' x2='328' y2='74.3' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='78.3' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='48' y1='44.2' x2='328' y2='44.2' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='48.2' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='48' y1='14.0' x2='328' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='48.0' y1='14' x2='48.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='48.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>14</text><line x1='69.5' y1='14' x2='69.5' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='69.5' y='209' font-size='11' text-anchor='middle' fill='currentColor'>16</text><line x1='91.1' y1='14' x2='91.1' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='91.1' y='209' font-size='11' text-anchor='middle' fill='currentColor'>18</text><line x1='112.6' y1='14' x2='112.6' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='112.6' y='209' font-size='11' text-anchor='middle' fill='currentColor'>20</text><line x1='134.2' y1='14' x2='134.2' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='134.2' y='209' font-size='11' text-anchor='middle' fill='currentColor'>22</text><line x1='155.7' y1='14' x2='155.7' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='155.7' y='209' font-size='11' text-anchor='middle' fill='currentColor'>24</text><line x1='177.2' y1='14' x2='177.2' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='177.2' y='209' font-size='11' text-anchor='middle' fill='currentColor'>26</text><line x1='198.8' y1='14' x2='198.8' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='198.8' y='209' font-size='11' text-anchor='middle' fill='currentColor'>28</text><line x1='220.3' y1='14' x2='220.3' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='220.3' y='209' font-size='11' text-anchor='middle' fill='currentColor'>30</text><line x1='241.8' y1='14' x2='241.8' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='241.8' y='209' font-size='11' text-anchor='middle' fill='currentColor'>32</text><line x1='263.4' y1='14' x2='263.4' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='263.4' y='209' font-size='11' text-anchor='middle' fill='currentColor'>34</text><line x1='284.9' y1='14' x2='284.9' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='284.9' y='209' font-size='11' text-anchor='middle' fill='currentColor'>36</text><line x1='306.5' y1='14' x2='306.5' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='306.5' y='209' font-size='11' text-anchor='middle' fill='currentColor'>38</text><line x1='328.0' y1='14' x2='328.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='328.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>40</text><line x1='69.5' y1='164.8' x2='284.9' y2='56.2' stroke='currentColor' stroke-width='1.5'/><circle cx='69.5' cy='158.8' r='3' fill='currentColor'/><circle cx='112.6' cy='137.7' r='3' fill='currentColor'/><circle cx='155.7' cy='122.6' r='3' fill='currentColor'/><circle cx='198.8' cy='95.4' r='3' fill='currentColor'/><circle cx='241.8' cy='74.3' r='3' fill='currentColor'/><circle cx='284.9' cy='59.2' r='3' fill='currentColor'/></svg>"
+     },
+     "type": "self",
+     "answer": "",
+     "hint": "Is 45 inside the data range?",
+     "solution": [
+      {
+       "tex": "45 \\text{ is outside the range of the data (16 to 36)}",
+       "why": "this is extrapolation"
+      },
+      {
+       "tex": "\\text{the trend may not continue}",
+       "why": "e.g. sales could level off"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Joining the dots instead of drawing one straight line.",
+    "Drawing the line to end at the last point when you are asked to extend it for a prediction.",
+    "Forgetting that your answer is only an estimate, so give a sensible range."
+   ],
+   "tip": "Show your dotted construction lines on the graph. The examiner gives method marks for them."
+  },
+  {
+   "id": "21-3",
+   "title": "Histograms (equal and unequal class widths)",
+   "rule": {
+    "heading": "Histogram",
+    "points": [
+     "A histogram shows grouped continuous data. Bars touch because the data is continuous.",
+     "Equal class widths: bar height = frequency.",
+     "Unequal class widths: bar height = frequency density, and the area of a bar = frequency."
+    ],
+    "tex": [
+     "\\text{frequency density} = \\frac{\\text{frequency}}{\\text{class width}}",
+     "\\text{frequency} = \\text{frequency density} \\times \\text{class width}"
+    ],
+    "visual": {
+     "kind": "svg",
+     "svg": "<svg viewBox='0 0 340 230'><line x1='50' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='50' y1='14' x2='50' y2='185' stroke='currentColor'/><text x='190.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Height (cm)</text><text x='12' y='99.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 99.5)'>Frequency</text><line x1='50' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='50' y1='167.9' x2='330' y2='167.9' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='171.9' font-size='11' text-anchor='end' fill='currentColor'>1</text><line x1='50' y1='150.8' x2='330' y2='150.8' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='154.8' font-size='11' text-anchor='end' fill='currentColor'>2</text><line x1='50' y1='133.7' x2='330' y2='133.7' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='137.7' font-size='11' text-anchor='end' fill='currentColor'>3</text><line x1='50' y1='116.6' x2='330' y2='116.6' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='120.6' font-size='11' text-anchor='end' fill='currentColor'>4</text><line x1='50' y1='99.5' x2='330' y2='99.5' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='103.5' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='50' y1='82.4' x2='330' y2='82.4' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='86.4' font-size='11' text-anchor='end' fill='currentColor'>6</text><line x1='50' y1='65.3' x2='330' y2='65.3' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='69.3' font-size='11' text-anchor='end' fill='currentColor'>7</text><line x1='50' y1='48.2' x2='330' y2='48.2' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='52.2' font-size='11' text-anchor='end' fill='currentColor'>8</text><line x1='50' y1='31.1' x2='330' y2='31.1' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='35.1' font-size='11' text-anchor='end' fill='currentColor'>9</text><line x1='50' y1='14.0' x2='330' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>10</text><rect x='85.0' y='133.7' width='35.0' height='51.3' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='120.0' y='99.5' width='35.0' height='85.5' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='155.0' y='48.2' width='35.0' height='136.8' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='190.0' y='14.0' width='35.0' height='171.0' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='225.0' y='65.3' width='35.0' height='119.7' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='260.0' y='116.6' width='35.0' height='68.4' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='50.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>135</text><text x='85.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>140</text><text x='120.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>145</text><text x='155.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>150</text><text x='190.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>155</text><text x='225.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>160</text><text x='260.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>165</text><text x='295.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>170</text><text x='330.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>175</text></svg>"
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The table shows the heights of students. Construct a histogram.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Height h (cm)",
+       "140-145",
+       "145-150",
+       "150-155",
+       "155-160",
+       "160-165",
+       "165-170"
+      ],
+      "rows": [
+       [
+        "Frequency",
+        "3",
+        "5",
+        "8",
+        "10",
+        "7",
+        "4"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "Look at the class widths. 140 to 145, 145 to 150... every class is 5 wide. So this is equal width.",
+       "write": "width = 5 each",
+       "mark": "underline"
+      },
+      {
+       "say": "That means the frequency can be the height of the bar directly. Draw a bar from 140 to 145 up to 3.",
+       "write": "140-145: height 3",
+       "mark": null
+      },
+      {
+       "say": "Then 145 to 150 up to 5. The bars touch each other because the data is continuous.",
+       "write": "145-150: height 5",
+       "mark": "box"
+      },
+      {
+       "say": "Carry on: 8, 10, 7 and 4.",
+       "write": "8, 10, 7, 4",
+       "mark": null
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{class widths all } 5",
+       "why": "equal widths"
+      },
+      {
+       "tex": "\\text{bar heights} = 3, 5, 8, 10, 7, 4",
+       "why": "height = frequency"
+      },
+      {
+       "tex": "\\text{bars touch, no gaps}",
+       "why": "continuous data"
+      }
+     ],
+     "answer": "See the histogram: bars touching, heights 3, 5, 8, 10, 7, 4.",
+     "label": "Worked Example 2"
+    },
+    {
+     "level": "medium",
+     "question": "The table shows the time \\(t\\) minutes people exercise. Find the class widths and frequency densities, then draw the histogram.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Time t (min)",
+       "0-10",
+       "10-20",
+       "20-40",
+       "40-60",
+       "60-90",
+       "90-100"
+      ],
+      "rows": [
+       [
+        "Frequency",
+        "4",
+        "7",
+        "12",
+        "10",
+        "9",
+        "3"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "The widths are different now: 10, 10, 20, 20, 30 and 10. I write them in the width column first.",
+       "write": "10, 10, 20, 20, 30, 10",
+       "mark": "underline"
+      },
+      {
+       "say": "Wider classes naturally hold more people, so frequency alone is unfair. I use frequency density: frequency divided by class width.",
+       "write": "FD = f ÷ width",
+       "mark": "box"
+      },
+      {
+       "say": "4 divided by 10 is 0.4. 7 divided by 10 is 0.7. 12 divided by 20 is 0.6.",
+       "write": "0.4, 0.7, 0.6",
+       "mark": null
+      },
+      {
+       "say": "10 divided by 20 is 0.5, 9 divided by 30 is 0.3, and 3 divided by 10 is 0.3.",
+       "write": "0.5, 0.3, 0.3",
+       "mark": null
+      },
+      {
+       "say": "Now the y-axis is frequency density. From 0 to 10 draw a bar up to 0.4. Notice that the bar from 20 to 40 is wider, up to 0.6.",
+       "write": "bars use FD",
+       "mark": "arrow"
+      },
+      {
+       "say": "Use a ruler so every edge is straight.",
+       "write": "ruler",
+       "mark": null
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{widths: } 10,\\ 10,\\ 20,\\ 20,\\ 30,\\ 10",
+       "why": "upper minus lower boundary"
+      },
+      {
+       "tex": "FD = \\frac{4}{10},\\frac{7}{10},\\frac{12}{20},\\frac{10}{20},\\frac{9}{30},\\frac{3}{10}",
+       "why": "frequency divided by width"
+      },
+      {
+       "tex": "FD = 0.4,\\ 0.7,\\ 0.6,\\ 0.5,\\ 0.3,\\ 0.3",
+       "why": "bar heights"
+      }
+     ],
+     "answer": "Frequency densities: 0.4, 0.7, 0.6, 0.5, 0.3, 0.3.",
+     "label": "Worked Example 3 (unequal class widths)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A class of width 6 has frequency 18. Find its frequency density.",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "hint": "FD = frequency / class width.",
+     "solution": [
+      {
+       "tex": "FD = \\frac{18}{6}",
+       "why": "frequency divided by width"
+      },
+      {
+       "tex": "3",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "A bar has frequency density 0.8 and class width 15. Find the frequency.",
+     "visual": null,
+     "type": "num",
+     "answer": 12,
+     "hint": "Area of the bar.",
+     "solution": [
+      {
+       "tex": "f = 0.8 \\times 15",
+       "why": "frequency = FD x width"
+      },
+      {
+       "tex": "12",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "The histogram shows the lengths of leaves. Find the frequency of the leaves with length between 10 cm and 25 cm.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 230'><line x1='50' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='50' y1='14' x2='50' y2='185' stroke='currentColor'/><text x='190.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Length (cm)</text><text x='12' y='99.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 99.5)'>Frequency density</text><line x1='50' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='50' y1='142.2' x2='330' y2='142.2' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='146.2' font-size='11' text-anchor='end' fill='currentColor'>1</text><line x1='50' y1='99.5' x2='330' y2='99.5' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='103.5' font-size='11' text-anchor='end' fill='currentColor'>2</text><line x1='50' y1='56.8' x2='330' y2='56.8' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='60.8' font-size='11' text-anchor='end' fill='currentColor'>3</text><line x1='50' y1='14.0' x2='330' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>4</text><rect x='50.0' y='133.7' width='56.0' height='51.3' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='106.0' y='99.5' width='84.0' height='85.5' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='190.0' y='48.2' width='28.0' height='136.8' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='218.0' y='163.6' width='112.0' height='21.4' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='50.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>0</text><text x='106.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>10</text><text x='162.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>20</text><text x='218.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>30</text><text x='274.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>40</text><text x='330.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>50</text></svg>"
+     },
+     "type": "num",
+     "answer": 30,
+     "hint": "Frequency = FD x width.",
+     "solution": [
+      {
+       "tex": "\\text{width} = 25-10 = 15,\\ FD = 2",
+       "why": "read the graph"
+      },
+      {
+       "tex": "f = 2\\times 15 = 30",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Using the same histogram, find the total number of leaves.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 230'><line x1='50' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='50' y1='14' x2='50' y2='185' stroke='currentColor'/><text x='190.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Length (cm)</text><text x='12' y='99.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 99.5)'>Frequency density</text><line x1='50' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='50' y1='142.2' x2='330' y2='142.2' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='146.2' font-size='11' text-anchor='end' fill='currentColor'>1</text><line x1='50' y1='99.5' x2='330' y2='99.5' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='103.5' font-size='11' text-anchor='end' fill='currentColor'>2</text><line x1='50' y1='56.8' x2='330' y2='56.8' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='60.8' font-size='11' text-anchor='end' fill='currentColor'>3</text><line x1='50' y1='14.0' x2='330' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>4</text><rect x='50.0' y='133.7' width='56.0' height='51.3' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='106.0' y='99.5' width='84.0' height='85.5' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='190.0' y='48.2' width='28.0' height='136.8' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='218.0' y='163.6' width='112.0' height='21.4' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='50.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>0</text><text x='106.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>10</text><text x='162.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>20</text><text x='218.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>30</text><text x='274.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>40</text><text x='330.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>50</text></svg>"
+     },
+     "type": "num",
+     "answer": 68,
+     "hint": "Find each bar's area.",
+     "solution": [
+      {
+       "tex": "12 + 30 + 16 + 10",
+       "why": "frequency of each bar: 1.2x10, 2x15, 3.2x5, 0.5x20"
+      },
+      {
+       "tex": "68",
+       "why": "answer"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "The table shows masses \\(m\\) kg: \\(20 \\le m < 30\\): 5, \\(30 \\le m < 50\\): 12, \\(50 \\le m < 60\\): 7, \\(60 \\le m < 80\\): 14, \\(80 \\le m < 100\\): 6. Work out the frequency densities and draw the histogram.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 230'><line x1='50' y1='185' x2='330' y2='185' stroke='currentColor'/><line x1='50' y1='14' x2='50' y2='185' stroke='currentColor'/><text x='190.0' y='226' font-size='12' text-anchor='middle' fill='currentColor'>Mass (kg)</text><text x='12' y='99.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 99.5)'>Frequency density</text><line x1='50' y1='185.0' x2='330' y2='185.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='189.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='50' y1='163.6' x2='330' y2='163.6' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='167.6' font-size='11' text-anchor='end' fill='currentColor'>0.1</text><line x1='50' y1='142.2' x2='330' y2='142.2' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='146.2' font-size='11' text-anchor='end' fill='currentColor'>0.2</text><line x1='50' y1='120.9' x2='330' y2='120.9' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='124.9' font-size='11' text-anchor='end' fill='currentColor'>0.3</text><line x1='50' y1='99.5' x2='330' y2='99.5' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='103.5' font-size='11' text-anchor='end' fill='currentColor'>0.4</text><line x1='50' y1='78.1' x2='330' y2='78.1' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='82.1' font-size='11' text-anchor='end' fill='currentColor'>0.5</text><line x1='50' y1='56.8' x2='330' y2='56.8' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='60.8' font-size='11' text-anchor='end' fill='currentColor'>0.6</text><line x1='50' y1='35.4' x2='330' y2='35.4' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='39.4' font-size='11' text-anchor='end' fill='currentColor'>0.7</text><line x1='50' y1='14.0' x2='330' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>0.8</text><rect x='106.0' y='78.1' width='28.0' height='106.9' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='134.0' y='56.8' width='56.0' height='128.2' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='190.0' y='35.4' width='28.0' height='149.6' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='218.0' y='35.4' width='56.0' height='149.6' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><rect x='274.0' y='120.9' width='56.0' height='64.1' fill='currentColor' fill-opacity='0.25' stroke='currentColor'/><text x='50.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>0</text><text x='106.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>20</text><text x='134.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>30</text><text x='190.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>50</text><text x='218.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>60</text><text x='274.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>80</text><text x='330.0' y='199' font-size='11' text-anchor='middle' fill='currentColor'>100</text></svg>"
+     },
+     "type": "self",
+     "answer": "",
+     "hint": "Divide each frequency by its class width.",
+     "solution": [
+      {
+       "tex": "\\text{widths: } 10, 20, 10, 20, 20",
+       "why": "class widths"
+      },
+      {
+       "tex": "FD = 0.5,\\ 0.6,\\ 0.7,\\ 0.7,\\ 0.3",
+       "why": "frequency / width"
+      },
+      {
+       "tex": "\\text{draw bars of these heights on the correct widths}",
+       "why": "touching, ruler"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using frequency as the height when the class widths are different. You must use frequency density.",
+    "Leaving gaps between the bars. A histogram has no gaps.",
+    "Labelling the y-axis 'frequency' when it should be 'frequency density'."
+   ],
+   "tip": "Always write a 'class width' column first, then a 'frequency density' column. It keeps the working tidy."
+  },
+  {
+   "id": "21-4",
+   "title": "Cumulative frequency graphs, quartiles and percentiles",
+   "rule": {
+    "heading": "Cumulative frequency",
+    "points": [
+     "Cumulative frequency = running total of the frequencies. The first value is just the first frequency; the last is the total.",
+     "Plot cumulative frequency against the UPPER class boundary and join with a smooth curve.",
+     "On a cumulative frequency graph (total \\(n\\)): median at \\(\\frac{n}{2}\\), \\(Q_1\\) at \\(\\frac{n}{4}\\), \\(Q_3\\) at \\(\\frac{3n}{4}\\). These are positions, read across to the curve then down.",
+     "Interquartile range = \\(Q_3 - Q_1\\)."
+    ],
+    "tex": [
+     "\\text{percentile position} = \\frac{p}{100} \\times n",
+     "IQR = Q_3 - Q_1"
+    ],
+    "visual": {
+     "kind": "svg",
+     "svg": "<svg viewBox='0 0 340 250'><line x1='50' y1='205' x2='330' y2='205' stroke='currentColor'/><line x1='50' y1='14' x2='50' y2='205' stroke='currentColor'/><text x='190.0' y='246' font-size='12' text-anchor='middle' fill='currentColor'>Score</text><text x='12' y='109.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 109.5)'>Cumulative frequency</text><line x1='50' y1='205.0' x2='330' y2='205.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='209.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='50' y1='183.8' x2='330' y2='183.8' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='187.8' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='50' y1='162.6' x2='330' y2='162.6' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='166.6' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='50' y1='141.3' x2='330' y2='141.3' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='145.3' font-size='11' text-anchor='end' fill='currentColor'>15</text><line x1='50' y1='120.1' x2='330' y2='120.1' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='124.1' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='50' y1='98.9' x2='330' y2='98.9' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='102.9' font-size='11' text-anchor='end' fill='currentColor'>25</text><line x1='50' y1='77.7' x2='330' y2='77.7' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='81.7' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='50' y1='56.4' x2='330' y2='56.4' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='60.4' font-size='11' text-anchor='end' fill='currentColor'>35</text><line x1='50' y1='35.2' x2='330' y2='35.2' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='39.2' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='50' y1='14.0' x2='330' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>45</text><line x1='50.0' y1='14' x2='50.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='50.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='90.0' y1='14' x2='90.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='90.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='130.0' y1='14' x2='130.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='130.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>20</text><line x1='170.0' y1='14' x2='170.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='170.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>30</text><line x1='210.0' y1='14' x2='210.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='210.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>40</text><line x1='250.0' y1='14' x2='250.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='250.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>50</text><line x1='290.0' y1='14' x2='290.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='290.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>60</text><line x1='330.0' y1='14' x2='330.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='330.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>70</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='90.0,196.5 130.0,175.3 170.0,141.3 210.0,94.6 250.0,56.4 290.0,35.2'/><circle cx='90.0' cy='196.5' r='2.5' fill='currentColor'/><circle cx='130.0' cy='175.3' r='2.5' fill='currentColor'/><circle cx='170.0' cy='141.3' r='2.5' fill='currentColor'/><circle cx='210.0' cy='94.6' r='2.5' fill='currentColor'/><circle cx='250.0' cy='56.4' r='2.5' fill='currentColor'/><circle cx='290.0' cy='35.2' r='2.5' fill='currentColor'/></svg>"
+    }
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Fill in the cumulative frequency column for scores 0-10: 2, 10-20: 5, 20-30: 8, 30-40: 11, 40-50: 9, 50-60: 5.",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "Score",
+       "0-10",
+       "10-20",
+       "20-30",
+       "30-40",
+       "40-50",
+       "50-60"
+      ],
+      "rows": [
+       [
+        "Frequency",
+        "2",
+        "5",
+        "8",
+        "11",
+        "9",
+        "5"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "The first cumulative frequency is always the first frequency, so it is 2.",
+       "write": "2",
+       "mark": "circle"
+      },
+      {
+       "say": "From the second row on, I add the current frequency to the previous cumulative total: 5 plus 2 is 7.",
+       "write": "5 + 2 = 7",
+       "mark": null
+      },
+      {
+       "say": "Then 8 plus 7 is 15, 11 plus 15 is 26, 9 plus 26 is 35 and 5 plus 35 is 40.",
+       "write": "15, 26, 35, 40",
+       "mark": null
+      },
+      {
+       "say": "The last value must equal the total frequency, 40. That is my check.",
+       "write": "total = 40",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "2",
+       "why": "first class"
+      },
+      {
+       "tex": "2+5=7,\\ 7+8=15,\\ 15+11=26",
+       "why": "running total"
+      },
+      {
+       "tex": "26+9=35,\\ 35+5=40",
+       "why": "last = total"
+      }
+     ],
+     "answer": "Cumulative frequencies: 2, 7, 15, 26, 35, 40.",
+     "label": "Worked Example 4"
+    },
+    {
+     "level": "medium",
+     "question": "Plot the cumulative frequency graph, then use it to find the median, the quartiles and the interquartile range.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 250'><line x1='50' y1='205' x2='330' y2='205' stroke='currentColor'/><line x1='50' y1='14' x2='50' y2='205' stroke='currentColor'/><text x='190.0' y='246' font-size='12' text-anchor='middle' fill='currentColor'>Score</text><text x='12' y='109.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 109.5)'>Cumulative frequency</text><line x1='50' y1='205.0' x2='330' y2='205.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='209.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='50' y1='183.8' x2='330' y2='183.8' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='187.8' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='50' y1='162.6' x2='330' y2='162.6' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='166.6' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='50' y1='141.3' x2='330' y2='141.3' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='145.3' font-size='11' text-anchor='end' fill='currentColor'>15</text><line x1='50' y1='120.1' x2='330' y2='120.1' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='124.1' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='50' y1='98.9' x2='330' y2='98.9' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='102.9' font-size='11' text-anchor='end' fill='currentColor'>25</text><line x1='50' y1='77.7' x2='330' y2='77.7' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='81.7' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='50' y1='56.4' x2='330' y2='56.4' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='60.4' font-size='11' text-anchor='end' fill='currentColor'>35</text><line x1='50' y1='35.2' x2='330' y2='35.2' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='39.2' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='50' y1='14.0' x2='330' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>45</text><line x1='50.0' y1='14' x2='50.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='50.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='90.0' y1='14' x2='90.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='90.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='130.0' y1='14' x2='130.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='130.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>20</text><line x1='170.0' y1='14' x2='170.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='170.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>30</text><line x1='210.0' y1='14' x2='210.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='210.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>40</text><line x1='250.0' y1='14' x2='250.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='250.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>50</text><line x1='290.0' y1='14' x2='290.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='290.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>60</text><line x1='330.0' y1='14' x2='330.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='330.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>70</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='90.0,196.5 130.0,175.3 170.0,141.3 210.0,94.6 250.0,56.4 290.0,35.2'/><circle cx='90.0' cy='196.5' r='2.5' fill='currentColor'/><circle cx='130.0' cy='175.3' r='2.5' fill='currentColor'/><circle cx='170.0' cy='141.3' r='2.5' fill='currentColor'/><circle cx='210.0' cy='94.6' r='2.5' fill='currentColor'/><circle cx='250.0' cy='56.4' r='2.5' fill='currentColor'/><circle cx='290.0' cy='35.2' r='2.5' fill='currentColor'/><line x1='50' y1='120.1' x2='190.0' y2='120.1' stroke='currentColor' stroke-dasharray='4 3'/><line x1='190.0' y1='120.1' x2='190.0' y2='205' stroke='currentColor' stroke-dasharray='4 3'/><line x1='50' y1='162.6' x2='146.0' y2='162.6' stroke='currentColor' stroke-dasharray='4 3'/><line x1='146.0' y1='162.6' x2='146.0' y2='205' stroke='currentColor' stroke-dasharray='4 3'/><line x1='50' y1='77.7' x2='234.0' y2='77.7' stroke='currentColor' stroke-dasharray='4 3'/><line x1='234.0' y1='77.7' x2='234.0' y2='205' stroke='currentColor' stroke-dasharray='4 3'/><line x1='50' y1='69.2' x2='242.0' y2='69.2' stroke='currentColor' stroke-dasharray='4 3'/><line x1='242.0' y1='69.2' x2='242.0' y2='205' stroke='currentColor' stroke-dasharray='4 3'/></svg>"
+     },
+     "board": [
+      {
+       "say": "Plot against the upper class boundary. For the first class the upper boundary is 10 and the cumulative frequency is 2, so the point is (10, 2).",
+       "write": "(10, 2)",
+       "mark": "circle"
+      },
+      {
+       "say": "Then (20, 7), (30, 15), (40, 26), (50, 35) and (60, 40). I join them with a smooth curve.",
+       "write": "smooth curve",
+       "mark": null
+      },
+      {
+       "say": "Total frequency is 40. For the median I take half: 20. Careful, this is the position, not the median value!",
+       "write": "40 ÷ 2 = 20",
+       "mark": "underline"
+      },
+      {
+       "say": "I go across from 20 on the cumulative frequency axis to the curve, then down. It reads about 35.",
+       "write": "median = 35",
+       "mark": "box"
+      },
+      {
+       "say": "For Q1, a quarter of 40 is 10th position. Across and down, about 24.",
+       "write": "Q1 = 24",
+       "mark": "box"
+      },
+      {
+       "say": "For Q3, three quarters of 40 is 30th position. Across and down, about 46.",
+       "write": "Q3 = 46",
+       "mark": "box"
+      },
+      {
+       "say": "Interquartile range is Q3 minus Q1: 46 minus 24 is 22.",
+       "write": "IQR = 22",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{median position} = \\tfrac{40}{2} = 20 \\Rightarrow \\approx 35",
+       "why": "read across then down"
+      },
+      {
+       "tex": "Q_1: \\tfrac{40}{4} = 10 \\Rightarrow \\approx 24",
+       "why": "lower quartile"
+      },
+      {
+       "tex": "Q_3: \\tfrac{3\\times 40}{4} = 30 \\Rightarrow \\approx 46",
+       "why": "upper quartile"
+      },
+      {
+       "tex": "IQR = 46 - 24 = 22",
+       "why": "Q3 minus Q1"
+      }
+     ],
+     "answer": "Median \\(\\approx 35\\), \\(Q_1 \\approx 24\\), \\(Q_3 \\approx 46\\), IQR \\(\\approx 22\\) (values read from the graph).",
+     "label": "Worked Examples 5 and 6"
+    },
+    {
+     "level": "medium",
+     "question": "Use the same graph to estimate the 80th percentile.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 250'><line x1='50' y1='205' x2='330' y2='205' stroke='currentColor'/><line x1='50' y1='14' x2='50' y2='205' stroke='currentColor'/><text x='190.0' y='246' font-size='12' text-anchor='middle' fill='currentColor'>Score</text><text x='12' y='109.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 109.5)'>Cumulative frequency</text><line x1='50' y1='205.0' x2='330' y2='205.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='209.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='50' y1='183.8' x2='330' y2='183.8' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='187.8' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='50' y1='162.6' x2='330' y2='162.6' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='166.6' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='50' y1='141.3' x2='330' y2='141.3' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='145.3' font-size='11' text-anchor='end' fill='currentColor'>15</text><line x1='50' y1='120.1' x2='330' y2='120.1' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='124.1' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='50' y1='98.9' x2='330' y2='98.9' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='102.9' font-size='11' text-anchor='end' fill='currentColor'>25</text><line x1='50' y1='77.7' x2='330' y2='77.7' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='81.7' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='50' y1='56.4' x2='330' y2='56.4' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='60.4' font-size='11' text-anchor='end' fill='currentColor'>35</text><line x1='50' y1='35.2' x2='330' y2='35.2' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='39.2' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='50' y1='14.0' x2='330' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>45</text><line x1='50.0' y1='14' x2='50.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='50.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='90.0' y1='14' x2='90.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='90.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='130.0' y1='14' x2='130.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='130.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>20</text><line x1='170.0' y1='14' x2='170.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='170.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>30</text><line x1='210.0' y1='14' x2='210.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='210.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>40</text><line x1='250.0' y1='14' x2='250.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='250.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>50</text><line x1='290.0' y1='14' x2='290.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='290.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>60</text><line x1='330.0' y1='14' x2='330.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='330.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>70</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='90.0,196.5 130.0,175.3 170.0,141.3 210.0,94.6 250.0,56.4 290.0,35.2'/><circle cx='90.0' cy='196.5' r='2.5' fill='currentColor'/><circle cx='130.0' cy='175.3' r='2.5' fill='currentColor'/><circle cx='170.0' cy='141.3' r='2.5' fill='currentColor'/><circle cx='210.0' cy='94.6' r='2.5' fill='currentColor'/><circle cx='250.0' cy='56.4' r='2.5' fill='currentColor'/><circle cx='290.0' cy='35.2' r='2.5' fill='currentColor'/><line x1='50' y1='120.1' x2='190.0' y2='120.1' stroke='currentColor' stroke-dasharray='4 3'/><line x1='190.0' y1='120.1' x2='190.0' y2='205' stroke='currentColor' stroke-dasharray='4 3'/><line x1='50' y1='162.6' x2='146.0' y2='162.6' stroke='currentColor' stroke-dasharray='4 3'/><line x1='146.0' y1='162.6' x2='146.0' y2='205' stroke='currentColor' stroke-dasharray='4 3'/><line x1='50' y1='77.7' x2='234.0' y2='77.7' stroke='currentColor' stroke-dasharray='4 3'/><line x1='234.0' y1='77.7' x2='234.0' y2='205' stroke='currentColor' stroke-dasharray='4 3'/><line x1='50' y1='69.2' x2='242.0' y2='69.2' stroke='currentColor' stroke-dasharray='4 3'/><line x1='242.0' y1='69.2' x2='242.0' y2='205' stroke='currentColor' stroke-dasharray='4 3'/></svg>"
+     },
+     "board": [
+      {
+       "say": "A percentile is the value below which that percentage of the data lies. Quartiles are just the 25th, 50th and 75th percentiles.",
+       "write": "Q1=25th, M=50th, Q3=75th",
+       "mark": null
+      },
+      {
+       "say": "Step one: position = 80 over 100 times the total, 40. That is 32nd position.",
+       "write": "80/100 × 40 = 32",
+       "mark": "underline"
+      },
+      {
+       "say": "Step two: go across from 32 on the cumulative frequency axis to the curve and down. It lands at about 48.",
+       "write": "80th percentile ≈ 48",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{position} = \\frac{80}{100}\\times 40 = 32",
+       "why": "percentile over 100 times n"
+      },
+      {
+       "tex": "\\text{read across at } 32 \\Rightarrow \\approx 48",
+       "why": "answer"
+      }
+     ],
+     "answer": "80th percentile \\(\\approx 48\\).",
+     "label": "Worked Example 7"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Frequencies are 4, 9, 14, 8, 5. What is the third cumulative frequency?",
+     "visual": null,
+     "type": "num",
+     "answer": 27,
+     "hint": "Add as you go.",
+     "solution": [
+      {
+       "tex": "4,\\ 13,\\ 27,\\ 35,\\ 40",
+       "why": "running total"
+      },
+      {
+       "tex": "27",
+       "why": "third value"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "warm-up",
+     "q": "A cumulative frequency graph has total frequency 60. At which position on the cumulative frequency axis do you read the median, \\(Q_1\\) and the 80th percentile? Give the position of the 80th percentile.",
+     "visual": null,
+     "type": "num",
+     "answer": 48,
+     "hint": "p/100 x n.",
+     "solution": [
+      {
+       "tex": "\\frac{80}{100}\\times 60 = 48",
+       "why": "percentile position"
+      }
+     ],
+     "tol": 0,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Delivery times: 0-10: 3, 10-20: 7, 20-30: 12, 30-40: 15, 40-50: 9, 50-60: 4. The cumulative frequency graph is shown. Estimate the median.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 250'><line x1='50' y1='205' x2='330' y2='205' stroke='currentColor'/><line x1='50' y1='14' x2='50' y2='205' stroke='currentColor'/><text x='190.0' y='246' font-size='12' text-anchor='middle' fill='currentColor'>Time (s)</text><text x='12' y='109.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 109.5)'>Cumulative frequency</text><line x1='50' y1='205.0' x2='330' y2='205.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='209.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='50' y1='185.9' x2='330' y2='185.9' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='189.9' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='50' y1='166.8' x2='330' y2='166.8' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='170.8' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='50' y1='147.7' x2='330' y2='147.7' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='151.7' font-size='11' text-anchor='end' fill='currentColor'>15</text><line x1='50' y1='128.6' x2='330' y2='128.6' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='132.6' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='50' y1='109.5' x2='330' y2='109.5' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='113.5' font-size='11' text-anchor='end' fill='currentColor'>25</text><line x1='50' y1='90.4' x2='330' y2='90.4' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='94.4' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='50' y1='71.3' x2='330' y2='71.3' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='75.3' font-size='11' text-anchor='end' fill='currentColor'>35</text><line x1='50' y1='52.2' x2='330' y2='52.2' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='56.2' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='50' y1='33.1' x2='330' y2='33.1' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='37.1' font-size='11' text-anchor='end' fill='currentColor'>45</text><line x1='50' y1='14.0' x2='330' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='50.0' y1='14' x2='50.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='50.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='90.0' y1='14' x2='90.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='90.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='130.0' y1='14' x2='130.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='130.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>20</text><line x1='170.0' y1='14' x2='170.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='170.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>30</text><line x1='210.0' y1='14' x2='210.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='210.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>40</text><line x1='250.0' y1='14' x2='250.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='250.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>50</text><line x1='290.0' y1='14' x2='290.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='290.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>60</text><line x1='330.0' y1='14' x2='330.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='330.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>70</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='90.0,193.5 130.0,166.8 170.0,121.0 210.0,63.7 250.0,29.3 290.0,14.0'/><circle cx='90.0' cy='193.5' r='2.5' fill='currentColor'/><circle cx='130.0' cy='166.8' r='2.5' fill='currentColor'/><circle cx='170.0' cy='121.0' r='2.5' fill='currentColor'/><circle cx='210.0' cy='63.7' r='2.5' fill='currentColor'/><circle cx='250.0' cy='29.3' r='2.5' fill='currentColor'/><circle cx='290.0' cy='14.0' r='2.5' fill='currentColor'/></svg>"
+     },
+     "type": "num",
+     "answer": 32,
+     "hint": "Position 25.",
+     "solution": [
+      {
+       "tex": "n=50,\\ \\tfrac{50}{2}=25",
+       "why": "median position"
+      },
+      {
+       "tex": "\\text{read across at 25} \\Rightarrow \\approx 32",
+       "why": "answer"
+      }
+     ],
+     "tol": 2,
+     "unit": ""
+    },
+    {
+     "level": "medium",
+     "q": "Using the same graph, estimate \\(Q_1\\) and \\(Q_3\\). Enter the interquartile range.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 250'><line x1='50' y1='205' x2='330' y2='205' stroke='currentColor'/><line x1='50' y1='14' x2='50' y2='205' stroke='currentColor'/><text x='190.0' y='246' font-size='12' text-anchor='middle' fill='currentColor'>Time (s)</text><text x='12' y='109.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 109.5)'>Cumulative frequency</text><line x1='50' y1='205.0' x2='330' y2='205.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='209.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='50' y1='185.9' x2='330' y2='185.9' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='189.9' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='50' y1='166.8' x2='330' y2='166.8' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='170.8' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='50' y1='147.7' x2='330' y2='147.7' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='151.7' font-size='11' text-anchor='end' fill='currentColor'>15</text><line x1='50' y1='128.6' x2='330' y2='128.6' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='132.6' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='50' y1='109.5' x2='330' y2='109.5' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='113.5' font-size='11' text-anchor='end' fill='currentColor'>25</text><line x1='50' y1='90.4' x2='330' y2='90.4' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='94.4' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='50' y1='71.3' x2='330' y2='71.3' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='75.3' font-size='11' text-anchor='end' fill='currentColor'>35</text><line x1='50' y1='52.2' x2='330' y2='52.2' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='56.2' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='50' y1='33.1' x2='330' y2='33.1' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='37.1' font-size='11' text-anchor='end' fill='currentColor'>45</text><line x1='50' y1='14.0' x2='330' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='50.0' y1='14' x2='50.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='50.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='90.0' y1='14' x2='90.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='90.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='130.0' y1='14' x2='130.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='130.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>20</text><line x1='170.0' y1='14' x2='170.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='170.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>30</text><line x1='210.0' y1='14' x2='210.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='210.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>40</text><line x1='250.0' y1='14' x2='250.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='250.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>50</text><line x1='290.0' y1='14' x2='290.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='290.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>60</text><line x1='330.0' y1='14' x2='330.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='330.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>70</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='90.0,193.5 130.0,166.8 170.0,121.0 210.0,63.7 250.0,29.3 290.0,14.0'/><circle cx='90.0' cy='193.5' r='2.5' fill='currentColor'/><circle cx='130.0' cy='166.8' r='2.5' fill='currentColor'/><circle cx='170.0' cy='121.0' r='2.5' fill='currentColor'/><circle cx='210.0' cy='63.7' r='2.5' fill='currentColor'/><circle cx='250.0' cy='29.3' r='2.5' fill='currentColor'/><circle cx='290.0' cy='14.0' r='2.5' fill='currentColor'/></svg>"
+     },
+     "type": "num",
+     "answer": 18,
+     "hint": "Positions 12.5 and 37.5.",
+     "solution": [
+      {
+       "tex": "Q_1: 12.5 \\Rightarrow \\approx 22",
+       "why": "n/4"
+      },
+      {
+       "tex": "Q_3: 37.5 \\Rightarrow \\approx 40",
+       "why": "3n/4"
+      },
+      {
+       "tex": "IQR \\approx 40 - 22 = 18",
+       "why": "answer"
+      }
+     ],
+     "tol": 3,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Using the same graph, estimate the 45th percentile.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 250'><line x1='50' y1='205' x2='330' y2='205' stroke='currentColor'/><line x1='50' y1='14' x2='50' y2='205' stroke='currentColor'/><text x='190.0' y='246' font-size='12' text-anchor='middle' fill='currentColor'>Time (s)</text><text x='12' y='109.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 109.5)'>Cumulative frequency</text><line x1='50' y1='205.0' x2='330' y2='205.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='209.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='50' y1='185.9' x2='330' y2='185.9' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='189.9' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='50' y1='166.8' x2='330' y2='166.8' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='170.8' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='50' y1='147.7' x2='330' y2='147.7' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='151.7' font-size='11' text-anchor='end' fill='currentColor'>15</text><line x1='50' y1='128.6' x2='330' y2='128.6' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='132.6' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='50' y1='109.5' x2='330' y2='109.5' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='113.5' font-size='11' text-anchor='end' fill='currentColor'>25</text><line x1='50' y1='90.4' x2='330' y2='90.4' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='94.4' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='50' y1='71.3' x2='330' y2='71.3' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='75.3' font-size='11' text-anchor='end' fill='currentColor'>35</text><line x1='50' y1='52.2' x2='330' y2='52.2' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='56.2' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='50' y1='33.1' x2='330' y2='33.1' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='37.1' font-size='11' text-anchor='end' fill='currentColor'>45</text><line x1='50' y1='14.0' x2='330' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='50.0' y1='14' x2='50.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='50.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='90.0' y1='14' x2='90.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='90.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='130.0' y1='14' x2='130.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='130.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>20</text><line x1='170.0' y1='14' x2='170.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='170.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>30</text><line x1='210.0' y1='14' x2='210.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='210.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>40</text><line x1='250.0' y1='14' x2='250.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='250.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>50</text><line x1='290.0' y1='14' x2='290.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='290.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>60</text><line x1='330.0' y1='14' x2='330.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='330.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>70</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='90.0,193.5 130.0,166.8 170.0,121.0 210.0,63.7 250.0,29.3 290.0,14.0'/><circle cx='90.0' cy='193.5' r='2.5' fill='currentColor'/><circle cx='130.0' cy='166.8' r='2.5' fill='currentColor'/><circle cx='170.0' cy='121.0' r='2.5' fill='currentColor'/><circle cx='210.0' cy='63.7' r='2.5' fill='currentColor'/><circle cx='250.0' cy='29.3' r='2.5' fill='currentColor'/><circle cx='290.0' cy='14.0' r='2.5' fill='currentColor'/></svg>"
+     },
+     "type": "num",
+     "answer": 30,
+     "hint": "Position = 0.45 x 50.",
+     "solution": [
+      {
+       "tex": "\\frac{45}{100}\\times 50 = 22.5",
+       "why": "position"
+      },
+      {
+       "tex": "\\text{read across at } 22.5 \\Rightarrow \\approx 30",
+       "why": "answer"
+      }
+     ],
+     "tol": 2,
+     "unit": ""
+    },
+    {
+     "level": "exam",
+     "q": "Using the same graph, how many deliveries took more than 40 seconds?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 250'><line x1='50' y1='205' x2='330' y2='205' stroke='currentColor'/><line x1='50' y1='14' x2='50' y2='205' stroke='currentColor'/><text x='190.0' y='246' font-size='12' text-anchor='middle' fill='currentColor'>Time (s)</text><text x='12' y='109.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 109.5)'>Cumulative frequency</text><line x1='50' y1='205.0' x2='330' y2='205.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='209.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='50' y1='185.9' x2='330' y2='185.9' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='189.9' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='50' y1='166.8' x2='330' y2='166.8' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='170.8' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='50' y1='147.7' x2='330' y2='147.7' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='151.7' font-size='11' text-anchor='end' fill='currentColor'>15</text><line x1='50' y1='128.6' x2='330' y2='128.6' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='132.6' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='50' y1='109.5' x2='330' y2='109.5' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='113.5' font-size='11' text-anchor='end' fill='currentColor'>25</text><line x1='50' y1='90.4' x2='330' y2='90.4' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='94.4' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='50' y1='71.3' x2='330' y2='71.3' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='75.3' font-size='11' text-anchor='end' fill='currentColor'>35</text><line x1='50' y1='52.2' x2='330' y2='52.2' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='56.2' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='50' y1='33.1' x2='330' y2='33.1' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='37.1' font-size='11' text-anchor='end' fill='currentColor'>45</text><line x1='50' y1='14.0' x2='330' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='50.0' y1='14' x2='50.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='50.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='90.0' y1='14' x2='90.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='90.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='130.0' y1='14' x2='130.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='130.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>20</text><line x1='170.0' y1='14' x2='170.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='170.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>30</text><line x1='210.0' y1='14' x2='210.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='210.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>40</text><line x1='250.0' y1='14' x2='250.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='250.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>50</text><line x1='290.0' y1='14' x2='290.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='290.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>60</text><line x1='330.0' y1='14' x2='330.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='330.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>70</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='90.0,193.5 130.0,166.8 170.0,121.0 210.0,63.7 250.0,29.3 290.0,14.0'/><circle cx='90.0' cy='193.5' r='2.5' fill='currentColor'/><circle cx='130.0' cy='166.8' r='2.5' fill='currentColor'/><circle cx='170.0' cy='121.0' r='2.5' fill='currentColor'/><circle cx='210.0' cy='63.7' r='2.5' fill='currentColor'/><circle cx='250.0' cy='29.3' r='2.5' fill='currentColor'/><circle cx='290.0' cy='14.0' r='2.5' fill='currentColor'/></svg>"
+     },
+     "type": "num",
+     "answer": 13,
+     "hint": "Total minus cumulative frequency at 40.",
+     "solution": [
+      {
+       "tex": "\\text{cumulative frequency at 40 is } 37",
+       "why": "read up from 40"
+      },
+      {
+       "tex": "50 - 37 = 13",
+       "why": "answer"
+      }
+     ],
+     "tol": 1,
+     "unit": ""
+    }
+   ],
+   "traps": [
+    "Plotting against the class midpoint or lower boundary. Use the UPPER class boundary.",
+    "Thinking n/2 is the median. It is only the position; you must read the value from the graph.",
+    "Using (n+1)/4 style positions on a cumulative frequency graph. Here use n/4 and 3n/4.",
+    "Joining with straight segments that look like a zig-zag. Draw a smooth curve through the points."
+   ],
+   "tip": "Always draw dotted lines on the graph showing where you read each value."
+  }
+ ],
+ "recap": [
+  "A scatter diagram shows correlation: positive, negative or zero. The dependent variable goes on the vertical axis.",
+  "A line of best fit is a straight line through the trend; use it to estimate, but extrapolation is less reliable.",
+  "Frequency density = frequency / class width. Use it for the bar heights when the class widths are unequal.",
+  "Cumulative frequency is a running total, plotted against the upper class boundary and joined with a smooth curve.",
+  "Read median at n/2, Q1 at n/4, Q3 at 3n/4, and the pth percentile at (p/100) x n. IQR = Q3 - Q1."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Describe the correlation: as a car gets older its value falls.",
+   "visual": null,
+   "type": "mcq",
+   "answer": 1,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\text{one rises while the other falls}",
+     "why": "negative"
+    }
+   ],
+   "options": [
+    "Positive",
+    "Negative",
+    "Zero"
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Class width 20, frequency 14. Find the frequency density.",
+   "visual": null,
+   "type": "num",
+   "answer": 0.7,
+   "hint": "Frequency divided by width.",
+   "solution": [
+    {
+     "tex": "14\\div 20 = 0.7",
+     "why": "FD"
+    }
+   ],
+   "tol": 0.001,
+   "unit": ""
+  },
+  {
+   "level": "medium",
+   "q": "Using the line of best fit on the smoothie graph, estimate the sales at 24 degrees C.",
+   "visual": {
+    "kind": "svg",
+    "svg": "<svg viewBox='0 0 340 240'><line x1='48' y1='195' x2='328' y2='195' stroke='currentColor'/><line x1='48' y1='14' x2='48' y2='195' stroke='currentColor'/><text x='188.0' y='236' font-size='12' text-anchor='middle' fill='currentColor'>Temperature (C)</text><text x='12' y='104.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 104.5)'>Smoothies sold</text><line x1='48' y1='195.0' x2='328' y2='195.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='199.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='48' y1='164.8' x2='328' y2='164.8' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='168.8' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='48' y1='134.7' x2='328' y2='134.7' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='138.7' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='48' y1='104.5' x2='328' y2='104.5' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='108.5' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='48' y1='74.3' x2='328' y2='74.3' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='78.3' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='48' y1='44.2' x2='328' y2='44.2' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='48.2' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='48' y1='14.0' x2='328' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='44' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>60</text><line x1='48.0' y1='14' x2='48.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='48.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>14</text><line x1='69.5' y1='14' x2='69.5' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='69.5' y='209' font-size='11' text-anchor='middle' fill='currentColor'>16</text><line x1='91.1' y1='14' x2='91.1' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='91.1' y='209' font-size='11' text-anchor='middle' fill='currentColor'>18</text><line x1='112.6' y1='14' x2='112.6' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='112.6' y='209' font-size='11' text-anchor='middle' fill='currentColor'>20</text><line x1='134.2' y1='14' x2='134.2' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='134.2' y='209' font-size='11' text-anchor='middle' fill='currentColor'>22</text><line x1='155.7' y1='14' x2='155.7' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='155.7' y='209' font-size='11' text-anchor='middle' fill='currentColor'>24</text><line x1='177.2' y1='14' x2='177.2' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='177.2' y='209' font-size='11' text-anchor='middle' fill='currentColor'>26</text><line x1='198.8' y1='14' x2='198.8' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='198.8' y='209' font-size='11' text-anchor='middle' fill='currentColor'>28</text><line x1='220.3' y1='14' x2='220.3' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='220.3' y='209' font-size='11' text-anchor='middle' fill='currentColor'>30</text><line x1='241.8' y1='14' x2='241.8' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='241.8' y='209' font-size='11' text-anchor='middle' fill='currentColor'>32</text><line x1='263.4' y1='14' x2='263.4' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='263.4' y='209' font-size='11' text-anchor='middle' fill='currentColor'>34</text><line x1='284.9' y1='14' x2='284.9' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='284.9' y='209' font-size='11' text-anchor='middle' fill='currentColor'>36</text><line x1='306.5' y1='14' x2='306.5' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='306.5' y='209' font-size='11' text-anchor='middle' fill='currentColor'>38</text><line x1='328.0' y1='14' x2='328.0' y2='195' stroke='currentColor' stroke-opacity='0.15'/><text x='328.0' y='209' font-size='11' text-anchor='middle' fill='currentColor'>40</text><line x1='69.5' y1='164.8' x2='284.9' y2='56.2' stroke='currentColor' stroke-width='1.5'/><circle cx='69.5' cy='158.8' r='3' fill='currentColor'/><circle cx='112.6' cy='137.7' r='3' fill='currentColor'/><circle cx='155.7' cy='122.6' r='3' fill='currentColor'/><circle cx='198.8' cy='95.4' r='3' fill='currentColor'/><circle cx='241.8' cy='74.3' r='3' fill='currentColor'/><circle cx='284.9' cy='59.2' r='3' fill='currentColor'/></svg>"
+   },
+   "type": "num",
+   "answer": 24.4,
+   "hint": "Go up from 24.",
+   "solution": [
+    {
+     "tex": "y=10+1.8(24-16)=24.4",
+     "why": "read from the line"
+    }
+   ],
+   "tol": 2,
+   "unit": ""
+  },
+  {
+   "level": "medium",
+   "q": "Frequencies are 6, 10, 15, 9 (total 40). The cumulative frequencies are 6, 16, 31, 40. Find the position of the lower quartile.",
+   "visual": null,
+   "type": "num",
+   "answer": 10,
+   "hint": "n/4.",
+   "solution": [
+    {
+     "tex": "\\tfrac{40}{4}=10",
+     "why": "n/4"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "exam",
+   "q": "On a histogram a bar for \\(30 \\le x < 50\\) has height 0.9. Find the frequency in that class.",
+   "visual": null,
+   "type": "num",
+   "answer": 18,
+   "hint": "Width is 20.",
+   "solution": [
+    {
+     "tex": "0.9\\times 20 = 18",
+     "why": "FD x width"
+    }
+   ],
+   "tol": 0,
+   "unit": ""
+  },
+  {
+   "level": "exam",
+   "q": "Use the graph to find the median and the interquartile range of the delivery times (give the IQR).",
+   "visual": {
+    "kind": "svg",
+    "svg": "<svg viewBox='0 0 340 250'><line x1='50' y1='205' x2='330' y2='205' stroke='currentColor'/><line x1='50' y1='14' x2='50' y2='205' stroke='currentColor'/><text x='190.0' y='246' font-size='12' text-anchor='middle' fill='currentColor'>Time (s)</text><text x='12' y='109.5' font-size='12' text-anchor='middle' fill='currentColor' transform='rotate(-90 12 109.5)'>Cumulative frequency</text><line x1='50' y1='205.0' x2='330' y2='205.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='209.0' font-size='11' text-anchor='end' fill='currentColor'>0</text><line x1='50' y1='185.9' x2='330' y2='185.9' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='189.9' font-size='11' text-anchor='end' fill='currentColor'>5</text><line x1='50' y1='166.8' x2='330' y2='166.8' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='170.8' font-size='11' text-anchor='end' fill='currentColor'>10</text><line x1='50' y1='147.7' x2='330' y2='147.7' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='151.7' font-size='11' text-anchor='end' fill='currentColor'>15</text><line x1='50' y1='128.6' x2='330' y2='128.6' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='132.6' font-size='11' text-anchor='end' fill='currentColor'>20</text><line x1='50' y1='109.5' x2='330' y2='109.5' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='113.5' font-size='11' text-anchor='end' fill='currentColor'>25</text><line x1='50' y1='90.4' x2='330' y2='90.4' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='94.4' font-size='11' text-anchor='end' fill='currentColor'>30</text><line x1='50' y1='71.3' x2='330' y2='71.3' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='75.3' font-size='11' text-anchor='end' fill='currentColor'>35</text><line x1='50' y1='52.2' x2='330' y2='52.2' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='56.2' font-size='11' text-anchor='end' fill='currentColor'>40</text><line x1='50' y1='33.1' x2='330' y2='33.1' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='37.1' font-size='11' text-anchor='end' fill='currentColor'>45</text><line x1='50' y1='14.0' x2='330' y2='14.0' stroke='currentColor' stroke-opacity='0.15'/><text x='46' y='18.0' font-size='11' text-anchor='end' fill='currentColor'>50</text><line x1='50.0' y1='14' x2='50.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='50.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>0</text><line x1='90.0' y1='14' x2='90.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='90.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>10</text><line x1='130.0' y1='14' x2='130.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='130.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>20</text><line x1='170.0' y1='14' x2='170.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='170.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>30</text><line x1='210.0' y1='14' x2='210.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='210.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>40</text><line x1='250.0' y1='14' x2='250.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='250.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>50</text><line x1='290.0' y1='14' x2='290.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='290.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>60</text><line x1='330.0' y1='14' x2='330.0' y2='205' stroke='currentColor' stroke-opacity='0.15'/><text x='330.0' y='219' font-size='11' text-anchor='middle' fill='currentColor'>70</text><polyline fill='none' stroke='currentColor' stroke-width='1.6' points='90.0,193.5 130.0,166.8 170.0,121.0 210.0,63.7 250.0,29.3 290.0,14.0'/><circle cx='90.0' cy='193.5' r='2.5' fill='currentColor'/><circle cx='130.0' cy='166.8' r='2.5' fill='currentColor'/><circle cx='170.0' cy='121.0' r='2.5' fill='currentColor'/><circle cx='210.0' cy='63.7' r='2.5' fill='currentColor'/><circle cx='250.0' cy='29.3' r='2.5' fill='currentColor'/><circle cx='290.0' cy='14.0' r='2.5' fill='currentColor'/></svg>"
+   },
+   "type": "num",
+   "answer": 18,
+   "hint": "",
+   "solution": [
+    {
+     "tex": "Q_1\\approx 22,\\ Q_3\\approx 40",
+     "why": "read at 12.5 and 37.5"
+    },
+    {
+     "tex": "IQR \\approx 18",
+     "why": "answer"
+    }
+   ],
+   "tol": 3,
+   "unit": ""
+  },
+  {
+   "level": "exam",
+   "q": "The table shows lengths: \\(0 \\le l < 10\\): 8, \\(10 \\le l < 30\\): 30, \\(30 \\le l < 40\\): 12. Find the frequency density of each class.",
+   "visual": null,
+   "type": "text",
+   "answer": "0.8,1.5,1.2",
+   "hint": "Widths are 10, 20, 10.",
+   "solution": [
+    {
+     "tex": "8\\div 10=0.8,\\ 30\\div 20=1.5,\\ 12\\div 10=1.2",
+     "why": "frequency / width"
+    }
+   ],
+   "accept": [
+    "0.8,1.5,1.2",
+    "0.8,1.5,1.2",
+    "0.8;1.5;1.2"
+   ]
+  }
+ ]
+}

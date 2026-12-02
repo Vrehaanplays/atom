@@ -1,0 +1,1864 @@
+{
+ "id": 14,
+ "title": "Pythagoras' Theorem, Shape, Size and Scale",
+ "tagline": "square the short sides, scale by k, square k for area, cube k for volume",
+ "intro": "This chapter starts with Pythagoras' theorem, a rule that finds a missing side of any right-angled triangle (a triangle with a square corner). Then we meet similar shapes, which are the same shape but a different size, where one number called the scale factor does all the work. We finish with congruent shapes, which are exactly identical copies of each other.",
+ "sections": [
+  {
+   "id": "14-1",
+   "title": "Pythagoras' theorem",
+   "rule": {
+    "heading": "a squared plus b squared equals c squared",
+    "points": [
+     "Pythagoras only works for right-angled triangles (triangles with one square corner, a 90 degree angle). The hypotenuse c is the side opposite the right angle, and it is always the longest side.",
+     "To find the hypotenuse: square the two shorter sides, add them, then take the square root (the square root is the number that multiplies by itself to give your answer).",
+     "To find a shorter side: subtract instead. Take the hypotenuse squared minus the other short side squared, then square root.",
+     "You do not need to memorise two formulas. Start from a squared plus b squared equals c squared and rearrange it each time."
+    ],
+    "tex": [
+     "a^2+b^2=c^2",
+     "c=\\sqrt{a^2+b^2}\\qquad a=\\sqrt{c^2-b^2}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the hypotenuse \\(c\\) of a right-angled triangle with shorter sides \\(6\\text{ cm}\\) and \\(8\\text{ cm}\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='140.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>8 cm</text><text x='42' y='100.0' font-size='14' text-anchor='end' fill='currentColor'>6 cm</text><text x='150.0' y='89.0' font-size='14' text-anchor='start' fill='currentColor'>c</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Pythagoras' theorem is a rule about right-angled triangles, which have one square corner. The side opposite that corner is the hypotenuse, and it is the longest side. We call it c.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The theorem says: square the two shorter sides (we call them a and b) and add them, and you get the hypotenuse squared. Squaring a number means multiplying it by itself.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "First I find the hypotenuse. It is the side opposite the right angle, so that is c. I write down the theorem: a squared plus b squared equals c squared.",
+       "write": "a^2+b^2=c^2",
+       "mark": "underline"
+      },
+      {
+       "say": "I want c, not c squared. To undo a square I take the square root, so c equals the square root of a squared plus b squared.",
+       "write": "c=\\sqrt{a^2+b^2}",
+       "mark": null
+      },
+      {
+       "say": "I put in the two short sides, 6 and 8. Six squared is 36 and eight squared is 64, so I add 36 and 64 under the root sign.",
+       "write": "c=\\sqrt{6^2+8^2}=\\sqrt{36+64}",
+       "mark": "circle"
+      },
+      {
+       "say": "36 plus 64 is 100, and the square root of 100 is 10. So the hypotenuse is 10 cm.",
+       "write": "c=10\\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "c^2=a^2+b^2",
+       "why": "Pythagoras"
+      },
+      {
+       "tex": "c=\\sqrt{6^2+8^2}=\\sqrt{100}",
+       "why": "substitute"
+      },
+      {
+       "tex": "c=10\\text{ cm}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(10\\text{ cm}\\)",
+     "label": "Question Type 1 (find the hypotenuse)",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "The hypotenuse is \\(17\\text{ cm}\\) and one shorter side is \\(15\\text{ cm}\\). Find the other side \\(a\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='140.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>15 cm</text><text x='42' y='100.0' font-size='14' text-anchor='end' fill='currentColor'>a</text><text x='150.0' y='89.0' font-size='14' text-anchor='start' fill='currentColor'>17 cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "This time the hypotenuse is given and I need a shorter side, called a. I rearrange the theorem so that a squared is on its own: a squared equals c squared minus b squared.",
+       "write": "a^2=c^2-b^2",
+       "mark": "underline"
+      },
+      {
+       "say": "The hypotenuse 17 is c, and the other short side 15 is b. When we look for a short side we subtract the squares, never add.",
+       "write": "a=\\sqrt{17^2-15^2}",
+       "mark": "circle",
+       "calc": "√ ( 17 x² − 15 x² ) ="
+      },
+      {
+       "say": "17 squared is 289 and 15 squared is 225. Taking away gives 64, and the square root of 64 is 8. So a is 8 cm.",
+       "write": "a=8\\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "a^2=c^2-b^2",
+       "why": "rearrange for a shorter side"
+      },
+      {
+       "tex": "a=\\sqrt{17^2-15^2}=\\sqrt{64}",
+       "why": "substitute"
+      },
+      {
+       "tex": "a=8\\text{ cm}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(8\\text{ cm}\\)",
+     "label": "Question Type 2 (find a shorter side)",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "Find \\(x\\). (The base is split into \\(8\\text{ cm}\\) and \\(20\\text{ cm}\\); the slanted side on the left is \\(17\\text{ cm}\\).)",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 210' xmlns='http://www.w3.org/2000/svg'><polygon points='30,170 250,170 90,60' fill='none' stroke='currentColor' stroke-width='1.8' /><line x1='90' y1='60' x2='90' y2='170' stroke='currentColor' stroke-width='1.8' stroke-dasharray='5 4'/><polyline points='100,170 100,160 90,160' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='60' y='188' font-size='14' text-anchor='middle' fill='currentColor'>8</text><text x='170' y='188' font-size='14' text-anchor='middle' fill='currentColor'>20</text><text x='45' y='105' font-size='14' text-anchor='end' fill='currentColor'>17</text><text x='100' y='120' font-size='14' text-anchor='start' fill='currentColor'>y</text><text x='185' y='105' font-size='14' text-anchor='start' fill='currentColor'>x</text></svg>"
+     },
+     "board": [
+      {
+       "say": "We want x, but to use Pythagoras we need two sides of the same right-angled triangle. The height is not given, so I give it a letter, y, and work it out first.",
+       "write": "\\text{call the height }y",
+       "mark": "circle"
+      },
+      {
+       "say": "The left triangle has hypotenuse 17 and one short side 8, so I am finding a short side and I subtract. 17 squared minus 8 squared is 225, and the square root of 225 is 15.",
+       "write": "y=\\sqrt{17^2-8^2}=\\sqrt{225}=15",
+       "mark": "underline"
+      },
+      {
+       "say": "Now look at the right triangle. Its short sides are the height 15 and the base 20, and x is its hypotenuse, so I add the squares.",
+       "write": "x=\\sqrt{15^2+20^2}",
+       "mark": "circle"
+      },
+      {
+       "say": "15 squared is 225 and 20 squared is 400. They add to 625, and the square root of 625 is 25. So x is 25 cm.",
+       "write": "x=25\\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "y=\\sqrt{17^2-8^2}=\\sqrt{225}=15",
+       "why": "left triangle: shorter side"
+      },
+      {
+       "tex": "x=\\sqrt{15^2+20^2}=\\sqrt{625}",
+       "why": "right triangle: hypotenuse"
+      },
+      {
+       "tex": "x=25\\text{ cm}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(25\\text{ cm}\\)",
+     "label": "Question Type 3 (two triangles)",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "A right-angled triangle has shorter sides \\(9\\text{ cm}\\) and \\(12\\text{ cm}\\). Find the hypotenuse.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='50,160 230,160 50,30' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='60,160 60,150 50,150' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='140.0' y='177' font-size='14' text-anchor='middle' fill='currentColor'>12</text><text x='42' y='100.0' font-size='14' text-anchor='end' fill='currentColor'>9</text><text x='150.0' y='89.0' font-size='14' text-anchor='start' fill='currentColor'>x</text></svg>"
+     },
+     "type": "num",
+     "answer": 15,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Add the squares: 81 + 144 = 225.",
+     "solution": [
+      {
+       "tex": "\\sqrt{9^2+12^2}=\\sqrt{225}",
+       "why": "hypotenuse"
+      },
+      {
+       "tex": "15\\text{ cm}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the hypotenuse when the shorter sides are \\(5\\text{ cm}\\) and \\(12\\text{ cm}\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 13,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "25 + 144.",
+     "solution": [
+      {
+       "tex": "\\sqrt{25+144}=13",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A right-angled triangle has hypotenuse \\(26\\text{ cm}\\) and one side \\(10\\text{ cm}\\). Find the third side.",
+     "visual": null,
+     "type": "num",
+     "answer": 24,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Subtract: 676 - 100.",
+     "solution": [
+      {
+       "tex": "\\sqrt{26^2-10^2}=\\sqrt{576}=24",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the hypotenuse when the shorter sides are \\(7\\text{ cm}\\) and \\(9\\text{ cm}\\). Give your answer to 3 s.f.",
+     "visual": null,
+     "type": "num",
+     "answer": 11.40175425099138,
+     "tol": 0.05,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "49 + 81 = 130, then square root.",
+     "solution": [
+      {
+       "tex": "\\sqrt{7^2+9^2}=\\sqrt{130}=11.4",
+       "why": "3 s.f."
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A ladder \\(6.5\\text{ m}\\) long leans against a vertical wall. Its foot is \\(2.5\\text{ m}\\) from the wall. How high up the wall does it reach?",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "The ladder is the hypotenuse.",
+     "solution": [
+      {
+       "tex": "h=\\sqrt{6.5^2-2.5^2}=\\sqrt{36}",
+       "why": "shorter side"
+      },
+      {
+       "tex": "h=6\\text{ m}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "An isosceles triangle has two sides of \\(10\\text{ cm}\\) and a base of \\(12\\text{ cm}\\). Find its area.",
+     "visual": null,
+     "type": "num",
+     "answer": 48,
+     "tol": 0,
+     "unit": "cm^2",
+     "accept": [],
+     "options": [],
+     "hint": "Split it down the middle: base 6, hypotenuse 10 gives the height. Area = 1/2 x base x height.",
+     "solution": [
+      {
+       "tex": "h=\\sqrt{10^2-6^2}=8",
+       "why": "height"
+      },
+      {
+       "tex": "\\tfrac12\\times12\\times8=48",
+       "why": "area"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Adding the squares when finding a shorter side (it must be subtract).",
+    "Forgetting to square root at the end - \\(c^2=100\\) is not yet \\(c\\)."
+   ],
+   "tip": "Always spot the hypotenuse first. It's the side that doesn't touch the right angle."
+  },
+  {
+   "id": "14-2",
+   "title": "Is it right-angled? Distance between points",
+   "rule": {
+    "heading": "Check a squared plus b squared against c squared",
+    "points": [
+     "To test if a triangle is right-angled: the longest side is c. Square the two shorter sides and add them. If the total equals c squared, it is right-angled. If not, it is not.",
+     "To find the distance between two points on a grid, imagine a right-angled triangle with one horizontal and one vertical side joining the points.",
+     "The horizontal gap is x2 minus x1 and the vertical gap is y2 minus y1. The distance between the points is the hypotenuse of that triangle."
+    ],
+    "tex": [
+     "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "A triangle has sides \\(6\\text{ cm}\\), \\(2.5\\text{ cm}\\) and \\(7\\text{ cm}\\). Is it right-angled?",
+     "visual": null,
+     "board": [
+      {
+       "say": "Pythagoras can also work as a test. If a triangle really has a right angle, then the two shorter sides squared will add up to exactly the longest side squared.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "If they do not match, the triangle is not right-angled.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The longest side is the one that would be the hypotenuse if there is a right angle, so I call 7 cm my c.",
+       "write": "c=7",
+       "mark": "circle"
+      },
+      {
+       "say": "I square the two short sides and add them: 6 squared is 36, and 2.5 squared is 6.25. Together that makes 42.25.",
+       "write": "6^2+2.5^2=42.25",
+       "mark": "underline"
+      },
+      {
+       "say": "Now I square the longest side: 7 squared is 49.",
+       "write": "7^2=49",
+       "mark": "underline"
+      },
+      {
+       "say": "42.25 is not the same as 49, so the test fails. The triangle is not right-angled.",
+       "write": "42.25\\ne49",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "6^2+2.5^2=36+6.25=42.25",
+       "why": "short sides squared"
+      },
+      {
+       "tex": "7^2=49",
+       "why": "longest side squared"
+      },
+      {
+       "tex": "42.25\\ne49\\Rightarrow\\text{not right-angled}",
+       "why": "conclusion"
+      }
+     ],
+     "answer": "Not right-angled",
+     "label": "Question Type 1 (test for a right angle)",
+     "calculator": true
+    },
+    {
+     "level": "medium",
+     "question": "Find the distance between the points \\((2,3)\\) and \\((7,15)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "To find the distance between two points, I make a right-angled triangle between them. The horizontal gap is the difference between the x-values: from 2 to 7 is 5.",
+       "write": "7-2=5",
+       "mark": "underline"
+      },
+      {
+       "say": "The vertical gap is the difference between the y-values: from 3 to 15 is 12.",
+       "write": "15-3=12",
+       "mark": "underline"
+      },
+      {
+       "say": "The horizontal and vertical gaps are the two short sides of the triangle, and the distance we want is the hypotenuse. So I use Pythagoras: add the squares and take the square root.",
+       "write": "d=\\sqrt{5^2+12^2}",
+       "mark": "circle"
+      },
+      {
+       "say": "5 squared is 25 and 12 squared is 144. They add to 169, and the square root of 169 is 13. The distance is 13.",
+       "write": "d=13",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\Delta x=5,\\ \\Delta y=12",
+       "why": "differences"
+      },
+      {
+       "tex": "d=\\sqrt{5^2+12^2}=\\sqrt{169}",
+       "why": "Pythagoras"
+      },
+      {
+       "tex": "d=13",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(13\\)",
+     "label": "Question Type 2 (distance)",
+     "calculator": true
+    },
+    {
+     "level": "exam",
+     "question": "Is the triangle with sides \\(1.5\\), \\(2\\) and \\(2.5\\) right-angled?",
+     "visual": null,
+     "board": [
+      {
+       "say": "Same test again. The longest side is 2.5, so that is c.",
+       "write": "c=2.5",
+       "mark": "circle"
+      },
+      {
+       "say": "I square the two shorter sides and add them: 1.5 squared is 2.25 and 2 squared is 4, which makes 6.25.",
+       "write": "1.5^2+2^2=6.25",
+       "mark": "underline"
+      },
+      {
+       "say": "Now c squared: 2.5 squared is also 6.25. They match, so yes, the triangle is right-angled.",
+       "write": "2.5^2=6.25",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "1.5^2+2^2=2.25+4=6.25",
+       "why": "short sides"
+      },
+      {
+       "tex": "2.5^2=6.25",
+       "why": "longest side"
+      },
+      {
+       "tex": "\\text{equal}\\Rightarrow\\text{right-angled}",
+       "why": "conclusion"
+      }
+     ],
+     "answer": "Yes - right-angled",
+     "calculator": true
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Is a triangle with sides \\(5,12,13\\) right-angled?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "hint": "Test 5^2+12^2 against 13^2.",
+     "solution": [
+      {
+       "tex": "25+144=169=13^2",
+       "why": "equal"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the distance between \\((1,2)\\) and \\((4,6)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Gaps are 3 and 4.",
+     "solution": [
+      {
+       "tex": "\\sqrt{3^2+4^2}=5",
+       "why": "Pythagoras"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Is a triangle with sides \\(7,24,26\\) right-angled?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "hint": "49 + 576 = 625 but 26^2 = 676.",
+     "solution": [
+      {
+       "tex": "7^2+24^2=625\\ne676",
+       "why": "not equal"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the distance between \\((-2,1)\\) and \\((4,9)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Gaps: 6 and 8.",
+     "solution": [
+      {
+       "tex": "\\Delta x=6,\\Delta y=8",
+       "why": "gaps"
+      },
+      {
+       "tex": "\\sqrt{36+64}=10",
+       "why": "distance"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A rectangle is \\(16\\text{ cm}\\) by \\(30\\text{ cm}\\). Find the length of its diagonal.",
+     "visual": null,
+     "type": "num",
+     "answer": 34,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "The diagonal is the hypotenuse of a right triangle.",
+     "solution": [
+      {
+       "tex": "\\sqrt{16^2+30^2}=\\sqrt{1156}=34",
+       "why": "diagonal"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the distance between \\((-3,-2)\\) and \\((5,4)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Gaps: 8 and 6.",
+     "solution": [
+      {
+       "tex": "\\sqrt{8^2+6^2}=10",
+       "why": "distance"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using a short side as c when testing. Always square the LONGEST side on its own.",
+    "Negative gaps: squaring removes the sign, but subtract carefully (e.g. \\(4-(-2)=6\\))."
+   ],
+   "tip": "Use the grid: count the squares across and up, and you've got the two shorter sides."
+  },
+  {
+   "id": "14-3",
+   "title": "Similar triangles",
+   "rule": {
+    "heading": "Same shape, different size",
+    "points": [
+     "Two triangles are similar if they have the same shape but maybe a different size. If all the matching (corresponding) angles are equal, that is already enough.",
+     "Another way to say it: the corresponding sides, which are the sides in the same position in each triangle, are all in the same ratio.",
+     "The scale factor is the number you multiply lengths by to get from one shape to the other: new length divided by old length. Above 1 the shape gets bigger; below 1 it gets smaller.",
+     "To find a missing side: work out the scale factor from a pair of sides you know, then multiply the matching side by it."
+    ],
+    "tex": [
+     "k=\\frac{\\text{length after}}{\\text{length before}}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "The two triangles are similar. Find \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><polygon points='15,170 125,170 15,90' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='25,170 25,160 15,160' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='70.0' y='187' font-size='14' text-anchor='middle' fill='currentColor'>8</text><text x='7' y='135.0' font-size='14' text-anchor='end' fill='currentColor'>6</text><text x='80.0' y='124.0' font-size='14' text-anchor='start' fill='currentColor'>10</text><polygon points='160,170 290,170 160,40' fill='none' stroke='currentColor' stroke-width='1.8' /><polyline points='170,170 170,160 160,160' fill='none' stroke='currentColor' stroke-width='1.2'/><text x='225.0' y='187' font-size='14' text-anchor='middle' fill='currentColor'>12</text><text x='152' y='110.0' font-size='14' text-anchor='end' fill='currentColor'>9</text><text x='235.0' y='99.0' font-size='14' text-anchor='start' fill='currentColor'>x</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Two shapes are similar if one is an enlargement (or reduction) of the other: same shape, different size. All their matching angles are equal.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The number you multiply by to get from one to the other is the scale factor. Corresponding sides are the sides in the same position on each shape, and each pair has the same scale factor.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "First I find the scale factor from a pair of sides where I know both lengths. The side that is 9 on the big triangle matches the side that is 6 on the small one, so I divide big by small: 9 divided by 6 is 1.5.",
+       "write": "k=\\frac96=1.5",
+       "mark": "circle"
+      },
+      {
+       "say": "Let me check with another pair: 12 divided by 8 is also 1.5. Good, the scale factor is the same.",
+       "write": "\\frac{12}{8}=1.5",
+       "mark": "underline"
+      },
+      {
+       "say": "So the big triangle is one and a half times the small one. The side x matches the side of length 10, so I multiply 10 by 1.5.",
+       "write": "x=10\\times1.5",
+       "mark": "circle"
+      },
+      {
+       "say": "10 times 1.5 is 15, so x is 15.",
+       "write": "x=15",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "k=\\frac96=1.5",
+       "why": "scale factor from a known pair"
+      },
+      {
+       "tex": "x=10\\times1.5",
+       "why": "multiply the matching small side"
+      },
+      {
+       "tex": "x=15",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x=15\\)",
+     "label": "Question Type 1 (find a side)",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Are these two triangles similar? One has angles \\(50^\\circ,60^\\circ,70^\\circ\\) and the other \\(70^\\circ,60^\\circ,50^\\circ\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 190' xmlns='http://www.w3.org/2000/svg'><polygon points='20,150 130,150 95,50' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='34' y='143' font-size='12' text-anchor='start' fill='currentColor'>50°</text><text x='105' y='143' font-size='12' text-anchor='end' fill='currentColor'>60°</text><text x='95' y='78' font-size='12' text-anchor='middle' fill='currentColor'>70°</text><polygon points='180,150 290,150 205,45' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='196' y='143' font-size='12' text-anchor='start' fill='currentColor'>70°</text><text x='272' y='143' font-size='12' text-anchor='end' fill='currentColor'>60°</text><text x='205' y='73' font-size='12' text-anchor='middle' fill='currentColor'>50°</text></svg>"
+     },
+     "board": [
+      {
+       "say": "There are no side lengths here, but I can compare the angles instead. The first triangle has angles 50, 60 and 70 degrees; the second has 70, 60 and 50.",
+       "write": "50,60,70\\ \\text{and}\\ 70,60,50",
+       "mark": "underline"
+      },
+      {
+       "say": "They have the same three angles, so the corresponding angles are equal. That is enough to say the triangles are similar. I do not need to check the sides.",
+       "write": "\\text{angles equal}\\Rightarrow\\text{similar}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\{50^\\circ,60^\\circ,70^\\circ\\}=\\{70^\\circ,60^\\circ,50^\\circ\\}",
+       "why": "same angles"
+      },
+      {
+       "tex": "\\text{similar}",
+       "why": "angles equal"
+      }
+     ],
+     "answer": "Yes, similar (equal angles)",
+     "label": "Question Type 2 (angles)"
+    },
+    {
+     "level": "exam",
+     "question": "Are the triangles with sides \\(5,7,9\\) and \\(10,14,20\\) similar?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 190' xmlns='http://www.w3.org/2000/svg'><polygon points='20,160 130,160 70,60' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='75.7' y='179.0' font-size='14' text-anchor='middle' fill='currentColor'>5</text><text x='111.9' y='107.6' font-size='14' text-anchor='middle' fill='currentColor'>7</text><text x='32.9' y='107.9' font-size='14' text-anchor='middle' fill='currentColor'>9</text><polygon points='180,160 300,160 235,60' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='240.7' y='179.0' font-size='14' text-anchor='middle' fill='currentColor'>10</text><text x='279.7' y='108.1' font-size='14' text-anchor='middle' fill='currentColor'>14</text><text x='195.2' y='108.3' font-size='14' text-anchor='middle' fill='currentColor'>20</text></svg>"
+     },
+     "board": [
+      {
+       "say": "There are no angles this time, so I check whether the corresponding sides are in the same ratio. I match the smallest with the smallest, and so on. 10 divided by 5 is 2.",
+       "write": "\\frac{10}{5}=2",
+       "mark": "underline"
+      },
+      {
+       "say": "Next pair: 14 divided by 7 is also 2.",
+       "write": "\\frac{14}{7}=2",
+       "mark": "underline"
+      },
+      {
+       "say": "Third pair: 20 divided by 9 is 2.22 and so on. That is different from 2.",
+       "write": "\\frac{20}{9}=2.22\\ldots",
+       "mark": "circle"
+      },
+      {
+       "say": "The ratios are not all the same, so the triangles are not similar.",
+       "write": "2,\\ 2,\\ 2.22",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{10}{5}=2,\\ \\frac{14}{7}=2,\\ \\frac{20}{9}=2.22",
+       "why": "ratio of each pair"
+      },
+      {
+       "tex": "\\text{not all equal}\\Rightarrow\\text{not similar}",
+       "why": "conclusion"
+      }
+     ],
+     "answer": "Not similar",
+     "label": "Question Type 3 (sides)",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Two similar triangles have corresponding sides \\(4\\text{ cm}\\) and \\(10\\text{ cm}\\). What is the scale factor from the small to the large?",
+     "visual": null,
+     "type": "num",
+     "answer": 2.5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Large divided by small.",
+     "solution": [
+      {
+       "tex": "10\\div4=2.5",
+       "why": "k"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Triangle A has sides \\(3,4,5\\). Triangle B is similar with shortest side \\(9\\). Find B's longest side.",
+     "visual": null,
+     "type": "num",
+     "answer": 15,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "k = 9/3 = 3.",
+     "solution": [
+      {
+       "tex": "k=3",
+       "why": "scale factor"
+      },
+      {
+       "tex": "5\\times3=15",
+       "why": "longest side"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Triangles with sides \\(6,8,10\\) and \\(9,12,15\\): are they similar?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "hint": "Check the three ratios.",
+     "solution": [
+      {
+       "tex": "\\frac96=\\frac{12}8=\\frac{15}{10}=1.5",
+       "why": "same ratio"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Two similar triangles: small has sides \\(5\\) and \\(8\\), large has the side \\(12\\) matching \\(8\\). Find the large triangle's side matching \\(5\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 7.5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "k = 12/8 = 1.5.",
+     "solution": [
+      {
+       "tex": "k=1.5",
+       "why": "scale factor"
+      },
+      {
+       "tex": "5\\times1.5=7.5",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A \\(1.8\\text{ m}\\) person casts a shadow \\(2.4\\text{ m}\\) long. At the same time a tree casts a shadow \\(10\\text{ m}\\) long. Find the tree's height.",
+     "visual": null,
+     "type": "num",
+     "answer": 7.5,
+     "tol": 0,
+     "unit": "m",
+     "accept": [],
+     "options": [],
+     "hint": "The shadow triangles are similar. k = 10/2.4.",
+     "solution": [
+      {
+       "tex": "k=\\frac{10}{2.4}",
+       "why": "scale factor"
+      },
+      {
+       "tex": "1.8\\times\\frac{10}{2.4}=7.5",
+       "why": "height"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Matching the wrong sides: corresponding sides are opposite equal angles - the smallest with the smallest.",
+    "Dividing the wrong way round: for enlargements the scale factor should be bigger than 1."
+   ],
+   "tip": "Write the scale factor as 'big over small' to enlarge, then multiply every small side by it."
+  },
+  {
+   "id": "14-4",
+   "title": "Similar shapes and scale factor",
+   "rule": {
+    "heading": "Any similar shapes: all lengths scale by the same factor",
+    "points": [
+     "Similar shapes (not just triangles) have the same shape, so every pair of corresponding lengths is in the same ratio.",
+     "To check: divide each pair of corresponding sides. The answers must all be the same.",
+     "Scale factor k = new length divided by old length. If k is less than 1 the shape shrinks.",
+     "Missing length = the matching known length multiplied by k."
+    ],
+    "tex": [
+     "\\text{length}_2=\\text{length}_1\\times k"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Are the two rectangles similar? (\\(2\\text{ cm}\\times4\\text{ cm}\\) and \\(5\\text{ cm}\\times10\\text{ cm}\\))",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 290 150' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='50' width='60' height='30' fill='none' stroke='currentColor' stroke-width='1.8'/><text x='50' y='98' font-size='14' text-anchor='middle' fill='currentColor'>4</text><text x='14' y='70' font-size='14' text-anchor='end' fill='currentColor'>2</text><rect x='120' y='40' width='150' height='75' fill='none' stroke='currentColor' stroke-width='1.8'/><text x='195' y='133' font-size='14' text-anchor='middle' fill='currentColor'>10</text><text x='114' y='82' font-size='14' text-anchor='end' fill='currentColor'>5</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Similar shapes do not have to be triangles. Any two shapes with the same shape but different size are similar, and every pair of matching lengths has the same scale factor.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "So to check, or to find a missing length, we work out the scale factor from one pair of matching sides.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "A rectangle has only two different side lengths, so there are only two pairs to check. The lengths first: 10 divided by 5 is 2.",
+       "write": "\\frac{10}{5}=2",
+       "mark": "underline"
+      },
+      {
+       "say": "Now the widths: 4 divided by 2 is 2.",
+       "write": "\\frac42=2",
+       "mark": "underline"
+      },
+      {
+       "say": "Both pairs give the same number, so the rectangles are similar, and the scale factor is 2.",
+       "write": "k=2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\frac{10}5=2,\\ \\frac42=2",
+       "why": "both ratios"
+      },
+      {
+       "tex": "\\text{equal}\\Rightarrow\\text{similar}",
+       "why": "conclusion"
+      }
+     ],
+     "answer": "Yes, similar",
+     "label": "Question Type 1 (are they similar?)"
+    },
+    {
+     "level": "medium",
+     "question": "The rectangles are similar. Find \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 290 145' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='20' width='90' height='60' fill='none' stroke='currentColor' stroke-width='1.8'/><text x='65' y='96' font-size='14' text-anchor='middle' fill='currentColor'>6 cm</text><text x='14' y='55' font-size='14' text-anchor='end' fill='currentColor'>4 cm</text><rect x='140' y='20' width='135' height='90' fill='none' stroke='currentColor' stroke-width='1.8'/><text x='207' y='128' font-size='14' text-anchor='middle' fill='currentColor'>15 cm</text><text x='134' y='70' font-size='14' text-anchor='end' fill='currentColor'>x cm</text></svg>"
+     },
+     "board": [
+      {
+       "say": "I work out the scale factor from the pair where I know both lengths. 6 cm on the small rectangle becomes 15 cm on the big one, so k is 15 divided by 6, which is 2.5.",
+       "write": "k=\\frac{15}{6}=2.5",
+       "mark": "circle"
+      },
+      {
+       "say": "The side x matches the 4 on the small rectangle. To get a length on the big shape I multiply by the scale factor: 4 times 2.5.",
+       "write": "x=4\\times2.5",
+       "mark": "underline"
+      },
+      {
+       "say": "4 times 2.5 is 10, so x is 10.",
+       "write": "x=10",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "k=\\frac{15}6=2.5",
+       "why": "scale factor"
+      },
+      {
+       "tex": "x=4\\times2.5=10",
+       "why": "matching side times k"
+      }
+     ],
+     "answer": "\\(x=10\\)",
+     "label": "Question Type 2 (find the missing side)",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "The two shapes are similar. The big one has sides \\(9\\) and \\(6\\); the small one has a side \\(6\\) matching \\(9\\). Find \\(x\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 330 160' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='20' width='160' height='110' fill='none' stroke='currentColor' stroke-width='1.8'/><text x='100' y='148' font-size='14' text-anchor='middle' fill='currentColor'>9</text><text x='14' y='80' font-size='14' text-anchor='end' fill='currentColor'>6</text><rect x='210' y='60' width='106' height='73' fill='none' stroke='currentColor' stroke-width='1.8'/><text x='263' y='150' font-size='14' text-anchor='middle' fill='currentColor'>6</text><text x='204' y='100' font-size='14' text-anchor='end' fill='currentColor'>x</text></svg>"
+     },
+     "board": [
+      {
+       "say": "This time the known pair goes from the big shape to the small one, so the scale factor is small over big: 6 divided by 9, which simplifies to two thirds.",
+       "write": "k=\\frac69=\\frac23",
+       "mark": "circle"
+      },
+      {
+       "say": "Two thirds is less than 1, so the shape is shrinking. x matches the 6 on the big shape, so I multiply 6 by two thirds.",
+       "write": "x=6\\times\\frac23",
+       "mark": "underline"
+      },
+      {
+       "say": "6 times two thirds is 4, so x is 4.",
+       "write": "x=4",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "k=\\frac69=\\frac23",
+       "why": "scale factor (shrinking)"
+      },
+      {
+       "tex": "x=6\\times\\frac23=4",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(x=4\\)",
+     "label": "Question Type 3 (reduction)",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Two similar rectangles: \\(3\\text{ cm}\\times5\\text{ cm}\\) and \\(9\\text{ cm}\\times w\\). Find \\(w\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 15,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "k = 9/3 = 3.",
+     "solution": [
+      {
+       "tex": "k=3",
+       "why": "scale factor"
+      },
+      {
+       "tex": "w=5\\times3=15",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Are rectangles \\(6\\times4\\) and \\(15\\times10\\) similar?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "hint": "15/6 and 10/4.",
+     "solution": [
+      {
+       "tex": "\\frac{15}6=2.5=\\frac{10}4",
+       "why": "equal"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Rectangles \\(8\\times6\\) and \\(12\\times9\\): are they similar?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "hint": "12/8 = 1.5, 9/6 = 1.5.",
+     "solution": [
+      {
+       "tex": "1.5,\\ 1.5",
+       "why": "same ratio"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Two similar shapes: a length of \\(20\\text{ cm}\\) on the large shape corresponds to \\(8\\text{ cm}\\) on the small. Another side on the large shape is \\(35\\text{ cm}\\). Find the matching side on the small shape.",
+     "visual": null,
+     "type": "num",
+     "answer": 14,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "k = 8/20 = 0.4.",
+     "solution": [
+      {
+       "tex": "k=0.4",
+       "why": "scale factor"
+      },
+      {
+       "tex": "35\\times0.4=14",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A photo \\(12\\text{ cm}\\) by \\(8\\text{ cm}\\) is enlarged so the long side is \\(30\\text{ cm}\\). Find the new short side.",
+     "visual": null,
+     "type": "num",
+     "answer": 20,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "k = 30/12 = 2.5.",
+     "solution": [
+      {
+       "tex": "k=2.5",
+       "why": "scale factor"
+      },
+      {
+       "tex": "8\\times2.5=20",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Only checking one pair of sides - check them all.",
+    "Putting units on x when you only found a number: check what the question wants."
+   ],
+   "tip": "Scale factor first, always - then every missing length is one multiplication."
+  },
+  {
+   "id": "14-5",
+   "title": "Area and volume scale factors",
+   "rule": {
+    "heading": "Length factor k - area factor k squared - volume factor k cubed",
+    "points": [
+     "A length scales by k, where k is the scale factor.",
+     "An area (or a surface area) scales by k squared, because area is length times length.",
+     "A volume scales by k cubed, because volume is length times length times length.",
+     "To go backwards: if you are given an area scale factor, take the square root to get k. For a volume scale factor, take the cube root."
+    ],
+    "tex": [
+     "\\text{length}:k\\qquad\\text{area}:k^2\\qquad\\text{volume}:k^3"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Two similar rectangles have sides \\(6\\times4\\) and \\(12\\times8\\). Find the length scale factor, both areas, and the area scale factor.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 270 150' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='60' width='60' height='40' fill='none' stroke='currentColor' stroke-width='1.8'/><text x='50' y='118' font-size='14' text-anchor='middle' fill='currentColor'>6</text><text x='14' y='85' font-size='14' text-anchor='end' fill='currentColor'>4</text><rect x='120' y='40' width='120' height='80' fill='none' stroke='currentColor' stroke-width='1.8'/><text x='180' y='138' font-size='14' text-anchor='middle' fill='currentColor'>12</text><text x='114' y='85' font-size='14' text-anchor='end' fill='currentColor'>8</text></svg>"
+     },
+     "board": [
+      {
+       "say": "So far the scale factor k has been for lengths. But what happens to the area of a shape when it is enlarged? And its volume?",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Area is a length times a length, so it gets multiplied by k twice, which is k squared. Volume is three lengths multiplied, so it gets multiplied by k cubed. Let's see it with numbers.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Length scale factor first. 12 divided by 6 is 2. Checking with 8 divided by 4 gives 2 again, so k is 2.",
+       "write": "k=2",
+       "mark": "circle"
+      },
+      {
+       "say": "The small rectangle's area is 6 times 4, which is 24 square centimetres.",
+       "write": "6\\times4=24\\text{ cm}^2",
+       "mark": null
+      },
+      {
+       "say": "The big rectangle's area is 12 times 8, which is 96 square centimetres.",
+       "write": "12\\times8=96\\text{ cm}^2",
+       "mark": null
+      },
+      {
+       "say": "Area scale factor is 96 divided by 24, which is 4. And 4 is 2 squared. That is the rule: the area scale factor is k squared.",
+       "write": "\\frac{96}{24}=4=2^2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "k=\\frac{12}6=2",
+       "why": "length scale factor"
+      },
+      {
+       "tex": "A_1=24,\\ A_2=96",
+       "why": "areas"
+      },
+      {
+       "tex": "\\frac{96}{24}=4=k^2",
+       "why": "area factor is k squared"
+      }
+     ],
+     "answer": "\\(k=2\\); areas \\(24\\) and \\(96\\text{ cm}^2\\); area factor \\(4\\)",
+     "label": "Why area uses k squared",
+     "calculator": false
+    },
+    {
+     "level": "medium",
+     "question": "Two circles are similar. Radii are \\(2\\) and \\(4\\). The small circle has area \\(4\\pi\\). Find the area \\(x\\) of the large circle.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 270 180' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='90' r='30' fill='none' stroke='currentColor' stroke-width='1.8'/><text x='60' y='94' font-size='12' text-anchor='middle' fill='currentColor'>r = 2</text><text x='60' y='140' font-size='12' text-anchor='middle' fill='currentColor'>area 4π</text><circle cx='190' cy='90' r='60' fill='none' stroke='currentColor' stroke-width='1.8'/><text x='190' y='94' font-size='14' text-anchor='middle' fill='currentColor'>r = 4</text><text x='190' y='170' font-size='12' text-anchor='middle' fill='currentColor'>area x</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The radius is a length. The length scale factor from radius 2 to radius 4 is 4 divided by 2, which is 2.",
+       "write": "k=2",
+       "mark": "circle"
+      },
+      {
+       "say": "We are dealing with area, so I square the scale factor: 2 squared is 4.",
+       "write": "k^2=4",
+       "mark": "circle"
+      },
+      {
+       "say": "The big area is the small area multiplied by 4, so 4 pi times 4.",
+       "write": "x=4\\pi\\times4",
+       "mark": "underline"
+      },
+      {
+       "say": "That is 16 pi.",
+       "write": "x=16\\pi",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "k=2,\\ k^2=4",
+       "why": "area factor"
+      },
+      {
+       "tex": "x=4\\pi\\times4=16\\pi",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(16\\pi\\)",
+     "label": "Using the area factor"
+    },
+    {
+     "level": "exam",
+     "question": "Two similar cylinders have radii \\(4\\) and \\(2\\). The large one has volume \\(1000\\text{ cm}^3\\). Find the volume \\(x\\) of the small one.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 270 180' xmlns='http://www.w3.org/2000/svg'><ellipse cx='60' cy='55' rx='25' ry='8' fill='none' stroke='currentColor' stroke-width='1.8'/><line x1='35' y1='55' x2='35' y2='120' stroke='currentColor' stroke-width='1.8'/><line x1='85' y1='55' x2='85' y2='120' stroke='currentColor' stroke-width='1.8'/><path d='M35 120 A25 8 0 0 0 85 120' fill='none' stroke='currentColor' stroke-width='1.8'/><text x='60' y='150' font-size='12' text-anchor='middle' fill='currentColor'>r = 4</text><text x='60' y='168' font-size='12' text-anchor='middle' fill='currentColor'>V = 1000</text><ellipse cx='200' cy='75' rx='12' ry='4' fill='none' stroke='currentColor' stroke-width='1.8'/><line x1='188' y1='75' x2='188' y2='105' stroke='currentColor' stroke-width='1.8'/><line x1='212' y1='75' x2='212' y2='105' stroke='currentColor' stroke-width='1.8'/><path d='M188 105 A12 4 0 0 0 212 105' fill='none' stroke='currentColor' stroke-width='1.8'/><text x='200' y='130' font-size='12' text-anchor='middle' fill='currentColor'>r = 2</text><text x='200' y='148' font-size='12' text-anchor='middle' fill='currentColor'>V = x</text></svg>"
+     },
+     "board": [
+      {
+       "say": "The big cylinder has radius 4 and the small one has radius 2, so going from big to small the scale factor is 2 divided by 4, which is one half.",
+       "write": "k=\\frac12",
+       "mark": "circle"
+      },
+      {
+       "say": "This is about volume, so I cube the scale factor: one half cubed is one eighth.",
+       "write": "k^3=\\left(\\frac12\\right)^3=\\frac18",
+       "mark": "underline"
+      },
+      {
+       "say": "The small volume is the big one times one eighth: 1000 times one eighth.",
+       "write": "x=1000\\times\\frac18",
+       "mark": "circle"
+      },
+      {
+       "say": "That is 125 cubic centimetres.",
+       "write": "x=125\\text{ cm}^3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "k=\\frac24=\\frac12",
+       "why": "length scale factor"
+      },
+      {
+       "tex": "k^3=\\frac18",
+       "why": "volume factor"
+      },
+      {
+       "tex": "x=1000\\times\\frac18=125",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(125\\text{ cm}^3\\)",
+     "label": "Using the volume factor",
+     "calculator": false
+    },
+    {
+     "level": "exam",
+     "question": "Two similar shapes have areas \\(400\\text{ cm}^2\\) and \\(100\\text{ cm}^2\\). A side of the large shape is \\(10\\text{ cm}\\). Find the matching side of the small shape.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Here we are given areas, not lengths. So the first number I get is the area scale factor: 100 divided by 400 is one quarter. That is k squared.",
+       "write": "k^2=\\frac{100}{400}=\\frac14",
+       "mark": "underline"
+      },
+      {
+       "say": "But the side we want is a length, so I need k itself. I take the square root of one quarter, which is one half.",
+       "write": "k=\\sqrt{\\frac14}=\\frac12",
+       "mark": "circle"
+      },
+      {
+       "say": "The matching side on the small shape is 10 times one half, which is 5 cm.",
+       "write": "10\\times\\frac12=5\\text{ cm}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "k^2=\\frac{100}{400}=\\frac14",
+       "why": "area factor"
+      },
+      {
+       "tex": "k=\\frac12",
+       "why": "square root"
+      },
+      {
+       "tex": "10\\times\\frac12=5",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(5\\text{ cm}\\)",
+     "label": "Going backwards from area",
+     "calculator": false
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Two similar shapes have scale factor \\(3\\). What is the volume scale factor?",
+     "visual": null,
+     "type": "num",
+     "answer": 27,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Cube it.",
+     "solution": [
+      {
+       "tex": "3^3=27",
+       "why": "k cubed"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Two similar shapes have scale factor \\(2.5\\). The small one has area \\(12\\text{ cm}^2\\). Find the large area.",
+     "visual": null,
+     "type": "num",
+     "answer": 75,
+     "tol": 0,
+     "unit": "cm^2",
+     "accept": [],
+     "options": [],
+     "hint": "Area factor is 2.5 squared = 6.25.",
+     "solution": [
+      {
+       "tex": "2.5^2=6.25",
+       "why": "area factor"
+      },
+      {
+       "tex": "12\\times6.25=75",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A model has surface area \\(50\\text{ cm}^2\\). A similar model is 3 times as long. Find its surface area.",
+     "visual": null,
+     "type": "num",
+     "answer": 450,
+     "tol": 0,
+     "unit": "cm^2",
+     "accept": [],
+     "options": [],
+     "hint": "Area factor 9.",
+     "solution": [
+      {
+       "tex": "50\\times3^2=450",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Two similar bottles are \\(10\\text{ cm}\\) and \\(15\\text{ cm}\\) tall. The small holds \\(200\\text{ ml}\\). How much does the large hold?",
+     "visual": null,
+     "type": "num",
+     "answer": 675,
+     "tol": 0,
+     "unit": "ml",
+     "accept": [],
+     "options": [],
+     "hint": "k = 1.5, volume factor 3.375.",
+     "solution": [
+      {
+       "tex": "k=1.5,\\ k^3=3.375",
+       "why": "volume factor"
+      },
+      {
+       "tex": "200\\times3.375=675",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Two similar prisms have volumes \\(100\\text{ cm}^3\\) and \\(800\\text{ cm}^3\\). A length on the small prism is \\(2\\text{ cm}\\). Find the matching length on the large prism.",
+     "visual": null,
+     "type": "num",
+     "answer": 4,
+     "tol": 0,
+     "unit": "cm",
+     "accept": [],
+     "options": [],
+     "hint": "Volume factor 8, so k = cube root of 8 = 2.",
+     "solution": [
+      {
+       "tex": "k^3=8\\Rightarrow k=2",
+       "why": "cube root"
+      },
+      {
+       "tex": "2\\times2=4",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Two similar vases are \\(12\\text{ cm}\\) and \\(18\\text{ cm}\\) tall. The large vase has surface area \\(270\\text{ cm}^2\\). Find the surface area of the small vase.",
+     "visual": null,
+     "type": "num",
+     "answer": 120,
+     "tol": 0,
+     "unit": "cm^2",
+     "accept": [],
+     "options": [],
+     "hint": "k = 12/18 = 2/3, area factor 4/9.",
+     "solution": [
+      {
+       "tex": "k=\\frac23,\\ k^2=\\frac49",
+       "why": "area factor"
+      },
+      {
+       "tex": "270\\times\\frac49=120",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using \\(k\\) (instead of \\(k^2\\)) for areas, or \\(k^2\\) for volumes.",
+    "Squaring when you should square-root: given areas and asked for a length, take the square root first."
+   ],
+   "tip": "Label your factor each time: 'length k, area k squared, volume k cubed' - then it's hard to slip."
+  },
+  {
+   "id": "14-6",
+   "title": "Congruence",
+   "rule": {
+    "heading": "Same shape AND same size",
+    "points": [
+     "Congruent shapes are identical: all matching sides and angles are equal. They may be turned, flipped or moved to a different place, but they are the same size and shape.",
+     "Similar means the same shape, but the size can differ. Congruent means the same shape AND the same size.",
+     "Two triangles are congruent if you can show one of these: SSS (all three sides equal), SAS (two sides and the angle between them), ASA or AAS (two angles and a side), or RHS (a right angle, the hypotenuse and one other side).",
+     "Letters go in matching order. Triangle ABC matches triangle DEF means A matches D, B matches E and C matches F. (A vertex is a corner of the shape.)"
+    ],
+    "tex": [
+     "\\triangle ABC\\equiv\\triangle DEF"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Triangle \\(ABC\\) is congruent to triangle \\(DEF\\) (\\(A\\leftrightarrow D,\\ B\\leftrightarrow E,\\ C\\leftrightarrow F\\)). Which sides are equal?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 190' xmlns='http://www.w3.org/2000/svg'><polygon points='20,150 130,150 50,55' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='78.6' y='168.5' font-size='14' text-anchor='middle' fill='currentColor'>AB</text><text x='101.6' y='99.6' font-size='14' text-anchor='middle' fill='currentColor'>BC</text><text x='22.5' y='101.2' font-size='14' text-anchor='middle' fill='currentColor'>CA</text><text x='14' y='160' font-size='13' text-anchor='middle' fill='currentColor'>A</text><text x='138' y='160' font-size='13' text-anchor='middle' fill='currentColor'>B</text><text x='45' y='48' font-size='13' text-anchor='middle' fill='currentColor'>C</text><polygon points='180,150 290,150 250,55' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='232.8' y='168.8' font-size='14' text-anchor='middle' fill='currentColor'>DE</text><text x='282.4' y='101.0' font-size='14' text-anchor='middle' fill='currentColor'>EF</text><text x='203.2' y='100.0' font-size='14' text-anchor='middle' fill='currentColor'>FD</text><text x='174' y='160' font-size='13' text-anchor='middle' fill='currentColor'>D</text><text x='298' y='160' font-size='13' text-anchor='middle' fill='currentColor'>E</text><text x='255' y='48' font-size='13' text-anchor='middle' fill='currentColor'>F</text></svg>"
+     },
+     "board": [
+      {
+       "say": "Congruent shapes are exact copies: same shape and same size. One may be turned or flipped, but nothing is stretched.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "The letters in the names tell us which corners match. Triangle ABC congruent to triangle DEF means that A matches D, B matches E and C matches F.",
+       "write": null,
+       "mark": null
+      },
+      {
+       "say": "Congruent means matching sides are equal in length. The letters are in matching order, so A goes with D, B with E and C with F.",
+       "write": "ABC\\ \\leftrightarrow\\ DEF",
+       "mark": "underline"
+      },
+      {
+       "say": "The side from A to B matches the side from D to E, so AB equals DE.",
+       "write": "AB=DE",
+       "mark": "circle"
+      },
+      {
+       "say": "The side from B to C matches the side from E to F, so BC equals EF.",
+       "write": "BC=EF",
+       "mark": "circle"
+      },
+      {
+       "say": "The side from C to A matches the side from F to D, so CA equals FD.",
+       "write": "CA=FD",
+       "mark": "circle"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "AB=DE",
+       "why": "first two letters"
+      },
+      {
+       "tex": "BC=EF",
+       "why": "second and third"
+      },
+      {
+       "tex": "CA=FD",
+       "why": "third and first"
+      }
+     ],
+     "answer": "\\(AB=DE,\\ BC=EF,\\ CA=FD\\)",
+     "label": "Question Type 1 (corresponding sides)"
+    },
+    {
+     "level": "medium",
+     "question": "Triangle \\(ABC\\) has \\(AB=5,\\ BC=7,\\ CA=4\\). Triangle \\(DEF\\) has \\(DE=4,\\ EF=5,\\ FD=7\\). Are they congruent? Which angle in \\(DEF\\) corresponds to angle \\(ABC\\)?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 190' xmlns='http://www.w3.org/2000/svg'><polygon points='20,150 130,150 50,55' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='78.6' y='168.5' font-size='14' text-anchor='middle' fill='currentColor'>5</text><text x='101.6' y='99.6' font-size='14' text-anchor='middle' fill='currentColor'>7</text><text x='22.5' y='101.2' font-size='14' text-anchor='middle' fill='currentColor'>4</text><text x='14' y='160' font-size='13' text-anchor='middle' fill='currentColor'>A</text><text x='138' y='160' font-size='13' text-anchor='middle' fill='currentColor'>B</text><text x='45' y='48' font-size='13' text-anchor='middle' fill='currentColor'>C</text><polygon points='180,150 290,150 250,55' fill='none' stroke='currentColor' stroke-width='1.8' /><text x='232.8' y='168.8' font-size='14' text-anchor='middle' fill='currentColor'>4</text><text x='282.4' y='101.0' font-size='14' text-anchor='middle' fill='currentColor'>5</text><text x='203.2' y='100.0' font-size='14' text-anchor='middle' fill='currentColor'>7</text><text x='174' y='160' font-size='13' text-anchor='middle' fill='currentColor'>D</text><text x='298' y='160' font-size='13' text-anchor='middle' fill='currentColor'>E</text><text x='255' y='48' font-size='13' text-anchor='middle' fill='currentColor'>F</text></svg>"
+     },
+     "board": [
+      {
+       "say": "I list the side lengths. Triangle ABC has 5, 7 and 4, and triangle DEF has 4, 5 and 7. The same three lengths, so all three sides match. That is the SSS rule, so the triangles are congruent.",
+       "write": "\\{5,7,4\\}=\\{4,5,7\\}",
+       "mark": "box"
+      },
+      {
+       "say": "Now for the angle. Angle ABC is the angle at B, between the sides AB (length 5) and BC (length 7).",
+       "write": "\\angle ABC\\ \\text{between }5\\text{ and }7",
+       "mark": "underline"
+      },
+      {
+       "say": "In triangle DEF, the side of length 5 is EF and the side of length 7 is FD. These two sides meet at the corner F.",
+       "write": "\\angle EFD",
+       "mark": "circle"
+      },
+      {
+       "say": "So the matching angle is the one at F, written angle EFD.",
+       "write": "\\angle ABC=\\angle EFD",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{SSS}\\Rightarrow\\text{congruent}",
+       "why": "three equal sides"
+      },
+      {
+       "tex": "\\angle ABC\\text{ is between sides }5\\text{ and }7",
+       "why": "identify the sides around the angle"
+      },
+      {
+       "tex": "\\angle ABC=\\angle EFD",
+       "why": "the vertex between EF=5 and FD=7"
+      }
+     ],
+     "answer": "Congruent (SSS); \\(\\angle ABC=\\angle EFD\\)",
+     "label": "Question Type 2 (corresponding angles)"
+    },
+    {
+     "level": "exam",
+     "question": "A triangle has two sides \\(8\\text{ cm}\\) and \\(6\\text{ cm}\\) with the angle between them \\(40^\\circ\\). A second triangle has sides \\(6\\text{ cm}\\) and \\(8\\text{ cm}\\) with the angle between them \\(40^\\circ\\). Are they congruent? Give a reason.",
+     "visual": null,
+     "board": [
+      {
+       "say": "I look at what is given. Both triangles have sides of 8 and 6, and the angle between those two sides is 40 degrees in both.",
+       "write": "8,\\ 6,\\ 40^\\circ",
+       "mark": "underline"
+      },
+      {
+       "say": "Two sides and the angle between them is the SAS rule. So yes, the triangles are congruent, and my reason is SAS.",
+       "write": "\\text{SAS}\\Rightarrow\\text{congruent}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "8=8,\\ 6=6,\\ 40^\\circ=40^\\circ",
+       "why": "two sides and included angle"
+      },
+      {
+       "tex": "\\text{congruent (SAS)}",
+       "why": "conclusion"
+      }
+     ],
+     "answer": "Yes - SAS",
+     "label": "Question Type 3 (reasons)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Which is true? Congruent shapes have",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "the same shape but any size",
+      "the same shape and size",
+      "the same size but any shape"
+     ],
+     "hint": "Same shape AND same size.",
+     "solution": [
+      {
+       "tex": "\\text{identical size and shape}",
+       "why": "definition"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Triangles \\(ABC\\) and \\(PQR\\) are congruent (\\(A\\leftrightarrow P,\\ B\\leftrightarrow Q,\\ C\\leftrightarrow R\\)). \\(AC=9\\text{ cm}\\). Which side equals \\(9\\text{ cm}\\) in \\(PQR\\)?",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "pr",
+      "rp",
+      "sidepr"
+     ],
+     "options": [],
+     "hint": "A matches P, C matches R.",
+     "solution": [
+      {
+       "tex": "AC\\leftrightarrow PR",
+       "why": "corresponding"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Two triangles have sides \\(3,4,5\\) and \\(3,4,6\\). Are they congruent?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "hint": "Compare all three sides (SSS).",
+     "solution": [
+      {
+       "tex": "5\\ne6",
+       "why": "sides differ"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Are all squares of side \\(4\\text{ cm}\\) congruent to each other?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "hint": "Same shape, same size.",
+     "solution": [
+      {
+       "tex": "\\text{identical}",
+       "why": "yes"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Two triangles each have a \\(90^\\circ\\) angle, a hypotenuse of \\(13\\text{ cm}\\) and one other side of \\(5\\text{ cm}\\). Give the reason they are congruent.",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "rhs",
+      "righthypotenuseside",
+      "rightangle,hypotenuse,side"
+     ],
+     "options": [],
+     "hint": "Think of the condition with a right angle.",
+     "solution": [
+      {
+       "tex": "\\text{RHS}",
+       "why": "right angle, hypotenuse, side"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Calling two similar shapes 'congruent' - they must also be the same size.",
+    "Using SSA (two sides and a non-included angle) - it does not prove congruence."
+   ],
+   "tip": "Naming matters: ABC and DEF in order tells you exactly which sides and angles pair up."
+  }
+ ],
+ "recap": [
+  "Pythagoras: a squared plus b squared equals c squared, where c is the hypotenuse (the longest side, opposite the right angle). Add the squares to find c; subtract to find a shorter side.",
+  "Right-angle test: if the two short sides squared add up to the longest side squared, the triangle has a right angle. Finding the distance between two points is Pythagoras in disguise.",
+  "Similar shapes have the same angles and their sides are in the same ratio. Find the scale factor k first (new length divided by old length), then multiply.",
+  "If lengths scale by k, areas scale by k squared and volumes by k cubed. To go backwards, take a square root (from area) or a cube root (from volume).",
+  "Congruent means identical in shape and size. Triangles are congruent if they match by SSS, SAS, ASA or RHS."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "A right-angled triangle has shorter sides \\(8\\text{ cm}\\) and \\(15\\text{ cm}\\). Find the hypotenuse.",
+   "visual": null,
+   "type": "num",
+   "answer": 17,
+   "tol": 0,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "64 + 225.",
+   "solution": [
+    {
+     "tex": "\\sqrt{289}=17",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "warm-up",
+   "q": "Is a triangle with sides \\(8,15,17\\) right-angled?",
+   "visual": null,
+   "type": "mcq",
+   "answer": 0,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "hint": "Check 64 + 225 = 289.",
+   "solution": [
+    {
+     "tex": "8^2+15^2=17^2",
+     "why": "equal"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the distance between \\((3,1)\\) and \\((11,7)\\).",
+   "visual": null,
+   "type": "num",
+   "answer": 10,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Gaps 8 and 6.",
+   "solution": [
+    {
+     "tex": "\\sqrt{64+36}=10",
+     "why": "distance"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Triangles A and B are similar. A has sides \\(4,6,8\\). B's shortest side is \\(10\\). Find B's longest side.",
+   "visual": null,
+   "type": "num",
+   "answer": 20,
+   "tol": 0,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "k = 10/4 = 2.5.",
+   "solution": [
+    {
+     "tex": "8\\times2.5=20",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Two similar shapes have area ratio \\(1:9\\). What is the ratio of their lengths (as a decimal for small:large, e.g. 0.5 for 1:2)?",
+   "visual": null,
+   "type": "num",
+   "answer": 0.3333333333333333,
+   "tol": 0.01,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "Square root of 1/9.",
+   "solution": [
+    {
+     "tex": "\\sqrt{\\frac19}=\\frac13",
+     "why": "length ratio"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Two similar solids have lengths in the ratio \\(2:3\\). The smaller solid has volume \\(160\\text{ cm}^3\\). Find the larger volume.",
+   "visual": null,
+   "type": "num",
+   "answer": 540,
+   "tol": 0,
+   "unit": "cm^3",
+   "accept": [],
+   "options": [],
+   "hint": "Volume factor (3/2)^3 = 27/8.",
+   "solution": [
+    {
+     "tex": "160\\times\\frac{27}8=540",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Two similar cans: the large holds \\(2700\\text{ ml}\\) and the small \\(800\\text{ ml}\\). The large can is \\(18\\text{ cm}\\) tall. Find the height of the small can.",
+   "visual": null,
+   "type": "num",
+   "answer": 12,
+   "tol": 0,
+   "unit": "cm",
+   "accept": [],
+   "options": [],
+   "hint": "Volume ratio 800/2700 = 8/27, so k = 2/3.",
+   "solution": [
+    {
+     "tex": "k^3=\\frac{8}{27}\\Rightarrow k=\\frac23",
+     "why": "cube root"
+    },
+    {
+     "tex": "18\\times\\frac23=12",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "A ladder leans against a wall. The wall is \\(4\\text{ m}\\) high at the point where it touches, and the foot is \\(3\\text{ m}\\) from the wall. Find the ladder length.",
+   "visual": null,
+   "type": "num",
+   "answer": 5,
+   "tol": 0,
+   "unit": "m",
+   "accept": [],
+   "options": [],
+   "hint": "Hypotenuse.",
+   "solution": [
+    {
+     "tex": "\\sqrt{16+9}=5",
+     "why": "answer"
+    }
+   ]
+  }
+ ]
+}

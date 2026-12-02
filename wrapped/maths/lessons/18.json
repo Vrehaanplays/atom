@@ -1,0 +1,4410 @@
+{
+ "id": 18,
+ "title": "Sequence, Surds, and Sets",
+ "tagline": "spot the pattern, keep it exact, sort it into sets",
+ "intro": "This chapter has three big ideas. First, sequences: lists of numbers with a pattern, and the formula that gives any term. Second, surds: numbers like root two that we keep exact instead of rounding. Third, sets: collections of things, and the neat Venn diagrams we use to sort them.",
+ "sections": [
+  {
+   "id": "18-1",
+   "title": "Sequences and term-to-term rules",
+   "rule": {
+    "heading": "Sequences",
+    "points": [
+     "A sequence is a list of numbers following a pattern. Each number is a term; neighbouring terms are consecutive.",
+     "\\(T_1\\) is the first term, \\(T_3\\) the third term, and so on.",
+     "In an arithmetic sequence you add (or subtract) the same number each time: the common difference.",
+     "The term-to-term rule says how to get from one term to the next."
+    ],
+    "tex": [
+     "T_n=\\text{the } n\\text{th term}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Given the sequence \\(5, 8, 11, 14\\), write down \\(T_1\\) and \\(T_3\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A sequence is a list of numbers in a fixed pattern. Each number is called a term, and we label them with a small number called a subscript. T-one means the first term.",
+       "write": "T_1=\\text{1st term}",
+       "mark": "underline"
+      },
+      {
+       "say": "The first term is five, so T-one equals five.",
+       "write": "T_1=5",
+       "mark": "circle"
+      },
+      {
+       "say": "T-three is the third term. I count along: five, eight, eleven. So T-three is eleven.",
+       "write": "T_3=11",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "T_1=5",
+       "why": "first term"
+      },
+      {
+       "tex": "T_3=11",
+       "why": "third term"
+      }
+     ],
+     "answer": "\\(T_1=5,\\ T_3=11\\)",
+     "label": "Subscript notation"
+    },
+    {
+     "level": "medium",
+     "question": "The matchstick pattern is made of squares in a row. Write down the number of matches in each of the first three diagrams, then find the number of matches in the next one.",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 340 60'><line x1='10' y1='15' x2='32' y2='15' stroke='currentColor' stroke-width='3'/><line x1='10' y1='37' x2='32' y2='37' stroke='currentColor' stroke-width='3'/><line x1='10' y1='15' x2='10' y2='37' stroke='currentColor' stroke-width='3'/><line x1='32' y1='15' x2='32' y2='37' stroke='currentColor' stroke-width='3'/><line x1='64' y1='15' x2='86' y2='15' stroke='currentColor' stroke-width='3'/><line x1='64' y1='37' x2='86' y2='37' stroke='currentColor' stroke-width='3'/><line x1='86' y1='15' x2='108' y2='15' stroke='currentColor' stroke-width='3'/><line x1='86' y1='37' x2='108' y2='37' stroke='currentColor' stroke-width='3'/><line x1='64' y1='15' x2='64' y2='37' stroke='currentColor' stroke-width='3'/><line x1='86' y1='15' x2='86' y2='37' stroke='currentColor' stroke-width='3'/><line x1='108' y1='15' x2='108' y2='37' stroke='currentColor' stroke-width='3'/><line x1='140' y1='15' x2='162' y2='15' stroke='currentColor' stroke-width='3'/><line x1='140' y1='37' x2='162' y2='37' stroke='currentColor' stroke-width='3'/><line x1='162' y1='15' x2='184' y2='15' stroke='currentColor' stroke-width='3'/><line x1='162' y1='37' x2='184' y2='37' stroke='currentColor' stroke-width='3'/><line x1='184' y1='15' x2='206' y2='15' stroke='currentColor' stroke-width='3'/><line x1='184' y1='37' x2='206' y2='37' stroke='currentColor' stroke-width='3'/><line x1='140' y1='15' x2='140' y2='37' stroke='currentColor' stroke-width='3'/><line x1='162' y1='15' x2='162' y2='37' stroke='currentColor' stroke-width='3'/><line x1='184' y1='15' x2='184' y2='37' stroke='currentColor' stroke-width='3'/><line x1='206' y1='15' x2='206' y2='37' stroke='currentColor' stroke-width='3'/><text x='228' y='40' font-size='16' fill='currentColor'>?</text></svg>"
+     },
+     "board": [
+      {
+       "say": "I count the matches in each diagram. The first is a single square: one, two, three, four. So T-one is four.",
+       "write": "T_1=4",
+       "mark": null
+      },
+      {
+       "say": "The second diagram has seven matches.",
+       "write": "T_2=7",
+       "mark": "circle"
+      },
+      {
+       "say": "For the third I notice the pattern: each time, three more matches are added on the right-hand side. So T-three is ten.",
+       "write": "T_3=10",
+       "mark": "circle"
+      },
+      {
+       "say": "Between consecutive terms, which just means terms next to each other, the difference is plus three. So the next term is ten plus three.",
+       "write": "10+3=13",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4,\\ 7,\\ 10",
+       "why": "count matches"
+      },
+      {
+       "tex": "\\text{difference}=+3",
+       "why": "same each time"
+      },
+      {
+       "tex": "T_4=10+3=13",
+       "why": "add the difference"
+      }
+     ],
+     "answer": "\\(4, 7, 10\\), and the next term is \\(13\\)",
+     "label": "Matchstick patterns"
+    },
+    {
+     "level": "medium",
+     "question": "(a) Find the common difference of \\(5, 9, 13, 17\\). (b) Find the term-to-term rule of \\(20, 15, 10, 5\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A sequence with the same difference between every pair of neighbouring terms is called an arithmetic sequence. That fixed gap is the common difference.",
+       "write": "\\text{arithmetic sequence}",
+       "mark": "underline"
+      },
+      {
+       "say": "For five, nine, thirteen, seventeen: each step goes up by four. The common difference is plus four.",
+       "write": "+4",
+       "mark": "circle"
+      },
+      {
+       "say": "The term-to-term rule tells us how to get from one term to the next. For twenty, fifteen, ten, five the value goes down by five each time.",
+       "write": "20\\to15\\to10\\to5",
+       "mark": "underline"
+      },
+      {
+       "say": "So the term-to-term rule is: subtract five.",
+       "write": "-5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "9-5=13-9=17-13=4",
+       "why": "check each gap"
+      },
+      {
+       "tex": "\\text{common difference}=+4",
+       "why": "(a)"
+      },
+      {
+       "tex": "15-20=10-15=5-10=-5",
+       "why": "check each gap"
+      },
+      {
+       "tex": "\\text{term-to-term rule: subtract }5",
+       "why": "(b)"
+      }
+     ],
+     "answer": "(a) \\(+4\\)  (b) subtract \\(5\\)",
+     "label": "Arithmetic sequences"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "In the sequence \\(7, 12, 17, 22\\), what is \\(T_2\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 12,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "T_2=12",
+       "why": "second term"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Find the next term of \\(7, 12, 17, 22, \\ldots\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 27,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{difference}=5",
+       "why": "same gap each time"
+      },
+      {
+       "tex": "22+5=27",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The term-to-term rule is 'subtract 6' and the first term is 30. Find the 4th term.",
+     "visual": null,
+     "type": "num",
+     "answer": 12,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "30,\\ 24,\\ 18,\\ 12",
+       "why": "subtract 6 each time"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which is the term-to-term rule for \\(100, 90, 80, 70, \\ldots\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "add 10",
+      "subtract 10",
+      "multiply by 0.9",
+      "subtract 100"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "90-100=-10",
+       "why": "each step"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "An arithmetic sequence has common difference 3 and 4th term 19. Find the first term.",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Go backwards: subtract the difference.",
+     "solution": [
+      {
+       "tex": "T_3=16,\\ T_2=13,\\ T_1=10",
+       "why": "work backwards by subtracting 3"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Is 50 a term of \\(4, 9, 14, 19, \\ldots\\)?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Yes, it is the 10th term",
+      "Yes, it is the 9th term",
+      "No, because the terms end in 4 or 9, never 0",
+      "No, because 50 is too large"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "4,9,14,19,24,29,34,39,44,49,54",
+       "why": "list the terms"
+      },
+      {
+       "tex": "\\text{terms end in 4 or 9}",
+       "why": "so 50 is missed"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Counting the number of gaps instead of the number of terms.",
+    "Writing the common difference as positive when the sequence is going down.",
+    "Assuming every pattern is arithmetic without checking each gap."
+   ],
+   "tip": "Always check at least three gaps before you decide the pattern."
+  },
+  {
+   "id": "18-2",
+   "title": "The nth term of an arithmetic sequence",
+   "rule": {
+    "heading": "Position-to-term rule",
+    "points": [
+     "A position-to-term rule gives any term directly from its position n.",
+     "For an arithmetic sequence: \\(T_n=an+b\\).",
+     "\\(a\\) is the common difference. \\(b\\) is what you must add to \\(an\\) to match the actual terms (or \\(b=T_1-a\\)).",
+     "Check with \\(n=1\\)."
+    ],
+    "tex": [
+     "T_n=an+b,\\quad a=\\text{common difference}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the nth term of \\(6, 11, 16, 21, \\ldots\\)",
+     "visual": null,
+     "board": [
+      {
+       "say": "The common difference is five, so I start with five n: 5, 10, 15, 20.",
+       "write": "5n",
+       "mark": "circle"
+      },
+      {
+       "say": "The actual terms are 6, 11, 16, 21, each one more than five n.",
+       "write": "+1",
+       "mark": "circle"
+      },
+      {
+       "say": "So the nth term is five n plus one.",
+       "write": "T_n=5n+1",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "d=5\\Rightarrow 5n:\\ 5,10,15,20",
+       "why": "start from d n"
+      },
+      {
+       "tex": "\\text{actual}-5n=+1",
+       "why": "constant"
+      },
+      {
+       "tex": "T_n=5n+1",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(T_n=5n+1\\)"
+    },
+    {
+     "level": "medium",
+     "question": "Find the algebraic rule (the nth term) of \\(3, 7, 11, 15, \\ldots\\)",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "n",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "rows": [
+       [
+        "4n",
+        "4",
+        "8",
+        "12",
+        "16"
+       ],
+       [
+        "actual",
+        "3",
+        "7",
+        "11",
+        "15"
+       ],
+       [
+        "difference",
+        "-1",
+        "-1",
+        "-1",
+        "-1"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "A position-to-term rule is a formula that gives any term directly from its position n. For an arithmetic sequence it looks like a n plus b.",
+       "write": "T_n=an+b",
+       "mark": "highlight"
+      },
+      {
+       "say": "First I find the common difference. Seven minus three is four. So the formula starts from four n.",
+       "write": "a=4",
+       "mark": "circle"
+      },
+      {
+       "say": "Now I compare four n with the real sequence. Four n gives 4, 8, 12, 16 and the real sequence is 3, 7, 11, 15.",
+       "write": "4n:\\ 4,8,12,16",
+       "mark": "underline"
+      },
+      {
+       "say": "The real terms are always one less. So I add minus one to four n.",
+       "write": "-1",
+       "mark": "circle"
+      },
+      {
+       "say": "The rule is four n minus one. Check: n equals one gives 4 minus 1, which is 3. Correct.",
+       "write": "T_n=4n-1",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{common difference}=4\\Rightarrow 4n",
+       "why": "a = common difference"
+      },
+      {
+       "tex": "4n:\\ 4,8,12,16\\quad\\text{actual: }3,7,11,15",
+       "why": "compare"
+      },
+      {
+       "tex": "\\text{difference}=-1",
+       "why": "b = -1"
+      },
+      {
+       "tex": "T_n=4n-1",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(T_n=4n-1\\)",
+     "label": "Question Type 1"
+    },
+    {
+     "level": "exam",
+     "question": "Find the nth term of \\(20, 17, 14, 11, \\ldots\\) and use it to find the 30th term.",
+     "visual": null,
+     "board": [
+      {
+       "say": "This one goes down, so the common difference is negative three. The rule starts from minus three n.",
+       "write": "a=-3",
+       "mark": "circle"
+      },
+      {
+       "say": "Minus three n gives -3, -6, -9, -12. To reach 20, 17, 14, 11 I need to add twenty-three each time.",
+       "write": "b=23",
+       "mark": "circle"
+      },
+      {
+       "say": "So T-n equals twenty-three minus three n.",
+       "write": "T_n=23-3n",
+       "mark": "box"
+      },
+      {
+       "say": "For the thirtieth term I replace n with thirty: twenty-three minus ninety is minus sixty-seven.",
+       "write": "T_{30}=23-90=-67",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "a=-3",
+       "why": "common difference"
+      },
+      {
+       "tex": "-3n:\\ -3,-6,-9,-12;\\ \\text{add }23",
+       "why": "find b"
+      },
+      {
+       "tex": "T_n=23-3n",
+       "why": "nth term"
+      },
+      {
+       "tex": "T_{30}=23-90=-67",
+       "why": "substitute n = 30"
+      }
+     ],
+     "answer": "\\(T_n=23-3n\\), \\(T_{30}=-67\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the nth term of \\(2, 5, 8, 11, \\ldots\\)",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "3n-1",
+      "-1+3n",
+      "tn=3n-1"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "d=3\\Rightarrow3n:\\ 3,6,9,12",
+       "why": "start"
+      },
+      {
+       "tex": "\\text{actual}-3n=-1",
+       "why": "constant"
+      },
+      {
+       "tex": "T_n=3n-1",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "The nth term is \\(4n+3\\). Find the 10th term.",
+     "visual": null,
+     "type": "num",
+     "answer": 43,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "4\\times10+3=43",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the nth term of \\(9, 13, 17, 21, \\ldots\\)",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "4n+5",
+      "5+4n",
+      "tn=4n+5"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "d=4,\\ 4n:\\ 4,8,12,16",
+       "why": "start"
+      },
+      {
+       "tex": "9-4=5",
+       "why": "constant"
+      },
+      {
+       "tex": "4n+5",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the nth term of \\(50, 45, 40, 35, \\ldots\\)",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "-5n+55",
+      "55-5n",
+      "tn=55-5n"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "d=-5,\\ -5n:\\ -5,-10,-15,-20",
+       "why": "start"
+      },
+      {
+       "tex": "50-(-5)=55",
+       "why": "constant"
+      },
+      {
+       "tex": "T_n=55-5n",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which term of the sequence \\(T_n=5n+2\\) is equal to 77?",
+     "visual": null,
+     "type": "num",
+     "answer": 15,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "5n+2=77",
+       "why": "set equal"
+      },
+      {
+       "tex": "5n=75\\Rightarrow n=15",
+       "why": "solve"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The nth term of a sequence is \\(3n+1\\). Find the smallest value of n for which the term is greater than 100.",
+     "visual": null,
+     "type": "num",
+     "answer": 34,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "3n+1>100\\Rightarrow n>33",
+       "why": "solve"
+      },
+      {
+       "tex": "n=34\\ (3\\times34+1=103)",
+       "why": "smallest integer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Forgetting the constant b and stopping at \\(an\\).",
+    "Getting the sign of b wrong: compare actual minus \\(an\\), not the other way round.",
+    "For a decreasing sequence the coefficient a must be negative."
+   ],
+   "tip": "Test your rule on the first two terms before moving on."
+  },
+  {
+   "id": "18-3",
+   "title": "Geometric and special sequences",
+   "rule": {
+    "heading": "Other sequences",
+    "points": [
+     "Geometric sequence: multiply by the same number (the common ratio) each time, e.g. \\(5, 15, 45\\).",
+     "Square numbers \\(n^2\\): 1, 4, 9, 16, 25. Cube numbers \\(n^3\\): 1, 8, 27, 64.",
+     "Triangular numbers: 1, 3, 6, 10, 15 (add 2, add 3, add 4, ...).",
+     "Fibonacci: each term is the sum of the previous two: 1, 1, 2, 3, 5, 8, 13, ..."
+    ],
+    "tex": [
+     "T_n=n^2\\quad T_n=n^3\\quad T_n=\\frac{n(n+1)}{2}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Find the next three terms of \\(5, 15, 45, \\ldots\\)",
+     "visual": null,
+     "board": [
+      {
+       "say": "Fifteen divided by five is three, and forty-five divided by fifteen is three. So this time we multiply by three every time. That is a geometric sequence, and three is the common ratio.",
+       "write": "\\times3,\\ \\times3",
+       "mark": "underline"
+      },
+      {
+       "say": "Forty-five times three is one hundred and thirty-five.",
+       "write": "45\\times3=135",
+       "mark": "circle"
+      },
+      {
+       "say": "One hundred and thirty-five times three is four hundred and five, and that times three is one thousand two hundred and fifteen.",
+       "write": "135\\times3=405,\\ 405\\times3=1215",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{ratio}=\\times3",
+       "why": "15/5 = 45/15 = 3"
+      },
+      {
+       "tex": "135,\\ 405,\\ 1215",
+       "why": "multiply by 3 each time"
+      }
+     ],
+     "answer": "\\(135, 405, 1215\\)",
+     "label": "Geometric sequence"
+    },
+    {
+     "level": "medium",
+     "question": "Find the next three terms of the Fibonacci sequence \\(2, 3, 5, 8, 13, \\ldots\\)",
+     "visual": null,
+     "board": [
+      {
+       "say": "In a Fibonacci-type sequence each term is the sum of the two terms before it. So I add the last two terms.",
+       "write": "T_n=T_{n-1}+T_{n-2}",
+       "mark": "highlight"
+      },
+      {
+       "say": "Eight plus thirteen is twenty-one.",
+       "write": "8+13=21",
+       "mark": "circle"
+      },
+      {
+       "say": "Thirteen plus twenty-one is thirty-four, and twenty-one plus thirty-four is fifty-five.",
+       "write": "13+21=34,\\ 21+34=55",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "8+13=21",
+       "why": "add the last two"
+      },
+      {
+       "tex": "13+21=34",
+       "why": "add the last two"
+      },
+      {
+       "tex": "21+34=55",
+       "why": "add the last two"
+      }
+     ],
+     "answer": "\\(21, 34, 55\\)",
+     "label": "Special sequence: Fibonacci"
+    },
+    {
+     "level": "exam",
+     "question": "The first term of a geometric sequence is 3 and the common ratio is 2. Find the 8th term.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Each step multiplies by two. To get from the first term to the eighth I multiply by two seven times.",
+       "write": "T_8=3\\times2^7",
+       "mark": "highlight"
+      },
+      {
+       "say": "Two to the seven is one hundred and twenty-eight. Three times that is three hundred and eighty-four.",
+       "write": "3\\times128=384",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "T_n=3\\times2^{n-1}",
+       "why": "n-1 multiplications"
+      },
+      {
+       "tex": "T_8=3\\times2^7=3\\times128",
+       "why": "substitute"
+      },
+      {
+       "tex": "=384",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(384\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Find the next term of \\(2, 6, 18, 54, \\ldots\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 162,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\times3",
+       "why": "ratio"
+      },
+      {
+       "tex": "54\\times3=162",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "What is the next square number after \\(1, 4, 9, 16, 25\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 36,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "6^2=36",
+       "why": "square numbers"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the next term of \\(81, 27, 9, \\ldots\\)",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\times\\tfrac13",
+       "why": "ratio"
+      },
+      {
+       "tex": "9\\div3=3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "The sequence \\(3, 4, 7, 11, \\ldots\\) follows the Fibonacci rule. Find the next term.",
+     "visual": null,
+     "type": "num",
+     "answer": 18,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "7+11=18",
+       "why": "add the last two"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The first three terms of a geometric sequence are \\(2, x, 18\\) with \\(x>0\\). Find x.",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\frac{x}{2}=\\frac{18}{x}",
+       "why": "same ratio"
+      },
+      {
+       "tex": "x^2=36",
+       "why": "cross-multiply"
+      },
+      {
+       "tex": "x=6",
+       "why": "positive"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "The Fibonacci sequence starts \\(1, 1, 2, 3, 5, \\ldots\\). Find the 10th term.",
+     "visual": null,
+     "type": "num",
+     "answer": 55,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "1,1,2,3,5,8,13,21,34,55",
+       "why": "keep adding the last two"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Checking only one pair: confirm the ratio is the same for every pair.",
+    "Using arithmetic ideas (adding) for a geometric sequence.",
+    "In Fibonacci-type sequences, add the previous TWO terms, not just the last one."
+   ],
+   "tip": "Ask: do the gaps stay equal (arithmetic) or do the ratios stay equal (geometric)?"
+  },
+  {
+   "id": "18-4",
+   "title": "Quadratic sequences",
+   "rule": {
+    "heading": "Quadratic sequences",
+    "points": [
+     "The first differences are not constant, but the second differences (differences of the differences) are.",
+     "A quadratic sequence has the form \\(T_n=an^2+bn+c\\), and the second difference equals \\(2a\\).",
+     "Steps: find \\(a\\); subtract \\(an^2\\) from the sequence; the leftover is a linear sequence \\(bn+c\\).",
+     "If the leftover is constant, then \\(b=0\\)."
+    ],
+    "tex": [
+     "\\text{second difference}=2a"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "medium",
+     "question": "Find the nth term of \\(3, 8, 15, 24, 35, \\ldots\\)",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "n",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "rows": [
+       [
+        "sequence",
+        "3",
+        "8",
+        "15",
+        "24",
+        "35"
+       ],
+       [
+        "n²",
+        "1",
+        "4",
+        "9",
+        "16",
+        "25"
+       ],
+       [
+        "difference",
+        "2",
+        "4",
+        "6",
+        "8",
+        "10"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "The gaps are 5, 7, 9, 11 and they are not constant, so this is not arithmetic. I look at the differences of the differences, the second differences: 2, 2, 2. They are constant, so this is a quadratic sequence.",
+       "write": "+5,+7,+9,+11\\to +2,+2,+2",
+       "mark": "underline"
+      },
+      {
+       "say": "A quadratic sequence has a rule of the form a n squared plus b n plus c. The second difference is always two a.",
+       "write": "T_n=an^2+bn+c,\\ \\text{2nd diff}=2a",
+       "mark": "highlight"
+      },
+      {
+       "say": "Here the second difference is two, so two a equals two, which makes a equal to one.",
+       "write": "2a=2\\Rightarrow a=1",
+       "mark": "circle"
+      },
+      {
+       "say": "I write out the n squared sequence: 1, 4, 9, 16, 25, and subtract it from the actual terms: 2, 4, 6, 8, 10.",
+       "write": "\\text{actual}-n^2=2,4,6,8,10",
+       "mark": "underline"
+      },
+      {
+       "say": "That leftover is two n. So b is two and c is zero. The rule is n squared plus two n.",
+       "write": "T_n=n^2+2n",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{1st differences }5,7,9,11;\\ \\text{2nd differences }2,2,2",
+       "why": "constant 2nd difference: quadratic"
+      },
+      {
+       "tex": "2a=2\\Rightarrow a=1",
+       "why": "find a"
+      },
+      {
+       "tex": "\\text{actual}-n^2=2,4,6,8,10=2n",
+       "why": "remainder is linear"
+      },
+      {
+       "tex": "T_n=n^2+2n",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(T_n=n^2+2n\\)",
+     "label": "Question Type: quadratic, c = 0"
+    },
+    {
+     "level": "medium",
+     "question": "Find the nth term of \\(4, 7, 12, 19, 28, \\ldots\\)",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "n",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "rows": [
+       [
+        "sequence",
+        "4",
+        "7",
+        "12",
+        "19",
+        "28"
+       ],
+       [
+        "n²",
+        "1",
+        "4",
+        "9",
+        "16",
+        "25"
+       ],
+       [
+        "difference",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "First differences: 3, 5, 7, 9. Second differences: 2, 2, 2. Constant, so it is quadratic with two a equal to two, so a is one.",
+       "write": "a=1",
+       "mark": "circle"
+      },
+      {
+       "say": "Subtract n squared (1, 4, 9, 16, 25) from the actual terms. I get 3, 3, 3, 3, 3.",
+       "write": "\\text{actual}-n^2=3,3,3,3,3",
+       "mark": "underline"
+      },
+      {
+       "say": "The leftover does not grow, so there is no n term. It is just the constant three.",
+       "write": "b=0,\\ c=3",
+       "mark": "circle"
+      },
+      {
+       "say": "So the rule is n squared plus three.",
+       "write": "T_n=n^2+3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{2nd difference }2\\Rightarrow a=1",
+       "why": "find a"
+      },
+      {
+       "tex": "\\text{actual}-n^2=3,3,3,3,3",
+       "why": "constant"
+      },
+      {
+       "tex": "T_n=n^2+3",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(T_n=n^2+3\\)",
+     "label": "Question Type: constant left over"
+    },
+    {
+     "level": "exam",
+     "question": "Find the nth term of \\(11, 23, 39, 59, 83, \\ldots\\)",
+     "visual": {
+      "kind": "table",
+      "head": [
+       "n",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "rows": [
+       [
+        "sequence",
+        "11",
+        "23",
+        "39",
+        "59",
+        "83"
+       ],
+       [
+        "2n²",
+        "2",
+        "8",
+        "18",
+        "32",
+        "50"
+       ],
+       [
+        "difference",
+        "9",
+        "15",
+        "21",
+        "27",
+        "33"
+       ]
+      ]
+     },
+     "board": [
+      {
+       "say": "First differences: 12, 16, 20, 24. Second differences: 4, 4, 4. Constant, so it is quadratic.",
+       "write": "+12,+16,+20,+24\\to+4",
+       "mark": "underline"
+      },
+      {
+       "say": "Two a equals four, so a is two. This time the coefficient is not one, so I need the sequence two n squared: 2, 8, 18, 32, 50.",
+       "write": "a=2,\\ 2n^2:\\ 2,8,18,32,50",
+       "mark": "circle"
+      },
+      {
+       "say": "Actual minus two n squared gives 9, 15, 21, 27, 33. I treat that as a new sequence. It goes up by six every time, so it starts with six n.",
+       "write": "9,15,21,27,33\\to 6n",
+       "mark": "underline"
+      },
+      {
+       "say": "Six n is 6, 12, 18, 24, 30. The leftover is three each time, so c is three.",
+       "write": "c=3",
+       "mark": "circle"
+      },
+      {
+       "say": "Putting it together: two n squared plus six n plus three.",
+       "write": "T_n=2n^2+6n+3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{2nd difference }4\\Rightarrow a=2",
+       "why": "find a"
+      },
+      {
+       "tex": "\\text{actual}-2n^2=9,15,21,27,33",
+       "why": "subtract"
+      },
+      {
+       "tex": "=6n+3",
+       "why": "this is arithmetic: d = 6, then +3"
+      },
+      {
+       "tex": "T_n=2n^2+6n+3",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(T_n=2n^2+6n+3\\)",
+     "label": "Question Type: a, b and c all non-zero"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "The sequence \\(2, 7, 14, 23, 34\\) has first differences 5, 7, 9, 11. What is the constant second difference?",
+     "visual": null,
+     "type": "num",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "7-5=9-7=11-9=2",
+       "why": "second differences"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "A quadratic sequence has second difference 6. What is the coefficient \\(a\\) of \\(n^2\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 3,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "2a=6\\Rightarrow a=3",
+       "why": "second difference is 2a"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the nth term of \\(2, 5, 10, 17, 26, \\ldots\\)",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "n^2+1",
+      "n²+1",
+      "1+n^2",
+      "tn=n^2+1"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{2nd diff }2\\Rightarrow a=1",
+       "why": "find a"
+      },
+      {
+       "tex": "\\text{actual}-n^2=1,1,1,1,1",
+       "why": "subtract"
+      },
+      {
+       "tex": "T_n=n^2+1",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find the nth term of \\(5, 14, 29, 50, 77, \\ldots\\)",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "3n^2+2",
+      "3n²+2",
+      "2+3n^2",
+      "tn=3n^2+2"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{1st: }9,15,21,27;\\ \\text{2nd: }6\\Rightarrow a=3",
+       "why": "find a"
+      },
+      {
+       "tex": "\\text{actual}-3n^2=2,2,2,2,2",
+       "why": "subtract"
+      },
+      {
+       "tex": "T_n=3n^2+2",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the nth term of \\(3, 9, 17, 27, 39, \\ldots\\)",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "n^2+3n-1",
+      "n²+3n-1",
+      "tn=n^2+3n-1",
+      "3n+n^2-1",
+      "n^2-1+3n"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{2nd difference }2\\Rightarrow a=1",
+       "why": "find a"
+      },
+      {
+       "tex": "\\text{actual}-n^2=2,5,8,11,14",
+       "why": "subtract"
+      },
+      {
+       "tex": "=3n-1",
+       "why": "arithmetic, d = 3, then -1"
+      },
+      {
+       "tex": "T_n=n^2+3n-1",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Find the nth term of \\(4, 11, 22, 37, 56, \\ldots\\)",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "2n^2+n+1",
+      "2n²+n+1",
+      "tn=2n^2+n+1",
+      "n+2n^2+1",
+      "1+n+2n^2"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{1st: }7,11,15,19;\\ \\text{2nd: }4\\Rightarrow a=2",
+       "why": "find a"
+      },
+      {
+       "tex": "\\text{actual}-2n^2=2,3,4,5,6",
+       "why": "subtract"
+      },
+      {
+       "tex": "=n+1",
+       "why": "arithmetic"
+      },
+      {
+       "tex": "T_n=2n^2+n+1",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Taking half of the first difference instead of half of the SECOND difference for a.",
+    "Forgetting to subtract \\(an^2\\) with the right a (use \\(2n^2\\), not \\(n^2\\), when \\(a=2\\)).",
+    "Stopping after b and forgetting c."
+   ],
+   "tip": "Make a little table: n, sequence, an², difference. It keeps the working tidy."
+  },
+  {
+   "id": "18-5",
+   "title": "Exponential sequences and using a rule",
+   "rule": {
+    "heading": "Using nth term rules",
+    "points": [
+     "To find a term, substitute its position n into the rule.",
+     "Exponential sequences have n in a power, e.g. \\(T_n=2^n\\) or \\(T_n=3^n\\); they grow very quickly.",
+     "To find which term equals a value, set the rule equal to it and solve for n."
+    ],
+    "tex": [
+     "T_n=a\\times r^n"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "An exponential rule is \\(T_n=3^n\\). Find the 6th term.",
+     "visual": null,
+     "board": [
+      {
+       "say": "An exponential sequence has n in the power, like three to the power of n, so it grows very quickly. To find the sixth term I put n equal to six.",
+       "write": "T_6=3^6",
+       "mark": "underline"
+      },
+      {
+       "say": "Three to the sixth is three times three six times, which is seven hundred and twenty-nine.",
+       "write": "3^6=729",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "T_6=3^6",
+       "why": "substitute n = 6"
+      },
+      {
+       "tex": "=729",
+       "why": "calculate"
+      }
+     ],
+     "answer": "\\(729\\)",
+     "label": "Exponential sequence"
+    },
+    {
+     "level": "warm-up",
+     "question": "Given \\(T_n=5n-2\\), find \\(T_1\\) and \\(T_{10}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "This is a simple substitution. For T-one I replace n with one: five minus two is three.",
+       "write": "T_1=5(1)-2=3",
+       "mark": "circle"
+      },
+      {
+       "say": "For T-ten I replace n with ten: fifty minus two is forty-eight.",
+       "write": "T_{10}=5(10)-2=48",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "T_1=5-2=3",
+       "why": "n = 1"
+      },
+      {
+       "tex": "T_{10}=50-2=48",
+       "why": "n = 10"
+      }
+     ],
+     "answer": "\\(T_1=3,\\ T_{10}=48\\)",
+     "label": "Substituting into a rule"
+    },
+    {
+     "level": "exam",
+     "question": "The nth term of a sequence is \\(2\\times3^n\\). Find the 4th term, and find which term equals 486.",
+     "visual": null,
+     "board": [
+      {
+       "say": "For the fourth term, three to the four is eighty-one. Times two is one hundred and sixty-two.",
+       "write": "2\\times3^4=162",
+       "mark": "circle"
+      },
+      {
+       "say": "For 486, I set two times three to the n equal to 486 and divide by two: three to the n is 243.",
+       "write": "3^n=243",
+       "mark": "underline"
+      },
+      {
+       "say": "I list powers of three: 3, 9, 27, 81, 243. That is three to the fifth, so n is five.",
+       "write": "3^5=243\\Rightarrow n=5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "T_4=2\\times81=162",
+       "why": "substitute"
+      },
+      {
+       "tex": "2\\times3^n=486\\Rightarrow3^n=243",
+       "why": "divide by 2"
+      },
+      {
+       "tex": "3^5=243\\Rightarrow n=5",
+       "why": "powers of 3"
+      }
+     ],
+     "answer": "\\(T_4=162\\), and 486 is the 5th term"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "For \\(T_n=2^n\\), find the 7th term.",
+     "visual": null,
+     "type": "num",
+     "answer": 128,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "2^7=128",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "For \\(T_n=n^2+2n\\), find \\(T_5\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 35,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "25+10=35",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "For \\(T_n=3n^2-1\\), find \\(T_4\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 47,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "3\\times16-1=47",
+       "why": "substitute"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "For \\(T_n=2^n\\), which term equals 1024?",
+     "visual": null,
+     "type": "num",
+     "answer": 10,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "2^{10}=1024",
+       "why": "powers of 2"
+      },
+      {
+       "tex": "n=10",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "For \\(T_n=n^2-4n\\), find the positive value of n for which \\(T_n=21\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "n^2-4n-21=0",
+       "why": "rearrange"
+      },
+      {
+       "tex": "(n-7)(n+3)=0",
+       "why": "factorise"
+      },
+      {
+       "tex": "n=7",
+       "why": "positive root"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A sequence has nth term \\(T_n=4\\times3^{n}\\). Find \\(T_3\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 108,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "4\\times27=108",
+       "why": "substitute"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Multiplying the base by n: \\(3^6\\) is not \\(3\\times6\\).",
+    "Forgetting the order of operations in \\(3n^2\\): square n first.",
+    "Finding n and not checking it is a whole positive number."
+   ],
+   "tip": "If n turns out not to be a whole number, the value is not a term of the sequence."
+  },
+  {
+   "id": "18-6",
+   "title": "Rational and irrational numbers",
+   "rule": {
+    "heading": "Rational or irrational?",
+    "points": [
+     "Rational: can be written as a fraction \\(\\frac pq\\). Its decimal terminates (0.75) or recurs (0.333...).",
+     "Irrational: cannot be written as a fraction. Its decimal never ends and never repeats (\\(\\pi\\), \\(\\sqrt2\\), \\(\\sqrt5\\)).",
+     "The root of a non-square whole number is irrational; the root of a perfect square is a whole number, so rational."
+    ],
+    "tex": [
+     "\\text{rational}=\\frac pq"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "State whether each number is rational or irrational: (a) \\(0.25\\)  (b) \\(0.121212\\ldots\\)  (c) \\(\\sqrt7\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A rational number is any number that can be written as a fraction of two whole numbers. An irrational number cannot: its decimal never ends and never repeats a pattern.",
+       "write": "\\tfrac pq\\ (q\\neq0)",
+       "mark": "highlight"
+      },
+      {
+       "say": "Zero point two five is twenty-five hundredths, which is one quarter. So it is rational.",
+       "write": "0.25=\\tfrac14",
+       "mark": "circle"
+      },
+      {
+       "say": "Zero point one two one two... never ends, but the one-two pattern repeats forever. A repeating decimal can always be written as a fraction, so it is rational.",
+       "write": "0.1212\\ldots\\text{ repeats}",
+       "mark": "circle"
+      },
+      {
+       "say": "Root seven is 2.6457... the digits go on forever with no repeating pattern, and seven is not a square number. So it is irrational.",
+       "write": "\\sqrt7=2.6457513\\ldots",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "0.25=\\tfrac14",
+       "why": "terminating, a fraction: rational"
+      },
+      {
+       "tex": "0.1212\\ldots",
+       "why": "recurring decimal: rational"
+      },
+      {
+       "tex": "\\sqrt7=2.64575\\ldots",
+       "why": "non-terminating, non-recurring: irrational"
+      }
+     ],
+     "answer": "(a) rational  (b) rational  (c) irrational",
+     "label": "Rational or irrational?"
+    },
+    {
+     "level": "medium",
+     "question": "Explain why \\(\\sqrt3\\) is irrational.",
+     "visual": null,
+     "board": [
+      {
+       "say": "I type root three into the calculator and look at the decimal.",
+       "write": "\\sqrt3=1.7320508\\ldots",
+       "mark": "underline"
+      },
+      {
+       "say": "It does not terminate, meaning it does not stop, and it does not recur, meaning no block of digits repeats forever.",
+       "write": "\\text{no end, no repeat}",
+       "mark": null
+      },
+      {
+       "say": "So it cannot be written as a fraction, which means it is irrational.",
+       "write": "\\text{irrational}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sqrt3=1.7320508\\ldots",
+       "why": "calculator"
+      },
+      {
+       "tex": "\\text{does not terminate and does not recur}",
+       "why": "decimal pattern"
+      },
+      {
+       "tex": "\\text{cannot be written as a fraction}\\Rightarrow\\text{irrational}",
+       "why": "conclusion"
+      }
+     ],
+     "answer": "It does not terminate or recur, so it cannot be written as a fraction: irrational."
+    },
+    {
+     "level": "medium",
+     "question": "State whether each is rational or irrational: (a) \\(\\sqrt{11}\\)  (b) \\(0.3\\dot6\\)  (c) \\(0.875\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Eleven is not a perfect square, so root eleven cannot be a nice fraction. Irrational.",
+       "write": "\\sqrt{11}",
+       "mark": "circle"
+      },
+      {
+       "say": "Zero point three six six six... the six repeats, so it is a recurring decimal. Rational.",
+       "write": "0.3\\dot6",
+       "mark": "circle"
+      },
+      {
+       "say": "Zero point eight seven five stops, so it is a terminating decimal, and equals seven eighths. Rational.",
+       "write": "0.875=\\tfrac78",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sqrt{11}\\text{ is not a perfect square}",
+       "why": "irrational"
+      },
+      {
+       "tex": "0.3\\dot6\\text{ recurs}",
+       "why": "rational"
+      },
+      {
+       "tex": "0.875=\\tfrac78",
+       "why": "rational"
+      }
+     ],
+     "answer": "(a) irrational  (b) rational  (c) rational"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Which of these is irrational?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(0.75\\)",
+      "\\(\\tfrac{22}{7}\\)",
+      "\\(\\pi\\)",
+      "\\(-3.4\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\pi=3.14159\\ldots",
+       "why": "never ends, never repeats"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Which of these is rational?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\sqrt2\\)",
+      "\\(\\sqrt{16}\\)",
+      "\\(\\sqrt5\\)",
+      "\\(\\sqrt{10}\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\sqrt{16}=4",
+       "why": "a whole number is rational"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which description fits an irrational number?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Terminating decimal",
+      "Recurring decimal",
+      "Non-terminating and non-recurring decimal",
+      "Can be written as a fraction"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{irrational}=\\text{no end, no repeat}",
+       "why": "definition"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Is \\(\\sqrt2\\times\\sqrt2\\) rational or irrational?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 0,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Rational, it equals 2",
+      "Irrational, it contains a root",
+      "Irrational, because \\(\\sqrt2\\) is",
+      "Cannot tell"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\sqrt2\\times\\sqrt2=2",
+       "why": "a whole number"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which one of these is irrational? \\(\\sqrt{25},\\ 0.\\dot4,\\ \\sqrt{12},\\ \\tfrac37\\)",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\sqrt{25}\\)",
+      "\\(0.\\dot4\\)",
+      "\\(\\sqrt{12}\\)",
+      "\\(\\tfrac37\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\sqrt{25}=5,\\ 0.\\dot4=\\tfrac49,\\ \\tfrac37",
+       "why": "rational"
+      },
+      {
+       "tex": "\\sqrt{12}",
+       "why": "not a perfect square: irrational"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Thinking every square root is irrational: \\(\\sqrt{25}=5\\) is rational.",
+    "Thinking a recurring decimal is irrational because it never ends: a repeating pattern means it IS a fraction.",
+    "Calling \\(\\tfrac{22}{7}\\) irrational: it is a fraction, so it is rational (only an approximation of \\(\\pi\\))."
+   ],
+   "tip": "The calculator display only shows part of a decimal: look for a repeating pattern, or ask whether the number under the root is a perfect square."
+  },
+  {
+   "id": "18-7",
+   "title": "Recurring decimals and fractions",
+   "rule": {
+    "heading": "Recurring decimals",
+    "points": [
+     "A recurring decimal has digits that repeat forever. Dot notation: a dot over the first and last repeating digit, \\(0.\\dot3\\), \\(0.9\\dot3\\dot4\\). Bar notation: a bar over the whole block, \\(0.\\overline{934}\\).",
+     "Every recurring decimal is rational: it can be converted to a fraction.",
+     "Method: let \\(x\\) = the decimal; multiply by 10, 100, ... so the repeating tails line up; subtract; solve for \\(x\\)."
+    ],
+    "tex": [
+     "x=0.\\overline{27}\\Rightarrow100x-x=27\\Rightarrow x=\\tfrac{27}{99}=\\tfrac3{11}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Convert \\(0.\\dot3\\) into a fraction.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Recurring decimals are written with a dot over the repeating digit, or a bar over a block of repeating digits. Zero point three dot means 0.3333... forever.",
+       "write": "0.\\dot3=0.3333\\ldots",
+       "mark": "underline"
+      },
+      {
+       "say": "Let x equal the decimal. Then multiply by ten, so the digits shift one place: ten x is 3.3333...",
+       "write": "x=0.333\\ldots,\\ \\ 10x=3.333\\ldots",
+       "mark": "circle"
+      },
+      {
+       "say": "Now subtract. The endless threes cancel and I am left with a whole number: nine x equals three.",
+       "write": "10x-x=3\\Rightarrow 9x=3",
+       "mark": "highlight"
+      },
+      {
+       "say": "So x is three over nine, which simplifies to one third.",
+       "write": "x=\\tfrac39=\\tfrac13",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=0.333\\ldots",
+       "why": "let x equal the decimal"
+      },
+      {
+       "tex": "10x=3.333\\ldots",
+       "why": "multiply by 10"
+      },
+      {
+       "tex": "9x=3",
+       "why": "subtract: 10x - x"
+      },
+      {
+       "tex": "x=\\tfrac13",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(0.\\dot3=\\tfrac13\\)",
+     "label": "One repeating digit"
+    },
+    {
+     "level": "medium",
+     "question": "Convert \\(0.\\overline{27}\\) into a fraction.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Two digits repeat: 0.272727... So this time I multiply by one hundred, to shift two places.",
+       "write": "x=0.2727\\ldots,\\ 100x=27.2727\\ldots",
+       "mark": "circle"
+      },
+      {
+       "say": "Subtract: one hundred x minus x. The repeating parts cancel, leaving twenty-seven.",
+       "write": "100x-x=27",
+       "mark": "highlight"
+      },
+      {
+       "say": "Ninety-nine x equals twenty-seven, so x is twenty-seven over ninety-nine. Divide top and bottom by nine: three over eleven.",
+       "write": "x=\\tfrac{27}{99}=\\tfrac{3}{11}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "100x=27.2727\\ldots",
+       "why": "two digits repeat"
+      },
+      {
+       "tex": "99x=27",
+       "why": "subtract x"
+      },
+      {
+       "tex": "x=\\tfrac{27}{99}=\\tfrac3{11}",
+       "why": "simplify"
+      }
+     ],
+     "answer": "\\(0.\\overline{27}=\\tfrac{3}{11}\\)",
+     "label": "Two repeating digits"
+    },
+    {
+     "level": "exam",
+     "question": "Convert \\(0.1\\dot6\\) into a fraction.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Here only the six repeats, with a one in front that does not: 0.1666... I want two multiples of x with the same repeating tail.",
+       "write": "x=0.1666\\ldots",
+       "mark": "underline"
+      },
+      {
+       "say": "Ten x is 1.666... and one hundred x is 16.666...",
+       "write": "10x=1.666\\ldots,\\ 100x=16.666\\ldots",
+       "mark": "circle"
+      },
+      {
+       "say": "Subtract ten x from one hundred x. The tails cancel: ninety x equals fifteen.",
+       "write": "100x-10x=15\\Rightarrow90x=15",
+       "mark": "highlight"
+      },
+      {
+       "say": "x is fifteen over ninety, which is one sixth.",
+       "write": "x=\\tfrac{15}{90}=\\tfrac16",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "10x=1.666\\ldots,\\ 100x=16.666\\ldots",
+       "why": "same repeating tail"
+      },
+      {
+       "tex": "90x=15",
+       "why": "subtract"
+      },
+      {
+       "tex": "x=\\tfrac{15}{90}=\\tfrac16",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(0.1\\dot6=\\tfrac16\\)",
+     "label": "Mixed recurring decimal"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Which is the correct way to write 0.727272... using a bar?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(0.\\overline{7}\\)",
+      "\\(0.\\overline{72}\\)",
+      "\\(0.7\\overline{2}\\)",
+      "\\(0.\\overline{27}\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{the block }72\\text{ repeats}",
+       "why": "bar over 72"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Write \\(0.\\dot5\\) as a fraction (type a/b).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "5/9",
+      "5÷9"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "10x-x=5\\Rightarrow9x=5",
+       "why": "subtract"
+      },
+      {
+       "tex": "x=\\tfrac59",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write \\(0.\\overline{45}\\) as a fraction in its simplest form (type a/b).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "5/11"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "100x-x=45",
+       "why": "two digits repeat"
+      },
+      {
+       "tex": "x=\\tfrac{45}{99}=\\tfrac5{11}",
+       "why": "simplify"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write \\(0.\\overline{18}\\) as a fraction in its simplest form (type a/b).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "2/11"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "99x=18",
+       "why": "100x - x"
+      },
+      {
+       "tex": "x=\\tfrac{18}{99}=\\tfrac2{11}",
+       "why": "simplify"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Write \\(0.1\\dot2\\) (that is 0.12222...) as a fraction in its simplest form (type a/b).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "11/90"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "10x=1.222\\ldots,\\ 100x=12.222\\ldots",
+       "why": "same tail"
+      },
+      {
+       "tex": "90x=11",
+       "why": "subtract"
+      },
+      {
+       "tex": "x=\\tfrac{11}{90}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Write \\(0.\\overline{036}\\) as a fraction in its simplest form (type a/b).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "4/111"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "1000x-x=36",
+       "why": "three digits repeat"
+      },
+      {
+       "tex": "x=\\tfrac{36}{999}=\\tfrac{4}{111}",
+       "why": "simplify"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Multiplying by 10 when two digits repeat (you need 100, so the tails still match).",
+    "Subtracting the wrong multiples so the tails do not cancel.",
+    "Not simplifying the final fraction."
+   ],
+   "tip": "Number of repeating digits = number of zeros in what you multiply by (1 digit: 10, 2 digits: 100, 3 digits: 1000)."
+  },
+  {
+   "id": "18-8",
+   "title": "Surds and simplifying",
+   "rule": {
+    "heading": "Surds",
+    "points": [
+     "A surd is an irrational number written exactly with a root sign (e.g. \\(\\sqrt2\\)); we use it to keep an exact value instead of a rounded decimal.",
+     "\\(\\sqrt{25}=5\\) is not a surd: it is rational.",
+     "To simplify: split off the largest square factor, \\(\\sqrt{ab}=\\sqrt a\\times\\sqrt b\\).",
+     "Reverse it to write \\(a\\sqrt b=\\sqrt{a^2b}\\)."
+    ],
+    "tex": [
+     "\\sqrt{ab}=\\sqrt a\\sqrt b"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "State whether each is a surd: (a) \\(\\sqrt3\\)  (b) \\(\\sqrt{25}\\)  (c) \\(2\\sqrt5\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A surd is an irrational number written exactly with a root sign, like root two, instead of a rounded decimal. We keep it as a surd when we want the exact value.",
+       "write": "\\sqrt2\\text{ is exact}",
+       "mark": "highlight"
+      },
+      {
+       "say": "Root three cannot be simplified and its decimal never ends or repeats. So it is a surd.",
+       "write": "\\sqrt3",
+       "mark": "circle"
+      },
+      {
+       "say": "Root twenty-five looks like a surd, but it is just five, a rational number. So it is not a surd.",
+       "write": "\\sqrt{25}=5",
+       "mark": "circle"
+      },
+      {
+       "say": "Two root five is irrational and cannot be simplified, so it is a surd.",
+       "write": "2\\sqrt5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sqrt3\\text{ irrational}",
+       "why": "surd"
+      },
+      {
+       "tex": "\\sqrt{25}=5\\text{ rational}",
+       "why": "not a surd"
+      },
+      {
+       "tex": "2\\sqrt5\\text{ irrational}",
+       "why": "surd"
+      }
+     ],
+     "answer": "(a) surd  (b) not a surd  (c) surd",
+     "label": "Spotting surds"
+    },
+    {
+     "level": "medium",
+     "question": "Simplify \\(\\sqrt{72}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "To simplify a surd I look for the largest square number that divides into it. Square numbers: 4, 9, 16, 25, 36, ...",
+       "write": "\\text{square factor?}",
+       "mark": "underline"
+      },
+      {
+       "say": "Seventy-two is thirty-six times two, and thirty-six is a square number.",
+       "write": "72=36\\times2",
+       "mark": "circle"
+      },
+      {
+       "say": "The rule is root of a times b equals root a times root b. So root seventy-two is root thirty-six times root two.",
+       "write": "\\sqrt{72}=\\sqrt{36}\\times\\sqrt2",
+       "mark": "highlight"
+      },
+      {
+       "say": "Root thirty-six is six. So the answer is six root two.",
+       "write": "6\\sqrt2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "72=36\\times2",
+       "why": "largest square factor"
+      },
+      {
+       "tex": "\\sqrt{72}=\\sqrt{36}\\times\\sqrt2",
+       "why": "split the surd"
+      },
+      {
+       "tex": "=6\\sqrt2",
+       "why": "simplify"
+      }
+     ],
+     "answer": "\\(6\\sqrt2\\)",
+     "label": "Simplifying surds"
+    },
+    {
+     "level": "medium",
+     "question": "Write \\(7\\sqrt3\\) as a single square root.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Now I reverse the process. First I write seven as a square root: seven is root forty-nine.",
+       "write": "7=\\sqrt{49}",
+       "mark": "circle"
+      },
+      {
+       "say": "Then I multiply the two roots together by putting them under one root sign.",
+       "write": "\\sqrt{49}\\times\\sqrt3=\\sqrt{49\\times3}",
+       "mark": "underline"
+      },
+      {
+       "say": "Forty-nine times three is one hundred and forty-seven.",
+       "write": "\\sqrt{147}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "7=\\sqrt{49}",
+       "why": "write the number as a root"
+      },
+      {
+       "tex": "7\\sqrt3=\\sqrt{49\\times3}",
+       "why": "combine"
+      },
+      {
+       "tex": "=\\sqrt{147}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(\\sqrt{147}\\)",
+     "label": "Writing as a single root"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Which of these is NOT a surd?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\sqrt7\\)",
+      "\\(3\\sqrt2\\)",
+      "\\(\\sqrt{49}\\)",
+      "\\(\\sqrt{10}\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\sqrt{49}=7",
+       "why": "rational"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Simplify \\(\\sqrt{50}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "5√2",
+      "5sqrt2",
+      "5sqrt(2)",
+      "5*sqrt(2)",
+      "5\\sqrt{2}",
+      "5√(2)"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "50=25\\times2",
+       "why": "square factor"
+      },
+      {
+       "tex": "\\sqrt{50}=5\\sqrt2",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify \\(\\sqrt{200}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "10√2",
+      "10sqrt2",
+      "10sqrt(2)",
+      "10*sqrt(2)",
+      "10\\sqrt{2}",
+      "10√(2)"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "200=100\\times2",
+       "why": "square factor"
+      },
+      {
+       "tex": "\\sqrt{200}=10\\sqrt2",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify \\(\\sqrt{48}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "4√3",
+      "4sqrt3",
+      "4sqrt(3)",
+      "4*sqrt(3)",
+      "4\\sqrt{3}",
+      "4√(3)"
+     ],
+     "options": [],
+     "hint": "Do not stop at 4 times 12: 12 still has a square factor.",
+     "solution": [
+      {
+       "tex": "48=16\\times3",
+       "why": "largest square factor"
+      },
+      {
+       "tex": "=4\\sqrt3",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Write \\(3\\sqrt5\\) as a single square root (type √n).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "√45",
+      "sqrt45",
+      "sqrt(45)",
+      "√(45)"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "3=\\sqrt9",
+       "why": "root form"
+      },
+      {
+       "tex": "\\sqrt{9\\times5}=\\sqrt{45}",
+       "why": "combine"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Simplify \\(\\sqrt{180}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "6√5",
+      "6sqrt5",
+      "6sqrt(5)",
+      "6*sqrt(5)",
+      "6\\sqrt{5}",
+      "6√(5)"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "180=36\\times5",
+       "why": "largest square factor"
+      },
+      {
+       "tex": "\\sqrt{180}=6\\sqrt5",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Using a square factor that is not the largest, then not finishing (e.g. \\(\\sqrt{72}=2\\sqrt{18}\\) is not simplified).",
+    "Thinking \\(\\sqrt{a+b}=\\sqrt a+\\sqrt b\\): it is not true.",
+    "Calling \\(\\sqrt{25}\\) or \\(\\sqrt{49}\\) a surd."
+   ],
+   "tip": "Learn the squares to 15 squared so you spot square factors fast."
+  },
+  {
+   "id": "18-9",
+   "title": "Calculating with surds",
+   "rule": {
+    "heading": "Surd operations",
+    "points": [
+     "Add or subtract only like surds, just like algebra: \\(2\\sqrt5+3\\sqrt5=5\\sqrt5\\). Simplify first if they look different.",
+     "Multiply: \\(\\sqrt a\\times\\sqrt b=\\sqrt{ab}\\).  Divide: \\(\\dfrac{\\sqrt a}{\\sqrt b}=\\sqrt{\\dfrac ab}\\).",
+     "Brackets: expand like algebra, remembering \\(\\sqrt a\\times\\sqrt a=a\\)."
+    ],
+    "tex": [
+     "\\sqrt a\\times\\sqrt b=\\sqrt{ab}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Simplify \\(4\\sqrt5+2\\sqrt5\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Surds add just like algebra. Four x plus two x is six x. Here the root five plays the role of x.",
+       "write": "4x+2x=6x",
+       "mark": "underline"
+      },
+      {
+       "say": "Four plus two is six, and the surd stays the same: six root five.",
+       "write": "6\\sqrt5",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4\\sqrt5+2\\sqrt5=(4+2)\\sqrt5",
+       "why": "same surd, so add the coefficients"
+      },
+      {
+       "tex": "6\\sqrt5",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(6\\sqrt5\\)",
+     "label": "Adding like surds"
+    },
+    {
+     "level": "medium",
+     "question": "Simplify \\(\\sqrt{50}+\\sqrt8\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "These look like different surds, but I can simplify each one first.",
+       "write": "\\text{simplify first}",
+       "mark": "underline"
+      },
+      {
+       "say": "Root fifty is root twenty-five times root two, which is five root two.",
+       "write": "\\sqrt{50}=5\\sqrt2",
+       "mark": "circle"
+      },
+      {
+       "say": "Root eight is root four times root two, which is two root two.",
+       "write": "\\sqrt8=2\\sqrt2",
+       "mark": "circle"
+      },
+      {
+       "say": "Now they match, so I add the coefficients: five plus two is seven.",
+       "write": "7\\sqrt2",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sqrt{50}=5\\sqrt2",
+       "why": "simplify"
+      },
+      {
+       "tex": "\\sqrt8=2\\sqrt2",
+       "why": "simplify"
+      },
+      {
+       "tex": "5\\sqrt2+2\\sqrt2=7\\sqrt2",
+       "why": "add"
+      }
+     ],
+     "answer": "\\(7\\sqrt2\\)",
+     "label": "Simplify, then add"
+    },
+    {
+     "level": "medium",
+     "question": "Simplify (a) \\(\\sqrt6\\times\\sqrt{15}\\)  (b) \\(\\dfrac{\\sqrt{72}}{\\sqrt2}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "For multiplying, I put both numbers under one root: six times fifteen is ninety.",
+       "write": "\\sqrt6\\times\\sqrt{15}=\\sqrt{90}",
+       "mark": "circle"
+      },
+      {
+       "say": "Ninety is nine times ten, and root nine is three. So the answer is three root ten.",
+       "write": "\\sqrt{90}=3\\sqrt{10}",
+       "mark": "box"
+      },
+      {
+       "say": "Dividing works the same way: put it all under one root. Seventy-two over two is thirty-six.",
+       "write": "\\sqrt{\\tfrac{72}{2}}=\\sqrt{36}",
+       "mark": "circle"
+      },
+      {
+       "say": "Root thirty-six is six.",
+       "write": "6",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\sqrt6\\times\\sqrt{15}=\\sqrt{90}=\\sqrt9\\times\\sqrt{10}=3\\sqrt{10}",
+       "why": "multiply, then simplify"
+      },
+      {
+       "tex": "\\frac{\\sqrt{72}}{\\sqrt2}=\\sqrt{36}=6",
+       "why": "divide, then simplify"
+      }
+     ],
+     "answer": "(a) \\(3\\sqrt{10}\\)  (b) \\(6\\)",
+     "label": "Multiplying and dividing"
+    },
+    {
+     "level": "exam",
+     "question": "Expand and simplify \\((2+\\sqrt3)(4-\\sqrt3)\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "This is just like expanding brackets in algebra: every term in the first bracket times every term in the second.",
+       "write": "(a+b)(c+d)",
+       "mark": "highlight"
+      },
+      {
+       "say": "Two times four is eight. Two times minus root three is minus two root three.",
+       "write": "8-2\\sqrt3",
+       "mark": "circle"
+      },
+      {
+       "say": "Root three times four is four root three. Root three times minus root three is minus three, because root three times root three is three.",
+       "write": "+4\\sqrt3-3",
+       "mark": "circle"
+      },
+      {
+       "say": "Collect: eight minus three is five, and minus two root three plus four root three is two root three.",
+       "write": "5+2\\sqrt3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "8-2\\sqrt3+4\\sqrt3-(\\sqrt3\\times\\sqrt3)",
+       "why": "expand"
+      },
+      {
+       "tex": "=8-3+2\\sqrt3",
+       "why": "\\sqrt3\\times\\sqrt3=3"
+      },
+      {
+       "tex": "=5+2\\sqrt3",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(5+2\\sqrt3\\)",
+     "label": "Brackets with surds"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Simplify \\(3\\sqrt2+5\\sqrt2\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "8√2",
+      "8sqrt2",
+      "8sqrt(2)",
+      "8*sqrt(2)",
+      "8\\sqrt{2}",
+      "8√(2)"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "(3+5)\\sqrt2=8\\sqrt2",
+       "why": "add coefficients"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify \\(\\sqrt{75}-\\sqrt{12}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "3√3",
+      "3sqrt3",
+      "3sqrt(3)",
+      "3*sqrt(3)",
+      "3\\sqrt{3}",
+      "3√(3)"
+     ],
+     "options": [],
+     "hint": "You cannot just do 75 minus 12: simplify first.",
+     "solution": [
+      {
+       "tex": "\\sqrt{75}=5\\sqrt3",
+       "why": "25 x 3"
+      },
+      {
+       "tex": "\\sqrt{12}=2\\sqrt3",
+       "why": "4 x 3"
+      },
+      {
+       "tex": "5\\sqrt3-2\\sqrt3=3\\sqrt3",
+       "why": "subtract"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify \\(\\sqrt{12}\\times\\sqrt3\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "6"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\sqrt{36}=6",
+       "why": "multiply under one root"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Simplify \\(\\dfrac{\\sqrt{80}}{\\sqrt5}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "4"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\sqrt{\\tfrac{80}{5}}=\\sqrt{16}=4",
+       "why": "divide under one root"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Simplify \\(\\sqrt{18}+\\sqrt{50}-\\sqrt{32}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "4√2",
+      "4sqrt2",
+      "4sqrt(2)",
+      "4*sqrt(2)",
+      "4\\sqrt{2}",
+      "4√(2)"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "3\\sqrt2+5\\sqrt2-4\\sqrt2",
+       "why": "simplify each"
+      },
+      {
+       "tex": "=4\\sqrt2",
+       "why": "combine"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Expand and simplify \\((3+\\sqrt2)(3-\\sqrt2)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "9-3\\sqrt2+3\\sqrt2-2",
+       "why": "expand"
+      },
+      {
+       "tex": "=7",
+       "why": "the surd terms cancel"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Subtracting under the root: \\(\\sqrt{75}-\\sqrt{12}\\) is NOT \\(\\sqrt{63}\\).",
+    "Adding surds that are not alike (\\(\\sqrt2+\\sqrt3\\) is not \\(\\sqrt5\\)).",
+    "Forgetting the middle terms when expanding brackets."
+   ],
+   "tip": "Simplify every surd first, then combine."
+  },
+  {
+   "id": "18-10",
+   "title": "Rationalising the denominator",
+   "rule": {
+    "heading": "Rationalising",
+    "points": [
+     "A fraction should not have a surd in its denominator.",
+     "To remove \\(\\sqrt a\\): multiply top and bottom by \\(\\sqrt a\\) (because \\(\\sqrt a\\times\\sqrt a=a\\)).",
+     "For a denominator like \\(a+\\sqrt b\\), multiply top and bottom by the conjugate \\(a-\\sqrt b\\); the product is \\(a^2-b\\)."
+    ],
+    "tex": [
+     "\\frac{1}{\\sqrt a}=\\frac{\\sqrt a}{a},\\quad(a+\\sqrt b)(a-\\sqrt b)=a^2-b"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Rationalise the denominator of \\(\\dfrac{1}{\\sqrt3}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Mathematicians prefer not to leave a surd in the denominator, the bottom of a fraction. Rationalising means removing it.",
+       "write": "\\dfrac1{\\sqrt3}",
+       "mark": "underline"
+      },
+      {
+       "say": "I multiply top and bottom by the same surd, so the fraction's value does not change. It is really just multiplying by one.",
+       "write": "\\times\\dfrac{\\sqrt3}{\\sqrt3}",
+       "mark": "highlight"
+      },
+      {
+       "say": "On the bottom, root three times root three is three. On the top I get root three.",
+       "write": "\\dfrac{\\sqrt3}{3}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\dfrac1{\\sqrt3}\\times\\dfrac{\\sqrt3}{\\sqrt3}",
+       "why": "multiply top and bottom by √3"
+      },
+      {
+       "tex": "=\\dfrac{\\sqrt3}{3}",
+       "why": "√3 × √3 = 3"
+      }
+     ],
+     "answer": "\\(\\dfrac{\\sqrt3}{3}\\)",
+     "label": "Rationalising"
+    },
+    {
+     "level": "medium",
+     "question": "Rationalise \\(\\dfrac{5}{2\\sqrt7}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The surd on the bottom is root seven. The two in front is just a number, so I only multiply top and bottom by root seven.",
+       "write": "\\times\\dfrac{\\sqrt7}{\\sqrt7}",
+       "mark": "circle"
+      },
+      {
+       "say": "On the top, five root seven. On the bottom, two times root seven times root seven, which is two times seven, fourteen.",
+       "write": "\\dfrac{5\\sqrt7}{2\\times7}",
+       "mark": "highlight"
+      },
+      {
+       "say": "So the answer is five root seven over fourteen.",
+       "write": "\\dfrac{5\\sqrt7}{14}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\dfrac{5}{2\\sqrt7}\\times\\dfrac{\\sqrt7}{\\sqrt7}",
+       "why": "multiply by √7 over √7"
+      },
+      {
+       "tex": "=\\dfrac{5\\sqrt7}{14}",
+       "why": "2 × 7 = 14"
+      }
+     ],
+     "answer": "\\(\\dfrac{5\\sqrt7}{14}\\)"
+    },
+    {
+     "level": "medium",
+     "question": "A right-angled triangle has two shorter sides of lengths \\(\\sqrt{10}\\) and \\(\\sqrt{18}\\). Find the exact length of the hypotenuse.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Exact means we leave the answer as a surd. I use Pythagoras: the hypotenuse squared is the sum of the squares of the other two sides.",
+       "write": "c^2=a^2+b^2",
+       "mark": "highlight"
+      },
+      {
+       "say": "Root ten squared is ten, root eighteen squared is eighteen. So c squared is twenty-eight.",
+       "write": "c=\\sqrt{10+18}=\\sqrt{28}",
+       "mark": "circle"
+      },
+      {
+       "say": "Twenty-eight is four times seven, so root twenty-eight is two root seven.",
+       "write": "\\sqrt{28}=2\\sqrt7",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "c=\\sqrt{(\\sqrt{10})^2+(\\sqrt{18})^2}",
+       "why": "Pythagoras"
+      },
+      {
+       "tex": "=\\sqrt{28}=\\sqrt4\\times\\sqrt7",
+       "why": "simplify"
+      },
+      {
+       "tex": "=2\\sqrt7",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(2\\sqrt7\\)",
+     "label": "Application"
+    },
+    {
+     "level": "exam",
+     "question": "Rationalise the denominator of \\(\\dfrac{6}{3-\\sqrt3}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "When the bottom is a bracket like three minus root three, I multiply by its conjugate: the same bracket with the sign in the middle changed. That gives three plus root three.",
+       "write": "\\times\\dfrac{3+\\sqrt3}{3+\\sqrt3}",
+       "mark": "highlight"
+      },
+      {
+       "say": "On the bottom, (3 minus root 3)(3 plus root 3) is nine minus three, which is six. The middle terms cancel.",
+       "write": "(3-\\sqrt3)(3+\\sqrt3)=9-3=6",
+       "mark": "circle"
+      },
+      {
+       "say": "On the top, six times (3 plus root 3). Divide by six: three plus root three.",
+       "write": "\\dfrac{6(3+\\sqrt3)}{6}=3+\\sqrt3",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\dfrac{6}{3-\\sqrt3}\\times\\dfrac{3+\\sqrt3}{3+\\sqrt3}",
+       "why": "multiply by the conjugate"
+      },
+      {
+       "tex": "=\\dfrac{6(3+\\sqrt3)}{9-3}",
+       "why": "difference of two squares"
+      },
+      {
+       "tex": "=3+\\sqrt3",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(3+\\sqrt3\\)",
+     "label": "Conjugate (Extended)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Rationalise \\(\\dfrac{4}{\\sqrt2}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "2√2",
+      "2sqrt2",
+      "2sqrt(2)",
+      "2*sqrt(2)",
+      "2\\sqrt{2}",
+      "2√(2)"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\dfrac4{\\sqrt2}\\times\\dfrac{\\sqrt2}{\\sqrt2}=\\dfrac{4\\sqrt2}{2}",
+       "why": "multiply"
+      },
+      {
+       "tex": "=2\\sqrt2",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Rationalise \\(\\dfrac{3}{\\sqrt5}\\) (type a√b/c).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "3√5/5",
+      "3sqrt5/5",
+      "3sqrt(5)/5",
+      "3*sqrt(5)/5",
+      "(3√5)/5"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\dfrac3{\\sqrt5}\\times\\dfrac{\\sqrt5}{\\sqrt5}=\\dfrac{3\\sqrt5}{5}",
+       "why": "multiply"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Rationalise \\(\\dfrac{10}{\\sqrt5}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "2√5",
+      "2sqrt5",
+      "2sqrt(5)",
+      "2*sqrt(5)",
+      "2\\sqrt{5}",
+      "2√(5)"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\dfrac{10\\sqrt5}{5}=2\\sqrt5",
+       "why": "multiply and simplify"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "A right-angled triangle has shorter sides \\(\\sqrt5\\) and \\(\\sqrt{20}\\). Find the exact hypotenuse (it is a whole number).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "5+20=25",
+       "why": "squares"
+      },
+      {
+       "tex": "\\sqrt{25}=5",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Rationalise \\(\\dfrac{1}{1+\\sqrt2}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "√2-1",
+      "sqrt2-1",
+      "-1+√2",
+      "sqrt(2)-1",
+      "-1+sqrt2"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\dfrac{1}{1+\\sqrt2}\\times\\dfrac{1-\\sqrt2}{1-\\sqrt2}",
+       "why": "conjugate"
+      },
+      {
+       "tex": "=\\dfrac{1-\\sqrt2}{1-2}=\\sqrt2-1",
+       "why": "denominator is -1"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "A rectangle has sides \\(\\sqrt6\\) cm and \\(\\sqrt{24}\\) cm. Find its exact area.",
+     "visual": null,
+     "type": "num",
+     "answer": 12,
+     "tol": 0,
+     "unit": "cm²",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\sqrt6\\times\\sqrt{24}=\\sqrt{144}",
+       "why": "multiply"
+      },
+      {
+       "tex": "=12\\text{ cm}^2",
+       "why": "answer"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Multiplying only the bottom by the surd, not the top.",
+    "Multiplying the whole denominator including the whole-number part (e.g. for \\(2\\sqrt7\\) you only need \\(\\sqrt7\\)).",
+    "Using the same sign for the conjugate: the sign in the middle must change."
+   ],
+   "tip": "Exact answers: leave surds in your answer, do not round."
+  },
+  {
+   "id": "18-11",
+   "title": "Sets and set notation",
+   "rule": {
+    "heading": "Sets",
+    "points": [
+     "A set is a collection of well-defined objects called elements, written in curly brackets \\(\\{\\ \\}\\). The order does not matter.",
+     "\\(\\in\\) means 'is an element of'; \\(\\notin\\) 'is not an element of'; \\(n(A)\\) is the number of elements; \\(\\varnothing\\) or \\(\\{\\}\\) is the empty set.",
+     "A finite set has a limited number of elements; an infinite set goes on forever."
+    ],
+    "tex": [
+     "A=\\{2,4,6,8\\},\\ n(A)=4,\\ 4\\in A,\\ 5\\notin A"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Write the months beginning with J as a set.",
+     "visual": null,
+     "board": [
+      {
+       "say": "A set is a collection of well-defined objects, and each object inside is called an element. We list the elements between curly brackets.",
+       "write": "\\{\\ \\}",
+       "mark": "highlight"
+      },
+      {
+       "say": "The months beginning with J are January, June and July.",
+       "write": "\\{\\text{January, June, July}\\}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\{\\text{January, June, July}\\}",
+       "why": "list every element once, in curly brackets"
+      }
+     ],
+     "answer": "\\(\\{\\text{January, June, July}\\}\\)",
+     "label": "Writing a set"
+    },
+    {
+     "level": "warm-up",
+     "question": "\\(A=\\{2,4,6,8\\}\\). State whether (a) \\(4\\in A\\) (b) \\(5\\in A\\) is true or false.",
+     "visual": null,
+     "board": [
+      {
+       "say": "The symbol that looks like a curly E means 'is an element of'. So four belongs to A asks: is four in the list?",
+       "write": "\\in\\ =\\ \\text{is an element of}",
+       "mark": "underline"
+      },
+      {
+       "say": "Yes, four is in the list. True.",
+       "write": "4\\in A:\\ \\text{True}",
+       "mark": "circle"
+      },
+      {
+       "say": "Five is not in the list, so it is false. The crossed version, not an element of, would be true.",
+       "write": "5\\in A:\\ \\text{False}\\quad(5\\notin A)",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "4\\in A",
+       "why": "4 is in the list: true"
+      },
+      {
+       "tex": "5\\notin A",
+       "why": "5 is not in the list: so 5 ∈ A is false"
+      }
+     ],
+     "answer": "(a) True  (b) False"
+    },
+    {
+     "level": "medium",
+     "question": "State whether each set is finite or infinite: (a) \\(\\{5,10,15,20\\}\\)  (b) \\(\\{2,4,6,8,\\ldots\\}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A finite set has a limited number of elements: I can count them all. The number of elements in a set A is written n of A.",
+       "write": "n(A)=\\text{number of elements}",
+       "mark": "underline"
+      },
+      {
+       "say": "The first set has four elements, so it is finite.",
+       "write": "\\{5,10,15,20\\}:\\ n=4",
+       "mark": "circle"
+      },
+      {
+       "say": "The second has dots that mean it continues forever, so it is infinite.",
+       "write": "\\{2,4,6,8,\\ldots\\}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "n=4",
+       "why": "finite"
+      },
+      {
+       "tex": "\\ldots\\text{ goes on forever}",
+       "why": "infinite"
+      }
+     ],
+     "answer": "(a) finite  (b) infinite",
+     "label": "Finite and infinite sets"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "List the set of prime numbers less than 12 (type {a,b,...}).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "{2,3,5,7,11}",
+      "2,3,5,7,11",
+      "{ 2,3,5,7,11 }"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\{2,3,5,7,11\\}",
+       "why": "1 is not prime"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "\\(A=\\{a,e,i,o,u\\}\\). Find \\(n(A)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 5,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "n(A)=5",
+       "why": "count the elements"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(A=\\{1,3,5,7\\}\\). Which statement is true?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(3\\notin A\\)",
+      "\\(5\\in A\\)",
+      "\\(n(A)=5\\)",
+      "\\(2\\in A\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "5\\text{ is in the list}",
+       "why": "so 5 ∈ A"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which set is empty?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Months with 30 days",
+      "Months with 32 days",
+      "Even prime numbers",
+      "Multiples of 5 below 10"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{no month has 32 days}",
+       "why": "so the set is empty"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which of these sets is finite?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "Positive odd numbers",
+      "Multiples of 3",
+      "Whole numbers between 10 and 20",
+      "Square numbers"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "11,12,\\ldots,19",
+       "why": "only 9 elements"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "How many integers (whole numbers) are in the set \\(\\{3,4,5,\\ldots,9\\}\\)?",
+     "visual": null,
+     "type": "num",
+     "answer": 7,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "9-3+1=7",
+       "why": "count both ends"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Listing an element twice: each element appears once.",
+    "Mixing up \\(\\in\\) (element of a set) and \\(\\subseteq\\) (set inside a set).",
+    "Counting \\(\\{\\}\\) as having one element: the empty set has \\(n=0\\)."
+   ],
+   "tip": "Read \\(x\\in A\\) aloud as 'x is in A'."
+  },
+  {
+   "id": "18-12",
+   "title": "Universal set, complement, union, intersection and subsets",
+   "rule": {
+    "heading": "Set operations",
+    "points": [
+     "Universal set \\(\\xi\\): all the objects being considered.",
+     "Complement \\(A'\\): everything in \\(\\xi\\) not in \\(A\\).",
+     "Union \\(A\\cup B\\): in A or B or both. Intersection \\(A\\cap B\\): in both.",
+     "Subset \\(A\\subseteq B\\): every element of A is also in B."
+    ],
+    "tex": [
+     "n(A\\cup B)=n(A)+n(B)-n(A\\cap B)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "\\(\\xi=\\{1,2,3,4,5,6,7,8\\}\\) and \\(A=\\{2,4,6,8\\}\\). Find \\(A'\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The universal set, written xi, contains every object we are considering. The complement of A, written A-prime, is everything in the universal set that is NOT in A.",
+       "write": "A'=\\xi\\setminus A",
+       "mark": "highlight"
+      },
+      {
+       "say": "I go through the universal set. Two is in A, so it is out. Four, six and eight are out too.",
+       "write": "2,4,6,8\\ \\text{out}",
+       "mark": "underline"
+      },
+      {
+       "say": "What is left is one, three, five and seven.",
+       "write": "A'=\\{1,3,5,7\\}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{remove }2,4,6,8\\text{ from }\\xi",
+       "why": "things in A are not in A'"
+      },
+      {
+       "tex": "A'=\\{1,3,5,7\\}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(A'=\\{1,3,5,7\\}\\)",
+     "label": "Complement"
+    },
+    {
+     "level": "medium",
+     "question": "\\(A=\\{1,2,3,4\\}\\) and \\(B=\\{3,4,5,6\\}\\). Find (a) \\(A\\cup B\\) (b) \\(A\\cap B\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "The union, A union B, combines all the elements: everything in A, or in B, or in both.",
+       "write": "A\\cup B",
+       "mark": "highlight"
+      },
+      {
+       "say": "I take all of A, which is one to four. From B I only add the new ones, five and six, because three and four are already there: no repeats.",
+       "write": "A\\cup B=\\{1,2,3,4,5,6\\}",
+       "mark": "circle"
+      },
+      {
+       "say": "The intersection, A intersect B, contains only the elements that are in BOTH sets.",
+       "write": "A\\cap B",
+       "mark": "highlight"
+      },
+      {
+       "say": "One and two are only in A, five and six only in B. Three and four are in both.",
+       "write": "A\\cap B=\\{3,4\\}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A\\cup B=\\{1,2,3,4,5,6\\}",
+       "why": "in A or B or both"
+      },
+      {
+       "tex": "A\\cap B=\\{3,4\\}",
+       "why": "in both A and B"
+      }
+     ],
+     "answer": "(a) \\(\\{1,2,3,4,5,6\\}\\)  (b) \\(\\{3,4\\}\\)",
+     "label": "Union and intersection"
+    },
+    {
+     "level": "medium",
+     "question": "True or false: \\(\\{3,5,7\\}\\subseteq\\{1,3,5,7,9\\}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "A subset is a set where every element also belongs to another set. The symbol looks like a rounded less-than-or-equal sign.",
+       "write": "\\subseteq",
+       "mark": "highlight"
+      },
+      {
+       "say": "Is three in the bigger set? Yes. Five? Yes. Seven? Yes. Every element is there, so it is true.",
+       "write": "3,5,7\\ \\text{all in }\\{1,3,5,7,9\\}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3,5,7\\in\\{1,3,5,7,9\\}",
+       "why": "check each element"
+      },
+      {
+       "tex": "\\text{True}",
+       "why": "answer"
+      }
+     ],
+     "answer": "True",
+     "label": "Subsets"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "\\(\\xi=\\{1,2,\\ldots,10\\}\\) and \\(B=\\{1,3,5,7,9\\}\\). Find \\(B'\\) (type {a,b,...}).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "{2,4,6,8,10}",
+      "2,4,6,8,10",
+      "{ 2,4,6,8,10 }"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "B'=\\{2,4,6,8,10\\}",
+       "why": "everything in ξ not in B"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "\\(A=\\{1,2,3\\}\\), \\(B=\\{3,4\\}\\). Find \\(A\\cup B\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "{1,2,3,4}",
+      "1,2,3,4",
+      "{ 1,2,3,4 }"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\{1,2,3,4\\}",
+       "why": "all elements, no repeats"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "\\(A=\\{2,4,6,8,10\\}\\), \\(B=\\{4,8,12\\}\\). Find \\(A\\cap B\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "{4,8}",
+      "4,8",
+      "{ 4,8 }"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\{4,8\\}",
+       "why": "elements in both"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which statement is true? \\(A=\\{2,4\\}\\), \\(B=\\{1,2,3,4,5\\}\\).",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(B\\subseteq A\\)",
+      "\\(A\\subseteq B\\)",
+      "\\(A\\cap B=\\varnothing\\)",
+      "\\(A\\cup B=A\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "2,4\\in B",
+       "why": "every element of A is in B"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(\\xi=\\{1,\\ldots,10\\}\\), \\(A=\\{2,3,5,7\\}\\). Find \\(A'\\) (type {a,b,...}).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "{1,4,6,8,9,10}",
+      "1,4,6,8,9,10",
+      "{ 1,4,6,8,9,10 }"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{remove }2,3,5,7\\text{ from }\\xi",
+       "why": "complement"
+      },
+      {
+       "tex": "\\{1,4,6,8,9,10\\}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(A=\\{1,2,3,4,5,6\\}\\), \\(B=\\{4,5,6,7,8\\}\\). Find \\(n(A\\cup B)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "A\\cup B=\\{1,2,3,4,5,6,7,8\\}",
+       "why": "list it"
+      },
+      {
+       "tex": "n=8",
+       "why": "count"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Repeating elements in a union.",
+    "Confusing union (everything) with intersection (only the overlap).",
+    "Forgetting that the complement is taken inside the universal set."
+   ],
+   "tip": "\\(\\cup\\) looks like a cup that holds everything; \\(\\cap\\) is a cap that covers only the overlap."
+  },
+  {
+   "id": "18-13",
+   "title": "Venn diagrams",
+   "rule": {
+    "heading": "Venn diagrams",
+    "points": [
+     "The rectangle is the universal set \\(\\xi\\); the circles are the sets.",
+     "Overlap = \\(A\\cap B\\). Everything in the circles = \\(A\\cup B\\). Outside circle A = \\(A'\\).",
+     "Check: the numbers in all regions add up to \\(n(\\xi)\\).",
+     "Shade the region by working out which parts of the diagram the notation describes."
+    ],
+    "tex": [
+     "n(A\\cup B)=n(A)+n(B)-n(A\\cap B)"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "In a class of 40 students, set \\(A\\) is students who play basketball and \\(B\\) is students who play badminton. Use the Venn diagram. (a) How many play basketball only? (b) How many play neither sport? (c) Write, using symbols, the set of students who play basketball or badminton (or both).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 180'><defs><mask id='mo1'><rect width='320' height='180' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='ma1'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='mb1'><rect width='320' height='180' fill='black'/><circle cx='195' cy='90' r='55' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/></mask><mask id='mab1'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/></mask></defs><rect x='10' y='10' width='300' height='160' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='125' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='195' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><text x='16' y='28' font-size='15' fill='currentColor'>ξ</text><text x='88' y='46' font-size='15' fill='currentColor'>A</text><text x='228' y='46' font-size='15' fill='currentColor'>B</text><text x='98' y='96' font-size='16' text-anchor='middle' fill='currentColor'>12</text><text x='160' y='96' font-size='16' text-anchor='middle' fill='currentColor'>10</text><text x='224' y='96' font-size='16' text-anchor='middle' fill='currentColor'>8</text><text x='32' y='158' font-size='16' text-anchor='middle' fill='currentColor'>10</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A Venn diagram uses circles inside a rectangle to show sets. The rectangle is the universal set, and the overlap of the circles holds the elements in both sets.",
+       "write": "\\text{rectangle}=\\xi,\\ \\text{circles}=A,B",
+       "mark": "highlight"
+      },
+      {
+       "say": "Basketball only means inside A but outside B. That is twelve. I do not use the eight, because those students also play badminton.",
+       "write": "a)\\ 12",
+       "mark": "circle"
+      },
+      {
+       "say": "There are forty students altogether. In the circles I have twelve plus eight plus ten, which is thirty. So ten students are outside both circles.",
+       "write": "12+8+10=30,\\ 40-30=10",
+       "mark": "underline"
+      },
+      {
+       "say": "So ten play neither sport.",
+       "write": "b)\\ 10",
+       "mark": "circle"
+      },
+      {
+       "say": "For part c, 'basketball or badminton' means anything in either circle: that is A union B.",
+       "write": "c)\\ A\\cup B",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{basketball only}=12",
+       "why": "inside A, outside B"
+      },
+      {
+       "tex": "40-(12+8+10)=10",
+       "why": "neither"
+      },
+      {
+       "tex": "A\\cup B",
+       "why": "in A or B or both"
+      }
+     ],
+     "answer": "(a) \\(12\\)  (b) \\(10\\)  (c) \\(A\\cup B\\)",
+     "label": "Reading a Venn diagram"
+    },
+    {
+     "level": "medium",
+     "question": "Shade the region representing (a) \\(A'\\)  (b) \\(A\\cap B\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 180'><defs><mask id='mo3'><rect width='320' height='180' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='ma3'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='mb3'><rect width='320' height='180' fill='black'/><circle cx='195' cy='90' r='55' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/></mask><mask id='mab3'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/></mask></defs><rect x='10' y='10' width='300' height='160' fill='currentColor' fill-opacity='0.25' mask='url(#mo3)'/><rect x='10' y='10' width='300' height='160' fill='currentColor' fill-opacity='0.25' mask='url(#mb3)'/><rect x='10' y='10' width='300' height='160' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='125' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='195' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><text x='16' y='28' font-size='15' fill='currentColor'>ξ</text><text x='88' y='46' font-size='15' fill='currentColor'>A</text><text x='228' y='46' font-size='15' fill='currentColor'>B</text></svg>"
+     },
+     "board": [
+      {
+       "say": "A-prime is everything NOT in A, so I shade everything outside circle A. That includes the part of B that is not in A.",
+       "write": "A'=\\text{outside }A",
+       "mark": "circle"
+      },
+      {
+       "say": "A intersect B is only the overlap of the two circles.",
+       "write": "A\\cap B=\\text{overlap}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "A'",
+       "why": "everything outside circle A (right-hand diagram shows it)"
+      },
+      {
+       "tex": "A\\cap B",
+       "why": "the lens-shaped overlap"
+      }
+     ],
+     "answer": "(a) shade everything outside circle A  (b) shade only the overlap",
+     "label": "Shading regions"
+    },
+    {
+     "level": "exam",
+     "question": "In a class of 50 students, \\(M\\) is students who study music and \\(S\\) is students who study sports. The diagram shows 14 in \\(M\\) only, 9 in both, \\(x\\) in \\(S\\) only and 10 in neither. Find (a) x (b) \\(n(M)\\) (c) \\(n(M\\cup S)\\).",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 180'><defs><mask id='mo4'><rect width='320' height='180' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='ma4'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='mb4'><rect width='320' height='180' fill='black'/><circle cx='195' cy='90' r='55' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/></mask><mask id='mab4'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/></mask></defs><rect x='10' y='10' width='300' height='160' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='125' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='195' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><text x='16' y='28' font-size='15' fill='currentColor'>ξ</text><text x='88' y='46' font-size='15' fill='currentColor'>M</text><text x='228' y='46' font-size='15' fill='currentColor'>S</text><text x='98' y='96' font-size='16' text-anchor='middle' fill='currentColor'>14</text><text x='160' y='96' font-size='16' text-anchor='middle' fill='currentColor'>x</text><text x='224' y='96' font-size='16' text-anchor='middle' fill='currentColor'>9</text><text x='32' y='158' font-size='16' text-anchor='middle' fill='currentColor'>10</text></svg>"
+     },
+     "board": [
+      {
+       "say": "To find x, I use the total of fifty students and subtract everything else I know: fifty minus fourteen minus nine minus ten.",
+       "write": "50-14-9-10",
+       "mark": "underline"
+      },
+      {
+       "say": "That leaves seventeen students in S only.",
+       "write": "x=17",
+       "mark": "circle"
+      },
+      {
+       "say": "For the number who study music, n of M, I add the whole of circle M: the fourteen and the nine in the overlap.",
+       "write": "14+9=23",
+       "mark": "circle"
+      },
+      {
+       "say": "n of M union S counts everyone inside either circle: fourteen plus nine plus seventeen, which is forty. That also matches fifty minus the ten outside.",
+       "write": "14+9+17=40",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "x=50-14-9-10=17",
+       "why": "total minus the rest"
+      },
+      {
+       "tex": "n(M)=14+9=23",
+       "why": "all of circle M"
+      },
+      {
+       "tex": "n(M\\cup S)=14+9+17=40",
+       "why": "everything inside the circles"
+      }
+     ],
+     "answer": "(a) \\(17\\)  (b) \\(23\\)  (c) \\(40\\)",
+     "label": "Venn diagram problem"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Use the diagram. How many elements are in \\(A\\) (the whole of circle A)?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 180'><defs><mask id='mo5'><rect width='320' height='180' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='ma5'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='mb5'><rect width='320' height='180' fill='black'/><circle cx='195' cy='90' r='55' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/></mask><mask id='mab5'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/></mask></defs><rect x='10' y='10' width='300' height='160' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='125' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='195' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><text x='16' y='28' font-size='15' fill='currentColor'>ξ</text><text x='88' y='46' font-size='15' fill='currentColor'>A</text><text x='228' y='46' font-size='15' fill='currentColor'>B</text><text x='98' y='96' font-size='16' text-anchor='middle' fill='currentColor'>5</text><text x='160' y='96' font-size='16' text-anchor='middle' fill='currentColor'>6</text><text x='224' y='96' font-size='16' text-anchor='middle' fill='currentColor'>3</text><text x='32' y='158' font-size='16' text-anchor='middle' fill='currentColor'>2</text></svg>"
+     },
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "5+3=8",
+       "why": "A only plus the overlap"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "Use the same diagram. How many elements are in the universal set?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 180'><defs><mask id='mo6'><rect width='320' height='180' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='ma6'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='mb6'><rect width='320' height='180' fill='black'/><circle cx='195' cy='90' r='55' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/></mask><mask id='mab6'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/></mask></defs><rect x='10' y='10' width='300' height='160' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='125' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='195' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><text x='16' y='28' font-size='15' fill='currentColor'>ξ</text><text x='88' y='46' font-size='15' fill='currentColor'>A</text><text x='228' y='46' font-size='15' fill='currentColor'>B</text><text x='98' y='96' font-size='16' text-anchor='middle' fill='currentColor'>5</text><text x='160' y='96' font-size='16' text-anchor='middle' fill='currentColor'>6</text><text x='224' y='96' font-size='16' text-anchor='middle' fill='currentColor'>3</text><text x='32' y='158' font-size='16' text-anchor='middle' fill='currentColor'>2</text></svg>"
+     },
+     "type": "num",
+     "answer": 16,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "5+3+6+2=16",
+       "why": "add every region"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which region is shaded?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 180'><defs><mask id='mo7'><rect width='320' height='180' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='ma7'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='mb7'><rect width='320' height='180' fill='black'/><circle cx='195' cy='90' r='55' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/></mask><mask id='mab7'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/></mask></defs><rect x='10' y='10' width='300' height='160' fill='currentColor' fill-opacity='0.25' mask='url(#ma7)'/><rect x='10' y='10' width='300' height='160' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='125' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='195' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><text x='16' y='28' font-size='15' fill='currentColor'>ξ</text><text x='88' y='46' font-size='15' fill='currentColor'>A</text><text x='228' y='46' font-size='15' fill='currentColor'>B</text></svg>"
+     },
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(A\\cap B\\)",
+      "\\(A\\cap B'\\)",
+      "\\(A'\\)",
+      "\\(A\\cup B\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{inside A but outside B}",
+       "why": "A and not B: A ∩ B'"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Which region is shaded?",
+     "visual": {
+      "kind": "svg",
+      "svg": "<svg viewBox='0 0 320 180'><defs><mask id='mo8'><rect width='320' height='180' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='ma8'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/><circle cx='195' cy='90' r='55' fill='black'/></mask><mask id='mb8'><rect width='320' height='180' fill='black'/><circle cx='195' cy='90' r='55' fill='white'/><circle cx='125' cy='90' r='55' fill='black'/></mask><mask id='mab8'><rect width='320' height='180' fill='black'/><circle cx='125' cy='90' r='55' fill='white'/></mask></defs><rect x='10' y='10' width='300' height='160' fill='currentColor' fill-opacity='0.25' mask='url(#mo8)'/><rect x='10' y='10' width='300' height='160' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='125' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='195' cy='90' r='55' fill='none' stroke='currentColor' stroke-width='2'/><text x='16' y='28' font-size='15' fill='currentColor'>ξ</text><text x='88' y='46' font-size='15' fill='currentColor'>A</text><text x='228' y='46' font-size='15' fill='currentColor'>B</text></svg>"
+     },
+     "type": "mcq",
+     "answer": 2,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(A\\cup B\\)",
+      "\\(A\\cap B\\)",
+      "\\((A\\cup B)'\\)",
+      "\\(A'\\cap B\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{outside both circles}",
+       "why": "(A ∪ B)'"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "In a class of 30, 17 play football, 12 play tennis and 5 play both. How many play neither?",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "Use n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+     "solution": [
+      {
+       "tex": "n(F\\cup T)=17+12-5=24",
+       "why": "union formula"
+      },
+      {
+       "tex": "30-24=6",
+       "why": "neither"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "\\(n(\\xi)=40\\), \\(n(A)=25\\), \\(n(B)=18\\) and 3 elements are in neither set. Find \\(n(A\\cap B)\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 6,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "n(A\\cup B)=40-3=37",
+       "why": "inside the circles"
+      },
+      {
+       "tex": "n(A\\cap B)=25+18-37=6",
+       "why": "rearrange the union formula"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Counting the overlap in 'A only'. The overlap belongs to both sets.",
+    "Forgetting the students outside both circles.",
+    "Putting n(A) in the circle for 'A only': n(A) includes the overlap."
+   ],
+   "tip": "Fill the overlap first, then the rest of each circle, then the outside."
+  },
+  {
+   "id": "18-14",
+   "title": "Set builder notation",
+   "rule": {
+    "heading": "Set builder notation",
+    "points": [
+     "\\(\\{x:\\ \\text{condition}\\}\\) means 'the set of all x such that the condition holds'.",
+     "Example: \\(\\{x:\\ x\\text{ is even},\\ x<10\\}=\\{2,4,6,8\\}\\).",
+     "Read inequalities carefully: \\(<\\) excludes the end value, \\(\\le\\) includes it."
+    ],
+    "tex": [
+     "\\{x:\\ x\\text{ is prime},\\ x<20\\}"
+    ],
+    "visual": null
+   },
+   "examples": [
+    {
+     "level": "warm-up",
+     "question": "Write the set of even numbers less than 10 using set builder notation, and list its elements.",
+     "visual": null,
+     "board": [
+      {
+       "say": "Set builder notation describes a set using a rule. The format is curly brackets, x, a colon, then the condition. Read the colon as 'such that'.",
+       "write": "\\{x:\\ \\text{condition}\\}",
+       "mark": "highlight"
+      },
+      {
+       "say": "Our elements are even numbers that are less than ten. So the rule is x is even and x is less than ten.",
+       "write": "\\{x:\\ x\\text{ is even},\\ x<10\\}",
+       "mark": "circle"
+      },
+      {
+       "say": "Listing them: two, four, six, eight. I do not include ten, because it must be less than ten.",
+       "write": "\\{2,4,6,8\\}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\{x:\\ x\\text{ is even},\\ x<10\\}",
+       "why": "rule with two conditions"
+      },
+      {
+       "tex": "=\\{2,4,6,8\\}",
+       "why": "list elements"
+      }
+     ],
+     "answer": "\\(\\{x: x\\text{ is even}, x<10\\}=\\{2,4,6,8\\}\\)",
+     "label": "Set builder notation"
+    },
+    {
+     "level": "medium",
+     "question": "Write \\(\\{1,4,9,16,25\\}\\) in set builder notation.",
+     "visual": null,
+     "board": [
+      {
+       "say": "All of these are square numbers: one squared, two squared, up to five squared.",
+       "write": "1^2,2^2,3^2,4^2,5^2",
+       "mark": "underline"
+      },
+      {
+       "say": "But the set stops at twenty-five. It does not include thirty-six, so I need a second condition: x is less than or equal to twenty-five.",
+       "write": "x\\le25",
+       "mark": "circle"
+      },
+      {
+       "say": "So the rule has two conditions.",
+       "write": "\\{x:\\ x\\text{ is a square number},\\ x\\le25\\}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "\\text{all are square numbers}",
+       "why": "condition 1"
+      },
+      {
+       "tex": "\\text{largest is }25",
+       "why": "condition 2: x ≤ 25"
+      },
+      {
+       "tex": "\\{x:\\ x\\text{ is a square number},\\ x\\le25\\}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(\\{x: x\\text{ is a square number}, x\\le25\\}\\)"
+    },
+    {
+     "level": "medium",
+     "question": "List the elements of \\(\\{x:\\ x\\text{ is a multiple of }3,\\ x<15\\}\\).",
+     "visual": null,
+     "board": [
+      {
+       "say": "Multiples of three: three, six, nine, twelve, fifteen, and so on.",
+       "write": "3,6,9,12,15,\\ldots",
+       "mark": "underline"
+      },
+      {
+       "say": "The condition says less than fifteen, so fifteen itself is not included. Including it would be wrong.",
+       "write": "x<15",
+       "mark": "circle"
+      },
+      {
+       "say": "So the set is three, six, nine, twelve.",
+       "write": "\\{3,6,9,12\\}",
+       "mark": "box"
+      }
+     ],
+     "beautiful": [
+      {
+       "tex": "3,6,9,12,15,\\ldots",
+       "why": "multiples of 3"
+      },
+      {
+       "tex": "x<15\\Rightarrow\\text{exclude }15",
+       "why": "strict inequality"
+      },
+      {
+       "tex": "\\{3,6,9,12\\}",
+       "why": "answer"
+      }
+     ],
+     "answer": "\\(\\{3,6,9,12\\}\\)"
+    }
+   ],
+   "practice": [
+    {
+     "level": "warm-up",
+     "q": "Write as a set: multiples of 3 less than 15.",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "{3,6,9,12}",
+      "3,6,9,12",
+      "{ 3,6,9,12 }"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\{3,6,9,12\\}",
+       "why": "15 is not less than 15"
+      }
+     ]
+    },
+    {
+     "level": "warm-up",
+     "q": "\\(\\xi=\\{1,2,\\ldots,9\\}\\), \\(B=\\{1,3,5,7,9\\}\\). Find \\(B'\\) (type {a,b,...}).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "{2,4,6,8}",
+      "2,4,6,8",
+      "{ 2,4,6,8 }"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "B'=\\{2,4,6,8\\}",
+       "why": "the even numbers"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "List the elements of \\(\\{x:\\ x\\text{ is an integer},\\ -2\\le x<3\\}\\).",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "{-2,-1,0,1,2}",
+      "-2,-1,0,1,2",
+      "{ -2,-1,0,1,2 }"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "-2\\text{ is included},\\ 3\\text{ is not}",
+       "why": "≤ includes, < excludes"
+      },
+      {
+       "tex": "\\{-2,-1,0,1,2\\}",
+       "why": "answer"
+      }
+     ]
+    },
+    {
+     "level": "medium",
+     "q": "Find \\(n(A)\\) where \\(A=\\{x:\\ x\\text{ is prime},\\ x<20\\}\\).",
+     "visual": null,
+     "type": "num",
+     "answer": 8,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\{2,3,5,7,11,13,17,19\\}",
+       "why": "list the primes"
+      },
+      {
+       "tex": "n=8",
+       "why": "count"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Which is the set \\(\\{2,3,5,7,11\\}\\) in set builder notation?",
+     "visual": null,
+     "type": "mcq",
+     "answer": 1,
+     "tol": 0,
+     "unit": "",
+     "accept": [],
+     "options": [
+      "\\(\\{x:\\ x\\text{ is odd},\\ x<12\\}\\)",
+      "\\(\\{x:\\ x\\text{ is prime},\\ x<12\\}\\)",
+      "\\(\\{x:\\ x\\text{ is prime},\\ x<11\\}\\)",
+      "\\(\\{x:\\ x\\text{ is even},\\ x\\le11\\}\\)"
+     ],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{primes below 12}=2,3,5,7,11",
+       "why": "11<12 is included"
+      }
+     ]
+    },
+    {
+     "level": "exam",
+     "q": "Write \\(\\{5,10,15,20\\}\\) in set builder notation: \\(\\{x: x\\text{ is a multiple of }5,\\ x\\le\\ ?\\}\\). What is the number ?",
+     "visual": null,
+     "type": "text",
+     "answer": null,
+     "tol": 0,
+     "unit": "",
+     "accept": [
+      "20",
+      "x<=20",
+      "x≤20"
+     ],
+     "options": [],
+     "hint": "",
+     "solution": [
+      {
+       "tex": "\\text{largest element is }20",
+       "why": "x ≤ 20"
+      }
+     ]
+    }
+   ],
+   "traps": [
+    "Including the end value when the condition is a strict inequality (<).",
+    "Giving only one condition when the set has a start and an end.",
+    "Listing numbers outside the condition (e.g. 1 as a prime)."
+   ],
+   "tip": "Say it in words first: 'x is ..., and x is ...'."
+  }
+ ],
+ "recap": [
+  "Arithmetic nth term: \\(an+b\\) with \\(a\\) the common difference. Quadratic: second difference = \\(2a\\); subtract \\(an^2\\) and read off \\(bn+c\\).",
+  "Recurring decimals are rational: multiply to line up the tails, subtract, solve.",
+  "Simplify surds with the largest square factor; rationalise by multiplying top and bottom by the surd (or its conjugate).",
+  "Sets: \\(\\in\\), \\(\\cup\\), \\(\\cap\\), \\(A'\\), \\(\\subseteq\\), \\(n(A)\\); Venn diagrams must add up to \\(n(\\xi)\\).",
+  "Set builder notation: \\(\\{x:\\ \\text{condition}\\}\\)."
+ ],
+ "test": [
+  {
+   "level": "warm-up",
+   "q": "Find the nth term of \\(7, 11, 15, 19, \\ldots\\)",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "4n+3",
+    "3+4n",
+    "tn=4n+3"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "d=4,\\ 4n:\\ 4,8,12,16",
+     "why": "start"
+    },
+    {
+     "tex": "7-4=3",
+     "why": "constant"
+    },
+    {
+     "tex": "T_n=4n+3",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Find the nth term of \\(3, 6, 11, 18, 27, \\ldots\\)",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "n^2+2",
+    "n²+2",
+    "tn=n^2+2",
+    "2+n^2"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\text{1st: }3,5,7,9;\\ \\text{2nd: }2\\Rightarrow a=1",
+     "why": "find a"
+    },
+    {
+     "tex": "\\text{actual}-n^2=2,2,2,2,2",
+     "why": "subtract"
+    },
+    {
+     "tex": "T_n=n^2+2",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Write \\(0.\\overline{18}\\) as a fraction in its simplest form (type a/b).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "2/11"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "99x=18",
+     "why": "100x - x"
+    },
+    {
+     "tex": "x=\\tfrac{18}{99}=\\tfrac2{11}",
+     "why": "simplify"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "q": "Simplify \\(\\sqrt{98}\\).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "7√2",
+    "7sqrt2",
+    "7sqrt(2)",
+    "7*sqrt(2)",
+    "7\\sqrt{2}",
+    "7√(2)"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "98=49\\times2",
+     "why": "square factor"
+    },
+    {
+     "tex": "7\\sqrt2",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Rationalise the denominator of \\(\\dfrac{6}{\\sqrt3}\\).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "2√3",
+    "2sqrt3",
+    "2sqrt(3)",
+    "2*sqrt(3)",
+    "2\\sqrt{3}",
+    "2√(3)"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\dfrac6{\\sqrt3}\\times\\dfrac{\\sqrt3}{\\sqrt3}=\\dfrac{6\\sqrt3}{3}",
+     "why": "multiply"
+    },
+    {
+     "tex": "=2\\sqrt3",
+     "why": "answer"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "\\(\\xi=\\{1,2,\\ldots,10\\}\\), \\(A=\\{2,3,5,7\\}\\). Find \\(A'\\) (type {a,b,...}).",
+   "visual": null,
+   "type": "text",
+   "answer": null,
+   "tol": 0,
+   "unit": "",
+   "accept": [
+    "{1,4,6,8,9,10}",
+    "1,4,6,8,9,10",
+    "{ 1,4,6,8,9,10 }"
+   ],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\{1,4,6,8,9,10\\}",
+     "why": "everything in the universal set not in A"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "\\(n(\\xi)=36\\), \\(n(A)=20\\), \\(n(B)=14\\) and \\(n(A\\cap B)=6\\). How many elements are in neither set?",
+   "visual": null,
+   "type": "num",
+   "answer": 8,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "n(A\\cup B)=20+14-6=28",
+     "why": "union formula"
+    },
+    {
+     "tex": "36-28=8",
+     "why": "neither"
+    }
+   ]
+  },
+  {
+   "level": "exam",
+   "q": "Which of these is irrational?",
+   "visual": null,
+   "type": "mcq",
+   "answer": 2,
+   "tol": 0,
+   "unit": "",
+   "accept": [],
+   "options": [
+    "\\(\\sqrt{36}\\)",
+    "\\(0.\\overline{27}\\)",
+    "\\(\\sqrt{12}\\)",
+    "\\(\\tfrac{5}{8}\\)"
+   ],
+   "hint": "",
+   "solution": [
+    {
+     "tex": "\\sqrt{36}=6,\\ 0.\\overline{27}=\\tfrac3{11},\\ \\tfrac58",
+     "why": "rational"
+    },
+    {
+     "tex": "\\sqrt{12}=2\\sqrt3",
+     "why": "irrational"
+    }
+   ]
+  }
+ ]
+}
