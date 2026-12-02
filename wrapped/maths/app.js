@@ -497,58 +497,85 @@ async function pageHome(){
   await loadIndex();
   const nextUp = CH.find(c => INDEX[c.id] && chProgress(c.id) < 1) || CH[0];
   const sections = Object.values(INDEX).reduce((a,c)=>a+c.sections,0), qs = Object.values(INDEX).reduce((a,c)=>a+c.practice+c.test,0);
-  app.innerHTML = `
-  <section class="hero">
-    <div class="hero-grid">
-    <div class="hside l">
-      <div class="float f1 go" onclick="location.hash='#/how'" title="how it works">${win('the rule', `<div class="cyc"><div style="--i:0"><b>adding fractions</b><span>same bottom number first, then add the tops.</span></div><div style="--i:1"><b>pythagoras</b><span>a² + b² = c². c is the longest side.</span></div><div style="--i:2"><b>gradient</b><span>rise ÷ run. how steep, as one number.</span></div></div>`)}<span class="perch" style="right:0.41em;top:-0.88em;font-size:2.43em">🦖</span></div>
-      <div class="float k1 doodle">π</div>
-      <div class="float lp" style="rotate:-9deg"><div class="stamp item"><svg viewBox="0 0 10 10" width="58" height="58" shape-rendering="crispEdges"><rect x="3" y="1" width="1" height="1" fill="#16296b"/><rect x="4" y="1" width="1" height="1" fill="#16296b"/><rect x="5" y="1" width="1" height="1" fill="#16296b"/><rect x="6" y="1" width="1" height="1" fill="#16296b"/><rect x="2" y="2" width="1" height="1" fill="#16296b"/><rect x="3" y="2" width="1" height="1" fill="#2548b8"/><rect x="4" y="2" width="1" height="1" fill="#2548b8"/><rect x="5" y="2" width="1" height="1" fill="#4a74e8"/><rect x="6" y="2" width="1" height="1" fill="#2548b8"/><rect x="7" y="2" width="1" height="1" fill="#16296b"/><rect x="1" y="3" width="1" height="1" fill="#16296b"/><rect x="2" y="3" width="1" height="1" fill="#2548b8"/><rect x="3" y="3" width="1" height="1" fill="#4a74e8"/><rect x="4" y="3" width="1" height="1" fill="#2548b8"/><rect x="5" y="3" width="1" height="1" fill="#2548b8"/><rect x="6" y="3" width="1" height="1" fill="#2548b8"/><rect x="7" y="3" width="1" height="1" fill="#2548b8"/><rect x="8" y="3" width="1" height="1" fill="#16296b"/><rect x="1" y="4" width="1" height="1" fill="#16296b"/><rect x="2" y="4" width="1" height="1" fill="#2548b8"/><rect x="3" y="4" width="1" height="1" fill="#2548b8"/><rect x="4" y="4" width="1" height="1" fill="#2548b8"/><rect x="5" y="4" width="1" height="1" fill="#cfe0ff"/><rect x="6" y="4" width="1" height="1" fill="#2548b8"/><rect x="7" y="4" width="1" height="1" fill="#2548b8"/><rect x="8" y="4" width="1" height="1" fill="#16296b"/><rect x="1" y="5" width="1" height="1" fill="#16296b"/><rect x="2" y="5" width="1" height="1" fill="#4a74e8"/><rect x="3" y="5" width="1" height="1" fill="#2548b8"/><rect x="4" y="5" width="1" height="1" fill="#2548b8"/><rect x="5" y="5" width="1" height="1" fill="#2548b8"/><rect x="6" y="5" width="1" height="1" fill="#2548b8"/><rect x="7" y="5" width="1" height="1" fill="#4a74e8"/><rect x="8" y="5" width="1" height="1" fill="#16296b"/><rect x="1" y="6" width="1" height="1" fill="#16296b"/><rect x="2" y="6" width="1" height="1" fill="#2548b8"/><rect x="3" y="6" width="1" height="1" fill="#2548b8"/><rect x="4" y="6" width="1" height="1" fill="#cfe0ff"/><rect x="5" y="6" width="1" height="1" fill="#2548b8"/><rect x="6" y="6" width="1" height="1" fill="#2548b8"/><rect x="7" y="6" width="1" height="1" fill="#2548b8"/><rect x="8" y="6" width="1" height="1" fill="#16296b"/><rect x="2" y="7" width="1" height="1" fill="#16296b"/><rect x="3" y="7" width="1" height="1" fill="#2548b8"/><rect x="4" y="7" width="1" height="1" fill="#2548b8"/><rect x="5" y="7" width="1" height="1" fill="#2548b8"/><rect x="6" y="7" width="1" height="1" fill="#4a74e8"/><rect x="7" y="7" width="1" height="1" fill="#16296b"/><rect x="3" y="8" width="1" height="1" fill="#16296b"/><rect x="4" y="8" width="1" height="1" fill="#16296b"/><rect x="5" y="8" width="1" height="1" fill="#16296b"/><rect x="6" y="8" width="1" height="1" fill="#16296b"/></svg><div class="hand">la peace</div></div><div class="cap">stuck? breathe.</div></div>
-      <div class="float k3 doodle o">√9 = 3</div>
-      <div class="float f3"><div class="stamp"><div>IGCSE<b>0580</b>EXTENDED</div></div><span class="perch" style="right:-0.28em;top:-0.21em;font-size:2.00em">🦕</span></div>
-    </div>
-    <div class="core">
-      <h1>maths <span class="u">iceman<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path pathLength="1" d="M3 14 C 50 4, 120 4, 197 10" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span></h1>
-      <p class="sub"><span class="hand" style="font-size:26px;color:var(--pen-red)">menace to math <span style="font-size:.7em;opacity:.8">(maths shivering its timbers rn)</span></span><br>igcse maths, explained like a great teacher would: <span class="hand" style="font-size:22px;color:var(--blue-ink)">one step at a time, with you (and a pigeon, probably).</span></p>
-      <div class="ctas"><a class="btn primary" href="#/c/${nextUp.id}">${Object.keys(S.done).length ? '▶ continue · ch '+nextUp.id : '▶ start chapter 1'}</a><a class="btn" href="#/how">how it works</a></div>
-      <div class="fine">cambridge igcse 0580 · 27 chapters · free, no account · 🦖 dinosaurs were bad at maths. you won't be · 🐦 the pigeon knows what x is</div>
-      <div class="baz-trigger"><span class="baz-art">${BAZOOKA_SVG}</span><span class="baz-btn"><span class="spk s1">✨</span><span class="spk s2">✦</span><span class="spk s3">✨</span><button class="btn small" onclick="openFight()">💥 click me</button></span></div>
-    </div>
-    <div class="hside r">
-      <div class="float f2 go" onclick="location.hash='#/how'" title="how it works">${win('worked example', `<div class="mini-board"><span class="ln" style="--i:0">3x − 5 = 16</span><span class="ln" style="--i:1">3x = 21 <span style="color:var(--pen-red)">← +5 both sides</span></span><span class="ln circ" style="--i:2"><span style="border:2px solid var(--pen-red);border-radius:50%;padding:0 6px">x = 7</span></span></div>`)}<span class="perch" style="left:0.65em;top:-0.93em;font-size:2.00em;scale:-1 1">🐦</span></div>
-      <div class="float k2 doodle o">x²</div>
-      <div class="float ls" style="rotate:7deg"><div class="stamp item"><svg viewBox="0 0 10 10" width="58" height="58" shape-rendering="crispEdges"><rect x="8" y="1" width="1" height="1" fill="#4a2f12"/><rect x="9" y="1" width="1" height="1" fill="#9a6b2f"/><rect x="7" y="2" width="1" height="1" fill="#4a2f12"/><rect x="8" y="2" width="1" height="1" fill="#9a6b2f"/><rect x="9" y="2" width="1" height="1" fill="#9a6b2f"/><rect x="6" y="3" width="1" height="1" fill="#4a2f12"/><rect x="7" y="3" width="1" height="1" fill="#9a6b2f"/><rect x="8" y="3" width="1" height="1" fill="#9a6b2f"/><rect x="5" y="4" width="1" height="1" fill="#4a2f12"/><rect x="6" y="4" width="1" height="1" fill="#9a6b2f"/><rect x="7" y="4" width="1" height="1" fill="#9a6b2f"/><rect x="4" y="5" width="1" height="1" fill="#4a2f12"/><rect x="5" y="5" width="1" height="1" fill="#9a6b2f"/><rect x="6" y="5" width="1" height="1" fill="#9a6b2f"/><rect x="3" y="6" width="1" height="1" fill="#4a2f12"/><rect x="4" y="6" width="1" height="1" fill="#9a6b2f"/><rect x="5" y="6" width="1" height="1" fill="#9a6b2f"/><rect x="2" y="7" width="1" height="1" fill="#4a2f12"/><rect x="3" y="7" width="1" height="1" fill="#9a6b2f"/><rect x="4" y="7" width="1" height="1" fill="#9a6b2f"/><rect x="1" y="8" width="1" height="1" fill="#4a2f12"/><rect x="2" y="8" width="1" height="1" fill="#9a6b2f"/><rect x="3" y="8" width="1" height="1" fill="#9a6b2f"/><rect x="0" y="9" width="1" height="1" fill="#4a2f12"/><rect x="1" y="9" width="1" height="1" fill="#9a6b2f"/></svg><div class="hand">la stik</div></div><div class="cap">poke the question.</div><span class="perch" style="right:-0.23em;top:-0.84em;font-size:1.86em;scale:-1 1">🐦</span></div>
-      <div class="float k4 doodle">∠ 90°</div>
-      <div class="float f4 go" onclick="location.hash='#/how'" title="how it works">${win('✨ bootiful version', `<div class="mini-steps"><div>3x − 5 = 16</div><div>3x = 21</div><div style="color:var(--blue-ink);font-weight:600">x = 7 ✓</div></div>`)}</div>
-    </div>
+  const done = Object.keys(S.done).length, testsN = Object.keys(S.tests).length;
+  const chDone = CH.filter(c => INDEX[c.id] && chProgress(c.id) >= 1).length;
+  const power = sections ? Math.round(done / sections * 1000) : 0;
+  const ACC = {number:'coral', algebra:'lilac', graphs:'lime', geometry:'lime', stats:'coral'};
+  const RAMP = {coral:'thermal', lilac:'violet', lime:'lime'};
+  const filt = S.filter || 'all';
+  const chips = [['all','All'],['recap','Iceman Recap'],['number','Number'],['algebra','Algebra'],['geometry','Geometry'],['stats','Stats']];
+  const tile = (href, label, ramp, seed, glyph) => `<a class="ag-tile" href="${href}"><span class="ag-tile__art" data-ag-field="corners" data-ag-field-ramp="${ramp}" data-ag-field-seed="${seed}" data-ag-field-blur="3"><span class="mt-glyph">${glyph}</span></span><span>${label}</span></a>`;
+  const loop = LOOP_CARDS.slice(0,4).map((c,i) => { const acc = ['coral','lilac','lime','coral'][i]; return `<div class="ag-storytile ag-accent-${acc} mt-loop"><div class="ag-field" data-ag-field="${i%2?'corners':'blobs'}" data-ag-field-ramp="${RAMP[acc]}" data-ag-field-seed="${i*3+1}"></div><div><div class="ag-label mt-step">step ${i+1}</div><h3 class="ag-h3">${esc(c.t)}</h3><p class="mt-loop-p">${esc(c.d)}</p></div></div>`; }).join('');
+  const course = PARTS.filter(p => filt==='all' || filt==='recap' || p.unit===filt || (filt==='algebra' && p.unit==='graphs')).map(p => { const acc = ACC[p.unit];
+    return `<div class="mt-part ag-accent-${acc}"><h3 class="ag-kicker">${esc(p.name.replace(/^part \d+ · /,''))}</h3><div class="mt-grid">${p.ids.map(id => { const c = CH[id-1], ok = !!INDEX[id], pr = chProgress(id);
+      return `<a class="ag-storytile mt-ch ${ok?'':'soon'}" href="#/c/${id}" data-ag-reveal style="--i:${id%6}"><div class="ag-field" data-ag-field="${id%3===0?'corners':'blobs'}" data-ag-field-ramp="${RAMP[acc]}" data-ag-field-seed="${id*1.7}"></div>
+        <div class="mt-ch-in"><span class="mt-ch-num">${pad(id)}</span><h4 class="ag-h4">${esc(c.title)}</h4>
+        <div class="ag-check">${!ok?'coming soon':pr>=1?'<svg width="16" height="16" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg> Chapter done':pr>0?Math.round(pr*100)+'% through':`${INDEX[id].sections} sections`}</div></div></a>`; }).join('')}</div></div>`; }).join('');
+
+  app.innerHTML = `<div class="mt-home">
+  <div class="ag-chips mt-chips">${chips.map(([k,l]) => `<button class="ag-chip" aria-pressed="${filt===k}" data-filter="${k}">${l}</button>`).join('')}</div>
+
+  <div class="ag-tiles mt-tiles">
+    ${tile(`#/c/${nextUp.id}`, done ? `Continue · ch ${nextUp.id}` : 'Start chapter 1', 'violet', 2, '▶')}
+    ${tile('#/how', 'How it works', 'thermal', 5, '?')}
+    ${tile(`#/c/${nextUp.id}/test`, `Chapter ${nextUp.id} test`, 'lime', 8, '✓')}
+    ${tile('#/review', 'Your mistakes', 'thermal', 11, '↺')}
+    ${tile('javascript:openFight()', 'x vs y fight', 'violet', 14, '💥')}
+    ${tile('#recap', 'Your Iceman Recap', 'lime', 17, '❄')}
+  </div>
+
+  <section class="ag-iris-frame mt-banner" data-ag-field="ripples" data-ag-field-ramp="violet" data-ag-field-bg="#16141c">
+    <div class="mt-banner-in">
+      <h1 class="ag-display">maths iceman</h1>
+      <p class="ag-lede">menace to math. igcse 0580, one step at a time — with you (and a pigeon, probably).</p>
+      <a class="ag-btn" href="#/c/${nextUp.id}">${done ? "Let's keep going" : "Let's go"}</a>
     </div>
   </section>
 
-  <section class="section" id="loop">
-    <div class="section-head"><span class="tag">the loop</span><h2>every topic, the way a goated teacher teaches it</h2><p>rule, worked example, clean version, your turn. on repeat until it clicks.</p></div>
-    ${deck(LOOP_CARDS.slice(0,4))}
+  <section class="mt-sec" id="loop">
+    <h2 class="ag-h2 ag-accent-lilac">The loop</h2>
+    <p class="mt-sub">rule, worked example, clean version, your turn. on repeat until it clicks.</p>
+    <div class="ag-carousel mt-carousel">${loop}</div><div class="ag-dots"></div>
   </section>
 
-  <section class="section" id="course" style="padding-top:20px">
-    <div class="section-head"><span class="tag">the course</span><h2>start at chapter 1. i'll hold your hand.</h2><p>27 chapters, each one building on the last.</p></div>
-    <div class="path">${PARTS.map(p => `
-      <div class="unit-label"><i style="background:var(--u-${p.unit})"></i>${p.name}</div>
-      <div class="unit-row">${p.ids.map(id => { const c = CH[id-1], ok = !!INDEX[id], pr = chProgress(id);
-        return `<a class="ch-card ${ok?'':'soon'}" style="--u:var(--u-${p.unit})" href="#/c/${id}">${win(ok ? `${INDEX[id].sections} sections · ${INDEX[id].practice} questions` : 'coming soon', `<div class="num">${pad(id)}</div><div class="t">${esc(c.title)}</div><div class="meta">${ok?`<span class="bar"><i style="width:${Math.round(pr*100)}%"></i></span><span>${pr>=1?'done ✓':Math.round(pr*100)+'%'}</span>`:''}</div>`)}</a>`; }).join('')}</div>`).join('')}
+  <section class="mt-sec" id="course">
+    <h2 class="ag-h2 ag-accent-lime">The course</h2>
+    <p class="mt-sub">27 chapters, each one building on the last. start at 1, i'll hold your hand.</p>
+    ${course}
+  </section>
+
+  <section class="mt-sec mt-stats ag-accent-coral" data-ag-field="bands" data-ag-field-ramp="aurora" data-ag-field-params="0,.42,.09,0" data-ag-field-amp=".9">
+    <p class="ag-kicker">Speaking of questions, there are</p>
+    <div class="ag-bignum" data-ag-count="${qs||0}">0</div>
+    <p class="ag-lede">to try, across <b>${sections}</b> bite-size sections and <b>27</b> chapters.</p>
+  </section>
+
+  <section class="mt-sec mt-recap" id="recap">
+    <h2 class="ag-h2 ag-accent-lilac">Your Iceman Recap</h2>
+    <p class="mt-sub">your progress lives on this device. here's your card.</p>
+    <div class="mt-recap-row">
+      <div class="ag-holo"><div class="ag-holo__card">
+        <div class="ag-holo__spine"><div class="ag-holo__series v"><span class="dot"></span>ICEMAN 0580</div><div class="ag-holo__rank v">${chDone ? chDone + (chDone===1?'st':chDone===2?'nd':chDone===3?'rd':'th') + ' chapter cleared' : 'rookie season'}</div><div class="ag-holo__serial v">${String(power).padStart(3,'0')}</div></div>
+        <div class="ag-holo__body"><div class="ag-holo__photo mt-photo"><span>🧊</span></div><div class="ag-holo__name">You</div><div class="ag-holo__rule"></div>
+          <dl class="ag-holo__stats"><div><dt>Sections</dt><dd>${done}</dd></div><div><dt>Maths power</dt><dd>${power}<small>/1000</small></dd></div><div><dt>Streak</dt><dd>${S.streak.n||0}<small> days</small></dd></div><div><dt>Tests</dt><dd>${testsN}</dd>${testsN?'':'<span class="ag-tag">soon</span>'}</div></dl></div></div></div>
+      <div class="mt-party ag-accent-lilac" data-ag-field="halo" data-ag-field-ramp="plum" data-ag-field-bg="#25222f" data-ag-field-params=".0,-.2,.3,0" data-ag-field-amp=".4">
+        <span class="ag-boxlabel">vrehaan's class</span>
+        <h3 class="ag-h4">Most Likely to Beat the Pigeon</h3>
+        <p class="mt-party-p">a pigeon sat on my homework once and got 9/10. one section a day and you're past it.</p>
+        <div class="ag-object ag-object--glow" data-ag-object="keychain" data-ag-charm="star"></div>
+      </div>
     </div>
   </section>
 
-  <div class="stats"><div><b>27</b><span>chapters</span></div><div><b>${sections||'—'}</b><span>bite-size sections</span></div><div><b>${qs||'—'}</b><span>questions to try</span></div><div><b>0580</b><span>cambridge igcse extended, 2026–28</span></div></div>
-
-  <section class="section">
-    <div class="note">${win('a note from vrehaan', `
-      <p>everyone has the same textbook, yet very few people actually <span class="hl">get</span> maths.</p>
-      <p>we think it's a teaching problem. a wall of worked solutions doesn't teach you. watching someone <b>think</b> through it does: the rule, the working step by step, then the clean version, then you try one straight away.</p>
-      <p>so that's all this is. press start and do one section a day. a pigeon sat on my homework once and got 9/10. be better than the pigeon.</p>
-      <div class="sig">vrehaan 🦖 ✎</div>`)}</div>
+  <section class="mt-sec mt-note ag-accent-coral">
+    <span class="ag-label">a note from vrehaan</span>
+    <p class="ag-h3">everyone has the same textbook, yet very few people actually get maths.</p>
+    <p class="mt-sub">a wall of worked solutions doesn't teach you. watching someone <b>think</b> through it does: the rule, the working step by step, then the clean version, then you try one straight away. so that's all this is. press start and do one section a day.</p>
   </section>
-  <footer><span class="hand" style="font-size:20px">maths iceman</span> · 🐦 coo coo · made for cambridge igcse maths 0580 · your progress stays on this device</footer>`;
-  wireDecks();
+  <footer class="mt-foot"><span>maths iceman</span><span>cambridge igcse 0580 · progress stays on this device · 🐦 coo coo</span></footer>
+  </div>`;
+  app.querySelectorAll('[data-filter]').forEach(b => b.onclick = () => { S.filter = b.dataset.filter; save(); if (b.dataset.filter==='recap') { pageHome().then(()=>$('#recap').scrollIntoView({behavior:'smooth'})); } else pageHome(); });
+  window.Afterglow && Afterglow.init(app); window.Afterglow3D && Afterglow3D.initObjects(app);
 }
 
 function pageHow(){
@@ -569,8 +596,8 @@ async function pageChapter(id){
   const firstOpen = L.sections.findIndex((s,k) => !S.done[`${id}-${k+1}`]);
   app.innerHTML = `<div class="lesson">${sidebar(L, id, null)}
     <div class="stream">
-      <div class="stage"><div class="crumb"><a href="#/">course</a> / chapter ${id}</div>
-        <h1 class="sec-title">${esc(L.title)}</h1><p style="color:var(--muted);margin:6px 0 0">${esc(L.tagline||'')}</p></div>
+      <div class="stage mt-chhead ag-accent-${({number:'coral',algebra:'lilac',graphs:'lime',geometry:'lime',stats:'coral'})[UNIT_OF[id]]||'lilac'}" data-ag-field="blobs" data-ag-field-ramp="${({number:'thermal',algebra:'violet',graphs:'lime',geometry:'lime',stats:'thermal'})[UNIT_OF[id]]||'violet'}" data-ag-field-seed="${id}"><div class="crumb"><a href="#/">course</a> / chapter ${id}</div><div class="ag-bignum mt-chnum">${pad(id)}</div>
+        <h1 class="sec-title ag-h1">${esc(L.title)}</h1><p style="color:var(--muted);margin:6px 0 0">${esc(L.tagline||'')}</p></div>
       <div class="say-row stage"><div class="who">v</div><div class="bubble">${txt(L.intro)}</div></div>
       ${win('chapter outline', `<ol style="margin:0;padding-left:20px;display:grid;gap:8px">${L.sections.map((s,k)=>`<li><a href="#/c/${id}/s/${k+1}" style="text-decoration:none">${txt(s.title)}</a> ${S.done[`${id}-${k+1}`]?'<span class="tag warm-up">done</span>':''} <span style="color:var(--faint);font-size:12px">· ${s.examples.length} example${s.examples.length>1?'s':''} · ${s.practice.length} questions</span></li>`).join('')}</ol>`, 'stage')}
       <div class="continue stage"><a class="btn primary" href="#/c/${id}/s/${firstOpen<0?1:firstOpen+1}">${firstOpen<0?'↺ go again':firstOpen===0?'▶ start the first section':'▶ continue: section '+(firstOpen+1)}</a><a class="btn" href="#/c/${id}/test">chapter test</a></div>
@@ -708,9 +735,9 @@ async function pageTest(id){
   const end = () => {
     S.tests[id] = Math.max(S.tests[id]||0, Math.round(score/items.length*100)); save(); bumpStreak();
     const pct = Math.round(score/items.length*100);
-    const el = h(win('results', `<div class="test-summary"><div class="big-score">${score}/${items.length}</div><p>${pct>=80?'brilliant. you\'ve got this chapter.':pct>=50?'solid. redo the sections you wobbled on.':'that\'s okay. go back through the board examples, then try again.'}</p>
+    const el = h(win('results', `<div class="test-summary"><div class="ag-holo mt-score"><div class="ag-holo__card"><div class="ag-holo__spine"><div class="ag-holo__series v"><span class="dot"></span>CH ${pad(id)} TEST</div><div class="ag-holo__rank v">${pct>=80?'top marks':pct>=50?'solid run':'warm-up round'}</div><div class="ag-holo__serial v">${pct}</div></div><div class="ag-holo__body"><div class="ag-holo__photo mt-photo"><span>${pct>=80?'🏆':pct>=50?'🧊':'🐦'}</span></div><div class="ag-holo__name">${score}/${items.length}</div><div class="ag-holo__rule"></div><dl class="ag-holo__stats"><div><dt>Score</dt><dd>${pct}%</dd></div><div><dt>Chapter</dt><dd>${pad(id)}</dd></div></dl></div></div></div><div class="big-score" hidden>${score}/${items.length}</div><p>${pct>=80?'brilliant. you\'ve got this chapter.':pct>=50?'solid. redo the sections you wobbled on.':'that\'s okay. go back through the board examples, then try again.'}</p>
       <div class="continue">${id<27?`<a class="btn primary" href="#/c/${id+1}">next chapter: ${esc(CH[id].title)} →</a>`:''}<a class="btn" href="#/review">review mistakes</a><a class="btn ghost" href="#/c/${id}/test" onclick="setTimeout(()=>dispatchEvent(new HashChangeEvent('hashchange')),0)">↺ retake</a></div></div>`, 'stage'));
-    stream.append(el); el.scrollIntoView({behavior:'smooth', block:'center'});
+    stream.append(el); window.Afterglow && Afterglow.init(el); el.scrollIntoView({behavior:'smooth', block:'center'});
   };
   items.length ? showQ() : end();
 }
@@ -745,6 +772,7 @@ async function route(){
   } else if (m[0]==='how') pageHow();
   else if (m[0]==='review') await pageReview();
   else await pageHome();
+  window.Afterglow && Afterglow.init(app);
   if (!location.hash.includes('/s/')) scrollTo({top:0, behavior:'auto'});
   else scrollTo({top:0});
   paintBar();
