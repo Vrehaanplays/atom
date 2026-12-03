@@ -1,8 +1,15 @@
 # AFTERGLOW — design system spec for AI agents
 
-Afterglow is a dark, grainy, light-leak design language for **year-in-review / story-driven** apps:
-neutral-black screens, one neon accent per screen, ultra-wide heavy type, heat-map light fields,
-holographic trading cards and glowing chrome collectibles. It is written to be **used by an agent**:
+Afterglow is a dark, grainy, light-leak **style** — a set of materials and a mood — that can be
+applied to *any* app: neutral night ground under film grain, one dusty-pastel accent per screen,
+ultra-wide heavy type, soft heat-map light pooling behind whatever matters, iridescent foil edges,
+glow, and the occasional collectible object.
+
+**It is a style, not a UI.** Afterglow was distilled from a year-in-review story experience, but
+you must not turn every app into a story player with chips and tiles. When you skin an existing
+app, keep *its* layout, components and personality and change only the materials (§0). The story
+player, revisit tiles, chips and holo cards in §4–§5 are optional patterns for apps that genuinely
+need them, not a template. It is written to be **used by an agent**:
 every rule below is a decision, not a suggestion. If something is not specified, pick the option
 that keeps a screen calm and lets one thing glow.
 
@@ -14,6 +21,40 @@ Files (load in this order):
 <script type="module" src="afterglow-3d.js"></script>   <!-- only if you use .ag-object -->
 ```
 `<body class="ag ag-grain-global">` — always. `tokens.json` mirrors every CSS variable.
+
+---
+
+## 0. Style transplant — what "Afterglow" actually is
+
+### The mood (read this before any rule)
+It is **late at night**. The screen is a photo of light in a dark room, shot on grainy film. Nothing
+is lit evenly: light pools *behind* the one thing that matters and the edges fall away into
+darkness. Colours are **dusty and analog**, never digital neon. Objects feel **precious and
+tactile**, like foil, chrome or a holographic sticker you'd keep. Type is **loud but short**:
+one wide, heavy line in a pastel accent, with quiet small text under it. Everything **drifts and
+breathes**; things arrive with a spring. The voice is **wry, warm and second-person**.
+
+### Keep vs change
+When applying Afterglow to an app that already exists:
+
+| keep (the app's UI) | change (the materials) |
+|---|---|
+| page structure, routes, layout grid, information density | ground → `--ag-ground` + global grain (`ag ag-grain-global` on body) |
+| every component type: windows, cards, sidebars, lists, boards, decks, stickers | surfaces → dark glass (`rgba(30,30,33,.86)` + blur) with an **iridescent foil hairline** (conic `#a0a1f2→#e9d498→#cfe487→#8fc7f0→#ec9a8e`, masked to 1px) and a deep soft shadow |
+| the app's personality: handwriting, doodles, mascots, stamps, jokes | handwriting and doodles are **written in light** (accent colour + `text-shadow` glow); stamps/badges become **holographic foil** (conic border, foil-gradient text) |
+| copy and voice | headings → Archivo 125% / 800 / −.035em in the screen accent |
+| interaction model | primary button → white pill; secondary → frosted pill (`rgba(255,255,255,.1)` + blur); kicker tags → boxed label |
+| colour *meaning* (e.g. a colour per unit/topic) | remap each colour to its dusty pastel twin (`#ec9a8e #a0a1f2 #cfe487 #94d8e5 #dc7f8e #e9c46a`) |
+| | big numbers → display type in accent with glow; count up on reveal |
+| | light: one `data-ag-field` behind the focal element per view, edges masked to nothing (`mask: radial-gradient(closest-side,#000 62%,transparent)`) so it never shows a rectangle |
+| | each route/screen picks ONE accent; tint the page with a faint wash of it from above |
+
+Worked example: `../maths/afterglow-skin.css` + `../maths/skin.js` — the original app's
+`app.js` is untouched; the skin only remaps tokens, restyles classes and adds light after each render.
+
+Anti-patterns: replacing an app's home with chips + tiles + a banner; wrapping content in story
+slides that the app never had; adding trading cards, keychains or "Most Likely To…" superlatives to
+an app that has no recap moment; deleting the app's mascots or handwriting to look "on-brand".
 
 ---
 
@@ -63,12 +104,12 @@ Any element becomes a living light field. Shapes (the reference screen each one 
 
 | shape | looks like | default params `P=[a,b,c,d]` |
 |---|---|---|
-| `blobs` | neon heat blobs drifting along an edge (story tiles) | `[size, centreY, spreadY]` |
+| `blobs` | dusty heat blobs drifting along an edge (story tiles) | `[size, centreY, spreadY]` |
 | `corners` | blobs tucked into the corners | `[size]` |
 | `ripples` | sound-wave crescents above & below centre (hero banner) | `[frequency, centreY]` |
 | `bands` | wavy spectral ribbons top + bottom ("you listened to 148") | `[_, yOffset, thickness]` |
 | `capsule` | glowing stadium ring ("one way ticket") | `[radius, halfHeight, glowWidth]` |
-| `swirl` | neon contour ribbons from warped noise (top albums) | `[scale, yMask, maskStrength]` |
+| `swirl` | glowing contour ribbons from warped noise (top albums) | `[scale, yMask, maskStrength]` |
 | `halo` | soft ring/bloom behind an object (heart tin, party) | `[radius, centreY, width]` |
 | `rings` | concentric vortex rings | `[frequency, centreY, strength]` |
 

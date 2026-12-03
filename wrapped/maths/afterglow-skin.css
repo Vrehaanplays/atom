@@ -1,0 +1,207 @@
+/* ==========================================================================
+   maths iceman × AFTERGLOW — a style transplant
+   The app keeps its own UI: menubar, floating windows, stamps, doodles,
+   handwriting, the board, the deck, the course path. Only the *materials*
+   change: night ground, film grain, dusty light, iridescent foil hairlines,
+   glow, wide heavy display type, white pills.
+   ========================================================================== */
+
+/* ---- 1. remap the app's own tokens (both themes) ---- */
+:root,:root[data-theme]{
+  --bg:var(--ag-ground); --ink:var(--ag-text); --muted:var(--ag-mute); --faint:#7c7c80; --line:rgba(255,255,255,.07);
+  --win:rgba(30,30,33,.86); --bar:transparent;
+  --shadow:0 30px 60px -28px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.03);
+  --blue:var(--ag-lilac); --blue-ink:var(--ag-lilac); --bubble:#26243a; --bubble-line:transparent;
+  --hl:rgba(207,228,135,.28); --cream:#17171a; --pen:#b9baf7; --pen-red:#ec9a8e; --navy:#1d1d22;
+  --good:var(--ag-lime); --good-bg:rgba(207,228,135,.09); --bad:var(--ag-coral); --bad-bg:rgba(236,154,142,.09);
+  /* unit colours: the reference's dusty pastels, never pure RGB */
+  --u-number:#ec9a8e; --u-algebra:#a0a1f2; --u-graphs:#cfe487; --u-geometry:#94d8e5; --u-stats:#dc7f8e;
+  --radius:16px; --head:var(--ag-font-display); color-scheme:dark;
+}
+#themeToggle{display:none!important}
+body{background:var(--ag-ground);font-family:var(--ag-font-body);font-size:15.5px}
+
+/* night sky: a dusty wash of the screen's accent from above, the way every
+   reference screen is lit from somewhere off-frame */
+body{position:relative}
+body::before{content:"";position:absolute;left:0;right:0;top:0;height:1100px;z-index:-1;pointer-events:none;
+  background:radial-gradient(120% 60% at 50% -12%,color-mix(in srgb,var(--ag-accent) 18%,#111) 0,color-mix(in srgb,var(--ag-accent) 6%,#111) 38%,transparent 70%)}
+
+/* ---- 2. type: wide, heavy, tight display; quiet body ---- */
+h1,h2,h3{font-family:var(--ag-font-display);font-stretch:125%;font-weight:800;letter-spacing:-.035em}
+
+/* ---- 3. menubar: frosted night glass ---- */
+.menubar{height:52px;background:rgba(17,17,17,.62);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);font-size:14px;box-shadow:0 1px 0 rgba(255,255,255,.05)}
+.mb-brand{font:800 16px/1 var(--ag-font-display);font-stretch:125%;letter-spacing:-.04em}
+.mb-nav a{color:var(--ag-mute)}
+.mb-nav a.on,.mb-nav a:hover{color:#fff}
+.mb-cta{background:#fff;color:#111!important;border-radius:999px;padding:8px 16px;font-weight:700;text-decoration:none}
+#voiceToggle{background:rgba(255,255,255,.08)!important;border:0!important;color:#fff!important;border-radius:999px!important}
+.mb-streak{color:var(--ag-coral);font-weight:700}
+
+/* ---- 4. windows: dark glass with an iridescent foil hairline + glow ---- */
+.win{background:var(--win);border:0;border-radius:var(--radius);box-shadow:var(--shadow);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.win::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;z-index:3;
+  background:conic-gradient(from 210deg,#a0a1f2,#e9d498,#cfe487,#8fc7f0,#ec9a8e,#a0a1f2);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55}
+.win-bar{background:transparent;border-bottom:1px solid rgba(255,255,255,.05)}
+.lights i{width:10px;height:10px;background:#ec9a8e;box-shadow:0 0 8px rgba(236,154,142,.6)}
+.lights i.y{background:#e9c46a;box-shadow:0 0 8px rgba(233,196,106,.5)}
+.lights i.g{background:#a5c19a;box-shadow:0 0 8px rgba(165,193,154,.5)}
+.win-title{font:800 10.5px/1 var(--ag-font-display);font-stretch:125%;letter-spacing:.02em;text-transform:uppercase;color:var(--ag-mute)}
+
+/* ---- 5. controls: white pills, frosted pills, outlined box labels ---- */
+.btn{border:0;background:rgba(255,255,255,.1);color:#fff;font-weight:700;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn:hover{transform:scale(1.04);box-shadow:none;background:rgba(255,255,255,.16)}
+.btn:active{transform:scale(.96)}
+.btn.primary,.hero .btn.primary{background:#fff;color:#111;border:0;box-shadow:0 0 0 0 transparent}
+.btn.primary:hover,.hero .btn.primary:hover{background:#fff;box-shadow:0 0 28px -4px color-mix(in srgb,var(--ag-accent) 70%,transparent)}
+.btn.ghost{background:transparent;color:var(--ag-mute)}
+.tag{background:transparent;border:1.5px solid currentColor;border-radius:999px;font-weight:700;color:var(--ag-mute)}
+.tag.warm-up{color:var(--ag-lime);border-color:currentColor}
+.tag.medium{color:#e9c46a;border-color:currentColor}
+.tag.exam{color:var(--ag-coral);border-color:currentColor}
+.tag.calc{color:var(--ag-lilac);border-color:currentColor}
+/* the section kicker becomes the reference's boxed label */
+.section-head .tag{border-radius:0;border-width:2px;padding:6px 12px;font:800 12px/1 var(--ag-font-display);font-stretch:125%;letter-spacing:-.01em;text-transform:none;color:var(--ag-accent)}
+.bubble{background:#26243a;color:#c9cafb;border:0;border-radius:18px}
+.say-row .who,.who{background:conic-gradient(from 200deg,#a0a1f2,#e9d498,#cfe487,#8fc7f0,#ec9a8e,#a0a1f2);color:#111;font-weight:800;box-shadow:0 0 16px rgba(160,161,242,.45)}
+.hl{background:linear-gradient(transparent 55%,var(--hl) 55%)}
+
+/* handwriting stays — it's the app's voice — but it's written in light */
+.hand{color:inherit;text-shadow:0 0 18px color-mix(in srgb,currentColor 45%,transparent)}
+.doodle{color:rgba(160,161,242,.55);text-shadow:0 0 22px rgba(160,161,242,.55)}
+.doodle.o{color:rgba(207,228,135,.6);text-shadow:0 0 22px rgba(207,228,135,.5)}
+
+/* ---- 6. hero ---- */
+.hero{background:transparent!important;overflow:visible!important}
+.hero>.ag-field__c{-webkit-mask:radial-gradient(closest-side,#000 62%,transparent 100%);mask:radial-gradient(closest-side,#000 62%,transparent 100%)}
+.hero h1{font-size:min(5em,10.5vw);white-space:nowrap}
+.hero h1{color:var(--ag-lilac);font-weight:800;letter-spacing:-.05em;line-height:.95}
+.hero h1 .u svg{color:var(--ag-lime);filter:drop-shadow(0 0 10px rgba(207,228,135,.7))}
+.hero p.sub{color:#d8d8dc}
+.hero p.sub .hand[style*="pen-red"]{color:var(--ag-coral)!important}
+.hero p.sub .hand:not([style]){color:var(--ag-lime)}
+.hero .fine{color:#8a8a90}
+.hero .float .win{box-shadow:0 30px 60px -24px rgba(0,0,0,.95),0 0 50px -18px color-mix(in srgb,var(--ag-accent) 60%,transparent)}
+.cyc b{color:#fff}.cyc span{color:var(--ag-mute)}
+.mini-board{background:#141417!important;color:#c9cafb!important;border-radius:10px}
+.mini-steps>div{background:rgba(255,255,255,.05)!important;border:0!important;border-radius:8px}
+
+/* stamps → holographic foil stickers */
+.stamp{border:3px solid transparent;color:#f1e6d0;
+  background:radial-gradient(circle at 35% 30%,#2a2833,#141417 70%) padding-box,
+             conic-gradient(from 0deg,#a0a1f2,#e9d498,#cfe487,#8fc7f0,#ec9a8e,#a0a1f2) border-box;
+  box-shadow:0 0 0 4px rgba(17,17,17,.9),0 0 0 5px rgba(255,255,255,.12),0 0 40px -6px rgba(160,161,242,.55);
+  text-shadow:0 0 10px rgba(233,212,152,.35)}
+.stamp b{background:linear-gradient(100deg,#e9d498,#cfe9e0 30%,#8fc7f0 55%,#a0a1f2 80%,#ec9a8e);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.stamp.item .hand{color:#e9d498}
+.stamp small{color:var(--ag-mute)}
+
+/* ---- 7. sections ---- */
+.section-head h2{color:var(--ag-accent);font-size:clamp(30px,4.6vw,52px);line-height:1;text-wrap:balance}
+.section-head p{color:var(--ag-mute);font-size:17px}
+.loop .n,.dc-n{color:var(--ag-accent);text-shadow:0 0 16px color-mix(in srgb,var(--ag-accent) 50%,transparent)}
+.dc-txt h3,.loop h3{color:#fff}
+.art-slide,.art-walk,.art-steps,.art-ans,.art-sticky{background:#141417!important;color:#c9cafb!important;border-color:rgba(255,255,255,.06)!important}
+
+/* course path */
+.unit-label{color:#d8d8dc;font:800 14px/1 var(--ag-font-display);font-stretch:125%;letter-spacing:-.02em}
+.unit-label i{border-radius:50%;box-shadow:0 0 12px currentColor}
+.ch-card .win{transition:box-shadow .3s var(--ag-ease-out)}
+.ch-card:hover .win{box-shadow:var(--shadow),0 0 46px -10px color-mix(in srgb,var(--u) 75%,transparent)}
+.ch-card .num{font-family:var(--ag-font-display);font-stretch:125%;font-weight:800;font-size:34px;letter-spacing:-.05em;color:var(--u);text-shadow:0 0 18px color-mix(in srgb,var(--u) 55%,transparent)}
+.ch-card .t{font-weight:700;color:#fff}
+.bar{background:rgba(255,255,255,.08)!important}
+.bar i{background:var(--u)!important;box-shadow:0 0 10px var(--u)}
+
+/* stats: numbers are heroes */
+.stats{border-color:rgba(255,255,255,.07)}
+.stats b{font-family:var(--ag-font-display);font-stretch:125%;font-weight:800;letter-spacing:-.05em;font-size:clamp(40px,6vw,72px);color:var(--ag-coral);text-shadow:0 0 30px rgba(236,154,142,.35)}
+.stats>div:nth-child(2) b{color:var(--ag-lilac);text-shadow:0 0 30px rgba(160,161,242,.35)}
+.stats>div:nth-child(3) b{color:var(--ag-lime);text-shadow:0 0 30px rgba(207,228,135,.3)}
+.stats>div:nth-child(4) b{color:#94d8e5;text-shadow:0 0 30px rgba(148,216,229,.3)}
+.stats span{color:var(--ag-mute)}
+
+/* the note: ruled paper at night */
+.note .win-body{background:repeating-linear-gradient(transparent 0 27px,rgba(160,161,242,.12) 27px 28px);background-position:0 14px;color:#e4e4e8}
+.note .win-body::before{background:rgba(236,154,142,.55)}
+.note .sig{color:var(--ag-lime)}
+footer{color:#7c7c80}
+
+/* ---- 8. lesson ---- */
+.side .ch-name b{font-family:var(--ag-font-display);font-stretch:125%;font-weight:800;letter-spacing:-.03em;color:#fff}
+.side a{color:var(--ag-mute);border-radius:10px}
+.side a:hover{background:rgba(255,255,255,.05);color:#fff}
+.side a.on{background:color-mix(in srgb,var(--ag-accent) 16%,transparent);color:var(--ag-accent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ag-accent) 40%,transparent)}
+.side a.done .dot{background:var(--ag-lime)!important;border-color:var(--ag-lime)!important;box-shadow:0 0 8px rgba(207,228,135,.6)}
+.crumb,.crumb a{color:var(--ag-mute)}
+.sec-title{color:var(--ag-accent);font-size:clamp(34px,5vw,56px);line-height:1;letter-spacing:-.045em}
+.progress-dots i{background:rgba(255,255,255,.14)}
+.progress-dots i.on{background:var(--ag-accent);box-shadow:0 0 10px color-mix(in srgb,var(--ag-accent) 70%,transparent)}
+/* slide header strip: light leaks in behind the title (field added by skin.js) */
+.slide-head{background:#161616;color:#fff;font:800 15px/1.2 var(--ag-font-display);font-stretch:125%;letter-spacing:-.02em;min-height:52px;overflow:hidden;position:relative}
+.slide h3{color:var(--ag-accent)}
+.formulas{background:#141417!important;color:#e9d498;border-radius:12px}
+
+/* the board: chalk written in light */
+.board{background:#121215;box-shadow:inset 0 0 0 1px rgba(255,255,255,.05),inset 0 0 60px rgba(160,161,242,.06);color:#c9cafb}
+.board .line{text-shadow:0 0 14px rgba(160,161,242,.45)}
+.board .line.red{color:var(--ag-coral);text-shadow:0 0 14px rgba(236,154,142,.5)}
+.board .empty{color:#5d5d63}
+.key{background:rgba(255,255,255,.08);border:0;color:#fff;border-radius:6px}
+
+.wstep.now{background:color-mix(in srgb,var(--ag-accent) 9%,transparent)}
+.wnum{background:rgba(255,255,255,.08);color:#fff;border:0}
+.wstep.now .wnum{background:var(--ag-accent);color:#111;box-shadow:0 0 14px color-mix(in srgb,var(--ag-accent) 60%,transparent)}
+.wstep.past .wnum{background:var(--ag-lime);color:#111}
+.wmath .ink,.wmath .ink .katex{color:#c9cafb;text-shadow:0 0 12px rgba(160,161,242,.4)}
+.wstep::before{background:rgba(255,255,255,.08)!important}
+.beauty-step{border-color:rgba(255,255,255,.06)}
+.beauty-step .why{color:var(--ag-mute)}
+.beauty-step.final .m,.answer-line{color:var(--ag-lime);text-shadow:0 0 14px rgba(207,228,135,.35)}
+
+.ans-row input{background:#121215;border:0;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:0 18px}
+.ans-row input:focus{box-shadow:inset 0 0 0 2px var(--ag-accent),0 0 0 6px color-mix(in srgb,var(--ag-accent) 14%,transparent);outline:0}
+.mcq button{background:#121215;border:0;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.1);color:#fff;border-radius:14px}
+.mcq button:hover{box-shadow:inset 0 0 0 1.5px var(--ag-accent)}
+.mcq button.right{box-shadow:inset 0 0 0 2px var(--ag-lime),0 0 24px -6px rgba(207,228,135,.5);background:rgba(207,228,135,.08);color:var(--ag-lime)}
+.mcq button.wrong{box-shadow:inset 0 0 0 2px var(--ag-coral);background:rgba(236,154,142,.08);color:var(--ag-coral)}
+.feedback.good{color:var(--ag-lime);border-color:transparent}
+.feedback.bad{color:var(--ag-coral);border-color:transparent}
+.score-pill{background:var(--ag-lime);color:#111;font-weight:800}
+/* sticky notes keep their tilt; the paper becomes dusty pastel under a night light */
+.sticky{background:#cfe487;color:#1f2b12;box-shadow:0 18px 30px -16px rgba(0,0,0,.9),0 0 34px -12px rgba(207,228,135,.5)}
+.sticky:nth-child(2n){background:#ec9a8e;color:#3a1612;box-shadow:0 18px 30px -16px rgba(0,0,0,.9),0 0 34px -12px rgba(236,154,142,.5)}
+.tip-note{background:rgba(207,228,135,.08);color:var(--ag-lime);border-radius:12px}
+.visual svg text{fill:#e4e4e8}
+.plot .grid line{stroke:rgba(255,255,255,.06)!important}
+.plot .axis{stroke:rgba(255,255,255,.4)!important}
+.plot .fn{stroke:var(--ag-lime)!important;filter:drop-shadow(0 0 4px rgba(207,228,135,.6))}
+.plot text{fill:var(--ag-mute)!important}
+.visual table td,.visual table th{border-color:rgba(255,255,255,.08)!important}
+
+/* test score: holo foil numerals */
+.skin-foil{font-family:var(--ag-font-display);font-stretch:125%;font-weight:800;letter-spacing:-.05em;
+  background:linear-gradient(100deg,#e9d498,#cfe9e0 28%,#8fc7f0 50%,#a0a1f2 72%,#ec9a8e);background-size:200% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:skin-foil 6s ease-in-out infinite alternate;
+  filter:drop-shadow(0 0 24px rgba(160,161,242,.35))}
+@keyframes skin-foil{to{background-position:100% 0}}
+.test-summary p{color:#d8d8dc}
+
+.prose h1{color:var(--ag-accent);font-size:clamp(36px,6vw,64px)}
+.toast{background:#fff;color:#111;border-radius:999px;font-weight:700;box-shadow:0 20px 40px -10px rgba(0,0,0,.7)}
+.voice-pop{background:rgba(30,30,33,.92);border:0;border-radius:18px;color:#fff;backdrop-filter:blur(14px)}
+.voice-pop button.on{background:var(--ag-accent);color:#111}
+.buddy-cursor span{background:var(--ag-lilac);color:#111}
+.buddy-cursor path{fill:var(--ag-lilac)}
+.empty-state{color:var(--ag-mute)}
+@media (prefers-reduced-motion:reduce){.skin-foil{animation:none}}
+.mb-brand,.mb-cta,#voiceToggle{white-space:nowrap}
+@media (max-width:520px){
+  .menubar{gap:10px;padding:0 12px}
+  .mb-brand{font-size:14px}
+  .mb-cta{padding:7px 12px;font-size:13px}
+  .mb-clock{display:none}
+}
