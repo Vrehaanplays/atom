@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tide — water, wrapped</title>
+<meta name="theme-color" content="#000000">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../afterglow.css">
+<script src="../../afterglow.js" defer></script>
+<script type="module" src="../../afterglow-3d.js"></script>
+<style>
+  body{min-height:100dvh}
+  .app{max-width:520px;margin:0 auto;padding:6px 16px 120px}
+  .top{display:flex;align-items:center;gap:12px;padding:12px 0 14px}
+  .top .ag-mark{width:40px;height:40px;background:var(--ag-lilac)}
+  .top h1{font:800 22px/1 var(--ag-font-display);font-stretch:125%;letter-spacing:-.04em;margin:0}
+  .top .ag-avatar{--s:40px;margin-left:auto}
+  .hero{min-height:420px;display:grid;place-items:center;text-align:center;margin:16px 0 22px}
+  .hero-in{position:relative;z-index:2;display:grid;gap:6px;justify-items:center;padding:30px 20px}
+  .hero .ag-bignum{font-size:clamp(72px,22vw,120px)}
+  .unit{font:800 20px var(--ag-font-display);font-stretch:125%;color:var(--ag-accent);letter-spacing:-.03em}
+  .goalbar{width:180px;height:6px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden;margin:12px 0 18px}
+  .goalbar i{display:block;height:100%;background:var(--ag-accent);border-radius:9px;transition:width .9s var(--ag-ease-out)}
+  .add{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+  .add .ag-tile{cursor:pointer;width:100%;text-align:left}
+  .add .ag-tile small{display:block;font:500 13px var(--ag-font-body);color:var(--ag-mute)}
+  .ag-tile__art>.glyph{position:absolute;inset:0;display:grid;place-items:center;z-index:2;font:800 15px var(--ag-font-display);font-stretch:110%;color:#fff;text-shadow:0 0 10px rgba(0,0,0,.6)}
+  .np{display:flex;justify-content:center;margin:20px 0 34px}
+  h2.sec{margin:0 0 14px}
+  .week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;height:180px;margin-bottom:8px}
+  .week div{display:grid;gap:8px;justify-items:center;height:100%;align-content:end}
+  .week b{width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--ag-lime),#7fa83a);min-height:4px;transform-origin:bottom;transition:height .9s var(--ag-ease-out)}
+  .week b.off{background:#2e2e2e}
+  .week span{font:500 13px var(--ag-font-body);color:var(--ag-mute)}
+  .week div.today span{color:var(--ag-lime);font-weight:700}
+  .log{list-style:none;margin:0 0 40px;padding:0;display:grid;gap:2px}
+  .log li{display:flex;align-items:center;gap:14px;padding:12px 4px;border-bottom:1px solid var(--ag-hair)}
+  .log li b{font:800 17px var(--ag-font-display);font-stretch:125%;letter-spacing:-.03em;color:var(--ag-coral)}
+  .log li time{margin-left:auto;color:var(--ag-mute);font-size:15px}
+  .log li button{color:var(--ag-dim);font-size:18px;padding:0 6px}
+  .charm{border-radius:var(--ag-r-panel);min-height:440px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:28px 20px 6px;margin-bottom:36px}
+  .charm .ag-object{width:260px;flex:1;min-height:270px}
+  .charm.locked .ag-object{filter:grayscale(1) brightness(.5)}
+  .recap{min-height:300px;display:grid;place-items:center;text-align:center;margin-bottom:30px}
+  .recap>div{position:relative;z-index:2;display:grid;gap:16px;justify-items:center;padding:28px}
+  /* story overlay */
+  .overlay{position:fixed;inset:0;z-index:1000;background:#000;display:none}
+  .overlay.on{display:block}
+  .overlay .ag-story{max-width:520px;margin:0 auto}
+  .closer{position:absolute;top:max(22px,env(safe-area-inset-top));right:16px;z-index:40}
+  .s-stairs{width:100%;max-width:400px}
+  .s-stairs li{--w:0px!important;grid-template-columns:2ch 1fr}
+  .s-stairs .art{display:none}
+  .stack{display:grid;gap:14px;justify-items:center}
+  .share-mini{width:min(78vw,340px);border-radius:14px;overflow:hidden;text-align:left;box-shadow:0 30px 60px -20px rgba(0,0,0,.8)}
+  .share-mini .ag-share{width:100%;padding:9% 8% 8%}
+  .share-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;margin-top:auto;color:var(--ag-coral)}
+  .share-cols h6{margin:0 0 6px;font:500 12px var(--ag-font-body);color:var(--ag-coral);opacity:.85}
+  .share-cols p{margin:0;font:700 15px/1.35 var(--ag-font-body)}
+  .share-cols .big{font:800 30px/1 var(--ag-font-display);font-stretch:125%;letter-spacing:-.04em}
+  .share-art{width:62%;aspect-ratio:1;margin:6% auto 8%;border-radius:4px;position:relative;overflow:hidden}
+</style>
+</head>
+<body class="ag ag-grain-global">
+<div class="app ag-accent-lilac">
+  <header class="top">
+    <span class="ag-mark"><svg viewBox="0 0 24 24"><path d="M12 3S5 11 5 15.5a7 7 0 0 0 14 0C19 11 12 3 12 3z" fill="#111"/></svg></span>
+    <h1>Tide</h1>
+    <span class="ag-avatar"><span class="ag-avatar__in" style="font-size:18px">🌊</span></span>
+  </header>
+  <div class="ag-chips"><button class="ag-chip" aria-pressed="true">Today</button><button class="ag-chip" data-open-recap>Week Recap</button><button class="ag-chip">Goals</button><button class="ag-chip">Reminders</button></div>
+
+  <section class="ag-iris-frame hero" id="hero" data-ag-field="halo" data-ag-field-ramp="violet" data-ag-field-bg="#141218" data-ag-field-params=".44,0,.05,0">
+    <div class="hero-in">
+      <span class="ag-label" style="color:var(--ag-accent)">today</span>
+      <div class="ag-bignum" id="total" data-ag-count="0">0</div>
+      <div class="unit">millilitres</div>
+      <div class="goalbar"><i id="goalbar" style="width:0"></i></div>
+      <p class="ag-lede" id="goaltext">of your 2,500 ml tide.</p>
+    </div>
+  </section>
+
+  <div class="add" id="add"></div>
+  <div class="np"><span class="ag-nowplaying"><span class="ag-eq"><i></i><i></i><i></i></span><b id="nextsip">NEXT SIP</b><span id="nextsipin">in 25 min</span></span></div>
+
+  <h2 class="ag-h2 sec ag-accent-lime">This week</h2>
+  <div class="week ag-accent-lime" id="week"></div>
+  <p class="ag-mute" style="margin:0 0 40px;font-size:15px" id="weeknote"></p>
+
+  <section class="charm ag-accent-lilac" id="charm" data-ag-field="halo" data-ag-field-ramp="plum" data-ag-field-bg="#25222f" data-ag-field-params="0,-.2,.32,0" data-ag-field-amp=".4">
+    <span class="ag-boxlabel">Tide charm</span>
+    <h3 class="ag-h4" style="font-size:22px" id="charmtitle">Hit your goal to unlock</h3>
+    <p class="ag-lede" style="font-size:16px;opacity:.85" id="charmsub">One full tide and this drop is yours.</p>
+    <div class="ag-object ag-object--glow" data-ag-object="keychain" data-ag-charm="drop"></div>
+  </section>
+
+  <h2 class="ag-h2 sec ag-accent-coral">Today's sips</h2>
+  <ul class="log ag-accent-coral" id="log"></ul>
+
+  <section class="ag-iris-frame recap" data-ag-field="ripples" data-ag-field-ramp="violet" data-ag-field-bg="#16141c">
+    <div><h2 class="ag-h2">Your week in water</h2><p class="ag-lede">Seven days. One very damp story.</p><button class="ag-btn" data-open-recap>Let's go</button></div>
+  </section>
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+<script>
+(() => {
+  const KEY = 'tide.v1', GOAL = 2500, DAY = 864e5;
+  const dayKey = t => new Date(t).toISOString().slice(0, 10);
+  let S = JSON.parse(localStorage.getItem(KEY) || 'null');
+  if (!S) { // seed a believable past week so the recap has something to say
+    S = { logs: [] }; const now = Date.now();
+    for (let d = 6; d >= 1; d--) { const n = 4 + Math.floor(Math.random() * 6); for (let i = 0; i < n; i++) S.logs.push({ t: now - d * DAY - Math.random() * 12 * 36e5, ml: [250, 250, 300, 500, 330][Math.floor(Math.random() * 5)] }); }
+  }
+  const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+  const fmt = n => n.toLocaleString();
+  const today = () => S.logs.filter(l => dayKey(l.t) === dayKey(Date.now()));
+  const sum = a => a.reduce((x, l) => x + l.ml, 0);
+  const days = () => Array.from({ length: 7 }, (_, i) => { const t = Date.now() - (6 - i) * DAY, k = dayKey(t); return { k, t, ml: sum(S.logs.filter(l => dayKey(l.t) === k)), name: new Date(t).toLocaleDateString(undefined, { weekday: 'short' }) }; });
+  const ADD = [['Glass', 250, 'thermal', 1], ['Bottle', 500, 'violet', 4], ['Mug', 300, 'lime', 7], ['Can', 330, 'coral', 9]];
+  const $ = s => document.querySelector(s);
+
+  $('#add').innerHTML = ADD.map(([n, ml, r, s]) => `<button class="ag-tile" data-ml="${ml}"><span class="ag-tile__art" data-ag-field="corners" data-ag-field-ramp="${r}" data-ag-field-seed="${s}" data-ag-field-blur="3"><span class="glyph">+${ml}</span></span><span>${n}<small>${ml} ml</small></span></button>`).join('');
+  $('#add').addEventListener('click', e => { const b = e.target.closest('[data-ml]'); if (!b) return; S.logs.push({ t: Date.now(), ml: +b.dataset.ml }); save(); render(true); navigator.vibrate?.(10); });
+  $('#log').addEventListener('click', e => { const b = e.target.closest('[data-del]'); if (!b) return; S.logs = S.logs.filter(l => l.t !== +b.dataset.del); save(); render(); });
+
+  let lastTotal = 0;
+  function render(bump) {
+    const tot = sum(today()), p = Math.min(1, tot / GOAL);
+    const el = $('#total'); el.dataset.agCount = tot; el.dataset.agDuration = 700;
+    if (tot !== lastTotal) { Afterglow.countUp(el); lastTotal = tot; }
+    $('#goalbar').style.width = p * 100 + '%';
+    $('#goaltext').innerHTML = p >= 1 ? `Full tide. <b>${fmt(tot - GOAL)} ml</b> over, show-off.` : `of your 2,500 ml tide. <b>${fmt(GOAL - tot)} ml</b> to go.`;
+    const f = $('#hero')._agField; if (f) { f.o.amp = .45 + p * .8; f.o.params = [.44, 0, .035 + p * .05, 0]; }
+    const last = today().slice(-1)[0]; const mins = last ? Math.max(0, 45 - Math.round((Date.now() - last.t) / 6e4)) : 0;
+    $('#nextsipin').textContent = mins ? `in ${mins} min` : 'now';
+    const D = days(), max = Math.max(GOAL, ...D.map(d => d.ml));
+    $('#week').innerHTML = D.map((d, i) => `<div class="${i === 6 ? 'today' : ''}"><b class="${d.ml ? '' : 'off'}" style="height:${Math.max(3, d.ml / max * 150)}px"></b><span>${d.name[0]}</span></div>`).join('');
+    const hit = D.filter(d => d.ml >= GOAL).length;
+    $('#weeknote').textContent = `${hit} of 7 days at full tide · ${(sum(D) / 1000).toFixed(1)} L this week`;
+    const unlocked = p >= 1 || hit > 0;
+    $('#charm').classList.toggle('locked', !unlocked);
+    $('#charmtitle').textContent = unlocked ? 'Most Likely to Out-Drink a Camel' : 'Hit your goal to unlock';
+    $('#charmsub').textContent = unlocked ? 'Since you filled your tide at least once this week.' : 'One full tide and this drop is yours.';
+    $('#log').innerHTML = today().slice().reverse().map(l => `<li><b>+${l.ml} ml</b><time>${new Date(l.t).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}</time><button data-del="${l.t}" aria-label="remove">×</button></li>`).join('') || '<li class="ag-mute">nothing yet. the tide is out.</li>';
+  }
+
+  /* ---------- week recap story ---------- */
+  function openRecap() {
+    const D = days(), total = sum(D), best = D.slice().sort((a, b) => b.ml - a.ml), hit = D.filter(d => d.ml >= GOAL).length;
+    const sips = S.logs.filter(l => Date.now() - l.t < 7 * DAY).length;
+    const tubs = (total / 80000 * 100).toFixed(1); // an 80 L bathtub
+    const power = Math.min(1000, Math.round(total / (GOAL * 7) * 1000));
+    const hours = Array(24).fill(0); S.logs.forEach(l => hours[new Date(l.t).getHours()]++);
+    const peak = hours.indexOf(Math.max(...hours)); const when = peak < 11 ? 'Morning' : peak < 17 ? 'Afternoon' : 'Evening';
+    const head = `<header class="ag-slide__head"><span></span><span class="ag-mark" style="width:44px;height:44px"><svg viewBox="0 0 24 24"><path d="M12 3S5 11 5 15.5a7 7 0 0 0 14 0C19 11 12 3 12 3z" fill="#111"/></svg></span><span style="width:52px"></span></header>`;
+    const foot = (share = true) => `<footer class="ag-slide__foot"><div class="ag-next"><span>Next</span><button class="ag-icon-btn" data-ag-next><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg></button></div>${share ? '<button class="ag-btn ag-btn--frost">Share this story</button>' : '<span></span>'}<span></span></footer>`;
+    $('#overlay').innerHTML = `<main class="ag-story ag-story--tap" id="story">
+      <section class="ag-slide ag-accent-lilac" data-ag-field="ripples" data-ag-field-ramp="violet" data-ag-field-bg="#141218" data-ag-duration="5000">${head}
+        <div class="ag-slide__body"><h2 class="ag-display" data-ag-reveal style="font-size:clamp(44px,12vw,72px)">Your week in water</h2><p class="ag-lede" data-ag-reveal>Dive in. Literally.</p></div>${foot(false)}</section>
+      <section class="ag-slide ag-accent-lime" data-ag-field="capsule" data-ag-field-ramp="ticket" data-ag-duration="5000">${head}
+        <div class="ag-slide__body"><h2 class="ag-h1" data-ag-reveal style="max-width:300px">We ran you a bath with everything you drank</h2><p class="ag-lede" data-ag-reveal>Lukewarm, sorry.</p></div>${foot(false)}</section>
+      <section class="ag-slide ag-accent-lime" data-ag-field="bands" data-ag-field-ramp="aurora" data-ag-field-amp=".85">${head}
+        <div class="ag-slide__body"><p class="ag-kicker" data-ag-reveal>Speaking of baths, you drank</p><div class="ag-bignum" data-ag-reveal data-ag-count="${(total / 1000).toFixed(1)}" data-ag-suffix=" L">0</div><p class="ag-lede" data-ag-reveal>That's <b>${tubs}%</b> of a bathtub, in <b>${sips}</b> sips.</p></div>${foot()}</section>
+      <section class="ag-slide ag-accent-coral" data-ag-field="swirl" data-ag-field-ramp="thermal" data-ag-field-params="1.4,.22,2.5,0" data-ag-field-amp=".8">${head}
+        <div class="ag-slide__body"><h2 class="ag-h2" data-ag-reveal>Your top days</h2><ol class="ag-rank s-stairs">${best.slice(0, 5).map((d, i) => `<li data-ag-reveal style="--i:${i + 1}"><b>${new Date(d.t).toLocaleDateString(undefined, { weekday: 'long' })}</b><span>${fmt(d.ml)} ml</span></li>`).join('')}</ol></div>${foot()}</section>
+      <section class="ag-slide ag-accent-lilac" data-ag-field="halo" data-ag-field-ramp="dusk" data-ag-field-bg="#221d3f" data-ag-field-params="0,0,.5,0" data-ag-field-amp=".6">${head}
+        <div class="ag-slide__body" style="gap:24px"><p class="ag-kicker" data-ag-reveal>Your hydration card</p>
+          <div class="ag-holo" data-ag-reveal="zoom" style="--w:min(64vw,300px)"><div class="ag-holo__card">
+            <div class="ag-holo__spine"><div class="ag-holo__series v"><span class="dot"></span>TIDE WEEKLY</div><div class="ag-holo__rank v">${hit ? hit + ' full tides' : 'still filling'}</div><div class="ag-holo__serial v">${power}</div></div>
+            <div class="ag-holo__body"><div class="ag-holo__photo" style="display:grid;place-items:center;filter:none;background:radial-gradient(circle at 35% 30%,#eef3ff,#8fa4c8 70%,#5c6f96)"><span style="font-size:calc(var(--w)*.26)">💧</span></div><div class="ag-holo__name">${(total / 1000).toFixed(1)} L</div><div class="ag-holo__rule"></div>
+            <dl class="ag-holo__stats"><div><dt>Full tides</dt><dd>${hit}<small>/7</small></dd></div><div><dt>Tide power</dt><dd>${power}<small>/1000</small></dd></div></dl></div></div></div></div>${foot()}</section>
+      <section class="ag-slide ag-accent-lilac" data-ag-field="halo" data-ag-field-ramp="dusk" data-ag-field-bg="#282634" data-ag-field-params=".05,0,.55,0" data-ag-field-amp=".7">${head}
+        <div class="ag-slide__body"><div class="ag-object" data-ag-object="tin" data-ag-charm="drop" style="width:min(80vw,340px)" data-ag-reveal="pop"></div><h2 class="ag-h3" data-ag-reveal>You earned the Drop Tin</h2><p class="ag-lede" data-ag-reveal>Drag it. Spin it. Stay hydrated.</p></div>${foot()}</section>
+      <section class="ag-slide ag-accent-lime" data-ag-field="rings" data-ag-field-ramp="lime" data-ag-field-params="1,-.85,.8,0">${head}
+        <div class="ag-slide__body"><div class="ag-avatar" data-ag-reveal="pop" style="--s:120px"><span class="ag-avatar__in" style="font-size:44px">🐪</span></div><p class="ag-lede" data-ag-reveal>Your hydration twin is</p><h2 class="ag-h1" data-ag-reveal>a very calm camel</h2>
+          <dl class="ag-stats" data-ag-reveal style="margin-top:14px"><div><dt>Usually sips</dt><dd>${when}</dd></div><div><dt>Biggest sip</dt><dd>${Math.max(...S.logs.map(l => l.ml))} ml</dd></div><div><dt>Best day</dt><dd>${new Date(best[0].t).toLocaleDateString(undefined, { weekday: 'short' })}</dd></div><div><dt>Full tides</dt><dd>${hit}</dd></div></dl></div>${foot()}</section>
+      <section class="ag-slide ag-accent-coral" style="background:#000">${head}
+        <div class="ag-slide__body"><div class="share-mini ag-accent-coral" data-ag-reveal="zoom"><div class="ag-share">
+          <div class="share-art" data-ag-field="blobs" data-ag-field-ramp="thermal" data-ag-field-amp="1.35" data-ag-field-seed="7"></div>
+          <div class="share-cols"><div><h6>Top days</h6><p>${best.slice(0, 3).map((d, i) => `${i + 1} ${new Date(d.t).toLocaleDateString(undefined, { weekday: 'short' })}`).join('<br>')}</p></div><div><h6>Sips</h6><p>${sips} logged</p></div><div><h6>Litres</h6><p class="big">${(total / 1000).toFixed(1)}</p></div><div><h6>Twin</h6><p class="big" style="font-size:22px">Camel</p></div></div>
+          <div class="ag-share__foot" style="margin-top:8%"><span class="ag-mark" style="width:34px;height:34px"><svg viewBox="0 0 24 24"><path d="M12 3S5 11 5 15.5a7 7 0 0 0 14 0C19 11 12 3 12 3z" fill="#111"/></svg></span><span>TIDE.APP/RECAP</span></div></div></div>
+          <button class="ag-btn" data-close>Done</button></div></section>
+    </main><button class="ag-icon-btn closer" data-close aria-label="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>`;
+    $('#overlay').classList.add('on'); document.body.style.overflow = 'hidden';
+    Afterglow.init($('#overlay')); window.Afterglow3D?.initObjects($('#overlay')); $('#story').focus();
+  }
+  function closeRecap() { $('#overlay').classList.remove('on'); $('#overlay').innerHTML = ''; document.body.style.overflow = ''; }
+  document.addEventListener('click', e => { if (e.target.closest('[data-open-recap]')) openRecap(); if (e.target.closest('[data-close]')) closeRecap(); });
+  addEventListener('keydown', e => e.key === 'Escape' && closeRecap());
+  addEventListener('DOMContentLoaded', () => { render(); setTimeout(render, 300); if (location.hash === '#recap') openRecap(); });
+  setInterval(render, 60000);
+})();
+</script>
+</body>
+</html>

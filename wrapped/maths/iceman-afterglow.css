@@ -27,7 +27,7 @@ h1,h2,h3{font-family:var(--ag-font-display);font-stretch:125%;font-weight:800;le
 .mt-chips{margin:4px 0 18px}
 .mt-tiles{grid-template-columns:repeat(3,1fr);margin-bottom:28px}
 @media (max-width:720px){.mt-tiles{grid-template-columns:1fr 1fr}}
-.mt-glyph{position:absolute;inset:0;display:grid;place-items:center;font:800 22px var(--ag-font-display);color:#fff;z-index:2;text-shadow:0 0 12px rgba(0,0,0,.5)}
+.ag-tile__art>.mt-glyph{position:absolute;inset:0;display:grid;place-items:center;font:800 22px var(--ag-font-display);color:#fff;z-index:2;text-shadow:0 0 12px rgba(0,0,0,.5)}
 .mt-banner{min-height:clamp(380px,52vw,560px);display:grid;place-items:center;text-align:center;margin-bottom:64px}
 .mt-banner-in{position:relative;z-index:2;display:grid;justify-items:center;gap:22px;padding:40px 24px}
 .mt-banner .ag-display{color:var(--ag-lilac);font-size:clamp(48px,10vw,118px)}
