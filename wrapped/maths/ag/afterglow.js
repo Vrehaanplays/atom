@@ -20,27 +20,29 @@
   /* ---------------------------------------------------------------- ramps
      A ramp maps field intensity 0..1 to colour. Stops were sampled from the
      reference: thermal = maroon → red → green → blue → lilac → white-hot core. */
+  /* Ramps are sampled from the reference: dusty film colours, never pure RGB.
+     Each is [stop, colour] pairs (max 8) mapped from the screen ground upward. */
   const RAMPS = {
-    thermal: [[.10, '#3a1412'], [.26, '#d9483b'], [.42, '#3dbb4a'], [.58, '#4f63ee'], [.76, '#9aa4ff'], [.95, '#f2f6ff']],
-    violet:  [[.12, '#1f1a5e'], [.30, '#4a3ce0'], [.50, '#7f7bff'], [.66, '#a8cdfb'], [.82, '#8fae3f'], [.97, '#dff59a']],
-    lime:    [[.12, '#1b2612'], [.30, '#3d6a1f'], [.50, '#86b83a'], [.68, '#cfe487'], [.84, '#a0a1f2'], [.97, '#f4ffe0']],
-    coral:   [[.12, '#3a1210'], [.30, '#a52f27'], [.48, '#ec7a68'], [.64, '#3fae5a'], [.80, '#8f9cff'], [.97, '#ffffff']],
-    aurora:  [[.10, '#20185a'], [.28, '#5a4de0'], [.46, '#e0503c'], [.62, '#3dbb4a'], [.80, '#8fd8f0'], [.97, '#ffffff']],
-    ticket:  [[.10, '#2a1412'], [.28, '#2f6a26'], [.46, '#3f8a2e'], [.62, '#d8463a'], [.84, '#8a7ff2'], [.98, '#b9b5ff']],
-    dusk:    [[.15, '#2b2648'], [.40, '#3b33a0'], [.65, '#5048c4'], [.85, '#6a62d8'], [.95, '#8a7fe8'], [1.0, '#a89ff5']],
-    plum:    [[.15, '#2a2638'], [.40, '#3e3760'], [.65, '#5a50b0'], [.85, '#6f66d0'], [.95, '#8a84e0'], [1.0, '#a8a2f0']],
+    thermal: [[.08, '#2e2522'], [.2, '#5d3a35'], [.33, '#a16d67'], [.46, '#888c59'], [.58, '#65af6d'], [.7, '#55a69e'], [.84, '#508de2'], [.98, '#d6ddff']],
+    violet:  [[.1, '#28243f'], [.24, '#332a5e'], [.38, '#403582'], [.52, '#514ab5'], [.66, '#6e7ada'], [.78, '#959af7'], [.9, '#a5c19a'], [1.0, '#d9e6a4']],
+    lime:    [[.1, '#232518'], [.24, '#3e4527'], [.38, '#656e44'], [.52, '#8d9d5f'], [.66, '#b1c472'], [.8, '#c1d87d'], [.9, '#a3b5f7'], [1.0, '#eef5d2']],
+    coral:   [[.08, '#2b2223'], [.2, '#5a3737'], [.34, '#825b55'], [.48, '#a16d67'], [.62, '#c16b53'], [.76, '#eb776a'], [.88, '#dc7f8e'], [1.0, '#f6d6cf']],
+    aurora:  [[.06, '#2c2d22'], [.18, '#3a3d27'], [.3, '#83654d'], [.44, '#a86e7d'], [.57, '#a475b1'], [.7, '#959af7'], [.84, '#94d8e5'], [.98, '#eff0fa']],
+    ticket:  [[.08, '#24281f'], [.2, '#3a5a2c'], [.32, '#5e8a44'], [.44, '#8c7a3e'], [.56, '#cf5a48'], [.7, '#c66a82'], [.84, '#8f7be0'], [1.0, '#c3bbff']],
+    dusk:    [[.12, '#2b2646'], [.3, '#332a5e'], [.48, '#403582'], [.64, '#5048b4'], [.78, '#5c50c0'], [.88, '#6a62d8'], [.95, '#8a84e0'], [1.0, '#b0a8f0']],
+    plum:    [[.12, '#2a2638'], [.3, '#352f4f'], [.48, '#463a5d'], [.64, '#5e5a83'], [.78, '#6f66b0'], [.88, '#7f76cc'], [.95, '#9a92e0'], [1.0, '#b8b2f0']],
   };
   const MODES = { blobs: 0, ripples: 1, bands: 2, capsule: 3, swirl: 4, halo: 5, corners: 6, rings: 7 };
 
   /* ------------------------------------------------------- field renderer */
   const VS = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
   const FS = `precision highp float;
-uniform vec2 R;uniform float T;uniform int M;uniform vec3 C[6];uniform float S[6];uniform vec3 BG;uniform float SEED;uniform float AMP;uniform vec4 P;
+uniform vec2 R;uniform float T;uniform int M;uniform vec3 C[8];uniform float S[8];uniform vec3 BG;uniform float SEED;uniform float AMP;uniform vec4 P;
 float h1(float n){return fract(sin(n)*43758.5453);}
 float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y);}
 float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*noise(p);p=p*2.03+17.1;a*=.5;}return v;}
-vec3 ramp(float v){vec3 col=BG;vec3 pc=BG;float pv=0.;for(int i=0;i<6;i++){if(v>=pv)col=mix(pc,C[i],clamp((v-pv)/max(S[i]-pv,.001),0.,1.));pc=C[i];pv=S[i];}return col;}
+vec3 ramp(float v){vec3 col=BG;vec3 pc=BG;float pv=0.;for(int i=0;i<8;i++){if(v>=pv)col=mix(pc,C[i],clamp((v-pv)/max(S[i]-pv,.001),0.,1.));pc=C[i];pv=S[i];}return col;}
 float blob(vec2 q,vec2 c,vec2 r,float a){vec2 d=q-c;float s=sin(a),co=cos(a);d=mat2(co,-s,s,co)*d;d/=r;return exp(-dot(d,d));}
 void main(){
   vec2 uv=gl_FragCoord.xy/R;float asp=R.x/R.y;vec2 p=vec2((uv.x-.5)*asp,uv.y-.5);
@@ -64,17 +66,23 @@ void main(){
     float cone=smoothstep(.55,1.5,abs(d.y)/(abs(d.x)+.03));
     float fade=smoothstep(.06,.2,r)*(1.-smoothstep(.55,.95,r));
     v=wave*cone*fade*(.55+r*1.2);
-  } else if(M==2){ /* horizontal ribbons top & bottom */
-    float x=p.x+w.x*.3;
-    float yt=P.y+.05*sin(x*2.2+t*3.)+.03*sin(x*5.1-t*2.);
-    float yb=-P.y+.05*sin(x*2.6-t*2.4)+.03*sin(x*4.3+t*1.6);
-    v=exp(-pow((p.y-yt)/P.z,2.))+exp(-pow((p.y-yb)/P.z,2.));
+  } else if(M==2){ /* stacked ribbons top & bottom: 3 offset strands per side so hues interleave */
+    float x=p.x+w.x*.3;float acc=0.;
+    for(int k=0;k<3;k++){float fk=float(k);
+      float off=(fk-1.)*P.z*.9;
+      float yt=P.y+off+.05*sin(x*(2.2+fk*.4)+t*3.+fk)+.03*sin(x*5.1-t*2.+fk*2.);
+      float yb=-P.y-off+.05*sin(x*(2.6-fk*.3)-t*2.4+fk)+.03*sin(x*4.3+t*1.6-fk);
+      float th=P.z*(.55-.12*fk);float a=1.-.22*fk;
+      acc+=a*(exp(-pow((p.y-yt)/th,2.))+exp(-pow((p.y-yb)/th,2.)));}
+    v=1.-exp(-acc*1.1);
     v*=.85+.25*noise(vec2(x*3.,t*4.));
-  } else if(M==3){ /* stadium capsule ring */
-    vec2 q=p+w*.05;float hh=P.y,rr=P.x;q.y=max(abs(q.y)-hh,0.);float sd=length(q)-rr;
-    float out1=exp(-pow(max(sd,0.)/P.z,1.6));float edge=exp(-pow(sd/.012,2.));
-    v=max(out1*.82,edge*.98)*step(-.02,sd)+edge*.9;
-    v*=.85+.3*fbm(p*3.+t);
+  } else if(M==3){ /* stadium capsule: crisp bright rim, dark inside, warm glow bleeding outward */
+    vec2 q=p+w*.04;float hh=P.y,rr=P.x;q.y=max(abs(q.y)-hh,0.);float sd=length(q)-rr;
+    float rim=exp(-pow(sd/.022,2.));
+    float glow=exp(-pow(max(sd,0.)/P.z,1.25))*step(0.,sd);
+    float inner=exp(-pow(min(sd,0.)/.03,2.))*step(sd,0.);
+    v=max(max(rim*.97,glow*.72),inner*.55);
+    v*=.88+.24*fbm(p*3.+t);
   } else if(M==4){ /* domain-warped swirl clouds */
     vec2 q=p*P.x;float f=fbm(q+2.*vec2(fbm(q+t),fbm(q-t+3.1)));
     v=exp(-pow((f-.52)/.075,2.))*1.05+.25*smoothstep(.5,.8,f); /* iso-ribbons: neon contour lines */
@@ -106,16 +114,16 @@ void main(){
     G = { cv, ctx, U, fields: new Set(), raf: 0 };
     return G;
   }
-  const PRESET_P = { blobs: [1, .48, .12, 0], corners: [1.2, 0, 0, 0], ripples: [1, 0, 0, 0], bands: [0, .36, .11, 0], capsule: [.2, .26, .075, 0], swirl: [1.6, .1, 2, 0], halo: [.28, 0, .08, 0], rings: [1, -.4, 1, 0] };
+  const PRESET_P = { blobs: [1, .48, .12, 0], corners: [1.2, 0, 0, 0], ripples: [1, 0, 0, 0], bands: [0, .36, .11, 0], capsule: [.165, .25, .16, 0], swirl: [1.6, .1, 2, 0], halo: [.28, 0, .08, 0], rings: [1, -.4, 1, 0] };
 
   function field(el, o = {}) {
-    const g = gl(); if (g.fail) { el.style.background = 'radial-gradient(circle at 50% 0,#5a4de0,#1a1a1a 70%)'; return; }
-    o = Object.assign({ ramp: 'thermal', shape: 'blobs', seed: Math.random() * 10, speed: 1, amp: 1, scale: .4, blur: 'auto', bg: getComputedStyle(el).getPropertyValue('--ag-field-bg').trim() || '#1a1a1a' }, o);
+    const g = gl(); if (g.fail) { el.style.background = 'radial-gradient(circle at 50% 0,#5a4de0,#111111 70%)'; return; }
+    o = Object.assign({ ramp: 'thermal', shape: 'blobs', seed: Math.random() * 10, speed: 1, amp: 1, scale: .4, blur: 'auto', bg: getComputedStyle(el).getPropertyValue('--ag-field-bg').trim() || '#111111' }, o);
     if (typeof o.params === 'string') o.params = o.params.split(',').map(Number);
     el.classList.add('ag-field');
     if (o.blur === 'auto') { const w0 = el.getBoundingClientRect().width || 400; o.blur = Math.round(Math.max(3, Math.min(12, w0 * .02))); }
     if (o.amp === 1 && (o.shape === 'blobs' || o.shape === 'corners')) o.amp = 1.3;
-    const c = document.createElement('canvas'); c.className = 'ag-field__c'; el.prepend(c); c.style.filter = `blur(${o.blur}px) saturate(1.1)`; c.style.inset = `-${o.blur * 2}px`; c.style.width = c.style.height = `calc(100% + ${o.blur * 4}px)`; if (getComputedStyle(el).position === 'static') el.style.position = 'relative'; el.style.isolation = 'isolate';
+    const c = document.createElement('canvas'); c.className = 'ag-field__c'; el.prepend(c); c.style.filter = `blur(${o.blur}px)`; c.style.inset = `-${o.blur * 2}px`; c.style.width = c.style.height = `calc(100% + ${o.blur * 4}px)`; if (getComputedStyle(el).position === 'static') el.style.position = 'relative'; el.style.isolation = 'isolate';
     const f = { el, c, ctx2: c.getContext('2d'), o, visible: true, t0: performance.now() - Math.random() * 1e5 };
     const io = new IntersectionObserver(es => es.forEach(e => f.visible = e.isIntersecting), { rootMargin: '100px' }); io.observe(el);
     g.fields.add(f); f.destroy = () => { g.fields.delete(f); io.disconnect(); c.remove(); };
@@ -130,7 +138,8 @@ void main(){
     ctx.viewport(0, 0, w, h);
     const ramp = typeof f.o.ramp === 'string' ? RAMPS[f.o.ramp] || RAMPS.thermal : f.o.ramp;
     ctx.uniform2f(U.R, w, h); ctx.uniform1f(U.T, (now - f.t0) / 1000 * f.o.speed); ctx.uniform1i(U.M, MODES[f.o.shape] ?? 0);
-    ctx.uniform3fv(U.C, new Float32Array(ramp.flatMap(s => hex(s[1])))); ctx.uniform1fv(U.S, new Float32Array(ramp.map(s => s[0])));
+    const rp = ramp.slice(0, 8); while (rp.length < 8) rp.push([1.01 + rp.length * .01, rp[rp.length - 1][1]]);
+    ctx.uniform3fv(U.C, new Float32Array(rp.flatMap(s => hex(s[1])))); ctx.uniform1fv(U.S, new Float32Array(rp.map(s => s[0])));
     ctx.uniform3fv(U.BG, new Float32Array(hex(f.o.bg))); ctx.uniform1f(U.SEED, f.o.seed); ctx.uniform1f(U.AMP, f.o.amp);
     ctx.uniform4fv(U.P, new Float32Array(f.o.params || PRESET_P[f.o.shape] || [1, 0, 0, 0]));
     ctx.drawArrays(ctx.TRIANGLES, 0, 3);
@@ -175,7 +184,7 @@ void main(){
       }
       requestAnimationFrame(frame);
     })(last);
-    c.style.filter = 'blur(1.2px) saturate(1.1)';
+    c.style.filter = 'blur(1.2px)';
   }
 
   /* ------------------------------------------------------------- reveal / count */
@@ -288,6 +297,23 @@ void main(){
       navigator.vibrate?.(8);
     }));
   }
+
+
+  /* ------------------------------------------------------------- grain
+     Film grain measured off the reference: ~1 device-pixel speckle, luminance
+     σ≈4/255 on the #1f1f1f ground and σ≈5–8 on lit areas. An overlay blend
+     can't reach that on near-black, so the tile is uniform grey noise drawn
+     at device resolution and laid on with normal blend at low alpha. */
+  function grain() {
+    const d = Math.min(3, Math.max(1, Math.round(devicePixelRatio || 1))), n = 256;
+    const c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d');
+    const im = x.createImageData(n, n), a = im.data;
+    for (let i = 0; i < a.length; i += 4) { const v = (Math.random() + Math.random() + Math.random()) / 3 * 255; a[i] = a[i + 1] = a[i + 2] = v; a[i + 3] = 255; }
+    x.putImageData(im, 0, 0);
+    const st = document.documentElement.style;
+    st.setProperty('--ag-grain', `url(${c.toDataURL()})`); st.setProperty('--ag-grain-size', `${n / d}px`);
+  }
+  grain();
 
   /* ------------------------------------------------------------- init */
   function opts(el, prefix) { const o = {}; for (const [k, v] of Object.entries(el.dataset)) if (k.startsWith(prefix) && k !== prefix) { const key = k.slice(prefix.length); o[key[0].toLowerCase() + key.slice(1)] = isNaN(v) || v === '' ? v : +v; } return o; }

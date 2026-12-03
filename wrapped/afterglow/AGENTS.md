@@ -19,9 +19,10 @@ Files (load in this order):
 
 ## 1. The ten laws (break none)
 
-1. **Ground is neutral.** Screens are `#1a1a1a` (`--ag-ground`), chrome is `#000`, raised surfaces `#242424`. Never tint the background violet/blue as a "theme"; colour only arrives as *light* (fields, glows, objects).
+1. **Ground is neutral.** Screens are `#111111` (`--ag-ground`; the grain layer lifts it to the measured #1f1f1f), chrome is `#000`, raised surfaces `#242424`. Never tint the background violet/blue as a "theme"; colour only arrives as *light* (fields, glows, objects).
 2. **One accent per screen.** Pick `ag-accent-lilac | lime | coral` on the screen root. *All* text on that screen — headline, lede, list, numbers — is that accent. White text appears only on cards, buttons and stats on top of imagery.
-3. **Grain over everything.** The global film-grain layer sits above text too. Never remove it, never raise `--ag-grain-opacity` above `.45`.
+3. **Grain over everything.** The global film-grain layer sits above text too. Never remove it. It is a normal-blend layer at `--ag-grain-opacity: .13` (measured to match the reference: σ≈4/255 on the ground); keep it between `.10` and `.16`.
+   **Light is dusty, not neon.** Every ramp is sampled from film-like colours (olive, ochre, dusty rose, orchid, periwinkle, pastel cyan). Never hand-write pure RGB greens/blues/reds (`#00ff00`, `#3dbb4a`, `#4f63ee`) into a ramp or glow.
 4. **Light is a heat map.** Glows are never a plain gradient. Use `Afterglow.field` (shader) whose ramp goes dark → red/violet → green → blue → white-hot core. Blur is part of the look.
 5. **Type has two voices.** Headlines: Archivo at `font-stretch:125%`, weight 800, tracking −0.035em (`.ag-h*`, `.ag-display`). Body: Figtree 400/500. Numbers on cards: Barlow Condensed 600. Nothing else, no italics except the card series mark.
 6. **One white pill per screen.** `.ag-btn` (white, black text) is the only primary action. Secondary = `.ag-btn--frost` or round `.ag-icon-btn`.
@@ -37,7 +38,7 @@ Files (load in this order):
 | Group | Token | Value | Use |
 |---|---|---|---|
 | surface | `--ag-void` | `#000` | behind stories, app chrome |
-| | `--ag-ground` | `#1a1a1a` | every screen |
+| | `--ag-ground` | `#111111` | every screen (grain lifts it to #1f1f1f) |
 | | `--ag-raise` / `--ag-raise-2` | `#242424` / `#2e2e2e` | tiles, rows / chips |
 | accent | `--ag-lilac` `--ag-lime` `--ag-coral` | `#a0a1f2` `#cfe487` `#ec9a8e` | text + glows |
 | | `-deep` / `-ink` variants | | fills, field bg tint |
@@ -185,7 +186,7 @@ SPA note: after rendering new markup, call `Afterglow.init(container)` and `Afte
 
 ## 8. Checklist before you ship a screen
 
-- [ ] body has `ag ag-grain-global`; ground is `#1a1a1a`
+- [ ] body has `ag ag-grain-global`; ground is `#111111`
 - [ ] exactly one accent class on the screen root; all copy uses it
 - [ ] headline is Archivo 125% 800; numbers on cards are Barlow Condensed
 - [ ] ≤ 1 white pill; ≤ 1 collectible; ≤ 3 fields in view
